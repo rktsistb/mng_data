@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4749">
   <head>
     <unicode> ᠪᠥᠭᠡᠷᠡᠴᠡᠭ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бөөрцөг</cyrillic>
       <definition>хэмжих ухааны бие.</definition>
       <page>99</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөөрцөг</cyrillic>
+      <definition>spheroid</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3488">
   <head>
     <unicode>ᠪᠣᠯᠲᠠᠶᠢᠬᠣ</unicode>
@@ -104,6 +104,12 @@
       <cyrillic>бултайх</cyrillic>
       <definition>бултгар, бөөрөнхий юмны цухуйж гарах; хулгана нүхнийхээ амаар бултайж байна; бусны цаанаас бултайх.</definition>
       <page>106</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бултайх</cyrillic>
+      <definition>to begin to show, to show, to come out, to be revealed</definition>
+      <page>67</page>
     </entry_item>
   </entries>
 </entry>

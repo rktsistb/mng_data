@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4701">
   <head>
     <unicode>ᠪᠥᠺᠠᠴᠠᠺᠠᠷ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>бөөцгөр</cyrillic>
       <definition>бээцгэр, дорой, яданги; бөөцгөр өвгөн; бөөцгөр хурга.</definition>
       <page>100</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөөцгөр</cyrillic>
+      <definition>dejected, forlorn</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

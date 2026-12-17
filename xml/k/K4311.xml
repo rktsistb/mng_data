@@ -44,7 +44,7 @@
       <page>719</page>
       <examples>
         <example>
-          <uighur>kümüǰigülkü čirik</uighur>
+          <unicode>ᠺᠦᠮᠦᠵᠢᠭᠦᠯᠺᠦ ᠴᠢᠷᠢᠺ</unicode>
           <definition>Trained troops.</definition>
         </example>
       </examples>
@@ -77,13 +77,12 @@
         </example>
       </examples>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>хүмүүжүүлэх</cyrillic>
-    <definition>1. Kaus von хүмүүжих
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>хүмүүжүүлэх</cyrillic>
+      <definition>1. Kaus von хүмүүжих&#13;
 2. erziehen; сурган ~ ухаан Pädagogik f; хүүхдийг ажилсаг болгон ~ Kinder zu Fleiß erziehen</definition>
-    <page>334</page>
-  </entry_item>
+      <page>334</page>
+    </entry_item>
   </entries>
 </entry>

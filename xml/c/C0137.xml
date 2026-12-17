@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C0137">
   <head>
     <unicode>ᠴᠠᠭᠠᠯᠠᠬᠣ</unicode>
@@ -98,7 +98,7 @@
       <page>1279</page>
       <examples>
         <example>
-          <uighur>čaγalqau edür</uighur>
+          <unicode>ᠴᠠᠭᠠᠯᠬᠤ ᠡᠳᠦᠷ</unicode>
           <definition>New year's day.</definition>
         </example>
       </examples>
@@ -127,8 +127,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>цагаалах</cyrillic>
-      <definition>1. Neujahr feiern
-2. bereinigen; zurechtmachen; мод ~ Bäume auslichten
+      <definition>1. Neujahr feiern&#13;
+2. bereinigen; zurechtmachen; мод ~ Bäume auslichten&#13;
 3. hist Trauer tragen</definition>
       <page>350</page>
     </entry_item>

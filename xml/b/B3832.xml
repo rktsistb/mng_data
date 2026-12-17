@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3832">
   <head>
     <unicode>ᠪᠣᠶᠢᠯᠠᠯᠠᠬᠣ</unicode>
@@ -45,6 +45,13 @@
       <cyrillic>буйллах</cyrillic>
       <definition>тэмээний хамарт буйл хийх; тэмээ буйллах.</definition>
       <page>104</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буйллах</cyrillic>
+      <definition>1. to put a nose-peg in a camel's nose &#13;
+2. to pin, to pin together</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

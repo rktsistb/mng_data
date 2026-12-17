@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q7006">
   <head>
     <unicode>ᠬᠣᠷᠣᠭᠣ</unicode>
@@ -164,15 +164,15 @@
       <page>669</page>
       <examples>
         <example>
-          <uighur>quruγun-u ar</uighur>
+          <unicode>ᠬᠤᠷᠤᠭᠤᠨ ᠤ ᠠᠷ</unicode>
           <definition>n. Lines on the finger-tips</definition>
         </example>
         <example>
-          <uighur>quruγun-u üy-e</uighur>
+          <unicode>ᠬᠤᠷᠤᠭᠤᠨ ᠤ ᠦᠶ ᠡ</unicode>
           <definition>Finger-joints.</definition>
         </example>
         <example>
-          <uighur>quruγun-u demdeg</uighur>
+          <unicode>ᠬᠤᠷᠤᠭᠤᠨ ᠤ ᠳᠡᠮᠳᠡᠭ</unicode>
           <definition>n. Finger-prints.</definition>
         </example>
       </examples>

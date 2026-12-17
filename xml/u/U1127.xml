@@ -5,11 +5,13 @@
     <transcript>oburuqu</transcript>
     <transcript2>oborogo</transcript2>
     <cyrillic>оврох</cyrillic>
-  </head><derivatives>
-    <ref>U1128</ref>
-  </derivatives><see_also>
+  </head>
+  <see_also>
     <ref>U1133</ref>
   </see_also>
+  <derivatives>
+    <ref>U1128</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -47,7 +49,7 @@
       <page>181</page>
       <examples>
         <example>
-          <uighur>oburugsan ügei</uighur>
+          <unicode>ᠣᠪᠤᠷᠤᠭᠰᠠᠨ ᠦᠭᠡᠢ</unicode>
           <definition>Unattentive, regardless.</definition>
         </example>
       </examples>

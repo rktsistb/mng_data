@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K3651">
   <head>
     <unicode>ᠺᠥᠰᠡᠷ</unicode>
@@ -71,11 +71,11 @@
       <page>741</page>
       <examples>
         <example>
-          <uighur>küser-e onaqu</uighur>
+          <unicode>ᠺᠦᠰᠡᠷ ᠡ ᠣᠨᠠᠬᠤ</unicode>
           <definition>To fall to the ground.</definition>
         </example>
         <example>
-          <uighur>küser-e sügüdkü</uighur>
+          <unicode>ᠺᠦᠰᠡᠷ ᠡ ᠰᠦᠭᠦᠳᠺᠦ</unicode>
           <definition>To kneel down on the ground</definition>
         </example>
       </examples>

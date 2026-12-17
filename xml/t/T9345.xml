@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T9345">
   <head>
     <unicode>ᠲᠥᠷᠥᠯᠺᠢ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>dörölgi</transcript2>
     <cyrillic>төрөлх</cyrillic>
   </head>
+  <derivatives>
+    <ref>T9346</ref>
+    <ref>T9347</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -17,34 +21,34 @@
       <page>837</page>
       <examples>
         <example>
-          <unicode>ᠲᠥᠷᠥᠯᠺᠢ ᠪᠠᠯᠠᠢ </unicode>
+          <unicode>ᠲᠥᠷᠥᠯᠺᠢ ᠪᠠᠯᠠᠢ</unicode>
           <transcript>-- balai</transcript>
-          <definition> Born retarded, imbecile.</definition>
+          <definition>Born retarded, imbecile.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠯᠺᠢ ᠎ᠶᠢᠨ ᠠᠪᠢᠶᠠᠰ</unicode>
           <transcript>-- [jin] abijas</transcript>
-          <definition> Innate ability or talent, instinct.</definition>
+          <definition>Innate ability or talent, instinct.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠯᠺᠢ ᠎ᠶᠢᠨ ᠮᠡᠷᠭᠡᠨ</unicode>
           <transcript>-- [jin] mergen</transcript>
-          <definition> Wise from birth.</definition>
+          <definition>Wise from birth.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠯᠺᠢ ᠎ᠶᠢᠨ ᠵᠠᠩ</unicode>
           <transcript>-- [jin] zang</transcript>
-          <definition> Natural or inborn manner or way.</definition>
+          <definition>Natural or inborn manner or way.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠯᠺᠢ ᠺᠡᠯᠡ</unicode>
           <transcript>-- kele</transcript>
-          <definition> Mother tongue</definition>
+          <definition>Mother tongue</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠯᠺᠢ ᠣᠷᠤᠨ</unicode>
           <transcript>-- orun</transcript>
-          <definition> Native land, home land.</definition>
+          <definition>Native land, home land.</definition>
         </example>
       </examples>
     </entry_item>
@@ -87,7 +91,7 @@
       <page>1041</page>
       <examples>
         <example>
-          <uighur>türülki oron</uighur>
+          <unicode>ᠲᠦᠷᠦᠯᠺᠢ ᠣᠷᠣᠨ</unicode>
           <definition>Native place. Native country.</definition>
         </example>
       </examples>
@@ -103,21 +107,21 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠷᠥᠯᠺᠢ</unicode>
       <cyrillic>ТӨРӨЛХ</cyrillic>
-      <definition>1. 1) родной; төрөлх нутаг родная страна, родина; төрөлх хэл родной язык; 2) присущий от рождения, природный, врождённый; прирождённый, одарённый чем-л. от природы; төрөлх ухаан природный ум; төрөлх хэлгий немой от рождения; 2. врождённое свойство. </definition>
+      <definition>1. 1) родной; төрөлх нутаг родная страна, родина; төрөлх хэл родной язык; 2) присущий от рождения, природный, врождённый; прирождённый, одарённый чем-л. от природы; төрөлх ухаан природный ум; төрөлх хэлгий немой от рождения; 2. врождённое свойство.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠷᠥᠯᠺᠢ</unicode>
       <cyrillic>ТӨРӨЛХИЙН</cyrillic>
-      <definition>төрөлх-ийн харьяал., природный, врождённый; естественный, обычный; төрөлхийн авъяас врождённая способность; инстљнкт; төрөлхийн бус неестественный, противоестественный, необычный; төрөлхийн бус ёсоор необычным образом, необычно, противоестественно; төрөлхийн сохор а) слепой от рождения; б) врождённая слепота. </definition>
+      <definition>төрөлх-ийн харьяал., природный, врождённый; естественный, обычный; төрөлхийн авъяас врождённая способность; инстљнкт; төрөлхийн бус неестественный, противоестественный, необычный; төрөлхийн бус ёсоор необычным образом, необычно, противоестественно; төрөлхийн сохор а) слепой от рождения; б) врождённая слепота.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠷᠥᠯᠺᠢ</unicode>
       <cyrillic>ТӨРӨЛХӨӨС</cyrillic>
-      <definition>төрөлх-ийн гарах., сроду; љздавна; төрөлхөөс дүлий от рождения глухой; төрөлхөөс (хүүхэдгүй) үргүй от природы бездетная, бесплодная. </definition>
+      <definition>төрөлх-ийн гарах., сроду; љздавна; төрөлхөөс дүлий от рождения глухой; төрөлхөөс (хүүхэдгүй) үргүй от природы бездетная, бесплодная.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -134,8 +138,4 @@
       <page>552</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T9346</ref>
-    <ref>T9347</ref>
-  </derivatives>
 </entry>

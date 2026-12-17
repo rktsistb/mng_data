@@ -43,12 +43,20 @@
       <definition>〔动〕①变得很脏，变得很丑陋；②杂草丛生.</definition>
       <page>198</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бузардах</cyrillic>
-    <definition>schmutzig od werden</definition>
-    <page>60</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бузардах</cyrillic>
+      <definition>schmutzig od werden</definition>
+      <page>60</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бузардах</cyrillic>
+      <definition>to get dirty, to get soiled, to get defiled</definition>
+      <page>65</page>
+    </entry_item>
   </entries>
-<related_to><ref>B3701</ref></related_to></entry>
+  <related_to>
+    <ref>B3701</ref>
+  </related_to>
+</entry>

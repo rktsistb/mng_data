@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4025">
   <head>
     <unicode>ᠵᠣᠬᠰᠣᠯᠲᠠ</unicode>
@@ -6,6 +6,12 @@
     <transcript2>yogsolda</transcript2>
     <cyrillic>зогсолт</cyrillic>
   </head>
+  <related_to>
+    <ref>Y4024</ref>
+  </related_to>
+  <derivatives>
+    <ref>Y4027</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -61,7 +67,7 @@
       <page>1242</page>
       <examples>
         <example>
-          <uighur>ǰoqsolda ügei</uighur>
+          <unicode>ᠵᠣᠬᠰᠣᠯᠳᠠ ᠦᠭᠡᠢ</unicode>
           <definition>Without stopping. Not to be stopped or checked.</definition>
         </example>
       </examples>
@@ -101,10 +107,4 @@
       <page>272</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>Y4024</ref>
-  </related_to>
-  <derivatives>
-    <ref>Y4027</ref>
-  </derivatives>
 </entry>

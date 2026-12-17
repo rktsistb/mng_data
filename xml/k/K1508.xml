@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1508">
   <head>
     <unicode>ᠺᠡᠷᠡᠭ</unicode>
@@ -144,7 +144,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠡᠷᠡᠭ</unicode>
-      <definition>1 besoin, nécessité absolue: 
+      <definition>1 besoin, nécessité absolue: &#13;
+&#13;
 2 affaire.</definition>
       <page>2509</page>
       <examples>
@@ -227,37 +228,37 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠺᠠᠷᠠᠺ</unicode>
+      <unicode>ᠺᠡᠷᠡᠭ</unicode>
       <uighur>kereg</uighur>
       <definition>n. Matters, affairs. Subject. Concern. Business. Errands. An event</definition>
       <page>596</page>
       <examples>
         <example>
-          <uighur>kereg-iyer</uighur>
+          <unicode>ᠺᠡᠷᠡᠭ ᠢᠶᠡᠷ</unicode>
           <definition>In accordance with the case</definition>
         </example>
         <example>
-          <uighur>kereg-ün eki</uighur>
+          <unicode>ᠺᠡᠷᠡᠭ ᠤᠨ ᠡᠺᠢ</unicode>
           <definition>n. Records of a case.</definition>
         </example>
         <example>
-          <uighur>kereg-ün ünen</uighur>
+          <unicode>ᠺᠡᠷᠡᠭ ᠤᠨ ᠦᠨᠡᠨ</unicode>
           <definition>n. Facts</definition>
         </example>
         <example>
-          <uighur>kereg-ün ǰosu</uighur>
+          <unicode>ᠺᠡᠷᠡᠭ ᠤᠨ ᠵᠣᠰᠤ</unicode>
           <definition>n. Principles.</definition>
         </example>
         <example>
-          <uighur>kereg ügei</uighur>
+          <unicode>ᠺᠡᠷᠡᠭ ᠦᠭᠡᠢ</unicode>
           <definition>Unnecessary. Useless. Unprofitable. A girl.</definition>
         </example>
         <example>
-          <uighur>kereg medekči</uighur>
+          <unicode>ᠺᠡᠷᠡᠭ ᠮᠡᠳᠡᠺᠴᠢ</unicode>
           <definition>n. A manager. A magistrate</definition>
         </example>
         <example>
-          <uighur>kereg ǰaraq</uighur>
+          <unicode>ᠺᠡᠷᠡᠭ ᠵᠠᠷᠠᠬ</unicode>
           <definition>n. Affairs.</definition>
         </example>
       </examples>
@@ -293,10 +294,10 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хэрэг</cyrillic>
-      <definition>1. Angelegenheit f, Sache f; Fall m; ~ дзэрзэ tatsächlich, in der Tat; ~ хотлогч Geschäftsführer m; албаны ~ dienstliche Angelegenheit; дотоод ~ innere Angelegenheit; үйл ~ Angelegenheiten Pl; Tätigkeit f
-2. Jur Verfahren n, Delikt n; ~ мөрдох einen Fall untersuchen; ~ мэдүүлэх Anzeige erstatten; Anklage erheben; ~ таслах ein Urteil fällen; ~ шүүх Recht sprechen; Rechtsprechung f; ~т холболдох in eine Straftat verwickelt werden; хэргзэ хүлзэх ein Geständnis ablegen (über -ын тухай); амины ~
-1. Privatsache f
-2. Mordtat f; гэмт od ялт ~ Straftat f, Verbrechen n
+      <definition>1. Angelegenheit f, Sache f; Fall m; ~ дзэрзэ tatsächlich, in der Tat; ~ хотлогч Geschäftsführer m; албаны ~ dienstliche Angelegenheit; дотоод ~ innere Angelegenheit; үйл ~ Angelegenheiten Pl; Tätigkeit f&#13;
+2. Jur Verfahren n, Delikt n; ~ мөрдох einen Fall untersuchen; ~ мэдүүлэх Anzeige erstatten; Anklage erheben; ~ таслах ein Urteil fällen; ~ шүүх Recht sprechen; Rechtsprechung f; ~т холболдох in eine Straftat verwickelt werden; хэргзэ хүлзэх ein Geständnis ablegen (über -ын тухай); амины ~&#13;
+1. Privatsache f&#13;
+2. Mordtat f; гэмт od ялт ~ Straftat f, Verbrechen n&#13;
 3. Notwendigkeit f, Bedürfnis n, Unentbehrlichkeit f; ~ болгож eigens, speziell, extra (für -д); ~ болох benötigen, nützlich werden (für -д); над энэ номын ~ байхгүй ich brauche dieses Buch nicht</definition>
       <page>344</page>
     </entry_item>

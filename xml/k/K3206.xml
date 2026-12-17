@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K3206">
   <head>
+    <unicode>ᠺᠥᠩᠭᠡᠳᠺᠦ</unicode>
     <transcript>könggetkü</transcript>
     <transcript2>gönggedgö</transcript2>
     <cyrillic>хөнгөтөх</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>K3207</ref>
   </see_also>
   <entries>
@@ -31,7 +33,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>küngkedkü</uighur>
+      <unicode>ᠺᠦᠩᠺᠡᠳᠺᠦ</unicode>
       <definition>v.i. To be or become light (of weight).</definition>
       <page>698</page>
     </entry_item>
@@ -45,7 +47,7 @@
     <entry_item>
       <dico>lamrd</dico>
       <cyrillic>ХӨНГӨТӨХ</cyrillic>
-      <definition>постепенно становиться лёгким, облегчаться. </definition>
+      <definition>постепенно становиться лёгким, облегчаться.</definition>
       <page>0</page>
     </entry_item>
   </entries>

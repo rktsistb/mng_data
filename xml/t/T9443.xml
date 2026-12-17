@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T9443">
   <head>
     <unicode>ᠳᠥᠷᠰᠥ</unicode>
@@ -113,11 +113,11 @@
       <page>1144</page>
       <examples>
         <example>
-          <uighur>dörsü ügei</uighur>
+          <unicode>ᠳᠥᠷᠰᠦ ᠦᠭᠡᠢ</unicode>
           <definition>Unfilial. Degenerate.</definition>
         </example>
         <example>
-          <uighur>dörsün baγulγaqu</uighur>
+          <unicode>ᠳᠥᠷᠰᠦᠨ ᠪᠠᠭᠤᠯᠭᠠᠬᠤ</unicode>
           <definition>To take pictures. To photograph.</definition>
         </example>
       </examples>

@@ -5,7 +5,8 @@
     <transcript>danǰi</transcript>
     <transcript2>danci</transcript2>
     <cyrillic>данж</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>T0272</ref>
   </see_also>
   <entries>
@@ -21,12 +22,12 @@
         <example>
           <unicode>ᠳᠠᠨᠵᠢ ᠳ᠋‍‍ᠤ‍ᠷ ᠣᠷᠤᠭᠤᠯᠬᠤ</unicode>
           <transcript>-- dur oruγulxu</transcript>
-          <definition> To pawn.</definition>
+          <definition>To pawn.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠨᠵᠢ ᠎ᠶᠢᠨ ᠫᠦᠦᠰᠡ</unicode>
           <transcript>-- jin pyyse</transcript>
-          <definition> Pawnshop.</definition>
+          <definition>Pawnshop.</definition>
         </example>
       </examples>
     </entry_item>
@@ -61,11 +62,11 @@
       <page>898</page>
       <examples>
         <example>
-          <uighur>tanǰi-yin büse</uighur>
+          <unicode>ᠲᠠᠨᠵᠢ ᠎ᠶᠢᠨ ᠪᠦᠰᠡ</unicode>
           <definition>n. A pawn-shop</definition>
         </example>
         <example>
-          <uighur>tanǰi kümün</uighur>
+          <unicode>ᠲᠠᠨᠵᠢ ᠺᠦᠮᠦᠨ</unicode>
           <definition>Keeper of a pawn-shop.</definition>
         </example>
       </examples>
@@ -81,14 +82,14 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠨᠵᠢ</unicode>
       <cyrillic>ДАНЖ</cyrillic>
-      <definition>заклад, залог; данж бариулан в залог, под заклад; данж барьцаа хорш. заклады, залоги. </definition>
+      <definition>заклад, залог; данж бариулан в залог, под заклад; данж барьцаа хорш. заклады, залоги.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠨᠵᠢ</unicode>
       <cyrillic>ДАНЖИЙН</cyrillic>
-      <definition>данж-ийн харьяал., 1) закладной; данжийн пүүс закладная лавка, ломбард; 2) ростовщический. </definition>
+      <definition>данж-ийн харьяал., 1) закладной; данжийн пүүс закладная лавка, ломбард; 2) ростовщический.</definition>
       <page>0</page>
     </entry_item>
   </entries>

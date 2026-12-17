@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="M1867">
   <head>
     <unicode>ᠮᠣᠲᠣᠷ</unicode>
@@ -22,12 +22,12 @@
         <example>
           <unicode>ᠮᠣᠲᠣᠷ ᠢᠶᠠᠨ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <transcript>-- ijen talbixu</transcript>
-          <definition> To lay one's hand on somebody's head (in blessing); to sign one's name (hon.)</definition>
+          <definition>To lay one's hand on somebody's head (in blessing); to sign one's name (hon.)</definition>
         </example>
         <example>
           <unicode>ᠡᠵᠡᠨ ᠤ ᠮᠣᠲᠣᠷ ᠢᠶᠠᠷ ᠪᠢᠴᠢᠭᠰᠡᠨ ᠪᠢᠴᠢᠭ</unicode>
           <transcript>ezen y -- ijer bicigsen bicig</transcript>
-          <definition> Letter written by the hand of the emperor; Imperial rescript.</definition>
+          <definition>Letter written by the hand of the emperor; Imperial rescript.</definition>
         </example>
       </examples>
     </entry_item>
@@ -43,13 +43,13 @@
       <dico>Lessing</dico>
       <unicode>ᠮᠣᠲᠣᠷ</unicode>
       <transcript>MUTUR</transcript>
-      <definition>; T. phyag rgya; S. mudra. See Pt. I under mutur and kylil. </definition>
+      <definition>; T. phyag rgya; S. mudra. See Pt. I under mutur and kylil.</definition>
       <page>1177</page>
       <examples>
         <example>
           <unicode>ᠮᠤᠲᠤᠷ ᠤᠨ ᠠᠪᠤᠯᠭ᠎ᠠ</unicode>
           <transcript>+++ -- un aγbulγ-a;</transcript>
-          <definition> T. phyag len. Procedure, agenda.</definition>
+          <definition>T. phyag len. Procedure, agenda.</definition>
         </example>
       </examples>
     </entry_item>
@@ -74,11 +74,11 @@
       <page>867</page>
       <examples>
         <example>
-          <uighur>modur-iyan talbiqai</uighur>
+          <unicode>ᠮᠣᠳᠤᠷ ᠢᠶᠠᠨ ᠲᠠᠯᠪᠢᠬᠠᠢ</unicode>
           <definition>To lay on hands for blessing.</definition>
         </example>
         <example>
-          <uighur>modur ǰimis</uighur>
+          <unicode>ᠮᠣᠳᠤᠷ ᠵᠢᠮᠢᠰ</unicode>
           <definition>n. Sour red fruit the size of a cherry. A species of hawthorn.</definition>
         </example>
       </examples>
@@ -94,7 +94,7 @@
       <dico>lamrd</dico>
       <unicode>ᠮᠣᠲᠣᠷ</unicode>
       <cyrillic>МУТАР</cyrillic>
-      <definition>са., хүндэтгэл. рука, десница; мутрын тэмдэг собственноручная подпись; высочайшая подпись; † мутар ухар шувуу. степная цапля. </definition>
+      <definition>са., хүндэтгэл. рука, десница; мутрын тэмдэг собственноручная подпись; высочайшая подпись; † мутар ухар шувуу. степная цапля.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -147,15 +147,15 @@
       <page>883</page>
       <examples>
         <example>
-          <uighur>lab ünen</uighur>
+          <unicode>ᠯᠠᠪ ᠦᠨᠡᠨ</unicode>
           <definition>Positively true.</definition>
         </example>
         <example>
-          <uighur>lab buruγu</uighur>
+          <unicode>ᠯᠠᠪ ᠪᠤᠷᠤᠭᠤ</unicode>
           <definition>Positively wrong.</definition>
         </example>
         <example>
-          <uighur>lab ǰol-a</uighur>
+          <unicode>ᠯᠠᠪ ᠵᠣᠯ ᠠ</unicode>
           <definition>n. A wax candle.</definition>
         </example>
       </examples>

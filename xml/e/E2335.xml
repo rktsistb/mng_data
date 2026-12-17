@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="E2335">
   <head>
     <unicode>ᠡᠷᠺᠡᠲᠡᠨ</unicode>
@@ -18,33 +18,33 @@
       <examples>
         <example>
           <unicode>ᠴᠡᠷᠢᠭ ᠤᠨ ᠡᠷᠺᠠᠲᠠᠨ ᠨᠡᠷ</unicode>
-          <transcript>cerig yn -:- ner </transcript>
+          <transcript>cerig yn -:- ner</transcript>
           <definition>Military authorities; militarists</definition>
         </example>
         <example>
           <unicode>ᠡᠷᠺᠠᠲᠠᠨ ᠳᠤᠲᠠᠭᠤ</unicode>
           <transcript>-- dutaγu</transcript>
-          <definition> Cripple, disabled, invalid, incapacitated.</definition>
+          <definition>Cripple, disabled, invalid, incapacitated.</definition>
         </example>
         <example>
           <unicode>ᠡᠷᠺᠠᠲᠠᠨ ᠡᠰᠡ ᠪᠦᠷᠢᠳᠦᠭᠰᠡᠨ</unicode>
           <transcript>-- ese byridygsen</transcript>
-          <definition> Crippled, deprived of an organ or limb.</definition>
+          <definition>Crippled, deprived of an organ or limb.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠢᠰᠬᠤᠯ ᠤᠨ ᠡᠷᠺᠠᠲᠠᠨ</unicode>
           <transcript>amisxul un --</transcript>
-          <definition> Organs of breathing.</definition>
+          <definition>Organs of breathing.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠢᠨ ᠤ ᠡᠷᠺᠠᠲᠠᠨ</unicode>
-          <transcript>amin u -- </transcript>
-          <definition> Vital force, life.</definition>
+          <transcript>amin u --</transcript>
+          <definition>Vital force, life.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠢᠨ ᠤ ᠡᠷᠺᠠᠲᠠᠨ ᠡᠴᠡ ᠬᠠᠭᠠᠴᠠᠬᠤ</unicode>
           <transcript>amin u -- ece xaγacaxu</transcript>
-          <definition> To part with life, die.</definition>
+          <definition>To part with life, die.</definition>
         </example>
         <example>
           <unicode>ᠪᠡᠶ᠎ᠡ ᠎ᠶᠢᠨ ᠲᠠᠪᠤᠨ ᠡᠷᠺᠠᠲᠠᠨ</unicode>
@@ -54,17 +54,17 @@
         <example>
           <unicode>ᠪᠡᠯᠭᠡ ᠎ᠶᠢᠨ ᠡᠷᠺᠠᠲᠠᠨ</unicode>
           <transcript>belge jin --</transcript>
-          <definition> Sexual organs.</definition>
+          <definition>Sexual organs.</definition>
         </example>
         <example>
           <unicode>ᠺᠥᠳᠡᠯᠺᠦ ᠡᠷᠺᠠᠲᠠᠨ</unicode>
           <transcript>kødelky --</transcript>
-          <definition> Organs of locomotion.</definition>
+          <definition>Organs of locomotion.</definition>
         </example>
         <example>
           <unicode>ᠮᠡᠳᠡᠷᠡᠯ ᠤᠨ ᠡᠷᠺᠠᠲᠠᠨ</unicode>
           <transcript>mederel yn --</transcript>
-          <definition> Organs of sensation.</definition>
+          <definition>Organs of sensation.</definition>
         </example>
       </examples>
     </entry_item>
@@ -72,12 +72,12 @@
       <dico>Lessing</dico>
       <unicode>ᠡᠷᠺᠠᠲᠠᠨ</unicode>
       <transcript>ERKETEN</transcript>
-      <definition> T . dbang po, S . indriya. Predisposition or receptivity (distinguished as xurca, dumdadu, and muxur) for accepting the nom. +++ " S. indriyāni. Energies or faculties (various lists are given , the most important of which includes : the power of the five sense organs, the "mind" (sedkil, T. yid, S.manas)'’ maleness ( eres, S.purusha); life (amin,T. srog, S. jivita). See also erkety. +++ </definition>
+      <definition>T . dbang po, S . indriya. Predisposition or receptivity (distinguished as xurca, dumdadu, and muxur) for accepting the nom. +++ " S. indriyāni. Energies or faculties (various lists are given , the most important of which includes : the power of the five sense organs, the "mind" (sedkil, T. yid, S.manas)'’ maleness ( eres, S.purusha); life (amin,T. srog, S. jivita). See also erkety. +++</definition>
       <page>1169</page>
       <examples>
         <example>
           <unicode>ᠡᠷᠺᠡᠲᠡᠨ ᠳᠤᠲᠠᠭᠤ</unicode>
-          <transcript>-- dutaγu; </transcript>
+          <transcript>-- dutaγu;</transcript>
           <definition>T. dbang po ma tshang ba; S. indriyavikalatā. Incompleteness of the organs or energies.</definition>
         </example>
       </examples>
@@ -126,15 +126,15 @@
       <dico>Boberg</dico>
       <unicode>ᠡᠷᠺᠠᠲᠠᠨ</unicode>
       <uighur>erketen</uighur>
-      <definition>n. A member of the body. The sense.  Those in possession of power. The names of the animals representing months and years, the earthly branches in connection with the Heavenly stems. </definition>
+      <definition>n. A member of the body. The sense.  Those in possession of power. The names of the animals representing months and years, the earthly branches in connection with the Heavenly stems.</definition>
       <page>121</page>
       <examples>
         <example>
-          <uighur>erketen-ü ger</uighur>
+          <unicode>ᠡᠷᠺᠡᠲᠡᠨ ᠤ ᠭᠡᠷ</unicode>
           <definition>n. A kind of lemon.</definition>
         </example>
         <example>
-          <uighur>erketen-ü duluγai</uighur>
+          <unicode>ᠡᠷᠺᠡᠲᠡᠨ ᠤ ᠳᠤᠯᠤᠭᠠᠢ</unicode>
           <definition>n. The four large beads in a rosary.</definition>
         </example>
       </examples>
@@ -143,34 +143,34 @@
       <dico>lamrd</dico>
       <unicode>ᠡᠷᠺᠠᠲᠠᠨ</unicode>
       <cyrillic>ЭРХТЭН</cyrillic>
-      <definition>I 1) имеющие власть, обладающие властью, владыки, господа; цэргийн эрхтэн военщина, милитаристы; эрхтэн дархтан хорш. власти предержащие, хуучир. большое начальство; эрхтэн мэдэлтэн хорш. власть могущих; 2) могущественные, сильные; 3) аппарат; † эрхтэний тэнгэрт зурх. обладающая властью (название пятнадцатой звезды из двадцати восьми звезд лунного пути). </definition>
+      <definition>I 1) имеющие власть, обладающие властью, владыки, господа; цэргийн эрхтэн военщина, милитаристы; эрхтэн дархтан хорш. власти предержащие, хуучир. большое начальство; эрхтэн мэдэлтэн хорш. власть могущих; 2) могущественные, сильные; 3) аппарат; † эрхтэний тэнгэрт зурх. обладающая властью (название пятнадцатой звезды из двадцати восьми звезд лунного пути).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠡᠷᠺᠠᠲᠠᠨ</unicode>
       <cyrillic>ЭРХТЭН</cyrillic>
-      <definition>II 1) орган (тела); биеийн эрхтэн части тела; бэлгийн эрхтэн / бэлэг эрхтэн половой орган; таван эрхтэн пять органов чувств; хөдлөх эрхтэн орган движения; эрхтэн дутуу увечный, имеющий увечье, изуродованный; 2) аппарат; † эрхтний гар ург. цитрон пальчатый (название особого сорта лимонов). </definition>
+      <definition>II 1) орган (тела); биеийн эрхтэн части тела; бэлгийн эрхтэн / бэлэг эрхтэн половой орган; таван эрхтэн пять органов чувств; хөдлөх эрхтэн орган движения; эрхтэн дутуу увечный, имеющий увечье, изуродованный; 2) аппарат; † эрхтний гар ург. цитрон пальчатый (название особого сорта лимонов).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠡᠷᠺᠠᠲᠠᠨ</unicode>
       <cyrillic>ЭРХТЭН</cyrillic>
-      <definition>III од.орон. общее название животных, которыми обозначены год, месяц, день, час в двенадцатилетнем цикле летосчисления (мышь, корова, тигр, заяц, дракон, змея, лошадь, овца, обезьяна, курица, собака, свинья). </definition>
+      <definition>III од.орон. общее название животных, которыми обозначены год, месяц, день, час в двенадцатилетнем цикле летосчисления (мышь, корова, тигр, заяц, дракон, змея, лошадь, овца, обезьяна, курица, собака, свинья).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠡᠷᠺᠠᠲᠠᠨ</unicode>
       <cyrillic>ЭРХТЭН</cyrillic>
-      <definition>IV хуучир. гражданин; эрхтэн Далай гражданин Далай. </definition>
+      <definition>IV хуучир. гражданин; эрхтэн Далай гражданин Далай.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>эрхтэн</cyrillic>
-      <definition>1. Machthaber m, Herrscher m; цэргийн ~ Militärmachthaber m, Militarist m
+      <definition>1. Machthaber m, Herrscher m; цэргийн ~ Militärmachthaber m, Militarist m&#13;
 2. Anat Organ n; ~ шилжүүлэх суулгах Organe verpflanzen; амьсгалын ~ Atmungsorgan n; бэлгийн ~ Genitalien Pl</definition>
       <page>404</page>
     </entry_item>

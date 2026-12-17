@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3611">
   <head>
     <unicode>ᠪᠣᠯᠺᠢᠬᠣ</unicode>
@@ -74,6 +74,13 @@
       <cyrillic>булгих</cyrillic>
       <definition>1. тонгорцоглон харайлах; эмнэг морь унамагц булгив; булгидаг морь;2. тогтворгүй холборон унах; усанд хөвж явсан гуалин дээр мордож орхитол булгиж орхижээ.</definition>
       <page>105</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булгих</cyrillic>
+      <definition>1. to buck, to kick &#13;
+2. to throw (a rider)</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

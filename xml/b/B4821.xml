@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4821">
   <head>
     <unicode>ᠪᠥᠺᠥᠶᠢᠯᠺᠠᠺᠥ</unicode>
@@ -77,6 +77,13 @@
       <cyrillic>бөхийлгөх</cyrillic>
       <definition>бөхийхийн үйлдүүлэх хэв.</definition>
       <page>100</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөхийлгөх</cyrillic>
+      <definition>1. to cause to bend over, to bring to the knees &#13;
+2. to dip (a flag)</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

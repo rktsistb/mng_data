@@ -5,9 +5,9 @@
     <transcript>küür</transcript>
     <transcript2>göör</transcript2>
     <cyrillic>хүүр</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>K1290</ref>
-  
     <ref>K2952</ref>
   </see_also>
   <entries>
@@ -35,7 +35,7 @@
       <page>696</page>
       <examples>
         <example>
-          <uighur>küür ebesü</uighur>
+          <unicode>ᠺᠦᠦᠷ ᠡᠪᠡᠰᠦ</unicode>
           <definition>High thick-growing grass.</definition>
         </example>
       </examples>

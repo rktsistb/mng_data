@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K3069">
   <head>
     <unicode>ᠺᠥᠨᠳᠥ</unicode>
@@ -139,10 +139,10 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠭᠦᠨᠳᠦ</unicode>
-      <definition>1 pesanteur, gravité: lourd, onéreux, pesant: 
-
-2 difficile, pénible: 
-
+      <definition>1 pesanteur, gravité: lourd, onéreux, pesant: &#13;
+&#13;
+2 difficile, pénible: &#13;
+&#13;
 3 grave, sérieux , solide, respectable</definition>
       <page>2568</page>
       <examples>
@@ -207,17 +207,14 @@
       <page>701</page>
       <examples>
         <example>
-          <uighur>kündü aǰiyan</uighur>
+          <unicode>ᠺᠦᠨᠳᠦ ᠠᠵᠢᠶᠠᠨ</unicode>
           <definition>n. A heavy load.</definition>
         </example>
+        <example>
+          <unicode>ᠺᠦᠨᠳᠦ ᠴᠢᠷᠢᠺ</unicode>
+          <definition>n. Chinese troops.</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠺᠥᠨᠳᠥ</unicode>
-      <uighur>kündü čirik</uighur>
-      <definition>n. Chinese troops.</definition>
-      <page>702</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
@@ -257,7 +254,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хүнд</cyrillic>
-      <definition>1. schwer, beschwerlich; schwierig; ~ аж үйлдвэр Schwerindustrie f; ~ ачаатай schwer beladen; ~ ажил Schwerarbeit f; ~ атлетик Schwerathletik f; ~ байдал Notlage f; ~ гэмт хэрэг schweres Verbrechen; ~ жин[э] Sport Schwergewicht n; ~ жингийн аврага Sport Schwergewichtsmeister m; ~ жонш[ин] Min Baryt m, Schwerspat m; ~ их бүү[н] Mil schweres Geschütz; ~ машины үйлдвэрлэл Schwermaschinenbau m; ~ өвчтэй schwerkrank; ~ пулемет schweres Maschinengewehr; ~ сурталт Bürokratie f; ~ сурталт Bürokratismus m; ~ тэмэрлэг Schwermetall n; ~ хүчир mühsam, mühselig; ~ шарддсан schwerverwundet; ~ийн тов Phys Schwerpunkt m; хоёр килограмм ~ zwei Kilo[gramm] schwer; хол ~ idiom schwanger
+      <definition>1. schwer, beschwerlich; schwierig; ~ аж үйлдвэр Schwerindustrie f; ~ ачаатай schwer beladen; ~ ажил Schwerarbeit f; ~ атлетик Schwerathletik f; ~ байдал Notlage f; ~ гэмт хэрэг schweres Verbrechen; ~ жин[э] Sport Schwergewicht n; ~ жингийн аврага Sport Schwergewichtsmeister m; ~ жонш[ин] Min Baryt m, Schwerspat m; ~ их бүү[н] Mil schweres Geschütz; ~ машины үйлдвэрлэл Schwermaschinenbau m; ~ өвчтэй schwerkrank; ~ пулемет schweres Maschinengewehr; ~ сурталт Bürokratie f; ~ сурталт Bürokratismus m; ~ тэмэрлэг Schwermetall n; ~ хүчир mühsam, mühselig; ~ шарддсан schwerverwundet; ~ийн тов Phys Schwerpunkt m; хоёр килограмм ~ zwei Kilo[gramm] schwer; хол ~ idiom schwanger&#13;
 2. auch нэр od алдар ~ Würde f, Autorität f; ~эз барах seine Autorität verlieren; ~эз хөнгөнөөс өгөх seine Autorität aufs Spiel setzen, leichtfertig handeln; нэр ~ийн хэрэг Ehrensache f</definition>
       <page>335</page>
     </entry_item>

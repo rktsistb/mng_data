@@ -6,12 +6,13 @@
     <transcript2>bolanggirdai</transcript2>
     <cyrillic>булингартай</cyrillic>
   </head>
-  <see_also>
-    <ref>B3198</ref>
-  </see_also>
   <related_to>
     <ref>B3193</ref>
   </related_to>
+  <see_also>
+    <ref>B3198</ref>
+    <ref>B9092</ref>
+  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -54,6 +55,12 @@
       <cyrillic>булингартай</cyrillic>
       <definition>булингар бүхий; эх нь булингартай бол адаг нь булингартай.</definition>
       <page>106</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булингартай</cyrillic>
+      <definition>(see булингарт)</definition>
+      <page>67</page>
     </entry_item>
   </entries>
 </entry>

@@ -6,6 +6,12 @@
     <transcript2>gesigdei</transcript2>
     <cyrillic>хишигтэй</cyrillic>
   </head>
+  <see_also>
+    <ref>K0472</ref>
+  </see_also>
+  <related_to>
+    <ref>K0463</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Kowalewski</dico>
@@ -28,7 +34,7 @@
       <page>607</page>
       <examples>
         <example>
-          <uighur>kesiktei γaǰar</uighur>
+          <unicode>ᠺᠡᠰᠢᠭᠲᠡᠢ ᠭᠠᠵᠠᠷ</unicode>
           <definition>The geomantic system, by which sites are determined for graves, houses, wells etc., sites which are supposed to have influence on the people (Buddhism).</definition>
         </example>
       </examples>
@@ -37,15 +43,15 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠠᠰᠢᠺᠲᠠᠢ</unicode>
       <cyrillic>ХИШИГТЭЙ</cyrillic>
-      <definition>счастливый, благополучный. </definition>
+      <definition>счастливый, благополучный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠺᠠᠰᠢᠺᠲᠠᠢ</unicode>
       <cyrillic>ХЭШИГТЭЙ</cyrillic>
-      <definition>1) осыпанный милостями, осчастливленный, счастливый; 2) имеющий долю, удел; 3) имеющий очередь, стоящий в очереди. </definition>
+      <definition>1) осыпанный милостями, осчастливленный, счастливый; 2) имеющий долю, удел; 3) имеющий очередь, стоящий в очереди.</definition>
       <page>0</page>
     </entry_item>
   </entries>
-<related_to><ref>K0463</ref></related_to><see_also><ref>K0472</ref></see_also></entry>
+</entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5981">
   <head>
     <unicode>ᠬᠣᠮᠠᠺᠢ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>gomagi</transcript2>
     <cyrillic>хумхи</cyrillic>
   </head>
+  <derivatives>
+    <ref>Q5982</ref>
+    <ref>Q5983</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,12 +23,12 @@
         <example>
           <unicode>ᠬᠣᠮᠠᠺᠢ ᠎ᠶᠢᠨ ᠲᠣᠭᠤᠰᠤ</unicode>
           <transcript>-- jin toγusu</transcript>
-          <definition> Fine dust, dust.</definition>
+          <definition>Fine dust, dust.</definition>
         </example>
         <example>
           <unicode>ᠠᠯᠲᠠᠨ ᠬᠣᠮᠠᠺᠢ</unicode>
-          <transcript>altan -- </transcript>
-          <definition> Gold dust, grains of gold.</definition>
+          <transcript>altan --</transcript>
+          <definition>Gold dust, grains of gold.</definition>
         </example>
       </examples>
     </entry_item>
@@ -59,7 +63,7 @@
       <page>652</page>
       <examples>
         <example>
-          <uighur>qumaki altan</uighur>
+          <unicode>ᠬᠤᠮᠠᠺᠢ ᠠᠯᠲᠠᠨ</unicode>
           <definition>n. Gold-dust .</definition>
         </example>
       </examples>
@@ -75,14 +79,14 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠮᠠᠺᠢ</unicode>
       <cyrillic>ХУМХИ</cyrillic>
-      <definition>1. песчинка, пылинка; мельчайшие частицы; молекула, атом; элсэн хумхи песчинка; хумхийн тоос мельчайшие частицы, пылинки, молекула; хумхийн төдий ч тамхи алга нет ни капельки табаку; 2. песчаный; хумхин гэр домик из песка (делаемый детьми для забавы); † хумхин нугас шувуу. порода уток; хумхин үхэр амьт. бизон. </definition>
+      <definition>1. песчинка, пылинка; мельчайшие частицы; молекула, атом; элсэн хумхи песчинка; хумхийн тоос мельчайшие частицы, пылинки, молекула; хумхийн төдий ч тамхи алга нет ни капельки табаку; 2. песчаный; хумхин гэр домик из песка (делаемый детьми для забавы); † хумхин нугас шувуу. порода уток; хумхин үхэр амьт. бизон.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠮᠠᠺᠢ</unicode>
       <cyrillic>ХУМХИЙН</cyrillic>
-      <definition>хумхи-ийн харьяал., песчаный; хумхийн уул песчаная гора. </definition>
+      <definition>хумхи-ийн харьяал., песчаный; хумхийн уул песчаная гора.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -93,8 +97,4 @@
       <page>729</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>Q5982</ref>
-    <ref>Q5983</ref>
-  </derivatives>
 </entry>

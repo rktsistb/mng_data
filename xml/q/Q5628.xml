@@ -6,6 +6,11 @@
     <transcript2>goloso</transcript2>
     <cyrillic>хулс</cyrillic>
   </head>
+  <derivatives>
+    <ref>Q5629</ref>
+    <ref>Q5630</ref>
+    <ref>Q7464</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -123,15 +128,15 @@
       <page>660</page>
       <examples>
         <example>
-          <uighur>qulusun modu</uighur>
+          <unicode>ᠬᠤᠯᠤᠰᠤᠨ ᠮᠣᠳᠤ</unicode>
           <definition>n. The bamboo.</definition>
         </example>
         <example>
-          <uighur>qulusun modun-u süy-e</uighur>
+          <unicode>ᠬᠤᠯᠤᠰᠤᠨ ᠮᠣᠳᠤᠨ ᠤ ᠰᠦᠶ ᠡ</unicode>
           <definition>n. Bamboo shoots</definition>
         </example>
         <example>
-          <uighur>qulusun saqal</uighur>
+          <unicode>ᠬᠤᠯᠤᠰᠤᠨ ᠰᠠᠬᠠᠯ</unicode>
           <definition>n. Reed's ears.</definition>
         </example>
       </examples>
@@ -164,8 +169,4 @@
       <page>728</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>Q5629</ref>
-    <ref>Q5630</ref>
-  <ref>Q7464</ref></derivatives>
 </entry>

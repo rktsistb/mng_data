@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4977">
   <head>
     <unicode>ᠬᠣᠰ</unicode>
@@ -83,11 +83,11 @@
       <page>691</page>
       <examples>
         <example>
-          <uighur>qus uyangγ-a</uighur>
+          <unicode>ᠬᠤᠰ ᠤᠶᠠᠩᠭ ᠠ</unicode>
           <definition>n. Scrolls. Parallel sentences, sentences written on scrolls.</definition>
         </example>
         <example>
-          <uighur>qus uyangγ-a-yin ǰola</uighur>
+          <unicode>ᠬᠤᠰ ᠤᠶᠠᠩᠭ ᠠ ᠎ᠶᠢᠨ ᠵᠣᠯᠠ</unicode>
           <definition>n. Riddle on lanterns. Transparency.</definition>
         </example>
       </examples>
@@ -96,7 +96,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠰ</unicode>
       <cyrillic>ХОС</cyrillic>
-      <definition>II двенадцатиперстная кишка (у мелкого скота). </definition>
+      <definition>II двенадцатиперстная кишка (у мелкого скота).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

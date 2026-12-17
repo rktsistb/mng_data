@@ -5,7 +5,8 @@
     <transcript>qaliraskikü</transcript>
     <transcript2>galirasgigö</transcript2>
     <cyrillic>халирасхийх</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q1999</ref>
   </see_also>
   <entries>
@@ -30,7 +31,7 @@
       <page>539</page>
       <examples>
         <example>
-          <uighur>qaliraskiqu ügei</uighur>
+          <unicode>ᠬᠠᠯᠢᠷᠠᠰᠺᠢᠬᠤ ᠦᠭᠡᠢ</unicode>
           <definition>Not fearing any kind of work.</definition>
         </example>
       </examples>
@@ -39,7 +40,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠯᠢᠷᠠᠰᠺᠢᠺᠥ</unicode>
       <cyrillic>ХАЛИРАСХИЙХ</cyrillic>
-      <definition>пытаться уклоняться, отлынивать , отбояриться от дела. </definition>
+      <definition>пытаться уклоняться, отлынивать , отбояриться от дела.</definition>
       <page>0</page>
     </entry_item>
   </entries>

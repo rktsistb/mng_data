@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1709">
   <head>
     <unicode>ᠺᠠᠷᠺᠢᠪᠠᠴᠥ</unicode>
@@ -36,11 +36,11 @@
       <page>601</page>
       <examples>
         <example>
-          <uighur>kerkibečü ber</uighur>
+          <unicode>ᠺᠡᠷᠺᠢᠪᠡᠴᠦ ᠪᠡᠷ</unicode>
           <definition>Positively. Undoubtedly.</definition>
         </example>
         <example>
-          <uighur>kerkibečü bolqu ügei</uighur>
+          <unicode>ᠺᠡᠷᠺᠢᠪᠡᠴᠦ ᠪᠣᠯᠬᠤ ᠦᠭᠡᠢ</unicode>
           <definition>Unavoidable.</definition>
         </example>
       </examples>
@@ -62,7 +62,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хэрхэвч</cyrillic>
-      <definition>1. in jedem Fall, unter allen Umständen
+      <definition>1. in jedem Fall, unter allen Umständen&#13;
 2. mit Negation auf keinen Fall, unter keinen Umständen; ~ болохгүй völlig unmöglich; би ~ явахгүй ich werde auf keinen Fall fahren</definition>
       <page>344</page>
     </entry_item>

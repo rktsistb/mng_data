@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C3221">
   <head>
     <unicode>ᠴᠣᠺᠢᠬᠣ</unicode>
@@ -6,13 +6,13 @@
     <transcript2>cogigo</transcript2>
     <cyrillic>цохих</cyrillic>
   </head>
+  <see_also>
+    <ref>C3222</ref>
+  </see_also>
   <derivatives>
     <ref>C3223</ref>
     <ref>C3225</ref>
   </derivatives>
-  <see_also>
-    <ref>C3222</ref>
-  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -20,7 +20,8 @@
       <uighur>čokiqu</uighur>
       <cyrillic>цохих</cyrillic>
       <transcript>COKI-</transcript>
-      <definition>a) v.t. To hit, beat, thrash, strike; to knock, rap; to- crush (as an enemy); to throw (as a lasso); to buck; to peck, pick ( of_birds). 
+      <definition>a) v.t. To hit, beat, thrash, strike; to knock, rap; to- crush (as an enemy); to throw (as a lasso); to buck; to peck, pick ( of_birds). &#13;
+&#13;
 b) Special uses descriptive of a striking action.</definition>
       <page>196</page>
       <examples>
@@ -89,7 +90,8 @@ b) Special uses descriptive of a striking action.</definition>
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠴᠣᠺᠢᠬᠤ</unicode>
-      <definition>1 battre, frapper: 
+      <definition>1 battre, frapper: &#13;
+&#13;
 2 punir.</definition>
       <page>2214</page>
       <examples>
@@ -118,7 +120,7 @@ b) Special uses descriptive of a striking action.</definition>
       <page>1337</page>
       <examples>
         <example>
-          <uighur>čukiqul-a</uighur>
+          <unicode>ᠴᠤᠺᠢᠬᠤᠯ ᠠ</unicode>
           <definition>When (you) beat</definition>
         </example>
       </examples>
@@ -147,7 +149,7 @@ b) Special uses descriptive of a striking action.</definition>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>цохих</cyrillic>
-      <definition>1. schlagen, hauen, klopfen (mit etw. -аар); Schläge versetzen (jmdm. -ыг); ~ хүч[ин] Schlagkraft f; биээ ~ sich stoßen (an -д); бут ~ zerschlagen, zerschmettern; дайсныг ~ den Feind schlagen; зүрх нь хүчтэй цохиж байна das Herz schlägt od pocht heftig; үүд ~ an die Tür klopfen; хивс ~ den Teppich ausklopfen; цохиж алах erschlagen; цохиж үнгах niederschlagen, spielen; Schreibmaschine schreiben, tippen; бөмбөр ~ die Trommel rühren, trommeln; утас ~ ein Telegramm absenden; хонх ~ die Glocke läuten
+      <definition>1. schlagen, hauen, klopfen (mit etw. -аар); Schläge versetzen (jmdm. -ыг); ~ хүч[ин] Schlagkraft f; биээ ~ sich stoßen (an -д); бут ~ zerschlagen, zerschmettern; дайсныг ~ den Feind schlagen; зүрх нь хүчтэй цохиж байна das Herz schlägt od pocht heftig; үүд ~ an die Tür klopfen; хивс ~ den Teppich ausklopfen; цохиж алах erschlagen; цохиж үнгах niederschlagen, spielen; Schreibmaschine schreiben, tippen; бөмбөр ~ die Trommel rühren, trommeln; утас ~ ein Telegramm absenden; хонх ~ die Glocke läuten&#13;
 3. Uhr gehen; цаг сайн цохиж байна die Uhr läuft gut</definition>
       <page>358</page>
     </entry_item>

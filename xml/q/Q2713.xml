@@ -5,15 +5,18 @@
     <transcript>qaǰiγu</transcript>
     <transcript2>gacigo</transcript2>
     <cyrillic>хажуу</cyrillic>
-  </head><derivatives>
-    <ref>Q2746</ref>
-  </derivatives><see_also>
+  </head>
+  <see_also>
     <ref>Q2608</ref>
-  
     <ref>Q2712</ref>
-  
     <ref>Q2714</ref>
-  <ref>Q2709</ref><ref>Q2710</ref><ref>Q2711</ref></see_also>
+    <ref>Q2709</ref>
+    <ref>Q2710</ref>
+    <ref>Q2711</ref>
+  </see_also>
+  <derivatives>
+    <ref>Q2746</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -27,47 +30,47 @@
         <example>
           <unicode>ᠬᠠᠵᠢᠭᠣ ᠪᠡᠷ = ᠬᠠᠵᠢᠭᠣᠪᠡᠷ</unicode>
           <transcript>-- ber = xaziγuber</transcript>
-          <definition> From the side, on the side.</definition>
+          <definition>From the side, on the side.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠵᠢᠭᠣ ᠪᠡᠷ ᠺᠡᠪᠲᠡᠺᠦ</unicode>
           <transcript>-- ber kebteky</transcript>
-          <definition> To lie on the side.</definition>
+          <definition>To lie on the side.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠵᠢᠭᠣ ᠳ᠋‍‍ᠤ‍ᠷ</unicode>
           <transcript>-- dur</transcript>
-          <definition> Around, near, in the neighborhood of.</definition>
+          <definition>Around, near, in the neighborhood of.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠵᠢᠭᠣ ᠡᠴᠡ</unicode>
           <transcript>-- ece</transcript>
-          <definition> Sideways, by the side, from the side.</definition>
+          <definition>Sideways, by the side, from the side.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠵᠢᠭᠣ ᠎ᠶᠢᠨ ᠭᠡᠷ</unicode>
           <transcript>-- jin ger</transcript>
-          <definition> Side building.</definition>
+          <definition>Side building.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠵᠢᠭᠣ ᠎ᠶᠢᠨ ᠬᠠᠭᠠᠯᠭ᠎ᠠ</unicode>
           <transcript>-- jin xaγalγ-a</transcript>
-          <definition> Side gate.</definition>
+          <definition>Side gate.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠵᠢᠭᠣ ᠲᠠᠯ᠎ᠠ ᠡᠴᠡ ᠳᠣᠪᠲᠤᠯᠬᠤ</unicode>
           <transcript>-- tal-a ece dobtulxu</transcript>
-          <definition> To attack from the flank</definition>
+          <definition>To attack from the flank</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠶᠢᠰᠢᠩ ᠤᠨ ᠬᠠᠵᠢᠭᠣ</unicode>
-          <transcript>-- baising un -- </transcript>
-          <definition> Side of a house.</definition>
+          <transcript>-- baising un --</transcript>
+          <definition>Side of a house.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠲᠠᠨ ᠤ ᠬᠠᠵᠢᠭᠣ ᠳ᠋‍‍ᠤ‍ᠷ</unicode>
           <transcript>-- xotanu -- dur</transcript>
-          <definition> Near a city.</definition>
+          <definition>Near a city.</definition>
         </example>
       </examples>
     </entry_item>
@@ -107,7 +110,7 @@
       <page>572</page>
       <examples>
         <example>
-          <uighur>qaǰiγu ber kebdekü</uighur>
+          <unicode>ᠬᠠᠵᠢᠭᠤ ᠪᠡᠷ ᠺᠡᠪᠳᠡᠺᠦ</unicode>
           <definition>To lie at the side of.</definition>
         </example>
       </examples>

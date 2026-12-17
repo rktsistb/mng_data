@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K4847">
   <head>
     <unicode>ᠺᠥᠭᠵᠢᠮ</unicode>
@@ -6,6 +6,15 @@
     <transcript2>gögcim</transcript2>
     <cyrillic>хөгжим</cyrillic>
   </head>
+  <derivatives>
+    <ref>K4848</ref>
+    <ref>K4849</ref>
+    <ref>K4850</ref>
+    <ref>K4853</ref>
+    <ref>K4856</ref>
+    <ref>K4857</ref>
+    <ref>K4858</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -47,13 +56,13 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠺᠥᠺᠵᠢᠮ</unicode>
+      <unicode>ᠺᠥᠭᠵᠢᠮ</unicode>
       <uighur>kökǰim</uighur>
       <definition>n. Music, melody. Pleasing sound.</definition>
       <page>715</page>
       <examples>
         <example>
-          <uighur>kökǰim-ün kümün</uighur>
+          <unicode>ᠺᠥᠭᠵᠢᠮ ᠤᠨ ᠺᠦᠮᠦᠨ</unicode>
           <definition>n. A musician</definition>
         </example>
       </examples>
@@ -102,7 +111,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хөгжим</cyrillic>
-      <definition>1. Musik f; ~ судлал Musikwissenschaft f; ~д авьяастай хүүхэд musikalisches od musikbegabtes Kind; ~д оруулах vertonen; сонгодог ~ klassische Musik
+      <definition>1. Musik f; ~ судлал Musikwissenschaft f; ~д авьяастай хүүхэд musikalisches od musikbegabtes Kind; ~д оруулах vertonen; сонгодог ~ klassische Musik&#13;
 2. Musikinstrument n; ~ тоглох musizieren; ein Instrument spielen; найрал ~ Orchester n; чавхдагт ~ Streichinstrument n; Streichorchester n</definition>
       <page>316</page>
     </entry_item>
@@ -114,13 +123,4 @@
       <page>704</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>K4848</ref>
-    <ref>K4849</ref>
-    <ref>K4850</ref>
-    <ref>K4853</ref>
-    <ref>K4856</ref>
-    <ref>K4857</ref>
-    <ref>K4858</ref>
-  </derivatives>
 </entry>

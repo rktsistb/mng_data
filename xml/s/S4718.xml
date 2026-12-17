@@ -6,6 +6,14 @@
     <transcript2>sirbösö</transcript2>
     <cyrillic>шөрвэс</cyrillic>
   </head>
+  <derivatives>
+    <ref>S4719</ref>
+    <ref>S4720</ref>
+    <ref>S4721</ref>
+    <ref>S4723</ref>
+    <ref>S4725</ref>
+    <ref>S4726</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -79,7 +87,7 @@
       <page>1456</page>
       <examples>
         <example>
-          <uighur>sirbuson orkiqu</uighur>
+          <unicode>ᠰᠢᠷᠪᠤᠰᠣᠨ ᠣᠷᠺᠢᠬᠤ</unicode>
           <definition>To strengthen a bow by glueing on sinews.</definition>
         </example>
       </examples>
@@ -106,4 +114,4 @@
       <page>0</page>
     </entry_item>
   </entries>
-<derivatives><ref>S4719</ref><ref>S4720</ref><ref>S4721</ref><ref>S4723</ref><ref>S4725</ref><ref>S4726</ref></derivatives></entry>
+</entry>

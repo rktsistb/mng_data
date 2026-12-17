@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S2539">
   <head>
     <unicode>ᠰᠠᠺᠥᠯᠲᠥ</unicode>
@@ -54,7 +54,7 @@
       <page>1399</page>
       <examples>
         <example>
-          <uighur>següldü utu</uighur>
+          <unicode>ᠰᠡᠭᠦᠯᠳᠦ ᠤᠲᠤ</unicode>
           <definition>n. A comet, a meteor.</definition>
         </example>
       </examples>
@@ -76,7 +76,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>сүүлт,</cyrillic>
-      <definition>сүүлтэй (Kom von сүүл
+      <definition>сүүлтэй (Kom von сүүл&#13;
+&#13;
 1.) mit Schwanz; ~ ɵд[ɵн] Astron Komet m; хар ~ Zool Schwarzschwanzantilope f</definition>
       <page>208</page>
     </entry_item>

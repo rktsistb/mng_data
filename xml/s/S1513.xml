@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S1513">
   <head>
     <unicode>ᠰᠠᠺᠢᠬᠣ</unicode>
@@ -6,14 +6,14 @@
     <transcript2>sagigo</transcript2>
     <cyrillic>сахих</cyrillic>
   </head>
+  <see_also>
+    <ref>S1514</ref>
+  </see_also>
   <derivatives>
     <ref>S1518</ref>
     <ref>S1522</ref>
     <ref>S1541</ref>
   </derivatives>
-  <see_also>
-    <ref>S1514</ref>
-  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -27,77 +27,77 @@
         <example>
           <unicode>ᠰᠠᠺᠢᠬᠤ ᠴᠡᠷᠢᠭ</unicode>
           <transcript>--xu cerig</transcript>
-          <definition> Military guard.</definition>
+          <definition>Military guard.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠺᠢᠵᠤ ᠬᠠᠮᠠᠭᠠᠯᠠᠬᠤ</unicode>
           <transcript>--zu Xamaγalaxu</transcript>
-          <definition> To protect, defend; to watch; to preserve</definition>
+          <definition>To protect, defend; to watch; to preserve</definition>
         </example>
         <example>
           <unicode>ᠠᠶᠤᠯ ᠡᠴᠡ ᠰᠠᠺᠢᠬᠤ</unicode>
-          <transcript>ajul ece –xu </transcript>
+          <transcript>ajul ece –xu</transcript>
           <definition>To save from danger</definition>
         </example>
         <example>
           <unicode>ᠪᠡᠶ᠎ᠡ ᠪᠡᠨ ᠰᠠᠺᠢᠬᠤ</unicode>
-          <transcript>bej-e ben –xu </transcript>
+          <transcript>bej-e ben –xu</transcript>
           <definition>To protect oneself; to watch one's conduct</definition>
         </example>
         <example>
           <unicode>ᠡᠪ ᠨᠠᠶᠢᠷᠠᠮᠳᠠᠯ ᠢ ᠰᠠᠺᠢᠬᠤ</unicode>
           <transcript>eb nairamdal i --xu</transcript>
-          <definition> To preserve peaceful relations</definition>
+          <definition>To preserve peaceful relations</definition>
         </example>
         <example>
           <unicode>ᠡᠷᠡᠭᠦᠯᠢ ᠰᠠᠺᠢᠬᠤ ᠶᠠᠪᠤᠳᠠᠯ</unicode>
           <transcript>eregyli --xu jabudal</transcript>
-          <definition> The protection of health, hygiene</definition>
+          <definition>The protection of health, hygiene</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠷ ᠰᠠᠺᠢᠨ ᠰᠠᠭᠤᠬᠤ</unicode>
           <transcript>ger --n saγuxu</transcript>
-          <definition> To sit at home; to watch the house</definition>
+          <definition>To sit at home; to watch the house</definition>
         </example>
         <example>
           <unicode>ᠺᠡᠯᠡᠨ ᠢᠶᠡᠨ ᠰᠠᠺᠢᠬᠤ</unicode>
           <transcript>kelen ijen --xu</transcript>
-          <definition> To hold one's tongue, be silent</definition>
+          <definition>To hold one's tongue, be silent</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠮ ᠢ ᠰᠠᠺᠢᠬᠤ</unicode>
           <transcript>nom i --xu</transcript>
-          <definition> To defend the doctrine, religion</definition>
+          <definition>To defend the doctrine, religion</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠺᠢᠯᠭ᠎ᠠ ᠵᠢᠷᠤᠮ ᠢ ᠰᠠᠺᠢᠬᠤ</unicode>
           <transcript>sakilγ-a zirum i --xu</transcript>
-          <definition> To observe discipline.</definition>
+          <definition>To observe discipline.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠶᠢᠪᠤᠩ ᠢ ᠰᠠᠺᠢᠬᠤ</unicode>
           <transcript>taibung i --xii</transcript>
-          <definition> To preserve peace</definition>
+          <definition>To preserve peace</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠪ ᠢ ᠰᠠᠺᠢᠬᠤ</unicode>
-          <transcript>tøb i --xu </transcript>
+          <transcript>tøb i --xu</transcript>
           <definition>To be just, fair; to maintain neutrality</definition>
         </example>
         <example>
           <unicode>ᠵᠤᠪᠢ ᠎ᠶᠢ ᠰᠠᠺᠢᠬᠤ</unicode>
-          <transcript>zubi ji --xu, </transcript>
+          <transcript>zubi ji --xu,</transcript>
           <definition>To mind one' s own duties</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠮ ᠰᠠᠺᠢᠬᠤ</unicode>
           <transcript>zam --xu</transcript>
-          <definition> To guard a road; to wait on a road,</definition>
+          <definition>To guard a road; to wait on a road,</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠮ ᠰᠠᠺᠢᠵᠤ ᠰᠠᠭᠤᠬᠤ</unicode>
           <transcript>zam --zu saγuxu</transcript>
-          <definition> To live on a roadside.</definition>
+          <definition>To live on a roadside.</definition>
         </example>
       </examples>
     </entry_item>
@@ -164,15 +164,15 @@
       <page>1368</page>
       <examples>
         <example>
-          <uighur>sakiqu čirik</uighur>
+          <unicode>ᠰᠠᠺᠢᠬᠤ ᠴᠢᠷᠢᠺ</unicode>
           <definition>n. A sentry, a soldier.</definition>
         </example>
         <example>
-          <uighur>sakir-a irekü</uighur>
+          <unicode>ᠰᠠᠺᠢᠷ ᠠ ᠢᠷᠡᠺᠦ</unicode>
           <definition>To come inorder to watch.</definition>
         </example>
         <example>
-          <uighur>sakir-a odqu</uighur>
+          <unicode>ᠰᠠᠺᠢᠷ ᠠ ᠣᠳᠬᠤ</unicode>
           <definition>To go in order to watch.</definition>
         </example>
       </examples>
@@ -188,13 +188,13 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠺᠢᠬᠣ</unicode>
       <cyrillic>САХИХ</cyrillic>
-      <definition>1) охранять, караулить, стеречь; беречь; хранить, сохранить; аюулаас сахих охранять от опасности; гал голомт сахих а) охранять, беречь родной очаг; б) жить у родного очага; гэр сахих / гэрийн мухар сахих домовничать; ингэж гэрийн мухар сахих чинь дэмий нельзя тебе всё время дома сидеть; зам сахих жить у дороги; унаа олдохгүй болохоор зам сахихаар шийдэв поскольку не было транспорта, я решил голосовать на дороге; заншил сахих хранить обычаи; манах сахих сторожить; найртай ёсыг сахих сохранять мир; нийтийн заавал сахих общеобязательный; нийтийн заавал сахих дүрэм общеобязательные правила; өвчнөөс сахих хуучир. предохранять от болезни; өвчтэй хүнийг сахих ухаживать, присматривать за больным; хил сахих охранять границу; хууль сахих байгууллага прокуратура; хэлээ сахих хуучир. воздерживаться, быть сдержанным на язык; эв найрамдлыг сахих охрана мира; пацифизм; энх тайвныг сахих сохранение мира; юм сахих стеречь вещи; сахих цэргийн ард хуучир. внутренние гарнизоны (войска расположенные по городам и крепостям); сахин манах караулить, быть на страже; сахин сэргийлэх охранять, оберегать, предупреждать; принимать предохранительные меры; сахин хамгаалах охранять, оберегать, беречь; сахин хамгаалах дарга хуучир. начальник охраны; ард түмний эрүүл мэндийг сахин хамгаалах явдал дело охраны здоровья населения; аюулаас сахин хамгаалах явдал страхование от опасности; ой модыг сахин хамгаалах явдал охрана лесов; хуулиар сахин хамгаалах охранять законом; сахин харгалзах охранять, стеречь, караулить; бид тарвага сахисан ч гарч ирсэнгүй мы подкарауливали тарбагана, но он не вышел из норы; 2) соблюдать, блюсти; сохранять мир; санваар сахих соблюдать обет; сахилга журам сахих требовать соблюдения дисциплины, дисциплинировать; төвийг сахих соблюдать нейтралитет; придерживаться нейтралитета; нейтралитет; төвийг сахисан улс нейтральное государство; төлөвийг сахих соблюдать степенность; хэвийг сахих соблюдать общий порядок; зоригийг сахисан хуучир. девственница. </definition>
+      <definition>1) охранять, караулить, стеречь; беречь; хранить, сохранить; аюулаас сахих охранять от опасности; гал голомт сахих а) охранять, беречь родной очаг; б) жить у родного очага; гэр сахих / гэрийн мухар сахих домовничать; ингэж гэрийн мухар сахих чинь дэмий нельзя тебе всё время дома сидеть; зам сахих жить у дороги; унаа олдохгүй болохоор зам сахихаар шийдэв поскольку не было транспорта, я решил голосовать на дороге; заншил сахих хранить обычаи; манах сахих сторожить; найртай ёсыг сахих сохранять мир; нийтийн заавал сахих общеобязательный; нийтийн заавал сахих дүрэм общеобязательные правила; өвчнөөс сахих хуучир. предохранять от болезни; өвчтэй хүнийг сахих ухаживать, присматривать за больным; хил сахих охранять границу; хууль сахих байгууллага прокуратура; хэлээ сахих хуучир. воздерживаться, быть сдержанным на язык; эв найрамдлыг сахих охрана мира; пацифизм; энх тайвныг сахих сохранение мира; юм сахих стеречь вещи; сахих цэргийн ард хуучир. внутренние гарнизоны (войска расположенные по городам и крепостям); сахин манах караулить, быть на страже; сахин сэргийлэх охранять, оберегать, предупреждать; принимать предохранительные меры; сахин хамгаалах охранять, оберегать, беречь; сахин хамгаалах дарга хуучир. начальник охраны; ард түмний эрүүл мэндийг сахин хамгаалах явдал дело охраны здоровья населения; аюулаас сахин хамгаалах явдал страхование от опасности; ой модыг сахин хамгаалах явдал охрана лесов; хуулиар сахин хамгаалах охранять законом; сахин харгалзах охранять, стеречь, караулить; бид тарвага сахисан ч гарч ирсэнгүй мы подкарауливали тарбагана, но он не вышел из норы; 2) соблюдать, блюсти; сохранять мир; санваар сахих соблюдать обет; сахилга журам сахих требовать соблюдения дисциплины, дисциплинировать; төвийг сахих соблюдать нейтралитет; придерживаться нейтралитета; нейтралитет; төвийг сахисан улс нейтральное государство; төлөвийг сахих соблюдать степенность; хэвийг сахих соблюдать общий порядок; зоригийг сахисан хуучир. девственница.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>сахих</cyrillic>
-      <definition>1. bewachen, behüten; гэр ~ das Haus bewachen; сахин хамгаалах beschützen; энх тайвныг сахин хамгаалах den Frieden schützen
+      <definition>1. bewachen, behüten; гэр ~ das Haus bewachen; сахин хамгаалах beschützen; энх тайвныг сахин хамгаалах den Frieden schützen&#13;
 2. befolgen, bewahren, aufrechterhalten; ёсыг ~ den Brauch befolgen; тɵвийг ~ die Neutralität wahren, neutral sein; хэвийг ~ die allgemeine Ordnung einhalten</definition>
       <page>197</page>
     </entry_item>

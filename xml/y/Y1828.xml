@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y1828">
   <head>
     <unicode>ᠵᠠᠷᠭᠣ</unicode>
@@ -56,7 +56,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠵᠠᠷᠭᠤ</unicode>
-      <definition>1 cause judiciaire, procès : 
+      <definition>1 cause judiciaire, procès : &#13;
+&#13;
 2 une cour de justice , un tribunal.</definition>
       <page>2305</page>
       <examples>
@@ -93,15 +94,15 @@
       <page>1195</page>
       <examples>
         <example>
-          <uighur>ǰarγun kikü</uighur>
+          <unicode>ᠵᠠᠷᠭᠤᠨ ᠺᠢᠺᠦ</unicode>
           <definition>To accuse before a court. To lay an accusation.</definition>
         </example>
         <example>
-          <uighur>ǰarγun düidkü</uighur>
+          <unicode>ᠵᠠᠷᠭᠤᠨ ᠳᠦᠢᠳᠺᠦ</unicode>
           <definition>To hold up or hinder the legal proceeding of a law-suit.</definition>
         </example>
         <example>
-          <uighur>ǰarγun sigükü</uighur>
+          <unicode>ᠵᠠᠷᠭᠤᠨ ᠰᠢᠭᠦᠺᠦ</unicode>
           <definition>To judge. To hold an official inquiry. To investigate a lawsuit.</definition>
         </example>
       </examples>

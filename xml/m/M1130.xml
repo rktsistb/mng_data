@@ -5,7 +5,8 @@
     <transcript>melǰege</transcript>
     <transcript2>melcege</transcript2>
     <cyrillic>мэлзээ</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>M1144</ref>
   </see_also>
   <entries>
@@ -21,22 +22,22 @@
         <example>
           <unicode>ᠮᠠᠯᠵᠠᠺᠠ ᠺᠢᠺᠦ</unicode>
           <transcript>-- kiky</transcript>
-          <definition> To make abet, place a wager.</definition>
+          <definition>To make abet, place a wager.</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠯᠵᠠᠺᠠ ᠨᠠᠭᠠᠳᠤᠮ</unicode>
           <transcript>-- naγadum</transcript>
-          <definition> Contest, match.</definition>
+          <definition>Contest, match.</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠯᠵᠠᠺᠠ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <transcript>-- talbixu</transcript>
-          <definition> To place a bet, wager; to argue as to the prospective winner.</definition>
+          <definition>To place a bet, wager; to argue as to the prospective winner.</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠯᠵᠠᠺᠠ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Unquestionable, incontestable.</definition>
+          <definition>Unquestionable, incontestable.</definition>
         </example>
       </examples>
     </entry_item>
@@ -75,7 +76,7 @@
       <page>845</page>
       <examples>
         <example>
-          <uighur>melǰeke talbiqu</uighur>
+          <unicode>ᠮᠡᠯᠵᠡᠺᠡ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <definition>To put up a match or contest</definition>
         </example>
       </examples>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2381">
   <head>
     <unicode>ᠺᠢᠵᠠᠭᠠᠷ</unicode>
@@ -70,7 +70,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠢᠵᠠᠭᠠᠷ</unicode>
-      <definition>1 frontière, limite, borne, bord, rivage: 
+      <definition>1 frontière, limite, borne, bord, rivage: &#13;
+&#13;
 2 fin, but, dessein</definition>
       <page>2542</page>
       <examples>
@@ -123,7 +124,7 @@
       <page>622</page>
       <examples>
         <example>
-          <uighur>kiǰaγar ügei</uighur>
+          <unicode>ᠺᠢᠵᠠᠭᠠᠷ ᠦᠭᠡᠢ</unicode>
           <definition>Bottomless</definition>
         </example>
       </examples>

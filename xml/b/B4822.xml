@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4822">
   <head>
     <unicode>ᠪᠥᠺᠥᠶᠢᠺᠥ</unicode>
@@ -100,6 +100,12 @@
       <cyrillic>бөхийх</cyrillic>
       <definition>1. тонгойх, урагш мэхийх; бөхийн ёслов; үүдээр бөхийж оров; бичиг бичихдээ үлэмж бөхийж болохгүй;2. бууж дагаж өгөх; харгисийн дарлалд бөхийхгүй гэж шүд зуув.</definition>
       <page>101</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөхийх</cyrillic>
+      <definition>to bow, to stoop, to bend over, to lean forward</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

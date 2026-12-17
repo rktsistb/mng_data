@@ -6,6 +6,13 @@
     <transcript2>gegörge</transcript2>
     <cyrillic>хэхрэг</cyrillic>
   </head>
+  <see_also>
+    <ref>K4688</ref>
+    <ref>K4789</ref>
+  </see_also>
+  <derivatives>
+    <ref>K1296</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -18,10 +25,10 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠡᠭᠦᠷᠭᠡ ~ ᠺᠦᠭᠦᠷᠭᠡ</unicode>
-      <definition>1 S. bhastra , tcharmaprêsavakah ; un soufflet (de forge): 
-
-2 grosse timbale: 
-
+      <definition>1 S. bhastra , tcharmaprêsavakah ; un soufflet (de forge): &#13;
+&#13;
+2 grosse timbale: &#13;
+&#13;
 3 pont.</definition>
       <page>2501</page>
       <examples>
@@ -54,7 +61,7 @@
       <page>586</page>
       <examples>
         <example>
-          <uighur>kegürke talbiqu</uighur>
+          <unicode>ᠺᠡᠭᠦᠷᠺᠡ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <definition>To make a bridge.</definition>
         </example>
       </examples>
@@ -81,7 +88,4 @@
       <page>768</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>K1296</ref>
-  </derivatives>
-<see_also><ref>K4688</ref><ref>K4789</ref></see_also></entry>
+</entry>

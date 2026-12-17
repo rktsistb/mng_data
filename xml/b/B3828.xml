@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3828">
   <head>
     <unicode>ᠪᠣᠶᠢᠯᠠᠬᠣ</unicode>
@@ -91,6 +91,18 @@
       <cyrillic>буйлах /3</cyrillic>
       <definition>дарсан юмны ааг хүч улам нэмэгдэж; жимс буйлах; архи буйлах.</definition>
       <page>104</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буйлах /1</cyrillic>
+      <definition>to bellow (camel)</definition>
+      <page>65</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буйлах /2</cyrillic>
+      <definition>to be fortified, to get stronger (drink, etc.)</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

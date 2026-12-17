@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1942">
   <head>
     <unicode>ᠺᠢᠱᠺᠢᠺᠥᠷ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>gisgigör</transcript2>
     <cyrillic>гишгүүр</cyrillic>
   </head>
+  <derivatives>
+    <ref>K1943</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -31,8 +34,10 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠭᠢᠱᠭᠢᠭᠦᠷ</unicode>
-      <definition>1 escalier; 
-2 une marche, degré; 
+      <definition>1 escalier; &#13;
+&#13;
+2 une marche, degré; &#13;
+&#13;
 3 un corridor, une galerie</definition>
       <page>2526</page>
       <examples>
@@ -61,7 +66,7 @@
       <page>791</page>
       <examples>
         <example>
-          <uighur>kiskigür-ün üy-e</uighur>
+          <unicode>ᠺᠢᠰᠺᠢᠭᠦᠷ ᠤᠨ ᠦᠶ ᠡ</unicode>
           <definition>n. Steps of a staircase or ladder.</definition>
         </example>
       </examples>
@@ -101,7 +106,4 @@
       <page>145</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>K1943</ref>
-  </derivatives>
 </entry>

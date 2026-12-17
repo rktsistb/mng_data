@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3830">
   <head>
     <unicode>ᠪᠣᠶᠢᠯᠠᠭᠣᠯᠬᠣ</unicode>
@@ -58,6 +58,18 @@
       <cyrillic>буйлуулах</cyrillic>
       <definition>буйлах /1 /2 /3-ын үйлдүүлэх хэв; ингэ буйлуулах; харцгай буйлуулах; дарс буйлуулах.</definition>
       <page>104</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буйлуулах /1</cyrillic>
+      <definition>to train (a hawk, an eagle, etc.) to catch game</definition>
+      <page>66</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буйлуулах /2</cyrillic>
+      <definition>to fortify, to make stronger (drink, etc.)</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

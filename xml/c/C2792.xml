@@ -5,11 +5,13 @@
     <transcript>čoγčayiqu</transcript>
     <transcript2>cogcayigo</transcript2>
     <cyrillic>цогцойх</cyrillic>
-  </head><derivatives>
-    <ref>C2793</ref>
-  </derivatives><see_also>
+  </head>
+  <see_also>
     <ref>C2801</ref>
   </see_also>
+  <derivatives>
+    <ref>C2793</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -41,7 +43,7 @@
       <page>1344</page>
       <examples>
         <example>
-          <uighur>čuqčayiqsan</uighur>
+          <unicode>ᠴᠤᠬᠴᠠᠶᠢᠬᠰᠠᠨ</unicode>
           <definition>Straight. Visible from a long distance (e.g. a tower).</definition>
         </example>
       </examples>

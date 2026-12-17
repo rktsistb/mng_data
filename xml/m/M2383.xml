@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="M2383">
   <head>
     <unicode>ᠮᠥᠷᠠᠨ</unicode>
@@ -90,7 +90,7 @@
       <page>875</page>
       <examples>
         <example>
-          <uighur>mören qadaγalqu</uighur>
+          <unicode>ᠮᠥᠷᠡᠨ ᠬᠠᠳᠠᠭᠠᠯᠬᠤ</unicode>
           <definition>v.i. The freezing over of a stream.</definition>
         </example>
       </examples>

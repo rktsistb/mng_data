@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S3720">
   <head>
     <unicode>ᠰᠢᠲᠠᠷ ᠠ</unicode>
@@ -85,13 +85,13 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠰᠢᠲᠠᠷᠠ</unicode>
+      <unicode>ᠰᠢᠳᠠᠷ ᠠ</unicode>
       <uighur>sidar-a</uighur>
       <definition>n. The game of draughts, chess and similar games.</definition>
       <page>1460</page>
       <examples>
         <example>
-          <uighur>sidar-a kölge</uighur>
+          <unicode>ᠰᠢᠳᠠᠷ ᠠ ᠺᠥᠯᠭᠡ</unicode>
           <definition>n. Chess-man, piece.</definition>
         </example>
       </examples>

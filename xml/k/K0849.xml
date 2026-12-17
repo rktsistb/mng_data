@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K0849">
   <head>
     <unicode>ᠺᠠᠯᠲᠥᠷᠢᠺᠥᠯᠺᠥ</unicode>
@@ -89,7 +89,7 @@
       <page>595</page>
       <examples>
         <example>
-          <uighur>keldürigülkü ǰarliq</uighur>
+          <unicode>ᠺᠡᠯᠳᠦᠷᠢᠭᠦᠯᠺᠦ ᠵᠠᠷᠯᠢᠬ</unicode>
           <definition>n. Edict of pardon.</definition>
         </example>
       </examples>
@@ -111,7 +111,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хэлтрүүлэх</cyrillic>
-      <definition>1. Kaus von хэлтрэх
+      <definition>1. Kaus von хэлтрэх&#13;
 2. befreien, erlösen (von etw. -ыг); нүгэлийг ~ die Sünden vergeben (jmdm. -ын); ялыг ~ amnestieren (jmdn. -ын)</definition>
       <page>341</page>
     </entry_item>

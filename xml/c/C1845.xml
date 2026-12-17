@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C1845">
   <head>
     <unicode>ᠴᠢᠯᠠᠭᠣᠲᠣ</unicode>
@@ -46,11 +46,11 @@
       <page>1323</page>
       <examples>
         <example>
-          <uighur>čilaγutu γaǰar</uighur>
+          <unicode>ᠴᠢᠯᠠᠭᠤᠲᠤ ᠭᠠᠵᠠᠷ</unicode>
           <definition>Stony ground.</definition>
         </example>
         <example>
-          <uighur>čilaγuči darqan</uighur>
+          <unicode>ᠴᠢᠯᠠᠭᠤᠴᠢ ᠳᠠᠷᠬᠠᠨ</unicode>
           <definition>n. A stone-mason.</definition>
         </example>
       </examples>

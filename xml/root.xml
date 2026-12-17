@@ -29873,7 +29873,6 @@
 <item><ref>B2830</ref><unicode>ᠪᠣᠬᠰᠠᠬᠣ</unicode><transcript>buγsaqu</transcript><transcript2>bogsago</transcript2><cyrillic>бугсах</cyrillic></item>
 <item><ref>B2831</ref><unicode>ᠪᠣᠬᠰᠢᠬᠣ</unicode><transcript>buγsiqu</transcript><transcript2>bogsigo</transcript2><cyrillic>бугших</cyrillic></item>
 <item><ref>B2832</ref><unicode>ᠪᠣᠬᠰᠢᠬᠣ</unicode><transcript>boγsiqu</transcript><transcript2>bogsigo</transcript2><cyrillic>богших</cyrillic></item>
-<item><ref>B2833</ref><unicode>ᠪᠣᠬᠰᠢᠬᠣ</unicode><transcript>buγsiqu</transcript><transcript2>bogsigo</transcript2><cyrillic>бугших</cyrillic></item>
 <item><ref>B2834</ref><unicode>ᠪᠣᠬᠰᠢᠭᠣᠯᠬᠣ</unicode><transcript>buγsiγulqu</transcript><transcript2>bogsigolgo</transcript2><cyrillic>бугшуулах</cyrillic></item>
 <item><ref>B2835</ref><unicode>ᠪᠣᠬᠰᠢᠮᠠᠯ</unicode><transcript>buγsimal</transcript><transcript2>bogsimal</transcript2><cyrillic>бугшмал</cyrillic></item>
 <item><ref>B2836</ref><unicode>ᠪᠣᠬᠰᠢᠴᠢᠬᠠᠬᠣ</unicode><transcript>buγsičiqaqu</transcript><transcript2>bogsicigago</transcript2><cyrillic>бугшчихах</cyrillic></item>
@@ -30321,7 +30320,7 @@
 <item><ref>B3203</ref><unicode>ᠪᠣᠯᠠᠭ᠎ᠠ</unicode><transcript>bulaγ-a</transcript><transcript2>bolaga</transcript2><cyrillic>булга</cyrillic><variants><v t="unicode">ᠪᠤᠯᠠᠭ ᠠ</v><v t="unicode">ᠪᠤᠯᠠᠭᠠᠨ</v><v t="cyrillic">булган</v></variants></item>
 <item><ref>B320a3</ref><unicode>ᠪᠣᠯᠠᠬᠠ</unicode><transcript>bulaqa</transcript><transcript2>bolaga</transcript2><cyrillic></cyrillic></item>
 <item><ref>B3204</ref><unicode>ᠪᠣᠯᠠᠭᠠᠯᠭ᠎ᠠ</unicode><transcript>bulaγalγ-a</transcript><transcript2>bolagalga</transcript2><cyrillic>булгалга</cyrillic></item>
-<item><ref>B3205</ref><unicode>ᠪᠣᠯᠠᠭᠠᠴᠢ</unicode><transcript>bulaγači</transcript><transcript2>bolagaci</transcript2><cyrillic>булгач</cyrillic></item>
+<item><ref>B3205</ref><unicode>ᠪᠣᠯᠠᠭᠠᠴᠢ</unicode><transcript>bulaγači</transcript><transcript2>bolagaci</transcript2><cyrillic>булгач</cyrillic><variants><v t="unicode">ᠪᠤᠯᠠᠭᠠᠴᠢᠨ</v><v t="cyrillic">булгачин</v></variants></item>
 <item><ref>B3205a</ref><unicode>ᠪᠣᠯᠠᠭᠠᠷᠢ</unicode><transcript>bulaγari</transcript><transcript2>bolagari</transcript2><cyrillic>булаарь</cyrillic></item>
 <item><ref>B3206</ref><unicode>ᠪᠣᠯᠠᠬᠣ</unicode><transcript>bulaqu</transcript><transcript2>bolago</transcript2><cyrillic>булах</cyrillic></item>
 <item><ref>B3207</ref><unicode>ᠪᠣᠯᠠᠭᠣᠯᠬᠣ</unicode><transcript>bulaγulqu</transcript><transcript2>bolagolgo</transcript2><cyrillic></cyrillic></item>
@@ -32301,7 +32300,7 @@
 <item><ref>B4926</ref><unicode>ᠪᠥᠷ</unicode><transcript>bür</transcript><transcript2>bör</transcript2><cyrillic>бүр</cyrillic></item>
 <item><ref>B4927</ref><unicode>ᠫᠥᠷ</unicode><transcript>pür</transcript><transcript2>pör</transcript2><cyrillic>пүр</cyrillic></item>
 <item><ref>B4928</ref><unicode>ᠪᠥᠷᠠᠺᠠ</unicode><transcript>bürege</transcript><transcript2>börege</transcript2><cyrillic>бүрээ</cyrillic></item>
-<item><ref>B4929</ref><unicode>ᠪᠣᠷᠧᠼᠧᠨᠲ</unicode><transcript>bürečent</transcript><transcript2>börecend</transcript2><cyrillic>брезент(эн)</cyrillic><variants><v t="cyrillic">брезентэн</v></variants></item>
+<item><ref>B4929</ref><unicode>ᠪᠣᠷᠧᠼᠧᠨᠲ</unicode><transcript>bürečent</transcript><exact_transcript>bürêçênt</exact_transcript><transcript2>börecend</transcript2><cyrillic>брезент</cyrillic><variants><v t="cyrillic">брезентэн</v></variants></item>
 <item><ref>B4930</ref><unicode>ᠪᠥᠷᠢ</unicode><transcript>büri</transcript><transcript2>böri</transcript2><cyrillic>бүр</cyrillic></item>
 <item><ref>B4931</ref><unicode>ᠪᠥᠷᠢᠨ</unicode><transcript>bürin</transcript><transcript2>börin</transcript2><cyrillic>бүрэн</cyrillic></item>
 <item><ref>B4932</ref><unicode>ᠪᠥᠷᠢᠨᠲᠥ</unicode><transcript>bürintü</transcript><transcript2>börindö</transcript2><cyrillic>бүрэнт</cyrillic><variants><v t="unicode">ᠪᠦᠷᠢᠨ ᠎ᠲᠦ</v></variants></item>
@@ -32421,7 +32420,6 @@
 <item><ref>B5032</ref><unicode>ᠪᠥᠷᠲᠥᠶᠢᠯᠺᠠᠺᠥ</unicode><transcript>börtüyilgekü</transcript><transcript2>bördöyilgegö</transcript2><cyrillic>бөртийлгөх</cyrillic></item>
 <item><ref>B5030</ref><unicode>ᠪᠥᠷᠲᠥᠶᠢᠺᠥ</unicode><transcript>börtüyikü</transcript><transcript2>bördöyigö</transcript2><cyrillic>бөртийх</cyrillic></item>
 <item><ref>B5030a</ref><unicode>ᠪᠥᠷᠲᠥᠶᠢᠺᠥ</unicode><transcript>bürtüyikü</transcript><transcript2>bördöyigö</transcript2><cyrillic>бүртийх</cyrillic></item>
-<item><ref>B5033</ref><unicode>ᠪᠥᠷᠲᠥᠶᠢᠺᠥ</unicode><transcript>börtüyikü</transcript><transcript2>bördöyigö</transcript2><cyrillic>бөртийх</cyrillic></item>
 <item><ref>B5034</ref><unicode> ᠫᠥᠷᠲᠭᠢᠭᠥ</unicode><transcript>pürdkikü</transcript><transcript2>pördgigö</transcript2><cyrillic>пүрдхийх</cyrillic></item>
 <item><ref>B5035</ref><unicode>ᠪᠥᠷᠯᠥᠩ</unicode><transcript>börlüng</transcript><transcript2>börlöng</transcript2><cyrillic>бөрлөн</cyrillic></item>
 <item><ref>B5036</ref><unicode>ᠪᠦᠷᠴᠡᠭ</unicode><transcript>bürčeg</transcript><transcript2>börceg</transcript2><cyrillic>бүрчиг</cyrillic></item>
@@ -35210,7 +35208,7 @@
 <item><ref>S2177b</ref><unicode> ᠰᠡᠳᠬᠡᠭᠳᠡᠰᠢ</unicode><transcript>setgegdesi</transcript><transcript2>sedgegdesi</transcript2><cyrillic>сэтгэгдэш</cyrillic></item>
 <item><ref>S2178</ref><unicode> ᠰᠡᠳᠭᠢᠰᠢ</unicode><transcript>setgisi</transcript><transcript2>sedgisi</transcript2><cyrillic>сэтгэш</cyrillic></item>
 <item><ref>S2179</ref><unicode> ᠰᠡᠳᠭᠢᠳᠡᠭᠥ</unicode><transcript>setgidekü</transcript><transcript2>sedgidegö</transcript2><cyrillic>сэтгэгдэх</cyrillic></item>
-<item><ref>S2180</ref><unicode> ᠰᠡᠳᠭᠢᠯ</unicode><transcript>setgil</transcript><transcript2>sedgil</transcript2><cyrillic>сэтгэл</cyrillic></item>
+<item><ref>S2180</ref><unicode>ᠰᠡᠳᠭᠢᠯ</unicode><transcript>setgil</transcript><transcript2>sedgil</transcript2><cyrillic>сэтгэл</cyrillic></item>
 <item><ref>S2181</ref><unicode> ᠰᠡᠳᠭᠢᠯᠳᠡᠢ</unicode><transcript>setgiltei</transcript><transcript2>sedgildei</transcript2><cyrillic>сэтгэлтэй</cyrillic></item>
 <item><ref>S2182</ref><unicode>ᠰᠡᠳᠭᠢᠯᠳᠥ</unicode><transcript>setgiltü</transcript><transcript2>sedgildö</transcript2><cyrillic>сэтгэлт</cyrillic><variants><v t="unicode">ᠰᠡᠲᠭᠢᠯ ᠎ᠲᠦ</v></variants></item>
 <item><ref>S2183</ref><unicode> ᠰᠡᠳᠭᠢᠯᠴᠡᠭᠥ</unicode><transcript>setgilčekü</transcript><transcript2>sedgilcegö</transcript2><cyrillic></cyrillic></item>
@@ -35226,9 +35224,9 @@
 <item><ref>S2193</ref><unicode> ᠰᠡᠳᠭᠢᠭᠳᠡᠭᠥ</unicode><transcript>setgigdekü</transcript><transcript2>sedgigdegö</transcript2><cyrillic>сэтгэгдэх</cyrillic></item>
 <item><ref>S2194</ref><unicode> ᠰᠡᠳᠭᠢᠭᠳᠡᠭᠥᠨ</unicode><transcript>setgigdekün</transcript><transcript2>sedgigdegön</transcript2><cyrillic>сэтгэгдэхүүн</cyrillic></item>
 <item><ref>S2195</ref><unicode> ᠰᠡᠳᠭᠢᠭᠴᠢ</unicode><transcript>setgigči</transcript><transcript2>sedgigci</transcript2><cyrillic>сэтгэгч</cyrillic></item>
-<item><ref>S2196</ref><unicode> ᠰᠡᠳᠭᠥᠯ</unicode><transcript>setgül</transcript><transcript2>sedgöl</transcript2><cyrillic>сэтгүүл</cyrillic></item>
+<item><ref>S2196</ref><unicode>ᠰᠡᠳᠭᠥᠯ</unicode><transcript>setgül</transcript><transcript2>sedgöl</transcript2><cyrillic>сэтгүүл</cyrillic></item>
 <item><ref>S2197</ref><unicode> ᠰᠡᠳᠭᠥᠯᠴᠢ</unicode><transcript>setgülči</transcript><transcript2>sedgölci</transcript2><cyrillic>сэтгүүлч</cyrillic></item>
-<item><ref>S2198</ref><unicode></unicode><transcript>setgükü</transcript><transcript2>sedgögö</transcript2><cyrillic> ᠰᠡᠳᠭᠥᠭᠥ</cyrillic></item>
+<item><ref>S2198</ref><unicode></unicode><transcript>setgükü</transcript><transcript2>sedgögö</transcript2><cyrillic>ᠰᠡᠳᠭᠥᠭᠥ</cyrillic></item>
 <item><ref>S2199</ref><unicode> ᠰᠡᠳᠭᠥᠭᠥᠯᠭᠥ</unicode><transcript>setgügülkü</transcript><transcript2>sedgögölgö</transcript2><cyrillic></cyrillic></item>
 <item><ref>S2200</ref><unicode>ᠰᠠᠯ</unicode><transcript>sel</transcript><transcript2>sel</transcript2><cyrillic>сэл</cyrillic></item>
 <item><ref>S2201</ref><unicode>ᠰᠠᠯᠠᠩᠺᠠ</unicode><transcript>selengge</transcript><transcript2>selengge</transcript2><cyrillic>сэлэнгэ</cyrillic></item>
@@ -53546,7 +53544,7 @@
 <item><ref>M0933</ref><unicode>ᠮᠠᠩᠳᠠᠷᠠᠺᠥ</unicode><transcript>mengderekü</transcript><transcript2>mengderegö</transcript2><cyrillic>мэндрэх</cyrillic></item>
 <item><ref>M0934</ref><unicode>ᠮᠠᠩᠳᠥ</unicode><transcript>mengdü</transcript><transcript2>mengdö</transcript2><cyrillic></cyrillic></item>
 <item><ref>M0935</ref><unicode>ᠮᠠᠩᠴᠢ</unicode><transcript>mengči</transcript><transcript2>mengci</transcript2><cyrillic></cyrillic></item>
-<item><ref>M0936</ref><unicode></unicode><transcript>mengči</transcript><transcript2>mengci</transcript2><cyrillic></cyrillic></item>
+<item><ref>M0936</ref><unicode>ᠮᠧᠩᠽᠢ</unicode><transcript>mengči</transcript><exact_transcript>mêngzi</exact_transcript><transcript2>mengci</transcript2><cyrillic></cyrillic></item>
 <item><ref>M0936a</ref><unicode>ᠮᠠᠩᠴᠢᠯᠠᠺᠥ</unicode><transcript>mengčilekü</transcript><transcript2>mengcilegö</transcript2><cyrillic>мэнчлэх</cyrillic></item>
 <item><ref>M0937</ref><unicode>ᠮᠠᠩᠺᠠ</unicode><transcript>mengge</transcript><transcript2>mengge</transcript2><cyrillic>мэнгэ</cyrillic></item>
 <item><ref>M0938</ref><unicode>ᠮᠠᠩᠺᠠᠲᠠᠢ</unicode><transcript>menggetei</transcript><transcript2>menggedei</transcript2><cyrillic>мэнгэтэй</cyrillic><variants><v t="unicode">ᠮᠡᠩᠭᠡ ᠎ᠲᠡᠢ</v></variants></item>
@@ -54462,7 +54460,7 @@
 <item><ref>M1734</ref><unicode>ᠮᠣᠬᠣᠯᠠᠶᠢᠳᠴᠢᠬᠠᠬᠣ</unicode><transcript>muqulayidčiqaqu</transcript><transcript2>mogolayidcigago</transcript2><cyrillic>мухлайдчихах</cyrillic></item>
 <item><ref>M1734a</ref><unicode>ᠮᠣᠬᠣᠯᠠᠶᠢᠯᠠᠬᠣ</unicode><transcript>muqulayilaqu</transcript><transcript2>mogolayilago</transcript2><cyrillic>мухлайлах</cyrillic></item>
 <item><ref>M1735</ref><unicode>ᠮᠣᠬᠣᠯᠢ</unicode><transcript>muquli</transcript><transcript2>mogoli</transcript2><cyrillic>мухли</cyrillic></item>
-<item><ref>M1736</ref><unicode>ᠮᠣᠬᠣᠯᠢᠬ</unicode><transcript>muquliγ</transcript><transcript2>mogolig</transcript2><cyrillic>мухлиг</cyrillic></item>
+<item><ref>M1736</ref><unicode>ᠮᠣᠬᠣᠯᠢᠬ</unicode><transcript>muquliq</transcript><transcript2>mogolig</transcript2><cyrillic>мухлиг</cyrillic></item>
 <item><ref>M1737</ref><unicode>ᠮᠣᠬᠣᠯᠢᠬ</unicode><transcript>moquliγ</transcript><transcript2>mogolig</transcript2><cyrillic>мохлиг</cyrillic></item>
 <item><ref>M1738</ref><unicode>ᠮᠣᠭᠣᠯᠴᠠᠷ</unicode><transcript>moγulčar</transcript><transcript2>mogolcar</transcript2><cyrillic>моголцор</cyrillic></item>
 <item><ref>M1739</ref><unicode>ᠮᠣᠭᠣᠯᠵᠣᠢ</unicode><transcript>moγulǰui</transcript><transcript2>mogolcoi</transcript2><cyrillic>моголзой</cyrillic></item>
@@ -55113,7 +55111,7 @@
 <item><ref>M2309a</ref><unicode>ᠮᠥᠺᠠᠵᠠ</unicode><transcript>mügeǰe</transcript><transcript2>mögece</transcript2><cyrillic>мүгэз</cyrillic></item>
 <item><ref>M2308</ref><unicode>ᠮᠥᠺᠠᠺᠠᠢ</unicode><transcript>mögekei</transcript><transcript2>mögegei</transcript2><cyrillic>мөөхий</cyrillic></item>
 <item><ref>M2310</ref><unicode>ᠮᠥᠺᠠᠷ</unicode><transcript>möger</transcript><transcript2>möger</transcript2><cyrillic>мөөр</cyrillic></item>
-<item><ref>M2311</ref><unicode>ᠮᠥᠺᠠᠷᠠᠰᠥ</unicode><transcript>mögeresü</transcript><transcript2>mögeresö</transcript2><cyrillic>мөгөөрс</cyrillic></item>
+<item><ref>M2311</ref><unicode>ᠮᠥᠺᠠᠷᠠᠰᠥ</unicode><transcript>mögeresü</transcript><transcript2>mögeresö</transcript2><cyrillic>мөгөөрс</cyrillic><variants><v t="unicode">ᠮᠥᠭᠡᠷᠡᠰᠦᠨ</v><v t="cyrillic">мөгөөрсөн</v></variants></item>
 <item><ref>M2312</ref><unicode>ᠮᠥᠺᠠᠷᠠᠰᠥᠳᠠᠺᠥ</unicode><transcript>mögeresüdekü</transcript><transcript2>mögeresödegö</transcript2><cyrillic>мөгөөрсдөх</cyrillic></item>
 <item><ref>M2313</ref><unicode>ᠮᠥᠺᠠᠷᠠᠯᠳᠥᠺᠥ</unicode><transcript>mögereldükü</transcript><transcript2>mögereldögö</transcript2><cyrillic>мөөрөлдөх</cyrillic></item>
 <item><ref>M2314</ref><unicode>ᠮᠥᠺᠠᠷᠠᠺ</unicode><transcript>mögereg</transcript><transcript2>mögereg</transcript2><cyrillic></cyrillic></item>
@@ -57055,7 +57053,7 @@
 <item><ref>C1558</ref><unicode>ᠴᠢᠩᠺᠢᠷ</unicode><transcript>čingkir</transcript><transcript2>cinggir</transcript2><cyrillic>чинхэр</cyrillic></item>
 <item><ref>C1559</ref><unicode>ᠴᠢᠩᠺᠢᠷ</unicode><transcript>činggir</transcript><transcript2>cinggir</transcript2><cyrillic>чингэр</cyrillic></item>
 <item><ref>C1560</ref><unicode>ᠴᠢᠩᠺᠥᠲᠥ</unicode><transcript>činggütü</transcript><transcript2>cinggödö</transcript2><cyrillic>чингүүт</cyrillic></item>
-<item><ref>C1561</ref><unicode>ᠴᠢᠬ</unicode><transcript>čiγ</transcript><transcript2>cig</transcript2><cyrillic></cyrillic></item>
+<item><ref>C1561</ref><unicode>ᠴᠢᠬ</unicode><transcript>čiq</transcript><transcript2>cig</transcript2><cyrillic></cyrillic></item>
 <item><ref>C2136</ref><unicode>ᠴᠢᠭ</unicode><transcript>čig</transcript><transcript2>cig</transcript2><cyrillic>чиг</cyrillic></item>
 <item><ref>C1562</ref><unicode>ᠴᠢᠭᠠᠨ</unicode><transcript>čiγan</transcript><transcript2>cigan</transcript2><cyrillic>цыган</cyrillic></item>
 <item><ref>C1563</ref><unicode>ᠴᠢᠭᠠᠨ᠎ᠠ</unicode><transcript>čiγan-a</transcript><transcript2>cigana</transcript2><cyrillic>цаана</cyrillic><variants><v t="unicode">ᠴᠢᠭᠠᠨᠠ</v></variants></item>
@@ -60912,7 +60910,7 @@
 <item><ref>K1503</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠯᠺᠠ</unicode><transcript>gerečilelge</transcript><transcript2>gerecilelge</transcript2><cyrillic>гэрчлэлгэ</cyrillic><variants><v t="unicode">ᠭᠡᠷᠡᠴᠢᠯᠡᠯᠭᠡᠨ</v><v t="cyrillic">гэрчилгээ</v><v t="unicode">гэрчлэлгэн</v><v t="cyrillic">гэрчилгээн</v></variants></item>
 <item><ref>K1504</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠺᠠ</unicode><transcript>gerečilege</transcript><transcript2>gerecilege</transcript2><cyrillic>гэрчилгээ</cyrillic></item>
 <item><ref>K1504a</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠺᠠᠵᠢᠺᠥ</unicode><transcript>gerečilegeǰikü</transcript><transcript2>gerecilegecigö</transcript2><cyrillic>гэрчилгээжих</cyrillic></item>
-<item><ref>K1505</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠺᠥ</unicode><transcript>gerečilekü</transcript><transcript2>gerecilegö</transcript2><cyrillic>гэрэчлэх</cyrillic></item>
+<item><ref>K1505</ref><unicode>ᠭᠡᠷᠡᠴᠢᠯᠡᠺᠦ</unicode><transcript>gerečilekü</transcript><transcript2>gerecilegö</transcript2><cyrillic>гэрэчлэх</cyrillic></item>
 <item><ref>K1505a</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠺᠥᠯᠥᠺᠴᠢ</unicode><transcript>gerečilegülügči</transcript><transcript2>gerecilegölögci</transcript2><cyrillic>гэрчлүүлэгч</cyrillic></item>
 <item><ref>K1506</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠺᠥᠯᠺᠥ</unicode><transcript>gerečilegülkü</transcript><transcript2>gerecilegölgö</transcript2><cyrillic>гэрэчлүүлэх</cyrillic></item>
 <item><ref>K1507</ref><unicode>ᠺᠠᠷᠠᠴᠢᠯᠠᠺᠳᠠᠺᠥ</unicode><transcript>gerečilegdekü</transcript><transcript2>gerecilegdegö</transcript2><cyrillic>гэрчлэгдэх</cyrillic></item>
@@ -61413,7 +61411,7 @@
 <item><ref>K1973</ref><unicode>ᠺᠢᠲᠡᠺᠥ</unicode><transcript>gitegü</transcript><transcript2>gidegö</transcript2><cyrillic>гитүү</cyrillic></item>
 <item><ref>K1974</ref><unicode>ᠺᠢᠲᠡᠺᠥᠺᠥᠥ</unicode><transcript>gitegüküü</transcript><transcript2>gidegögöö</transcript2><cyrillic>гитүүхүү</cyrillic></item>
 <item><ref>K1975</ref><unicode>ᠺᠢᠳᠤᠭ ᠠ</unicode><transcript>kiduγ-a</transcript><transcript2>gidoga</transcript2><cyrillic>хядаа</cyrillic><variants><v t="unicode">ᠺᠢᠳᠣᠭᠠ</v></variants></item>
-<item><ref>K1976</ref><unicode>ᠺᠢᠲᠤᠭ ᠠ</unicode><transcript>kituγ-a</transcript><transcript2>gidoga</transcript2><cyrillic>хьтга</cyrillic><variants><v t="unicode">ᠺᠢᠲᠣᠭᠠ</v></variants></item>
+<item><ref>K1976</ref><unicode>ᠺᠢᠲᠤᠭ ᠠ</unicode><transcript>kituγ-a</transcript><transcript2>gidoga</transcript2><cyrillic>хутга</cyrillic><variants><v t="unicode">ᠺᠢᠲᠣᠭᠠ</v><v t="unicode">ᠺᠢᠲᠣᠭᠠᠨ</v><v t="cyrillic">хутган</v></variants></item>
 <item><ref>K1977</ref><unicode>ᠺᠢᠲᠣᠭᠠᠬᠣ</unicode><transcript>kituγaqu</transcript><transcript2>gidogago</transcript2><cyrillic></cyrillic></item>
 <item><ref>K1978</ref><unicode>ᠺᠢᠲᠣᠭᠠᠯᠠᠬᠣ</unicode><transcript>kituγalaqu</transcript><transcript2>gidogalago</transcript2><cyrillic>хьтгалах</cyrillic></item>
 <item><ref>K1979</ref><unicode>ᠺᠢᠲᠣᠭᠠᠯᠠᠭᠣᠯᠬᠣ</unicode><transcript>kituγalaγulqu</transcript><transcript2>gidogalagolgo</transcript2><cyrillic>хьтгалуулах</cyrillic></item>
@@ -61571,7 +61569,7 @@
 <item><ref>K2124</ref><unicode>ᠺᠢᠯᠭᠠᠨᠠᠭᠣᠯᠬᠣ</unicode><transcript>gilγanaγulqu</transcript><transcript2>gilganagolgo</transcript2><cyrillic>гялгануулах</cyrillic></item>
 <item><ref>K2125</ref><unicode>ᠺᠢᠯᠭᠠᠨᠠᠭᠣᠷ</unicode><transcript>gilγanaγur</transcript><transcript2>gilganagor</transcript2><cyrillic>гялгануур</cyrillic></item>
 <item><ref>K2126</ref><unicode>ᠺᠢᠯᠭᠠᠬᠠᠢ</unicode><transcript>kilγaqai</transcript><transcript2>gilgagai</transcript2><cyrillic>хялгахай</cyrillic></item>
-<item><ref>K2127</ref><unicode>ᠺᠢᠯᠭᠠᠰᠣ</unicode><transcript>kilγasu</transcript><transcript2>gilgaso</transcript2><cyrillic>хялгас</cyrillic></item>
+<item><ref>K2127</ref><unicode>ᠺᠢᠯᠭᠠᠰᠣ</unicode><transcript>kilγasu</transcript><transcript2>gilgaso</transcript2><cyrillic>хялгас</cyrillic><variants><v t="unicode">ᠺᠢᠯᠭᠠᠰᠤᠨ</v><v t="cyrillic">хялгасан</v></variants></item>
 <item><ref>K2128</ref><unicode>ᠺᠢᠯᠭᠠᠰᠣᠲᠠᠢ</unicode><transcript>kilγasutai</transcript><transcript2>gilgasodai</transcript2><cyrillic>хялгастай</cyrillic></item>
 <item><ref>K2129</ref><unicode>ᠺᠢᠯᠭᠠᠰᠣᠲᠣ</unicode><transcript>kilγasutu</transcript><transcript2>gilgasodo</transcript2><cyrillic>хялгаст</cyrillic></item>
 <item><ref>K2129a</ref><unicode>ᠺᠢᠯᠭᠠᠰᠤᠯᠠᠬᠤ</unicode><transcript>kilγasulaqu</transcript><transcript2>gilgasolago</transcript2><cyrillic>хялгаслах</cyrillic></item>
@@ -62246,7 +62244,7 @@
 <item><ref>K2869</ref><unicode>ᠺᠥᠢᠯᠡᠨ</unicode><transcript>güilen</transcript><transcript2>göilen</transcript2><cyrillic></cyrillic></item>
 <item><ref>K2870</ref><unicode>ᠺᠥᠢᠯᠡᠨᠡᠢ</unicode><transcript>güilenei</transcript><transcript2>göilenei</transcript2><cyrillic>гүйлнэй</cyrillic></item>
 <item><ref>K2871</ref><unicode>ᠺᠥᠢᠯᠡᠩ</unicode><transcript>küileng</transcript><transcript2>göileng</transcript2><cyrillic>хүйлэн</cyrillic></item>
-<item><ref>K2872</ref><unicode>ᠺᠥᠢᠯᠡᠰᠥ</unicode><transcript>güilesü</transcript><transcript2>göilesö</transcript2><cyrillic>гүйлс</cyrillic></item>
+<item><ref>K2872</ref><unicode>ᠭᠦᠢᠯᠡᠰᠦ</unicode><transcript>güilesü</transcript><transcript2>göilesö</transcript2><cyrillic>гүйлс</cyrillic><variants><v t="unicode">ᠭᠦᠢᠯᠡᠰᠦᠨ</v><v t="cyrillic">гүйлсэн</v></variants></item>
 <item><ref>K2873</ref><unicode>ᠺᠥᠢᠯᠡᠺᠥ</unicode><transcript>küilekü</transcript><transcript2>göilegö</transcript2><cyrillic>хүйлэх</cyrillic></item>
 <item><ref>K2874</ref><unicode>ᠺᠥᠢᠯᠰᠥ</unicode><transcript>küilsü</transcript><transcript2>göilsö</transcript2><cyrillic>хүйлс</cyrillic><variants><v t="unicode">ᠺᠦᠢᠯᠰᠦᠨ</v></variants></item>
 <item><ref>K2875</ref><unicode>ᠺᠥᠢᠯᠲᠡ</unicode><transcript>güilte</transcript><transcript2>göilde</transcript2><cyrillic></cyrillic></item>
@@ -62594,9 +62592,9 @@
 <item><ref>K3201</ref><unicode>ᠺᠥᠩᠭᠡᠳᠭᠡᠯ</unicode><transcript>könggetgel</transcript><transcript2>gönggedgel</transcript2><cyrillic>хөнгөтгөл</cyrillic></item>
 <item><ref>K3202</ref><unicode>ᠺᠥᠩᠭᠡᠳᠭᠡᠴᠢᠺᠡᠺᠦ</unicode><transcript>könggetgečikekü</transcript><transcript2>gönggedgecigegö</transcript2><cyrillic>хөнгөтгөчихөх</cyrillic></item>
 <item><ref>K3203</ref><unicode>ᠺᠥᠩᠭᠡᠳᠭᠡᠺᠦ</unicode><transcript>könggetgekü</transcript><transcript2>gönggedgegö</transcript2><cyrillic>хөнгөтгөх</cyrillic></item>
-<item><ref>K3204</ref><unicode>könggedkegülkü</unicode><transcript>könggetkegülkü</transcript><transcript2>gönggedgegölgö</transcript2><cyrillic>хөнгөтгүүлэх</cyrillic></item>
+<item><ref>K3204</ref><unicode>ᠺᠥᠩᠭᠡᠳᠺᠡᠭᠦᠯᠺᠦ</unicode><transcript>könggetkegülkü</transcript><transcript2>gönggedgegölgö</transcript2><cyrillic>хөнгөтгүүлэх</cyrillic></item>
 <item><ref>K3205</ref><unicode>ᠺᠥᠩᠺᠡᠳᠺᠡᠺᠳᠡᠺᠥ</unicode><transcript>könggedkegdekü</transcript><transcript2>gönggedgegdegö</transcript2><cyrillic></cyrillic></item>
-<item><ref>K3206</ref><unicode></unicode><transcript>könggetkü</transcript><transcript2>gönggedgö</transcript2><cyrillic>хөнгөтөх</cyrillic></item>
+<item><ref>K3206</ref><unicode>ᠺᠥᠩᠭᠡᠳᠺᠦ</unicode><transcript>könggetkü</transcript><transcript2>gönggedgö</transcript2><cyrillic>хөнгөтөх</cyrillic></item>
 <item><ref>K3207</ref><unicode>ᠺᠥᠩᠺᠡᠳᠺᠥ</unicode><transcript>könggedkü</transcript><transcript2>gönggedgö</transcript2><cyrillic>хөнгөдөх</cyrillic></item>
 <item><ref>K3208</ref><unicode>ᠺᠥᠩᠺᠡᠯ</unicode><transcript>küngkel</transcript><transcript2>gönggel</transcript2><cyrillic>хүнхээл</cyrillic></item>
 <item><ref>K3209</ref><unicode>ᠺᠥᠩᠺᠡᠯᠡᠯ</unicode><transcript>könggelel</transcript><transcript2>gönggelel</transcript2><cyrillic>хөнгөлөл</cyrillic></item>
@@ -72879,4 +72877,7 @@
 <item><ref>A0231B</ref><unicode>ᠠᠨ᠋ᠲ᠋ᠧᠨ</unicode><transcript>anten</transcript><exact_transcript>antên</exact_transcript><transcript2>anden</transcript2><cyrillic>антен</cyrillic><variants><v t="cyrillic">антенн</v></variants></item>
 <item><ref>A9088</ref><unicode>ᠠᠯᠢᠫ</unicode><transcript>alip</transcript><transcript2></transcript2><cyrillic>альп</cyrillic></item>
 <item><ref>B2420A</ref><unicode>ᠪᠢᠼᠢᠨᠧᠰ</unicode><transcript>bičines</transcript><exact_transcript>biçinês</exact_transcript><transcript2>bicines</transcript2><cyrillic>бизнес</cyrillic></item>
+<item><ref>B9091</ref><unicode>ᠪᠥᠺᠦᠯᠡᠺᠦ</unicode><transcript>bökülekü</transcript><transcript2></transcript2><cyrillic>бөхлөх</cyrillic></item>
+<item><ref>B9092</ref><unicode>ᠪᠤᠯᠠᠩᠭᠢᠷᠲᠤ</unicode><transcript>bulanggirtu</transcript><transcript2></transcript2><cyrillic>булингарт</cyrillic></item>
+<item><ref>B9093</ref><unicode>ᠪᠤᠯᠴᠢᠩᠲᠤ</unicode><transcript>bulčingtu</transcript><transcript2></transcript2><cyrillic>булчинт</cyrillic><variants><v t="unicode">ᠪᠤᠯᠴᠢᠩ ᠎ᠲᠤ</v></variants></item>
 </list>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C1143">
   <head>
     <unicode>ᠴᠠᠺᠠᠨ</unicode>
@@ -37,7 +37,7 @@
       <page>1295</page>
       <examples>
         <example>
-          <uighur>čeken dekelei</uighur>
+          <unicode>ᠴᠡᠺᠡᠨ ᠳᠡᠺᠡᠯᠡᠢ</unicode>
           <definition>n. A white crow.</definition>
         </example>
       </examples>
@@ -46,14 +46,14 @@
       <dico>lamrd</dico>
       <unicode>ᠴᠠᠺᠠᠨ</unicode>
       <cyrillic>ЦЭГЭЭН</cyrillic>
-      <definition>1) светлый; беловатый, белый; сизый; цэгээн гич ург. горчица сизая; цэгээн гургуул шувуу. беловатый фазан; цэгээн дэглий шувуу. белая цапля; цэгээн шаваг ург. полынь морская; цэгээн шарилж ург. полынь Турчанинова; цэгээн шилбэт дууч шувуу пеночка бледноногая (птица); 2) жидкий; цэгээн цай жидкий чай. </definition>
+      <definition>1) светлый; беловатый, белый; сизый; цэгээн гич ург. горчица сизая; цэгээн гургуул шувуу. беловатый фазан; цэгээн дэглий шувуу. белая цапля; цэгээн шаваг ург. полынь морская; цэгээн шарилж ург. полынь Турчанинова; цэгээн шилбэт дууч шувуу пеночка бледноногая (птица); 2) жидкий; цэгээн цай жидкий чай.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠴᠠᠺᠠᠨ</unicode>
       <cyrillic>ЦЭЭН</cyrillic>
-      <definition>: цээн цод хорш. возглас при обряде первого доения кобылицу. </definition>
+      <definition>: цээн цод хорш. возглас при обряде первого доения кобылицу.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T1602">
   <head>
     <unicode>ᠲᠠᠲᠠᠷᠠᠬᠣ</unicode>
@@ -23,7 +23,7 @@
         <example>
           <unicode>ᠤᠰᠤ ᠲᠠᠲᠠᠷᠠᠬᠣ</unicode>
           <transcript>usu --xu</transcript>
-          <definition> Water recedes or subsides.</definition>
+          <definition>Water recedes or subsides.</definition>
         </example>
       </examples>
     </entry_item>
@@ -48,7 +48,7 @@
       <page>929</page>
       <examples>
         <example>
-          <uighur>tadaran Doeesiraqu</uighur>
+          <unicode>ᠲᠠᠳᠠᠷᠠᠨ ᢎᠣᠡᠡᠰᠢᠷᠠᠬᠤ</unicode>
           <definition>To rage with madness. To behave oneself in an unruly way.</definition>
         </example>
       </examples>
@@ -64,7 +64,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠲᠠᠷᠠᠬᠣ</unicode>
       <cyrillic>ТАТРАХ</cyrillic>
-      <definition>1) мелеть; гол татарч байна река мелеет; 2) убывать, спадать (о воде); 3) становљться немощным, слабеть, худеть. </definition>
+      <definition>1) мелеть; гол татарч байна река мелеет; 2) убывать, спадать (о воде); 3) становљться немощным, слабеть, худеть.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

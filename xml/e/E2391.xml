@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="E2391">
   <head>
     <unicode>ᠡᠷᠭᠢᠯᠲᠡ</unicode>
@@ -60,7 +60,7 @@
       <page>123</page>
       <examples>
         <example>
-          <uighur>erkilte qubuγu</uighur>
+          <unicode>ᠡᠷᠺᠢᠯᠲᠡ ᠬᠤᠪᠤᠭᠤ</unicode>
           <definition>A large water-wheel for irrigation.</definition>
         </example>
       </examples>
@@ -110,9 +110,12 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>эргэлт</cyrillic>
-      <definition>1. Drehung f, Umdrehung f, Rotation f; Kreislauf m, Zirkulation f; барааны ~ Warenumsatz m; мөнгөний ~ Geldzirkulation f; цусны ~ Blutkreislauf m
-2. Rückkehr f, Umkehr f; Wendung f
-3. Pol Umschwung m, Umsturz m; Umwälzung f; төрийн ~ Staatsstreich m; цэргийн ~ Militärputsch m
+      <definition>1. Drehung f, Umdrehung f, Rotation f; Kreislauf m, Zirkulation f; барааны ~ Warenumsatz m; мөнгөний ~ Geldzirkulation f; цусны ~ Blutkreislauf m&#13;
+&#13;
+2. Rückkehr f, Umkehr f; Wendung f&#13;
+&#13;
+3. Pol Umschwung m, Umsturz m; Umwälzung f; төрийн ~ Staatsstreich m; цэргийн ~ Militärputsch m&#13;
+&#13;
 4. Krankenbesuch m</definition>
       <page>402</page>
     </entry_item>

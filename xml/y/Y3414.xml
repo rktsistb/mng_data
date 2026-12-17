@@ -15,7 +15,7 @@
       <page>1223</page>
       <examples>
         <example>
-          <uighur>ǰir-a-yin üge</uighur>
+          <unicode>ᠵᠢᠷ ᠠ ᠎ᠶᠢᠨ ᠦᠭᠡ</unicode>
           <definition>Ordinary talking</definition>
         </example>
       </examples>
@@ -31,15 +31,14 @@
       <dico>lamrd</dico>
       <unicode>ᠵᠢᠷ ᠠ</unicode>
       <cyrillic>ЗИРАА</cyrillic>
-      <definition>ург. тмин обыкновенный; долгиотсон зираа ург. тмин серебристый; зэрлэг зираа ург. тмин дикий, дикорастущий; луужинч зираа ург. тмин компасный; татаар зираа ург. тмин татарский. </definition>
+      <definition>ург. тмин обыкновенный; долгиотсон зираа ург. тмин серебристый; зэрлэг зираа ург. тмин дикий, дикорастущий; луужинч зираа ург. тмин компасный; татаар зираа ург. тмин татарский.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>зираа[н]</cyrillic>
-    <definition>Bot Kümmel m</definition>
-    <page>120</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>зираа[н]</cyrillic>
+      <definition>Bot Kümmel m</definition>
+      <page>120</page>
+    </entry_item>
   </entries>
 </entry>

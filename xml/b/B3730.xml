@@ -5,9 +5,11 @@
     <transcript>buǰiginalduqu</transcript>
     <transcript2>bociginaldogo</transcript2>
     <cyrillic>бужигналдах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B3731</ref>
-  </derivatives><see_also>
+  </derivatives>
+  <see_also>
     <ref>B3730a</ref>
   </see_also>
   <entries>
@@ -31,6 +33,12 @@
       <cyrillic>БУЖИГНАЛДАХУЙ</cyrillic>
       <definition>суета.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бужигналдах</cyrillic>
+      <definition>to mill about</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="E2433">
   <head>
     <unicode>ᠡᠷᠭᠢᠴᠡᠭᠦᠯᠺᠦ</unicode>
@@ -6,12 +6,12 @@
     <transcript2>ergicegölgö</transcript2>
     <cyrillic>эрэгцүүлэх</cyrillic>
   </head>
-  <derivatives>
-    <ref>E2431</ref>
-  </derivatives>
   <related_to>
     <ref>E2428</ref>
   </related_to>
+  <derivatives>
+    <ref>E2431</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,21 +25,21 @@
         <example>
           <unicode>ᠡᠷᠺᠢᠴᠠᠺᠥᠯᠦᠨ ᠪᠣᠳᠤᠬᠤ</unicode>
           <transcript>--yn boduxu</transcript>
-          <definition> To think through, compare or consider from various angles, weigh; to imagine, suppose.</definition>
+          <definition>To think through, compare or consider from various angles, weigh; to imagine, suppose.</definition>
         </example>
         <example>
           <unicode>ᠡᠷᠺᠢᠴᠠᠺᠥᠯᠦᠨ ᠨᠢᠭᠲᠠᠯᠠᠬᠤ</unicode>
           <transcript>--yn nrrtalaxu</transcript>
-          <definition> To examine from all side, look over.</definition>
+          <definition>To examine from all side, look over.</definition>
         </example>
         <example>
           <unicode>ᠡᠷᠺᠢᠴᠠᠺᠥᠯᠦᠨ ᠰᠠᠨᠠᠬᠤ</unicode>
           <transcript>--yn sanaxu</transcript>
-          <definition> To think over, consider, ponder, imagine.</definition>
+          <definition>To think over, consider, ponder, imagine.</definition>
         </example>
         <example>
           <unicode>ᠰᠡᠳᠺᠢᠯ ᠎ᠳᠡᠭᠡᠨ ᠡᠷᠺᠢᠴᠠᠺᠥᠯᠺᠦ</unicode>
-          <transcript>sedkil degen --ky </transcript>
+          <transcript>sedkil degen --ky</transcript>
           <definition>To contemplate, ponder</definition>
         </example>
       </examples>
@@ -69,7 +69,7 @@
       <page>124</page>
       <examples>
         <example>
-          <uighur>erkičegülem sanaqu</uighur>
+          <unicode>ᠡᠷᠺᠢᠴᠡᠭᠦᠯᠡᠮ ᠰᠠᠨᠠᠬᠤ</unicode>
           <definition>v.t. To ponder.</definition>
         </example>
       </examples>
@@ -85,14 +85,14 @@
       <dico>lamrd</dico>
       <unicode>ᠡᠷᠺᠢᠴᠠᠺᠥᠯᠺᠥ</unicode>
       <cyrillic>ЭРГЭЦҮҮЛЭХ</cyrillic>
-      <definition>1. 1) вертеть, вращать, кружить, поворачивать; 2) переворачивать; 3) обдумывать, взвешивать, размышлять; түмэн зүйлийг эргэцүүлэх всячески обдумывать; эргэцүүлэн бодох взвешивать, рассуждать, размышлять; ирээдүйгээ эргэцүүлэн бодох размышлять о своем будущем; хариугаа эргэцүүлэн бодох обдумать свой ответ; эргэцүүлэн нягтлах обдумывать; эвтэй эвгүйг эргэцүүлж бодох взвесить все за и против; 2. эргэцүүлэхүй-г үз., удтал эргэцүүлж бодоод после долгих размышлений; эргэцүүлэн бодох чөлөө өгөх дать время на размышление; эргэцүүлэн бодсоноо хэлэх высказать своё суждение. </definition>
+      <definition>1. 1) вертеть, вращать, кружить, поворачивать; 2) переворачивать; 3) обдумывать, взвешивать, размышлять; түмэн зүйлийг эргэцүүлэх всячески обдумывать; эргэцүүлэн бодох взвешивать, рассуждать, размышлять; ирээдүйгээ эргэцүүлэн бодох размышлять о своем будущем; хариугаа эргэцүүлэн бодох обдумать свой ответ; эргэцүүлэн нягтлах обдумывать; эвтэй эвгүйг эргэцүүлж бодох взвесить все за и против; 2. эргэцүүлэхүй-г үз., удтал эргэцүүлж бодоод после долгих размышлений; эргэцүүлэн бодох чөлөө өгөх дать время на размышление; эргэцүүлэн бодсоноо хэлэх высказать своё суждение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠡᠷᠺᠢᠴᠠᠺᠥᠯᠺᠥ</unicode>
       <cyrillic>ЭРГЭЦҮҮЛЭХҮЙ</cyrillic>
-      <definition>взвешивание; суждение; размышление. </definition>
+      <definition>взвешивание; суждение; размышление.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

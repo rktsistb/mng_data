@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6355">
   <head>
     <unicode>ᠲᠣᠪᠴᠢ</unicode>
@@ -19,8 +19,8 @@
       <uighur>tobči</uighur>
       <cyrillic>товч</cyrillic>
       <transcript>TOBCI</transcript>
-      <definition>a.) n. Button; nipple, teat; bullet. 
-
+      <definition>a.) n. Button; nipple, teat; bullet. &#13;
+&#13;
 b) n. and adj. Abbreviation, abridgment; outline; summary, resume; essence or point of a matter; abridged, abbreviated, brief.</definition>
       <page>810</page>
       <examples>
@@ -94,12 +94,12 @@ b) n. and adj. Abbreviation, abridgment; outline; summary, resume; essence or po
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠳᠤᠪᠴᠢ</unicode>
-      <definition>1 bouton: 
-
-2 le bout du teton, le mamelon: 
-
-3 bandage: 
-
+      <definition>1 bouton: &#13;
+&#13;
+2 le bout du teton, le mamelon: &#13;
+&#13;
+3 bandage: &#13;
+&#13;
 4 S. sankchêpa, abregé, argument, contenu.</definition>
       <page>1821</page>
       <examples>
@@ -164,7 +164,7 @@ b) n. and adj. Abbreviation, abridgment; outline; summary, resume; essence or po
           <definition>To talk briefly</definition>
         </example>
         <example>
-          <uighur>tubčin-u u bidekü</uighur>
+          <unicode>ᠲᠤᠪᠴᠢᠨ ᠤ ᠤ ᠪᠢᠳᠡᠺᠦ</unicode>
           <definition>n. Loops for buttons.</definition>
         </example>
         <example>

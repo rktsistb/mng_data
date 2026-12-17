@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3701">
   <head>
     <unicode>ᠪᠣᠵᠠᠷ</unicode>
@@ -141,6 +141,21 @@
       <cyrillic>бузар /2</cyrillic>
       <definition>маш, нэн; бузар сайн; бузар муу; бузар олон; бузар тарган.</definition>
       <page>103</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бузар /1</cyrillic>
+      <definition>1. dirt, filth, defilement &#13;
+2. (бузар азар, бузар булай, бузар бурангуй, бузар бусармаг, бузар муухай, бузар садар) dirty, filthy, impure, disgusting, sinister,&#13;
+бузар арга	dirty trick</definition>
+      <page>65</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бузар /2</cyrillic>
+      <definition>extremely, ever so, ever such a,&#13;
+бузар их	ever such a lot</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

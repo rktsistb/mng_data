@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2872">
   <head>
-    <unicode>ᠺᠥᠢᠯᠡᠰᠥ</unicode>
+    <unicode>ᠭᠦᠢᠯᠡᠰᠦ</unicode>
     <transcript>güilesü</transcript>
     <transcript2>göilesö</transcript2>
     <cyrillic>гүйлс</cyrillic>
@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠭᠦᠢᠯᠡᠰᠦ ᠮᠣᠳᠤᠨ</unicode>
           <transcript>-- modun</transcript>
-          <definition> Apricot tree.</definition>
+          <definition>Apricot tree.</definition>
         </example>
         <example>
           <unicode>ᠭᠦᠢᠯᠡᠰᠦᠨ ᠰᠢᠷ᠎ᠠ</unicode>
           <transcript>--n sir-a</transcript>
-          <definition> Apricot-yellow.</definition>
+          <definition>Apricot-yellow.</definition>
         </example>
       </examples>
     </entry_item>
@@ -49,7 +49,7 @@
       <page>813</page>
       <examples>
         <example>
-          <uighur>küilesün sir-a</uighur>
+          <unicode>ᠺᠦᠢᠯᠡᠰᠦᠨ ᠰᠢᠷ ᠠ</unicode>
           <definition>adj. Amber-coloured.</definition>
         </example>
       </examples>
@@ -58,7 +58,7 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠥᠢᠯᠡᠰᠥ</unicode>
       <cyrillic>ГҮЙЛС(ЭН)</cyrillic>
-      <definition>1. ург. абрикос сибирский; мөнгөн гүйлс ург. гинко серебристый; 2. абрикосовый; гүйлсэн шар красновато-жёлтый. </definition>
+      <definition>1. ург. абрикос сибирский; мөнгөн гүйлс ург. гинко серебристый; 2. абрикосовый; гүйлсэн шар красновато-жёлтый.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

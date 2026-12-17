@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="E0590">
   <head>
     <unicode>ᠡᠰᠢ</unicode>
@@ -22,88 +22,88 @@
         <example>
           <unicode>ᠺᠢᠲᠭ᠎ᠠ ᠎ᠶᠢᠨ ᠡᠰᠢ</unicode>
           <transcript>kituγ--a jin--</transcript>
-          <definition> Handle of a knife.</definition>
+          <definition>Handle of a knife.</definition>
         </example>
         <example>
           <unicode>ᠮᠣᠳᠤᠨ ᠤ ᠡᠰᠢ</unicode>
           <transcript>modun u --</transcript>
-          <definition> Trunk of a tree.</definition>
+          <definition>Trunk of a tree.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠷᠢᠶᠠᠨ ᠤ ᠡᠰᠢ</unicode>
           <transcript>tarijan u --</transcript>
-          <definition> Stalk of grain or grass.</definition>
+          <definition>Stalk of grain or grass.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠪᠠᠷᠢᠮᠲᠠ</unicode>
           <transcript>-- barimta</transcript>
-          <definition> Basis, foundation.</definition>
+          <definition>Basis, foundation.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠪᠠᠷᠢᠮᠲᠠ ᠦᠭᠡᠢ</unicode>
           <transcript>-- barimta ygei</transcript>
-          <definition> Unfounded.</definition>
+          <definition>Unfounded.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠮᠤᠬᠤᠷ ᠦᠭᠡᠢ</unicode>
           <transcript>-- muxur ygei</transcript>
-          <definition> Incoherent; nonsensical.</definition>
+          <definition>Incoherent; nonsensical.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠮᠤᠬᠤᠷ ᠦᠭᠡᠢ ᠦᠭᠡ</unicode>
           <transcript>-- muxur ygei yge</transcript>
-          <definition> Meaningless words.</definition>
+          <definition>Meaningless words.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠠᠪᠬᠤ</unicode>
           <transcript>-- abxu</transcript>
-          <definition> To receive orders, instruction, etc.</definition>
+          <definition>To receive orders, instruction, etc.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠪᠡᠷ ᠦᠵᠡᠭᠦᠯᠦᠭᠰᠡᠨ</unicode>
           <transcript>-- ber yzegylygsen</transcript>
-          <definition> Demonstrated, proved, not arbitrary.</definition>
+          <definition>Demonstrated, proved, not arbitrary.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠡᠰᠡ ᠦᠵᠡᠭᠦᠯᠦᠭᠰᠡᠨ</unicode>
           <uighur>q</uighur>
           <transcript>-- ese yzegylygsen</transcript>
-          <definition> Unproved; -arbitrary, spontenenous; illicit, unauthorized.</definition>
+          <definition>Unproved; -arbitrary, spontenenous; illicit, unauthorized.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠎ᠶᠢᠨ ᠤᠳᠬ᠎ᠠ</unicode>
           <transcript>-- jin udx-a</transcript>
-          <definition> Meaning or purport of the' instruction.</definition>
+          <definition>Meaning or purport of the' instruction.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠥᠭᠺᠦ</unicode>
           <transcript>-- øgky</transcript>
-          <definition> To give permission, instruction or order</definition>
+          <definition>To give permission, instruction or order</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠦᠵᠡᠭᠦᠯᠦᠭᠴᠢ</unicode>
           <transcript>-- yzegylygci</transcript>
-          <definition> Prophet.</definition>
+          <definition>Prophet.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠵᠦᠢ</unicode>
           <transcript>-- zyi</transcript>
-          <definition> Moral obligations, ethics.</definition>
+          <definition>Moral obligations, ethics.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠵᠦᠢ ᠎ᠳᠦ ᠨᠡᠶᠢᠯᠡᠺᠦ ᠶᠠᠪᠤᠳᠠᠯ</unicode>
           <transcript>-- zyi dy neileky ygei jabudal</transcript>
-          <definition> Unethical conduct or procedure.</definition>
+          <definition>Unethical conduct or procedure.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠺᠦᠩᠵᠢ</unicode>
           <transcript>kyngzi</transcript>
-          <definition> jin --. The ethical maxims of Confucius.</definition>
+          <definition>jin --. The ethical maxims of Confucius.</definition>
         </example>
         <example>
           <unicode>ᠡᠰᠢ ᠬᠠᠲᠤᠨ</unicode>
           <transcript>-- xatun</transcript>
-          <definition> Principal or first wife of a khan.</definition>
+          <definition>Principal or first wife of a khan.</definition>
         </example>
       </examples>
     </entry_item>
@@ -119,14 +119,14 @@
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠡᠰᠢ</unicode>
-      <transcript>ESI </transcript>
+      <transcript>ESI</transcript>
       <definition>l. T; lung bstan; S. vyakarana. Prophecy (third of the l2 desgedy nom); explanation, answers to questions</definition>
       <page>1169</page>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠡᠰᠢ</unicode>
-      <transcript>ESI </transcript>
+      <transcript>ESI</transcript>
       <definition>2.; T. lung; S. agama. Authoritative text, in Mahayana four collections corresponding to the nikāya in Pali.</definition>
       <page>1169</page>
     </entry_item>
@@ -217,23 +217,23 @@
       <page>137</page>
       <examples>
         <example>
-          <uighur>esi</uighur>
+          <unicode>ᠡᠰᠢ</unicode>
           <definition>n. Foreknowledge, prediction, prophecy. Ten heavenly stems used with the twelve earthly branches forming a cycle of sixty years. See ᠮᠥᠴᠡᠯᠺᠡ</definition>
         </example>
         <example>
-          <uighur>esi üǰegülkü</uighur>
+          <unicode>ᠡᠰᠢ ᠦᠵᠡᠭᠦᠯᠺᠦ</unicode>
           <definition>v. To prophesy, to foretell,to make known beforehand.</definition>
         </example>
         <example>
-          <uighur>esilekü</uighur>
+          <unicode>ᠡᠰᠢᠯᠡᠺᠦ</unicode>
           <definition>v.t. To supply with a handle. To refer to the source. To instruct.</definition>
         </example>
         <example>
-          <uighur>esi desi</uighur>
+          <unicode>ᠡᠰᠢ ᠳᠡᠰᠢ</unicode>
           <definition>adv. Hither and thither.</definition>
         </example>
         <example>
-          <uighur>esi dadaqu</uighur>
+          <unicode>ᠡᠰᠢ ᠳᠠᠳᠠᠬᠤ</unicode>
           <definition>Deriving or dating from the beginning.</definition>
         </example>
       </examples>
@@ -242,49 +242,49 @@
       <dico>lamrd</dico>
       <unicode>ᠠᠰᠢ</unicode>
       <cyrillic>ЭШ</cyrillic>
-      <definition>I иш I, II, III-ийг үз. </definition>
+      <definition>I иш I, II, III-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠠᠰᠢ</unicode>
       <cyrillic>ЭШ</cyrillic>
-      <definition>II аялга. эх (выражает сожаление, порицание); иш IV-ийг үз. </definition>
+      <definition>II аялга. эх (выражает сожаление, порицание); иш IV-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠠᠰᠢ</unicode>
       <cyrillic>ЭШ</cyrillic>
-      <definition>III название цветов, которые в сочетании с двенадцатью знаками зодиака составляют в совокупности шестидесятилетний цикл в календаре. </definition>
+      <definition>III название цветов, которые в сочетании с двенадцатью знаками зодиака составляют в совокупности шестидесятилетний цикл в календаре.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠠᠰᠢ</unicode>
       <cyrillic>ЭШ</cyrillic>
-      <definition>IV: эш хатан княгиня, старшая княгиня. </definition>
+      <definition>IV: эш хатан княгиня, старшая княгиня.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠠᠰᠢ</unicode>
       <cyrillic>ИШ</cyrillic>
-      <definition>I 1) рукоятка, ручка; древко; черенок; удилище; алхны иш молотовище; зангууны иш цевьё якоря; тамхины иш а) мундштук; б) окурок; ташуурын иш кнутовище; тугийн иш древко знамени; үзэг иш хорш. ручка с пером; үзэгний иш ручка; ховооны иш черенок колодезной бадьи; хутганы иш черенок ножа; хүрзний иш черенок лопаты; ухуур машины шанаганы иш рукоятка ковша экскаватора; ясан иш костяная ручка; сүхэнд иш углах насадить топор на топорище; 2) стебель, ствол растений; ботва; корневище; ножка; стрела; черешок; навчны иш черенок листа; өвсний иш стебель травы, травяной стебель; үндэс иш подземная часть стебля растения; цэцгийн иш цветоножка; наран цэцгийн ишийг тас цавчих подсечь ствол подсолнечника; алаг луувангийн иш навч свекольная ботва; иш найлзуур хорш. черенок, молодые побеги растения; иш гацуур хорш. пеньки и сучья; иш хожуул хорш. пень; иш шилбэ хорш. ствол. </definition>
+      <definition>I 1) рукоятка, ручка; древко; черенок; удилище; алхны иш молотовище; зангууны иш цевьё якоря; тамхины иш а) мундштук; б) окурок; ташуурын иш кнутовище; тугийн иш древко знамени; үзэг иш хорш. ручка с пером; үзэгний иш ручка; ховооны иш черенок колодезной бадьи; хутганы иш черенок ножа; хүрзний иш черенок лопаты; ухуур машины шанаганы иш рукоятка ковша экскаватора; ясан иш костяная ручка; сүхэнд иш углах насадить топор на топорище; 2) стебель, ствол растений; ботва; корневище; ножка; стрела; черешок; навчны иш черенок листа; өвсний иш стебель травы, травяной стебель; үндэс иш подземная часть стебля растения; цэцгийн иш цветоножка; наран цэцгийн ишийг тас цавчих подсечь ствол подсолнечника; алаг луувангийн иш навч свекольная ботва; иш найлзуур хорш. черенок, молодые побеги растения; иш гацуур хорш. пеньки и сучья; иш хожуул хорш. пень; иш шилбэ хорш. ствол.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠠᠰᠢ</unicode>
       <cyrillic>ИШ</cyrillic>
-      <definition>II 1) источник, основа; начало; иш баримт хорш. факт, доказательство; ямар ч иш баримтгүй не имеющий каких-л. доказательств; иш татах а) приводить цитату, цитировать, ссылаться; б) цитирование; дэндүү их иш татах цитатничество; сонгодог зохиолчдоос иш татах цитировать классиков; иш татсан ссылочный; иш татсан зүйл эх бичгийн доод талд бий ссылка напечатана внизу текста; иш үндэс хорш. основа, обоснование; иш үндэсгүй а) необоснованно, огульно; б) необоснованный, огульный; иш үндэстэй болгох обосновать, дать обоснование; иш үндэстэй дүгнэлт обоснованный вывод; 2) позволение, разрешение; иш авах брать разрешение; та хэнээс иштэй явж байна? с чьего позволения идёте вы?, с чьего разрешения вы идёте?; иш зүй хорш. этика, моральные принципы; иш зүйд нийлэхгүй явдал неэтичный поступок; иш зүйн этический; 3) повеление, приказание; 4) соизволение, предсказание, пророчество; иш үзүүлэх хуучир. предсказывать, предвещать; 5) учение, наставление, слово, речь; иш онол хорш. учение. </definition>
+      <definition>II 1) источник, основа; начало; иш баримт хорш. факт, доказательство; ямар ч иш баримтгүй не имеющий каких-л. доказательств; иш татах а) приводить цитату, цитировать, ссылаться; б) цитирование; дэндүү их иш татах цитатничество; сонгодог зохиолчдоос иш татах цитировать классиков; иш татсан ссылочный; иш татсан зүйл эх бичгийн доод талд бий ссылка напечатана внизу текста; иш үндэс хорш. основа, обоснование; иш үндэсгүй а) необоснованно, огульно; б) необоснованный, огульный; иш үндэстэй болгох обосновать, дать обоснование; иш үндэстэй дүгнэлт обоснованный вывод; 2) позволение, разрешение; иш авах брать разрешение; та хэнээс иштэй явж байна? с чьего позволения идёте вы?, с чьего разрешения вы идёте?; иш зүй хорш. этика, моральные принципы; иш зүйд нийлэхгүй явдал неэтичный поступок; иш зүйн этический; 3) повеление, приказание; 4) соизволение, предсказание, пророчество; иш үзүүлэх хуучир. предсказывать, предвещать; 5) учение, наставление, слово, речь; иш онол хорш. учение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠠᠰᠢ</unicode>
       <cyrillic>ИШ</cyrillic>
-      <definition>III в лунном календаре название цветов: красного, белого, чёрного, жёлтого, синего, которые вместе с названиями двенадцати животных составляют шестидесятилетний цикл; эш-ийг үз. </definition>
+      <definition>III в лунном календаре название цветов: красного, белого, чёрного, жёлтого, синего, которые вместе с названиями двенадцати животных составляют шестидесятилетний цикл; эш-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

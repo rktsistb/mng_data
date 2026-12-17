@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0360">
   <head>
     <unicode>ᠪᠠᠭᠣᠷᠢ</unicode>
@@ -105,6 +105,16 @@
       <cyrillic>буурь</cyrillic>
       <definition>юмыг гавих цогцлох суурь ором; Гэрийн буурь; эзэлж байвал зохих суурь; буурь суурь; бөхийн буурь.</definition>
       <page>112</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буйр</cyrillic>
+      <definition>1. site (for a tent, etc.) , &#13;
+үдлэх буйр site for a midday halt, &#13;
+хоног буйр site for a day's pause, &#13;
+§ гэр барьж байсан буйр газар, site where a tent had been erected &#13;
+2. буйр суурь base, foundation, solidity</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

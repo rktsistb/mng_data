@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="M0666">
   <head>
     <unicode>ᠮᠠᠶᠢᠬᠠᠨ</unicode>
@@ -19,22 +19,22 @@
         <example>
           <unicode>ᠮᠠᠶᠢᠬᠠᠨ ᠪᠠᠷᠢᠬᠤ</unicode>
           <transcript>-- barixu</transcript>
-          <definition> To pitch a tent</definition>
+          <definition>To pitch a tent</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠶᠢᠬᠠᠨ ᠴᠠᠴᠠᠷ</unicode>
           <transcript>-- cacar</transcript>
-          <definition> Large tent.</definition>
+          <definition>Large tent.</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠶᠢᠬᠠᠨ ᠰᠢᠭᠠᠬᠤ</unicode>
           <transcript>-- siγaxu</transcript>
-          <definition> To pitch a tent.</definition>
+          <definition>To pitch a tent.</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠶᠢᠬᠠᠨ ᠤ ᠪᠠᠭᠠᠨ᠎ᠠ</unicode>
           <transcript>-- u baγan-a</transcript>
-          <definition> Tent pole</definition>
+          <definition>Tent pole</definition>
         </example>
       </examples>
     </entry_item>
@@ -52,7 +52,7 @@
       <page>822</page>
       <examples>
         <example>
-          <uighur>mayiqan siγaqu</uighur>
+          <unicode>ᠮᠠᠶᠢᠬᠠᠨ ᠰᠢᠭᠠᠬᠤ</unicode>
           <definition>To pitch a tent.</definition>
         </example>
       </examples>
@@ -68,7 +68,7 @@
       <dico>lamrd</dico>
       <unicode>ᠮᠠᠶᠢᠬᠠᠨ</unicode>
       <cyrillic>МАЙХАН</cyrillic>
-      <definition>палатка; шатёр; гэр майхан хорш. жилой шатёр, палатка, помещение для жилья; дэлгүүр майхан торговая палатка; майхан татах ставить палатку; майхан цув плащ-палатка; майхан шаах раскидывать палатку, шатёр; майхны ам полог палатки; майхны багана / майхны шувуу две стержневые деревянные (стойки) подпорки; майхны ваадан накидка палатки; майхны гадас колья палатки; майхны гол остов палатки; майхны нуруу стропило, перекладина палатки; майхны самсаа крылья палатки; майхны хаяа пола палатки; майхны хаяавч завалинка, нижний край палатки; майхны хэц верёвки для натягивания палатки. </definition>
+      <definition>палатка; шатёр; гэр майхан хорш. жилой шатёр, палатка, помещение для жилья; дэлгүүр майхан торговая палатка; майхан татах ставить палатку; майхан цув плащ-палатка; майхан шаах раскидывать палатку, шатёр; майхны ам полог палатки; майхны багана / майхны шувуу две стержневые деревянные (стойки) подпорки; майхны ваадан накидка палатки; майхны гадас колья палатки; майхны гол остов палатки; майхны нуруу стропило, перекладина палатки; майхны самсаа крылья палатки; майхны хаяа пола палатки; майхны хаяавч завалинка, нижний край палатки; майхны хэц верёвки для натягивания палатки.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

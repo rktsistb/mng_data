@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B5129">
   <head>
     <unicode> ᠪᠷᠢᠭᠠᠳ᠋</unicode>
@@ -61,6 +61,15 @@
       <cyrillic>бригад</cyrillic>
       <definition>1. хэд хэдэн хороо цэргээс бүрдсэн цэргийн зохион байгуулалт;2. нэг төрлийн үйлдвэрлэл эрхэлсэн бүлэг; мал бригад; туслах бригад; саальчны бригад; тариа бригад; урлагийн бригад; бригадаар явах; суртлын бригад; бригадын дарга.</definition>
       <page>101</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бригад</cyrillic>
+      <definition>1. brigade (a production unit within a rural cooperative) &#13;
+2. team, &#13;
+нэгдсэн бригад composite team (of workers with different skills) , &#13;
+төрөлжсөн бригад specialist team (Russ.)</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

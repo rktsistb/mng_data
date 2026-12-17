@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y1075">
   <head>
     <unicode>ᠶᠠᠯ᠎ᠠ</unicode>
@@ -124,7 +124,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠶᠠᠯᠠ</unicode>
-      <definition>1 faute, crime: 
+      <definition>1 faute, crime: &#13;
+&#13;
 2 peine, amende, punition</definition>
       <page>2279</page>
       <examples>
@@ -173,7 +174,7 @@
       <page>1154</page>
       <examples>
         <example>
-          <uighur>yal-a duqdaqu</uighur>
+          <unicode>ᠶᠠᠯ ᠠ ᠳᠤᠬᠳᠠᠬᠤ</unicode>
           <definition>v.t. To pass a verdict.</definition>
         </example>
         <example>
@@ -221,7 +222,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>ял</cyrillic>
-      <definition>1. Urteil n, Strafe f; Anklage f; ~ зэмлэл Bestrafung f, Strafe f; ~ ноогдуулах ein Urteil fällen; verurteilen (jmdm. -д); ~ тулгах Anklage erheben (gegen jmdn. -д); belasten, beschuldigen (jmdm. -д); ~ хүлзэх verurteilt werden, eine Strafe bekommen; ~ хэлтрүүлэх freisprechen (jmdm. -ын); die Strafe erlassen (jmdm. -ын); amnestieren (jmdm. -ын); ~ хэлтрэх straffrei ausgehen; ~ эдлэх eine Strafe verbüßen; ~ шийттэл Verurteilung f, Bestrafung f; алах ~ Todesurteil n; хорих ~ Gefängnisstrafe f; ~ыг хөнгөлөх шалтгаан mildernde Umstände; ~ын баримт Belastungsmaterial n; ~ын тэлвлогоо[н] Anklageschrift f
+      <definition>1. Urteil n, Strafe f; Anklage f; ~ зэмлэл Bestrafung f, Strafe f; ~ ноогдуулах ein Urteil fällen; verurteilen (jmdm. -д); ~ тулгах Anklage erheben (gegen jmdn. -д); belasten, beschuldigen (jmdm. -д); ~ хүлзэх verurteilt werden, eine Strafe bekommen; ~ хэлтрүүлэх freisprechen (jmdm. -ын); die Strafe erlassen (jmdm. -ын); amnestieren (jmdm. -ын); ~ хэлтрэх straffrei ausgehen; ~ эдлэх eine Strafe verbüßen; ~ шийттэл Verurteilung f, Bestrafung f; алах ~ Todesurteil n; хорих ~ Gefängnisstrafe f; ~ыг хөнгөлөх шалтгаан mildernde Umstände; ~ын баримт Belastungsmaterial n; ~ын тэлвлогоо[н] Anklageschrift f&#13;
+&#13;
 2. Verbrechen f, Straftat f; ~ хийх ein Verbrechen verüben, eine Straftat begehen</definition>
       <page>413</page>
     </entry_item>

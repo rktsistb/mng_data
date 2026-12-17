@@ -6,6 +6,9 @@
     <transcript2>negemel</transcript2>
     <cyrillic>нэхмэл</cyrillic>
   </head>
+  <derivatives>
+    <ref>N1084</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,12 +22,12 @@
         <example>
           <unicode>ᠨᠠᠺᠠᠮᠠᠯ ᠡᠳ</unicode>
           <transcript>-- ed</transcript>
-          <definition> Woven or knitted articles.</definition>
+          <definition>Woven or knitted articles.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠯᠪᠤᠬᠤ ᠨᠠᠺᠠᠮᠠᠯ</unicode>
           <transcript>xolbuxu --</transcript>
-          <definition> Connecting tissue.</definition>
+          <definition>Connecting tissue.</definition>
         </example>
       </examples>
     </entry_item>
@@ -48,7 +51,7 @@
       <page>338</page>
       <examples>
         <example>
-          <uighur>negemel udasu</uighur>
+          <unicode>ᠨᠡᠭᠡᠮᠡᠯ ᠤᠳᠠᠰᠤ</unicode>
           <definition>(nek)n. Yarn or silk for weaving.</definition>
         </example>
       </examples>
@@ -64,20 +67,20 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠺᠠᠮᠠᠯ</unicode>
       <cyrillic>НЭХМЭЛ</cyrillic>
-      <definition>1. 1) ткань; текстиль; маалинган нэхмэл льняная ткань; ноосон нэхмэл шерстяная ткань; торгон нэхмэл шёлковая ткань; 2) нэхдэс 1)-ийг үз.; 2. 1) тканый, вытканный, сотканный; нэхмэл угалз тканый узор; 2) вязаный; нэхмэл бээлий вязаные перчатки; нэхмэл цамц вязаная кофта. </definition>
+      <definition>1. 1) ткань; текстиль; маалинган нэхмэл льняная ткань; ноосон нэхмэл шерстяная ткань; торгон нэхмэл шёлковая ткань; 2) нэхдэс 1)-ийг үз.; 2. 1) тканый, вытканный, сотканный; нэхмэл угалз тканый узор; 2) вязаный; нэхмэл бээлий вязаные перчатки; нэхмэл цамц вязаная кофта.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠺᠠᠮᠠᠯ</unicode>
       <cyrillic>НЭХМЭЛИЙН</cyrillic>
-      <definition>нэхмэл-ийн харьяал., 1) текстильный; нэхмэлийн үйлдвэр текстильная промышленность; нэхмэлийн фабрик текстильная фабрика; нэхмэлийн машин ткацкий станок, текстильная машина; 2) вязальный; нэхмэлийн зүү вязальная игла, спица; вязальный крючок. </definition>
+      <definition>нэхмэл-ийн харьяал., 1) текстильный; нэхмэлийн үйлдвэр текстильная промышленность; нэхмэлийн фабрик текстильная фабрика; нэхмэлийн машин ткацкий станок, текстильная машина; 2) вязальный; нэхмэлийн зүү вязальная игла, спица; вязальный крючок.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>нэхмэл</cyrillic>
-      <definition>1. Anat, Textil Stoff m, Gewebe n
+      <definition>1. Anat, Textil Stoff m, Gewebe n&#13;
 2. textil, gestrickt, gewebt, gewirkt; ~ бээлий Strickhandschuhe Pl</definition>
       <page>165</page>
     </entry_item>
@@ -89,4 +92,4 @@
       <page>400</page>
     </entry_item>
   </entries>
-<derivatives><ref>N1084</ref></derivatives></entry>
+</entry>

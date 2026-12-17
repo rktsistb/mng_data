@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="X0473">
   <head>
     <unicode>ᠪᠥᠬᠡᠬᠡᠨ</unicode>
@@ -26,6 +26,12 @@
       <cyrillic>бөхөөхөн</cyrillic>
       <definition>баахан бөх, нилээд бөх.</definition>
       <page>101</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөхөөхөн</cyrillic>
+      <definition>pretty strong</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

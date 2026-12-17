@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S6087">
   <head>
     <unicode>ᠰᠣᠶᠣᠭ᠎ᠠ</unicode>
@@ -107,7 +107,7 @@
       <page>1488</page>
       <examples>
         <example>
-          <uighur>suyoγ-a MoisO</uighur>
+          <unicode>ᠰᠤᠶᠤᠭ ᠠ ᠮᠥᠰᠦ</unicode>
           <definition>n. An icicle</definition>
         </example>
       </examples>
@@ -129,10 +129,10 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>соёо[н]</cyrillic>
-      <definition>1. Anat Eckzahn m; Reißzahn m, Hauer m; зааны ~ Elefantenstoßzahn m
-
-2. Tech Klammer f
-
+      <definition>1. Anat Eckzahn m; Reißzahn m, Hauer m; зааны ~ Elefantenstoßzahn m&#13;
+&#13;
+2. Tech Klammer f&#13;
+&#13;
 3. Bot Keim m, Sproß m, Trieb m; ~ гарах keimen, sprießen</definition>
       <page>199</page>
     </entry_item>

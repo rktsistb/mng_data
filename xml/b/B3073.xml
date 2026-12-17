@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3073">
   <head>
     <unicode>ᠪᠣᠳᠣᠩᠭᠣᠶᠢᠷᠠᠬᠣ</unicode>
@@ -81,6 +81,13 @@
       <cyrillic>будангуйрах</cyrillic>
       <definition>будангуй болох.</definition>
       <page>103</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>будангуйрах</cyrillic>
+      <definition>1. to be ignorant &#13;
+2. to be dim, to be vague</definition>
+      <page>65</page>
     </entry_item>
   </entries>
   <related_to>

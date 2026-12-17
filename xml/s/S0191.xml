@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S0191">
   <head>
     <unicode>ᠱᠠᠩ</unicode>
@@ -22,7 +22,7 @@
         <example>
           <unicode>ᠱᠠᠩ ᠥᠭᠺᠦ</unicode>
           <transcript>-- øgky</transcript>
-          <definition> To bestow rewards; to give a prize.</definition>
+          <definition>To bestow rewards; to give a prize.</definition>
         </example>
       </examples>
     </entry_item>
@@ -47,7 +47,7 @@
         <example>
           <unicode>ᠱᠠᠩ ᠱᠠᠩ ᠭᠡᠺᠦ</unicode>
           <transcript>-- šang geky</transcript>
-          <definition> To say something over and over</definition>
+          <definition>To say something over and over</definition>
         </example>
       </examples>
     </entry_item>
@@ -81,7 +81,7 @@
       <page>1503</page>
       <examples>
         <example>
-          <uighur>šang-yin čaγan quluγan-a</uighur>
+          <unicode>ᠱᠠᠩ ᠎ᠶᠢᠨ ᠴᠠᠭᠠᠨ ᠬᠤᠯᠤᠭᠠᠨ ᠠ</unicode>
           <definition>n. A hamster.</definition>
         </example>
       </examples>
@@ -90,42 +90,42 @@
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠩ</unicode>
       <cyrillic>ШААН</cyrillic>
-      <definition>: шаан паан гэх / шаан паан хийх үл.тоомс. нести чепуху, молоть вздор. </definition>
+      <definition>: шаан паан гэх / шаан паан хийх үл.тоомс. нести чепуху, молоть вздор.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠩ</unicode>
       <cyrillic>ШАН(Г)</cyrillic>
-      <definition>I 1) награда, премия, награждение, вознаграждение; шан өгөх наградить, премировать; шан хайрлах награждать, вознаграждать; 2) гонорар. </definition>
+      <definition>I 1) награда, премия, награждение, вознаграждение; шан өгөх наградить, премировать; шан хайрлах награждать, вознаграждать; 2) гонорар.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠩ</unicode>
       <cyrillic>ШАН(Г)</cyrillic>
-      <definition>II борозда (пашни); шангаар услах поливать по бороздам. </definition>
+      <definition>II борозда (пашни); шангаар услах поливать по бороздам.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠩ</unicode>
       <cyrillic>ШАН(Г)</cyrillic>
-      <definition>III газ (ткань). </definition>
+      <definition>III газ (ткань).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠩ</unicode>
       <cyrillic>ШАН</cyrillic>
-      <definition>IV аялга. (междометие, выражающее звук звона, дребезжания); шан пан хорш. (междометие, выражающее невнятную речь, бубнение); шан пан гэх говорить вздор, бормотать; шан дуу хөгжим. второй из пяти тонов в китайской гамме. </definition>
+      <definition>IV аялга. (междометие, выражающее звук звона, дребезжания); шан пан хорш. (междометие, выражающее невнятную речь, бубнение); шан пан гэх говорить вздор, бормотать; шан дуу хөгжим. второй из пяти тонов в китайской гамме.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>шан[э]</cyrillic>
-      <definition>1. Lohn m, Belohnung f; Prämie f; Entgelt n; ~ хүртэх übertr umg einen Rüffel bekommen (von jmdm. -аас)
-2. Furche f
+      <definition>1. Lohn m, Belohnung f; Prämie f; Entgelt n; ~ хүртэх übertr umg einen Rüffel bekommen (von jmdm. -аас)&#13;
+2. Furche f&#13;
 3. Textil Seidengaze f</definition>
       <page>380</page>
     </entry_item>

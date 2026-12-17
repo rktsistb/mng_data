@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3239">
   <head>
     <unicode>ᠪᠣᠯᠢᠬᠠᠢ</unicode>
@@ -70,6 +70,12 @@
       <cyrillic>бульхай</cyrillic>
       <definition>гүтгэлэг, гөрдлөг, зальхай мэлзлэг.</definition>
       <page>107</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бульхай</cyrillic>
+      <definition>(see булхай I.)</definition>
+      <page>67</page>
     </entry_item>
   </entries>
 </entry>

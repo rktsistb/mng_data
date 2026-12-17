@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S4543">
   <head>
     <unicode>ᠰᠢᠷᠢᠮᠠᠯ</unicode>
@@ -27,7 +27,7 @@
         <example>
           <unicode>ᠰᠢᠷᠢᠮᠠᠯ ᠲᠡᠮᠦᠷ</unicode>
           <transcript>-- temyr</transcript>
-          <definition> Molten iron; wrought iron.</definition>
+          <definition>Molten iron; wrought iron.</definition>
         </example>
       </examples>
     </entry_item>
@@ -58,11 +58,11 @@
       <page>1453</page>
       <examples>
         <example>
-          <uighur>sirimel debel</uighur>
+          <unicode>ᠰᠢᠷᠢᠮᠡᠯ ᠳᠡᠪᠡᠯ</unicode>
           <definition>n. A Buddhist's cassock.</definition>
         </example>
         <example>
-          <uighur>sirimel demür</uighur>
+          <unicode>ᠰᠢᠷᠢᠮᠡᠯ ᠳᠡᠮᠦᠷ</unicode>
           <definition>n. Cast iron.</definition>
         </example>
       </examples>
@@ -71,14 +71,14 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠷᠢᠮᠠᠯ</unicode>
       <cyrillic>ШИРМЭЛ</cyrillic>
-      <definition>I стёганый, прошитый, простёганный; ширмэл дэвсгэр стёганая подстилка, постель, потник (войлочный); ширмэл хүрэм стёганая куртка. </definition>
+      <definition>I стёганый, прошитый, простёганный; ширмэл дэвсгэр стёганая подстилка, постель, потник (войлочный); ширмэл хүрэм стёганая куртка.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠷᠢᠮᠠᠯ</unicode>
       <cyrillic>ШИРМЭЛ</cyrillic>
-      <definition>II закалённый (о металле); литой; расплавленный; сваренный; ширмэл төмөр расплавленное литое железо. </definition>
+      <definition>II закалённый (о металле); литой; расплавленный; сваренный; ширмэл төмөр расплавленное литое железо.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

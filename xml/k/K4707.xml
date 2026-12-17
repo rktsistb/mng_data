@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K4707">
   <head>
     <unicode>ᠺᠥᠺᠢᠯ</unicode>
@@ -27,7 +27,7 @@
       <page>713</page>
       <examples>
         <example>
-          <uighur>kökil-ün qural</uighur>
+          <unicode>ᠺᠥᠺᠢᠯ ᠤᠨ ᠬᠤᠷᠠᠯ</unicode>
           <definition>n. Revival meetings.</definition>
         </example>
       </examples>
@@ -42,7 +42,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠥᠺᠢᠯ</unicode>
-      <definition>1 action de louer, approbation; 
+      <definition>1 action de louer, approbation; &#13;
+&#13;
 2 encouragement, stimulant, action de faire naître l'envie de</definition>
       <page>2630</page>
     </entry_item>

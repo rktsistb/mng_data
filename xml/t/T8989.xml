@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8989">
   <head>
     <unicode>ᠲᠥᠺᠡᠮᠡᠯ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>dögemel</transcript2>
     <cyrillic>түгээмэл</cyrillic>
   </head>
+  <derivatives>
+    <ref>T8990</ref>
+    <ref>T8990b</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,7 +23,7 @@
         <example>
           <unicode>ᠲᠥᠺᠡᠮᠡᠯ ᠪᠣᠯᠬᠤ</unicode>
           <transcript>-- bolxu</transcript>
-          <definition> To become complete, wide-spread.</definition>
+          <definition>To become complete, wide-spread.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠺᠡᠮᠡᠯ ᠡᠯᠪᠡᠭᠲᠦ</unicode>
@@ -82,15 +86,15 @@
       <page>1026</page>
       <examples>
         <example>
-          <uighur>tükemel bolqu</uighur>
+          <unicode>ᠲᠦᠺᠡᠮᠡᠯ ᠪᠣᠯᠬᠤ</unicode>
           <definition>To become complete or perfect. To be filled (or complete) spiritually.</definition>
         </example>
         <example>
-          <uighur>tükemel kesik</uighur>
+          <unicode>ᠲᠦᠺᠡᠮᠡᠯ ᠺᠡᠰᠢᠺ</unicode>
           <definition>Great favour.</definition>
         </example>
         <example>
-          <uighur>tükemel ǰarliq</uighur>
+          <unicode>ᠲᠦᠺᠡᠮᠡᠯ ᠵᠠᠷᠯᠢᠬ</unicode>
           <definition>A complete or perfect order. All perfect and authentic (of God's word etc.)</definition>
         </example>
       </examples>
@@ -106,7 +110,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠺᠡᠮᠡᠯ</unicode>
       <cyrillic>ТҮГЭЭМЭЛ</cyrillic>
-      <definition>1. 1) түгмэл-ийг үз., распространённый, распределённый, широко раскљнувшийся, рассеянный; универсальный; түгээмэл арга распространённый метод; түгээмэл сурвалжлах расспрашивать повсюду, собирать сведения по мелочам; 2) всеобщий; повсеместный; типљчный; популярный; хотол түгээмэл всеобъемлющий; түгээмэл болох стать всеобщим, рассеяться, распространљться; түгээмэл зүй тогтол всеобщие закономерности; түгээмэл түүх всеобщая история; түгээмэл холбоо всеобщая связь; түгээмэл хууль всеобщий закон; түгээмэл элбэгт түүх. название годов правления маньчжурского императора Сянь Фына, царствовавшего в Китае в 1851-1862 гг.; 2. котёл огромного размера; † түгээмэл цэцэг ург. лагерстремия индљйская. </definition>
+      <definition>1. 1) түгмэл-ийг үз., распространённый, распределённый, широко раскљнувшийся, рассеянный; универсальный; түгээмэл арга распространённый метод; түгээмэл сурвалжлах расспрашивать повсюду, собирать сведения по мелочам; 2) всеобщий; повсеместный; типљчный; популярный; хотол түгээмэл всеобъемлющий; түгээмэл болох стать всеобщим, рассеяться, распространљться; түгээмэл зүй тогтол всеобщие закономерности; түгээмэл түүх всеобщая история; түгээмэл холбоо всеобщая связь; түгээмэл хууль всеобщий закон; түгээмэл элбэгт түүх. название годов правления маньчжурского императора Сянь Фына, царствовавшего в Китае в 1851-1862 гг.; 2. котёл огромного размера; † түгээмэл цэцэг ург. лагерстремия индљйская.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -124,8 +128,4 @@
       <page>564</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T8990</ref>
-    <ref>T8990b</ref>
-  </derivatives>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T2504">
   <head>
     <unicode>ᠲᠠᠶᠢᠯᠭ᠎ᠠ</unicode>
@@ -22,21 +22,21 @@
         <example>
           <unicode>ᠲᠠᠶᠢᠯᠭ᠎ᠠ ᠎ᠶᠢᠨ ᠪᠢᠴᠢᠭ</unicode>
           <transcript>-- jin bicig</transcript>
-          <definition> Ritual text for sacrifices; a funeral oration or address which is read and burned in honor of the deceased.</definition>
+          <definition>Ritual text for sacrifices; a funeral oration or address which is read and burned in honor of the deceased.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠶᠢᠯᠭ᠎ᠠ ᠎ᠶᠢᠨ ᠺᠡᠷᠡᠭ</unicode>
           <transcript>--jin kereg</transcript>
-          <definition> Ceremonial affairs (ritual, sacrifice, offering, etc.).</definition>
+          <definition>Ceremonial affairs (ritual, sacrifice, offering, etc.).</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠶᠢᠯᠭ᠎ᠠ ᠎ᠶᠢᠨ ᠣᠷᠤᠨ</unicode>
-          <transcript>-- jin orun </transcript>
+          <transcript>-- jin orun</transcript>
           <definition>A place of religious worship</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠶᠢᠯᠭ᠎ᠠ ᠲᠠᠺᠢᠬᠤ</unicode>
-          <transcript>-- takixu </transcript>
+          <transcript>-- takixu</transcript>
           <definition>To make an offering</definition>
         </example>
       </examples>
@@ -120,7 +120,7 @@
       <page>892</page>
       <examples>
         <example>
-          <uighur>tayilγan-u bičik</uighur>
+          <unicode>ᠲᠠᠶᠢᠯᠭᠠᠨ ᠤ ᠪᠢᠴᠢᠺ</unicode>
           <definition>A tablet on which prayers are written to be burnt before the spirits (Buddh.).</definition>
         </example>
       </examples>
@@ -136,7 +136,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠶᠢᠯᠭ᠎ᠠ</unicode>
       <cyrillic>ТАЙЛГА</cyrillic>
-      <definition>жертвоприношение; тайлгын бичиг табель, доска с наклеенной на ней жертвенной молљтвой; тайлгын эзэн ёгт. владыка жертвоприношения (эпитет луны). </definition>
+      <definition>жертвоприношение; тайлгын бичиг табель, доска с наклеенной на ней жертвенной молљтвой; тайлгын эзэн ёгт. владыка жертвоприношения (эпитет луны).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

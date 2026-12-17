@@ -6,6 +6,12 @@
     <transcript2>cidgördei</transcript2>
     <cyrillic>чөтгөртэй</cyrillic>
   </head>
+  <see_also>
+    <ref>C1832</ref>
+  </see_also>
+  <related_to>
+    <ref>C1830</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -24,7 +30,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>čidgürdei</uighur>
+      <unicode>ᠴᠢᠳᠭᠦᠷᠳᠡᠢ</unicode>
       <definition>adj. Having or infested by devils or spirits.</definition>
       <page>1331</page>
     </entry_item>
@@ -42,4 +48,4 @@
       <page>0</page>
     </entry_item>
   </entries>
-<related_to><ref>C1830</ref></related_to><see_also><ref>C1832</ref></see_also></entry>
+</entry>

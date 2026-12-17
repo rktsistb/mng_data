@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3725">
   <head>
     <unicode>ᠪᠣᠵᠢᠺᠢᠨᠠᠭᠠᠨ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бужигнаан</cyrillic>
       <definition>үймээн шуугиан, хөл хөдөлгөөн; бужигнаантай гудамж.</definition>
       <page>103</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бужигнаан</cyrillic>
+      <definition>turmoil, confusion</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

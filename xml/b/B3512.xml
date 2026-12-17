@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3512">
   <head>
     <unicode>ᠪᠣᠯᠳᠣᠷᠣᠣᠲᠣᠬᠣ</unicode>
@@ -34,6 +34,12 @@
       <cyrillic>булдруутах</cyrillic>
       <definition>булдруу бүхий болох, булдруу тогтох.</definition>
       <page>105</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булдруутах</cyrillic>
+      <definition>to be lumpy, to be bumpy</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

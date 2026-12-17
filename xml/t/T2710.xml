@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T2710">
   <head>
     <unicode>ᠳᠠᠷᠣᠬᠣ</unicode>
@@ -6,13 +6,13 @@
     <transcript2>darogo</transcript2>
     <cyrillic>дарах</cyrillic>
   </head>
+  <see_also>
+    <ref>T2711</ref>
+  </see_also>
   <derivatives>
     <ref>T2717</ref>
     <ref>T2721</ref>
   </derivatives>
-  <see_also>
-    <ref>T2711</ref>
-  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -26,77 +26,77 @@
         <example>
           <unicode>ᠳᠠᠷᠣᠭᠰᠠᠨ ᠨᠣᠷᠭᠤᠭ᠎ᠠ</unicode>
           <transcript>--γsan norγuγ-a</transcript>
-          <definition> Pickled vegetables.</definition>
+          <definition>Pickled vegetables.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠷᠣᠵᠤ ᠣᠷᠤᠭ</unicode>
           <transcript>--zu oruγ</transcript>
-          <definition> To press or squeeze in, crum in</definition>
+          <definition>To press or squeeze in, crum in</definition>
         </example>
         <example>
           <unicode>ᠡᠭᠦᠳᠡ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>egyde --xu</transcript>
-          <definition> To bolt, barricade or hold a door.</definition>
+          <definition>To bolt, barricade or hold a door.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠷ᠎ᠠ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>xar-a --xu</transcript>
-          <definition> To have a nightmare.</definition>
+          <definition>To have a nightmare.</definition>
         </example>
         <example>
           <unicode>ᠠᠭ ᠢᠶᠠᠨ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>aγ ijen --xu</transcript>
-          <definition> To restrain one's anger.</definition>
+          <definition>To restrain one's anger.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠢᠰᠬᠠᠯ ᠢᠶᠠᠨ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>amisxal ijen --xu</transcript>
-          <definition> To hold one's breath.</definition>
+          <definition>To hold one's breath.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠷᠢᠵᠤ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>barizu --xu</transcript>
-          <definition> To imprison.</definition>
+          <definition>To imprison.</definition>
         </example>
         <example>
           <unicode>ᠪᠣᠰᠤᠯᠲᠠ ᠎ᠶᠢ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>bosulta ji --xu</transcript>
-          <definition> To suppress a revolt.</definition>
+          <definition>To suppress a revolt.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠶᠢᠨᠰᠤᠨ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>daisun --xu</transcript>
-          <definition> To defeat the enemy.</definition>
+          <definition>To defeat the enemy.</definition>
         </example>
         <example>
           <unicode>ᠭᠢᠨᠳᠠᠨ ᠳ᠋‍‍ᠤ‍ᠷ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>gindan dur --xu</transcript>
-          <definition> To put in jail. .</definition>
+          <definition>To put in jail. .</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠯᠤᠭᠠᠢ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>toluγai --xu</transcript>
-          <definition> To oppress, trample on.</definition>
+          <definition>To oppress, trample on.</definition>
         </example>
         <example>
           <unicode>ᠰᠦᠷ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>syr --xu</transcript>
-          <definition> To outshine the grandeur, eclipse the magnificence of.</definition>
+          <definition>To outshine the grandeur, eclipse the magnificence of.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠠ ᠪᠡᠨ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>ama ben --xu</transcript>
-          <definition> To cover one's mouth.</definition>
+          <definition>To cover one's mouth.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠯ ᠢ ᠦᠨᠡᠰᠦᠨ ᠢᠶᠡᠷ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>γal i ynesyn ijer --xu</transcript>
-          <definition> To cover up the fire with ashes (as for the night).</definition>
+          <definition>To cover up the fire with ashes (as for the night).</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠭᠤᠨ ᠳᠠᠷᠣᠬᠤ</unicode>
           <transcript>niγun --xu</transcript>
-          <definition> To hide, conceal.</definition>
+          <definition>To hide, conceal.</definition>
         </example>
       </examples>
     </entry_item>
@@ -191,11 +191,11 @@
       <page>1079</page>
       <examples>
         <example>
-          <uighur>darun bičikü</uighur>
+          <unicode>ᠳᠠᠷᠤᠨ ᠪᠢᠴᠢᠺᠦ</unicode>
           <definition>To write in the correspondence style.</definition>
         </example>
         <example>
-          <uighur>daruqu ügei</uighur>
+          <unicode>ᠳᠠᠷᠤᠬᠤ ᠦᠭᠡᠢ</unicode>
           <definition>Does not conceal.</definition>
         </example>
       </examples>
@@ -211,21 +211,21 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠷᠣᠬᠣ</unicode>
       <cyrillic>ДАРАХ</cyrillic>
-      <definition>1. 1) давить, жать, придавливать, прижимать; бяц дарах / няц дарах раздавить; малгайгаа дарах нахлобучить шапку; мөр дарах а) давить на плечо; б) опираться на чьё-л. плечо; хавчлага дарах ловить рыбу ночью на огонь; хөөрөг дарах раздувать кузнечный мех; хуга дарах надломить; хуруу дарах а) по пальцам, на пальцах считать; б) игра в пальцы; хуруу дарж тоолох считать по пальцам, считать, загибая пальцы; чулуугаар дарах придавливать камнем; эсгий дарах валять войлок; цээжин дээр дараад байна у меня в груди давит; дарж алах задавить насмерть; 2) прикладывать, ставить (печать); тамга дарах ставить печать; эрхий дарах прикладывать отпечаток большого пальца; 3) вычитать, удерживать из зарплаты; 4) подавлять, побеждать, укрощать, обуздывать; амьсгаа дарах / амьсгалаа барих затаивать, задерживать дыхание; переводить дыхание; бослого дарах подавлять мятеж, восстание; дайснаа дарах побеждать своих врагов; дийлэн дарах побеждать, подавлять, одерживать победу, одолевать, наносить поражение; толгой дарах а) придавить голову; б) шилж. притеснять; уураа дарах подавлять свой гнев, сдержать гнев; хорхойгий нь дарах отбить охоту у кого-л., к чему-л.; хэрцгийлэн дарах расправиться; шуналыг дарах обуздать страсти; эсэргүүцлийг дарах подавлять сопротивление; аагаа дар! смири свою гордость!; зуузай даран зогсох стоять с опущенной головой (об уставшей лошади); даран номхотгох усмирять, укрощать; даран одох гнаться, преследовать без остановки, следовать по пятам; дарж сөнөөх разгромить; уничтожать, усмирять, подавить; гал түймэр дарж унтраах тушить пожар, ликвидировать пожар; 5) прятать, скрывать, утаивать; покрывать; класть под сукно; амаа дарах закрывать рот ладонью; мөнгө дарах укрывать деньги; нуун дарах / дарж нуух утаивать, прятать, скрывать, покрывать; удаан дарах выдержать; эр дарах хуучир. скрывать количество мужского населения при переписи; даравч далдайна, булавч бултайна цэцэн. шило в мешке не утаишь; 6) высиживать (яйца); өндөг дарах сидеть на яйцах, высиживать (цыплят); өндгөө дарсан бүргэд шиг сидит как (үгчил. орёл) курица на яйцах; 7) солить, мариновать; консервировать; силосовать; ногоо дарах мариновать овощи; дарсан ногоо маринованные овощи; сүрэл дарах силосовать; 8) делать отпечаток, оттискивать; дарж бичих писать аккуратно, разборчиво, прописью; писать полууставным почерком; 9) гнать, преследовать; гэзэг даран хөөх гнать по пятам; наступать на хвост; † хар дарах видеть страшный сон; 2. дарахуй-ыг үз. </definition>
+      <definition>1. 1) давить, жать, придавливать, прижимать; бяц дарах / няц дарах раздавить; малгайгаа дарах нахлобучить шапку; мөр дарах а) давить на плечо; б) опираться на чьё-л. плечо; хавчлага дарах ловить рыбу ночью на огонь; хөөрөг дарах раздувать кузнечный мех; хуга дарах надломить; хуруу дарах а) по пальцам, на пальцах считать; б) игра в пальцы; хуруу дарж тоолох считать по пальцам, считать, загибая пальцы; чулуугаар дарах придавливать камнем; эсгий дарах валять войлок; цээжин дээр дараад байна у меня в груди давит; дарж алах задавить насмерть; 2) прикладывать, ставить (печать); тамга дарах ставить печать; эрхий дарах прикладывать отпечаток большого пальца; 3) вычитать, удерживать из зарплаты; 4) подавлять, побеждать, укрощать, обуздывать; амьсгаа дарах / амьсгалаа барих затаивать, задерживать дыхание; переводить дыхание; бослого дарах подавлять мятеж, восстание; дайснаа дарах побеждать своих врагов; дийлэн дарах побеждать, подавлять, одерживать победу, одолевать, наносить поражение; толгой дарах а) придавить голову; б) шилж. притеснять; уураа дарах подавлять свой гнев, сдержать гнев; хорхойгий нь дарах отбить охоту у кого-л., к чему-л.; хэрцгийлэн дарах расправиться; шуналыг дарах обуздать страсти; эсэргүүцлийг дарах подавлять сопротивление; аагаа дар! смири свою гордость!; зуузай даран зогсох стоять с опущенной головой (об уставшей лошади); даран номхотгох усмирять, укрощать; даран одох гнаться, преследовать без остановки, следовать по пятам; дарж сөнөөх разгромить; уничтожать, усмирять, подавить; гал түймэр дарж унтраах тушить пожар, ликвидировать пожар; 5) прятать, скрывать, утаивать; покрывать; класть под сукно; амаа дарах закрывать рот ладонью; мөнгө дарах укрывать деньги; нуун дарах / дарж нуух утаивать, прятать, скрывать, покрывать; удаан дарах выдержать; эр дарах хуучир. скрывать количество мужского населения при переписи; даравч далдайна, булавч бултайна цэцэн. шило в мешке не утаишь; 6) высиживать (яйца); өндөг дарах сидеть на яйцах, высиживать (цыплят); өндгөө дарсан бүргэд шиг сидит как (үгчил. орёл) курица на яйцах; 7) солить, мариновать; консервировать; силосовать; ногоо дарах мариновать овощи; дарсан ногоо маринованные овощи; сүрэл дарах силосовать; 8) делать отпечаток, оттискивать; дарж бичих писать аккуратно, разборчиво, прописью; писать полууставным почерком; 9) гнать, преследовать; гэзэг даран хөөх гнать по пятам; наступать на хвост; † хар дарах видеть страшный сон; 2. дарахуй-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠷᠣᠬᠣ</unicode>
       <cyrillic>ДАРАХУЙ</cyrillic>
-      <definition>давление, прижимание; укрощение, угнетение. </definition>
+      <definition>давление, прижимание; укрощение, угнетение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>дарах</cyrillic>
-      <definition>1. drücken, pressen (mit -аар); ~ боолт Med Druckverband m; няц ~ zerdrücken, zerquetschen; тамга ~ stempeln, siegeln (etw. -д)
-2. unterdrücken, niederhalten; амьсгаагаа ~ die Luft anhalten; бослого ~ einen Aufstand niederwerfen; уураа ~ seinen Ärger unterdrücken; үг ~ ein Wort streichen
+      <definition>1. drücken, pressen (mit -аар); ~ боолт Med Druckverband m; няц ~ zerdrücken, zerquetschen; тамга ~ stempeln, siegeln (etw. -д)&#13;
+2. unterdrücken, niederhalten; амьсгаагаа ~ die Luft anhalten; бослого ~ einen Aufstand niederwerfen; уураа ~ seinen Ärger unterdrücken; үг ~ ein Wort streichen&#13;
 3. idiom: өндөг ~ brüten; хар ~ schlecht träumen; хөл ~ Gedränge n ◇ эрийг нас ~, уулыг цас ~ den Mann drückt das Alter, den Berg drückt der Schnee</definition>
       <page>92</page>
     </entry_item>

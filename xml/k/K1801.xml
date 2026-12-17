@@ -5,7 +5,8 @@
     <transcript>kingγara</transcript>
     <transcript2>ginggara</transcript2>
     <cyrillic>хянгар</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>K1800</ref>
   </see_also>
   <entries>
@@ -21,12 +22,12 @@
         <example>
           <unicode>ᠺᠢᠩᠭᠠᠷ᠎ᠠ ᠶᠠᠰᠤ</unicode>
           <transcript>-- jasu</transcript>
-          <definition> Shin-bone. [Lu..] Fibula.</definition>
+          <definition>Shin-bone. [Lu..] Fibula.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠷᠢᠶᠠᠨ ᠢ ᠺᠢᠩᠭᠠᠷ᠎ᠠ ᠪᠡᠷ ᠬᠤᠳᠠᠬᠤ</unicode>
           <transcript>tarijan i -- ber xaduxu</transcript>
-          <definition> To harvest a crop.</definition>
+          <definition>To harvest a crop.</definition>
         </example>
       </examples>
     </entry_item>
@@ -64,13 +65,13 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠺᠢᠩᠭᠠᠷᠠ</unicode>
+      <unicode>ᠺᠢᠩᠭᠠᠷ ᠠ</unicode>
       <uighur>kingγar-a</uighur>
       <definition>n. A two-edged knife</definition>
       <page>609</page>
       <examples>
         <example>
-          <uighur>kiengγar-a ǰasu</uighur>
+          <unicode>ᠺᠢᠩᠭᠠᠷ ᠠ ᠵᠠᠰᠤ</unicode>
           <definition>n. Tibia. The shin bone</definition>
         </example>
       </examples>

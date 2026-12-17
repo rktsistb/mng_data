@@ -5,7 +5,8 @@
     <transcript>qundaγ-a</transcript>
     <transcript2>gondaga</transcript2>
     <cyrillic>хундага</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q4077</ref>
   </see_also>
   <entries>
@@ -21,12 +22,12 @@
         <example>
           <unicode>ᠬᠤᠨᠳᠠᠭ᠎ᠠ ᠲᠤᠯᠭᠠᠬᠤ</unicode>
           <transcript>-- tulγaxu</transcript>
-          <definition> To give a toast, to touch glasses.</definition>
+          <definition>To give a toast, to touch glasses.</definition>
         </example>
         <example>
           <unicode>ᠭᠤᠷᠪᠠᠨ ᠺᠥᠯᠲᠦ ᠬᠤᠨᠳᠠᠭ᠎ᠠ</unicode>
           <transcript>γurban kølty --</transcript>
-          <definition> A kind of wine cup with three legs</definition>
+          <definition>A kind of wine cup with three legs</definition>
         </example>
       </examples>
     </entry_item>
@@ -61,7 +62,7 @@
       <page>636</page>
       <examples>
         <example>
-          <uighur>qundaγan-u saγuri</uighur>
+          <unicode>ᠬᠤᠨᠳᠠᠭᠠᠨ ᠤ ᠰᠠᠭᠤᠷᠢ</unicode>
           <definition>n. A saucer.</definition>
         </example>
       </examples>
@@ -70,15 +71,14 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠨᠳᠠᠭ᠎ᠠ</unicode>
       <cyrillic>ХУНДАГА</cyrillic>
-      <definition>1) рюмка; бокал; чарка; хундага барих поднести кому-л. чарку вина; преподнести рюмку вина; хундага өргөх а) поднимать тост; б) подносить чарку; 2) хүндэтгэл. чашка; † алтан хундага цэцэг ург. златоцвет, ноготки, календула. </definition>
+      <definition>1) рюмка; бокал; чарка; хундага барих поднести кому-л. чарку вина; преподнести рюмку вина; хундага өргөх а) поднимать тост; б) подносить чарку; 2) хүндэтгэл. чашка; † алтан хундага цэцэг ург. златоцвет, ноготки, календула.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>хундага[н]</cyrillic>
-    <definition>Becher m, Glas n; Pokal m; ~ барих ein Glas anbieten (jmdm. -д); ~ өргөх das Glas erheben, einen Toast ausbringen, anstoßen (auf -ын тo-лөө); ~ тулгах [mit den Gläsern] anstoßen (mit jmdm. -тай); дарсны ~ Weinglas n</definition>
-    <page>328</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>хундага[н]</cyrillic>
+      <definition>Becher m, Glas n; Pokal m; ~ барих ein Glas anbieten (jmdm. -д); ~ өргөх das Glas erheben, einen Toast ausbringen, anstoßen (auf -ын тo-лөө); ~ тулгах [mit den Gläsern] anstoßen (mit jmdm. -тай); дарсны ~ Weinglas n</definition>
+      <page>328</page>
+    </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2099">
   <head>
     <unicode>ᠺᠢᠯᠣᠶᠢᠬᠣ</unicode>
@@ -53,12 +53,16 @@
       <page>613</page>
       <examples>
         <example>
-          <uighur>kiluyidal-a qaγuraqdaqu</uighur>
+          <unicode>ᠺᠢᠯᠤᠶᠢᠳᠠᠯ ᠠ ᠬᠠᠭᠤᠷᠠᠬᠳᠠᠬᠤ</unicode>
           <definition>To be deceived with an open eye</definition>
         </example>
         <example>
-          <uighur>kiluyiǰu üǰekü</uighur>
+          <unicode>ᠺᠢᠯᠤᠶᠢᠵᠤ ᠦᠵᠡᠺᠦ</unicode>
           <definition>To squint To look sideway</definition>
+        </example>
+        <example>
+          <unicode>ᠺᠢᠯᠤᠶᠢᠵᠤ ᠴᠠᠶᠢᠬᠤ</unicode>
+          <definition>v.i. To have a clear complexion.</definition>
         </example>
       </examples>
     </entry_item>
@@ -67,13 +71,6 @@
       <unicode>ᠺᠢᠯᠣᠶᠢᠬᠣ</unicode>
       <uighur>kiluyiqu</uighur>
       <definition>To stare at with wrath.</definition>
-      <page>789</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠺᠢᠯᠣᠶᠢᠬᠣ</unicode>
-      <uighur>kiluyiǰu čayiqu</uighur>
-      <definition>v.i. To have a clear complexion.</definition>
       <page>789</page>
     </entry_item>
     <entry_item>
@@ -93,7 +90,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хялайх</cyrillic>
-      <definition>1. Augen schielen
+      <definition>1. Augen schielen&#13;
 2. übertr schief ansehen; хялайн харах scheel od schief ansehen</definition>
       <page>347</page>
     </entry_item>

@@ -52,13 +52,14 @@
       <page>889</page>
       <examples>
         <example>
-          <uighur>rasiyan qor-a</uighur>
+          <unicode>ᠷᠠᠰᠢᠶᠠᠨ ᠬᠣᠷ ᠠ</unicode>
           <definition>Seasonable rains.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Chinese</dico>
+      <unicode>ᠷᠠᠰᠢᠶᠠᠨ</unicode>
       <cyrillic>аршаан</cyrillic>
       <definition>〔名〕①矿泉，温泉：халуун ~ 温泉；хүйтэн ~ 冷泉；~ ус 医疗用水，矿泉水；~ эмнэлгийн ухаан 浴疗学；~ эмнэлэг 温泉治疗；温泉疗养所；②〈陈〉圣水，起死回生水；③天花病（忌语）.</definition>
       <page>82</page>
@@ -101,8 +102,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠷᠠᠰᠢᠶᠠᠨ</unicode>
-      <definition>1 breuvage d'immortalité (S. amrita), eau bénite; 
-
+      <definition>1 breuvage d'immortalité (S. amrita), eau bénite; &#13;
+&#13;
 2 les eaux minérales</definition>
       <page>2658</page>
       <examples>
@@ -167,8 +168,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>аршаан</cyrillic>
-      <definition>1. Mineralquelle f; ~ сувилал Kurort m; ~ ус[ан] Mineralwasser n; халуун ~ Thermalquelle f 
-
+      <definition>1. Mineralquelle f; ~ сувилал Kurort m; ~ ус[ан] Mineralwasser n; халуун ~ Thermalquelle f &#13;
+&#13;
 2. Rel Weihwasser n</definition>
       <page>35</page>
     </entry_item>

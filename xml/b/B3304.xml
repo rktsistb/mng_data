@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3304">
   <head>
     <unicode>ᠪᠣᠯᠣ</unicode>
@@ -137,6 +137,16 @@
       <cyrillic>бул /2</cyrillic>
       <definition>овоолсон цогцолсон өвс; нэг бул өвс.</definition>
       <page>104</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бул</cyrillic>
+      <definition>1. roller &#13;
+2. hub &#13;
+3. a fitment placed round either end of the central pole used in rolling wool to make felt, connected by a loop to the pulling-rope &#13;
+4. narrow ends of the pole used in rolling felt &#13;
+5. platen (typewriter)</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

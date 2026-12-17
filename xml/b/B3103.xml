@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3103">
   <head>
     <unicode>ᠪᠣᠳᠣᠬᠴᠢ</unicode>
@@ -51,6 +51,19 @@
       <cyrillic>будагч</cyrillic>
       <definition>будахад чадамгай.</definition>
       <page>103</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>будагч</cyrillic>
+      <definition>painter, dyer&#13;
+будагч бодис	pigment, dyestuff</definition>
+      <page>65</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>будагчин</cyrillic>
+      <definition>(see будагч1.)</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

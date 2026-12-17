@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T4411">
   <head>
     <unicode>ᠳᠡᠭᠡᠷ ᠡ</unicode>
@@ -207,11 +207,11 @@
       <page>1095</page>
       <examples>
         <example>
-          <uighur>deger-e dour-a</uighur>
+          <unicode>ᠳᠡᠭᠡᠷ ᠡ ᠳᠣᠤᠷ ᠠ</unicode>
           <definition>About</definition>
         </example>
         <example>
-          <uighur>deger-e ügei degedü</uighur>
+          <unicode>ᠳᠡᠭᠡᠷ ᠡ ᠦᠭᠡᠢ ᠳᠡᠭᠡᠳᠦ</unicode>
           <definition>The very highest, the most high (nobody higher than).</definition>
         </example>
       </examples>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1453">
   <head>
     <unicode>ᠭᠡᠷᠡᠪᠴᠢ</unicode>
@@ -26,7 +26,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠭᠡᠷᠡᠪᠴᠢ</unicode>
-      <definition>1 flambeau, torche, lanterne, lampe; chandelle: 
+      <definition>1 flambeau, torche, lanterne, lampe; chandelle: &#13;
+&#13;
 2 chandelier</definition>
       <page>2505</page>
       <examples>
@@ -51,7 +52,7 @@
       <page>779</page>
       <examples>
         <example>
-          <uighur>kerebči-yin Delbiγur</uighur>
+          <unicode>ᠺᠡᠷᠡᠪᠴᠢ ᠎ᠶᠢᠨ ᠳᠡᠯᠪᠢᠭᠤᠷ</unicode>
           <definition>n. A candle-stick.</definition>
         </example>
       </examples>

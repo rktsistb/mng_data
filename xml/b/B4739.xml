@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4739">
   <head>
     <unicode>ᠪᠥᠺᠠᠷᠠᠩᠺᠠᠶᠢᠯᠠᠺᠥ</unicode>
@@ -60,6 +60,13 @@
       <cyrillic>бөөрөнхийлөх</cyrillic>
       <definition>1. бөөрөнхий болгох; гурил бөөрөнхийлөх;2. &lt;шилжсэн&gt;эмхлэн цэгцлэх; ажлаа бөөрөнхийлөх;3. &lt;шилжсэн&gt;шийдвэргүй, бөөрөнхий үзэл гаргах; бөөрөнхийлөлгүй эрс шулуун хэл!</definition>
       <page>99</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөөрөнхийлөх</cyrillic>
+      <definition>1. to make round, to make into a ball &#13;
+2. to sit on the fence, to be noncommittal</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

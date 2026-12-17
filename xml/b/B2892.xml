@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2892">
   <head>
     <unicode>ᠪᠣᠪᠠᠷ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>бувтнах</cyrillic>
       <definition>бавтнах, дэмий ярих.</definition>
       <page>102</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бувар бувар</cyrillic>
+      <definition>munching, chomping</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

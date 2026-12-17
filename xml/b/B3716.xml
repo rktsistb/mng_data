@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3716">
   <head>
     <unicode>ᠪᠣᠵᠢᠢᠬᠣ</unicode>
@@ -51,6 +51,12 @@
       <cyrillic>бужийх</cyrillic>
       <definition>бужгир болох, бужийж харагдах.</definition>
       <page>103</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бужийх</cyrillic>
+      <definition>to curl, to go curly</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

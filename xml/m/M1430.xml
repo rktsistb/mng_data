@@ -5,7 +5,8 @@
     <transcript>mildaγar</transcript>
     <transcript2>mildagar</transcript2>
     <cyrillic>мялдгар</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>M1425</ref>
   </see_also>
   <entries>
@@ -17,11 +18,11 @@
       <page>852</page>
       <examples>
         <example>
-          <uighur>mildaγar qaber</uighur>
+          <unicode>ᠮᠢᠯᠳᠠᠭᠠᠷ ᠬᠠᠪᠡᠷ</unicode>
           <definition>Flat nose.</definition>
         </example>
         <example>
-          <uighur>mildaγar ayaγ-a</uighur>
+          <unicode>ᠮᠢᠯᠳᠠᠭᠠᠷ ᠠᠶᠠᠭ ᠠ</unicode>
           <definition>A deep bowl with wide and straight sides.</definition>
         </example>
       </examples>
@@ -37,7 +38,7 @@
       <dico>lamrd</dico>
       <unicode>ᠮᠢᠯᠳᠠᠭᠠᠷ</unicode>
       <cyrillic>МЯЛДГАР</cyrillic>
-      <definition>мялгар-ыг үз. </definition>
+      <definition>мялгар-ыг үз.</definition>
       <page>0</page>
     </entry_item>
   </entries>

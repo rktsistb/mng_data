@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T2255">
   <head>
     <unicode>ᠳᠠᠺᠢᠨ</unicode>
@@ -17,14 +17,14 @@
       <page>223</page>
       <examples>
         <example>
-          <unicode>ᠳᠠᠺᠢᠨ ᠳᠠᠪᠲᠠᠨ </unicode>
+          <unicode>ᠳᠠᠺᠢᠨ ᠳᠠᠪᠲᠠᠨ</unicode>
           <transcript>-- dabtan</transcript>
-          <definition> Again and again, time and again, repeatedly.</definition>
+          <definition>Again and again, time and again, repeatedly.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠺᠢᠨ ᠳᠠᠺᠢᠨ</unicode>
           <transcript>-- dakin</transcript>
-          <definition> Again and again, time and again, repeatedly.</definition>
+          <definition>Again and again, time and again, repeatedly.</definition>
         </example>
       </examples>
     </entry_item>
@@ -40,7 +40,7 @@
         <example>
           <unicode>ᠳᠡᠯᠡᠺᠡᠢ ᠳᠠᠺᠢᠨ</unicode>
           <transcript>delekei --</transcript>
-          <definition> The whole world.</definition>
+          <definition>The whole world.</definition>
         </example>
       </examples>
     </entry_item>
@@ -79,19 +79,19 @@
       <page>1063</page>
       <examples>
         <example>
-          <uighur>dakin nigen edeked-iyer</uighur>
+          <unicode>ᠳᠠᠺᠢᠨ ᠨᠢᠭᠡᠨ ᠡᠳᠡᠺᠡᠳ ᠢᠶᠡᠷ</unicode>
           <definition>On the other hand.</definition>
         </example>
         <example>
-          <uighur>dakin debden</uighur>
+          <unicode>ᠳᠠᠺᠢᠨ ᠳᠡᠪᠳᠡᠨ</unicode>
           <definition>Again. Again and again.</definition>
         </example>
         <example>
-          <uighur>dakin dakin</uighur>
+          <unicode>ᠳᠠᠺᠢᠨ ᠳᠠᠺᠢᠨ</unicode>
           <definition>Again and again</definition>
         </example>
         <example>
-          <uighur>dakin dasulaqu erke</uighur>
+          <unicode>ᠳᠠᠺᠢᠨ ᠳᠠᠰᠤᠯᠠᠬᠤ ᠡᠷᠺᠡ</unicode>
           <definition>Referendum (political poer of the people)</definition>
         </example>
       </examples>
@@ -100,13 +100,13 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠺᠢᠨ</unicode>
       <cyrillic>ДАХИН</cyrillic>
-      <definition>II весь; дэлхий дахин весь мир. </definition>
+      <definition>II весь; дэлхий дахин весь мир.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>дахин</cyrillic>
-      <definition>1. mal, noch einmal, erneut; ~ боловсруулалт Überarbeitung f; ~ бүр noch; ~ ~ öfter, immer wieder; ~ ~ аялсан vielgereist; ~ их doppelt soviel; ~ сонгох wiederwählen (zu -ааp); ~ сэргзэх wiederbeleben; ~ тeрex Rel wiedergeboren werden; Biol sich regenerieren; ~ хэвлэх Buchw neu auflegen
+      <definition>1. mal, noch einmal, erneut; ~ боловсруулалт Überarbeitung f; ~ бүр noch; ~ ~ öfter, immer wieder; ~ ~ аялсан vielgereist; ~ их doppelt soviel; ~ сонгох wiederwählen (zu -ааp); ~ сэргзэх wiederbeleben; ~ тeрex Rel wiedergeboren werden; Biol sich regenerieren; ~ хэвлэх Buchw neu auflegen&#13;
 2. ganz; дэлхий ~ die ganze Welt</definition>
       <page>93</page>
     </entry_item>

@@ -13,11 +13,11 @@
       <page>817</page>
       <examples>
         <example>
-          <uighur>kölöken bilǰouqai</uighur>
+          <unicode>ᠺᠥᠯᠥᠺᠡᠨ ᠪᠢᠯᠵᠣᠤᠬᠠᠢ</unicode>
           <definition>n. The Wren</definition>
         </example>
         <example>
-          <uighur>kölöken tumu modu</uighur>
+          <unicode>ᠺᠥᠯᠥᠺᠡᠨ ᠲᠤᠮᠤ ᠮᠣᠳᠤ</unicode>
           <definition>A small evergreen shrub.</definition>
         </example>
       </examples>
@@ -33,14 +33,14 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠥᠯᠥᠺᠡᠨ</unicode>
       <cyrillic>ГӨЛГӨН</cyrillic>
-      <definition>I щенячий; собачий; гөлөг I 2.-ийг үз. </definition>
+      <definition>I щенячий; собачий; гөлөг I 2.-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠺᠥᠯᠥᠺᠡᠨ</unicode>
       <cyrillic>ГӨЛГӨН</cyrillic>
-      <definition>II молодой; гөлөг II 2.-ийг үз. </definition>
+      <definition>II молодой; гөлөг II 2.-ийг үз.</definition>
       <page>0</page>
     </entry_item>
   </entries>

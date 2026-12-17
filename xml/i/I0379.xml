@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="I0379">
   <head>
     <unicode>ᠢᠳᠠᠺᠠ</unicode>
@@ -115,13 +115,13 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠢᠳᠠᠺᠠ</unicode>
+      <unicode>ᠢᠳᠠᠺᠠᠨ</unicode>
       <uighur>idegen</uighur>
       <definition>(d) n. Food, eatables.</definition>
       <page>157</page>
       <examples>
         <example>
-          <uighur>idegen sungγuqu</uighur>
+          <unicode>ᠢᠳᠡᠭᠡᠨ ᠰᠤᠩᠭᠤᠬᠤ</unicode>
           <definition>Having appetite, craving for good food (of a pregnant woman).</definition>
         </example>
       </examples>

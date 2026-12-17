@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6896">
   <head>
     <unicode>ᠬᠣᠷᠢᠮ</unicode>
@@ -9,6 +9,12 @@
   <see_also>
     <ref>Q6897</ref>
   </see_also>
+  <derivatives>
+    <ref>Q6898</ref>
+    <ref>Q6900</ref>
+    <ref>Q6902</ref>
+    <ref>Q6905</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -22,47 +28,47 @@
         <example>
           <unicode>ᠬᠣᠷᠢᠮ ᠪᠡᠯᠡᠳᠺᠦ</unicode>
           <transcript>-- beledky</transcript>
-          <definition> To prepare a banquet or feast.</definition>
+          <definition>To prepare a banquet or feast.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠷᠢᠮ ᠢᠳᠡᠺᠦ</unicode>
           <transcript>-- ideky</transcript>
-          <definition> To attend a banquet or feast.</definition>
+          <definition>To attend a banquet or feast.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠷᠢᠮ ᠺᠢᠺᠦ</unicode>
           <transcript>-- kiky</transcript>
-          <definition> To give a banquet; to celebrate a wedding.</definition>
+          <definition>To give a banquet; to celebrate a wedding.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠷᠢᠮ ᠨᠠᠶᠢᠷ</unicode>
           <transcript>-- nair</transcript>
-          <definition> Festivlty, banquet.</definition>
+          <definition>Festivlty, banquet.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠶᠢᠶᠠᠷ ᠤᠨ ᠬᠣᠷᠢᠮ</unicode>
-          <transcript>baijar un -- </transcript>
-          <definition> Celebration, banquet.</definition>
+          <transcript>baijar un --</transcript>
+          <definition>Celebration, banquet.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠯ ᠤᠨ ᠬᠣᠷᠢᠮ</unicode>
-          <transcript>γal un -- </transcript>
-          <definition> Solemn meal taken after worshiping fire (23rd or 24th day of the twelfth month).</definition>
+          <transcript>γal un --</transcript>
+          <definition>Solemn meal taken after worshiping fire (23rd or 24th day of the twelfth month).</definition>
         </example>
         <example>
           <unicode>ᠨᠡᠷ᠎ᠡ ᠎ᠶᠢᠨ ᠬᠣᠷᠢᠮ</unicode>
-          <transcript>ner-e jin -- </transcript>
-          <definition> Celebration of a name-giving day.</definition>
+          <transcript>ner-e jin --</transcript>
+          <definition>Celebration of a name-giving day.</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠷᠠᠢ ᠎ᠶᠢᠨ ᠬᠣᠷᠢᠮ</unicode>
-          <transcript>nirai jin -- </transcript>
-          <definition> Celebration of the birth of a child</definition>
+          <transcript>nirai jin --</transcript>
+          <definition>Celebration of the birth of a child</definition>
         </example>
         <example>
           <unicode>ᠦᠺᠦᠳᠡᠯ ᠤᠨ ᠬᠣᠷᠢᠮ</unicode>
-          <transcript>ykydel yn -- </transcript>
-          <definition> Funeral feast.</definition>
+          <transcript>ykydel yn --</transcript>
+          <definition>Funeral feast.</definition>
         </example>
       </examples>
     </entry_item>
@@ -133,7 +139,7 @@
       <page>665</page>
       <examples>
         <example>
-          <uighur>qurim kikü</uighur>
+          <unicode>ᠬᠤᠷᠢᠮ ᠺᠢᠺᠦ</unicode>
           <definition>To celebrate a wedding. Ti invite to a feast. To feast.</definition>
         </example>
       </examples>
@@ -149,15 +155,15 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠷᠢᠮ</unicode>
       <cyrillic>ХУРИМ</cyrillic>
-      <definition>1) свадьба; хурим хийх справлять свадьбу; хуримын өдөр день свадьбы; 2) хуучир. пир, пиршество; празднество; праздничный пир; банкет, званый обед; гостинцы (приносимые в подарок), предметы угощения; будаалганы хурим банкет; бэрийн хурим свадебный пир; дөрвөн цагийн хурим хуучир. торжество четырёх времён года (название древнемонгольского праздника); намрын ширээний хурим хуучир. пир осеннего стола (древнемонгольский праздник двадцатого числа последнего осеннего месяца, т.е. ноября); нэрийн хурим празднество по случаю именин; нярайн хурим / мялаангуудын хурим праздник по случаю рождения ребёнка; нөхчсөний хурим / үхдлийн хурим похоронное пиршество, тризна; поминки; цагаан сүргийн хурим хуучир. праздник белого стада (древнемонгольский весенний праздник, праздновавшийся двадцать первого числа последнего весеннего месяца, т.е. мая); ширээ хурим банкет, званый обед по-китайски; хурим барих приносить угощение, дарить предметы угощения; приносить гостинцы; хурим идэх пировать; хурим найр хорш. пир, пиршество; торжество; далай их хурим найр пир на весь мир; хурим өгөх давать торжественный обед; хурим той свадебный пир; хурим үйлдэх устраивать пир, играть свадьбу; хуримын ширээ накрытый для пира стол. </definition>
+      <definition>1) свадьба; хурим хийх справлять свадьбу; хуримын өдөр день свадьбы; 2) хуучир. пир, пиршество; празднество; праздничный пир; банкет, званый обед; гостинцы (приносимые в подарок), предметы угощения; будаалганы хурим банкет; бэрийн хурим свадебный пир; дөрвөн цагийн хурим хуучир. торжество четырёх времён года (название древнемонгольского праздника); намрын ширээний хурим хуучир. пир осеннего стола (древнемонгольский праздник двадцатого числа последнего осеннего месяца, т.е. ноября); нэрийн хурим празднество по случаю именин; нярайн хурим / мялаангуудын хурим праздник по случаю рождения ребёнка; нөхчсөний хурим / үхдлийн хурим похоронное пиршество, тризна; поминки; цагаан сүргийн хурим хуучир. праздник белого стада (древнемонгольский весенний праздник, праздновавшийся двадцать первого числа последнего весеннего месяца, т.е. мая); ширээ хурим банкет, званый обед по-китайски; хурим барих приносить угощение, дарить предметы угощения; приносить гостинцы; хурим идэх пировать; хурим найр хорш. пир, пиршество; торжество; далай их хурим найр пир на весь мир; хурим өгөх давать торжественный обед; хурим той свадебный пир; хурим үйлдэх устраивать пир, играть свадьбу; хуримын ширээ накрытый для пира стол.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хурим</cyrillic>
-      <definition>1. Hochzeit f; ~ хийх
-1. Hochzeit feiern
-2. ein Fest feiern; хурмын ёслол Hochzeitszeremonie f
+      <definition>1. Hochzeit f; ~ хийх&#13;
+1. Hochzeit feiern&#13;
+2. ein Fest feiern; хурмын ёслол Hochzeitszeremonie f&#13;
 2. alt Fest n, Festschmaus m; ~ идэх schmausen; үхлийн ~ нэгтсоний ~ Totenmahl n, Totenschmaus m</definition>
       <page>329</page>
     </entry_item>
@@ -169,10 +175,4 @@
       <page>733</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>Q6898</ref>
-    <ref>Q6900</ref>
-    <ref>Q6902</ref>
-    <ref>Q6905</ref>
-  </derivatives>
 </entry>

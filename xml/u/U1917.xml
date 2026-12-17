@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U1917">
   <head>
     <unicode>ᠣᠮᠠᠢ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>omai</transcript2>
     <cyrillic>умай</cyrillic>
   </head>
+  <derivatives>
+    <ref>U1938</ref>
+    <ref>U1937</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,34 +23,34 @@
         <example>
           <unicode>ᠣᠮᠠᠢ ᠳ᠋‍‍ᠤ‍ᠷ ᠣᠷᠤᠬᠤ</unicode>
           <transcript>-- dur oruxu</transcript>
-          <definition> To be reincarnated.</definition>
+          <definition>To be reincarnated.</definition>
         </example>
         <example>
           <unicode>ᠣᠮᠠᠢ ᠎ᠶᠢᠨ ᠺᠡᠪᠲᠡᠰᠢ</unicode>
           <transcript>-- jin kebtesi</transcript>
-          <definition> Womb.</definition>
+          <definition>Womb.</definition>
         </example>
         <example>
           <unicode>ᠣᠮᠠᠢ ᠎ᠶᠢᠨ ᠲᠥᠷᠦᠯ ᠠᠪᠬᠤ</unicode>
           <transcript>-- jin tøryl abxu</transcript>
-          <definition> To be reincarnated.</definition>
+          <definition>To be reincarnated.</definition>
         </example>
         <example>
           <unicode>ᠣᠮᠠᠢ ᠨᠢᠭᠡᠲᠦ</unicode>
           <transcript>-- nigety</transcript>
-          <definition> Blood brothers or sisters.</definition>
+          <definition>Blood brothers or sisters.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠣᠮᠠᠢ</unicode>
-      <transcript>UMAI </transcript>
+      <transcript>UMAI</transcript>
       <page>1187</page>
       <examples>
         <example>
           <unicode>ᠤᠮᠠᠶ᠎ᠠ ᠣᠷᠤᠬᠤᠢ</unicode>
-          <transcript>a oruxui; </transcript>
+          <transcript>a oruxui;</transcript>
           <definition>T. mngal na gnas pa; S. garbhavakranti. Entering the womb ( in the shape of an elephant, referring to the conception of the Bu. ).</definition>
         </example>
       </examples>
@@ -106,7 +110,7 @@
       <page>195</page>
       <examples>
         <example>
-          <uighur>umai-yin kebdesi</uighur>
+          <unicode>ᠤᠮᠠᠢ ᠎ᠶᠢᠨ ᠺᠡᠪᠳᠡᠰᠢ</unicode>
           <definition>n. Womb, uterus, matrix.</definition>
         </example>
       </examples>
@@ -122,14 +126,14 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠮᠠᠢ</unicode>
       <cyrillic>УМАЙ</cyrillic>
-      <definition>1) утроба, чрево; эхийн умай матерљнская утроба; эхийн умайд байхад во чреве матери; 2) бие.зүй. матка; умай бултайх / умай унжих анаг. выпадение матки неполное, частљчное; умай урвалдах / умай гарах анаг. выворот матки; умай гүйцэд урвалдах анаг. выворот матки полный. </definition>
+      <definition>1) утроба, чрево; эхийн умай матерљнская утроба; эхийн умайд байхад во чреве матери; 2) бие.зүй. матка; умай бултайх / умай унжих анаг. выпадение матки неполное, частљчное; умай урвалдах / умай гарах анаг. выворот матки; умай гүйцэд урвалдах анаг. выворот матки полный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠮᠠᠢ</unicode>
       <cyrillic>УМАЙН</cyrillic>
-      <definition>умай-н харьяал., маточный; умайн гадуурхи жирэмслэл внематочная беременность; умайн цагаан юм бели маточные; умайн цэвэрлэгээ месячные очищения. </definition>
+      <definition>умай-н харьяал., маточный; умайн гадуурхи жирэмслэл внематочная беременность; умайн цагаан юм бели маточные; умайн цэвэрлэгээ месячные очищения.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -146,8 +150,4 @@
       <page>592</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>U1938</ref>
-    <ref>U1937</ref>
-  </derivatives>
 </entry>

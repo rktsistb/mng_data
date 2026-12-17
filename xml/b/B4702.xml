@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4702">
   <head>
     <unicode>ᠪᠥᠺᠠᠴᠠᠺᠨᠠᠺᠥ</unicode>
@@ -20,6 +20,12 @@
       <cyrillic>бөөцөгнөх</cyrillic>
       <definition>бөөцгөр юмны бөөцөг бөөцөг хөдлөх байдал.</definition>
       <page>100</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөөцөгнөх</cyrillic>
+      <definition>to drag oneself along</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

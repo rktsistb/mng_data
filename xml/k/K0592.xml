@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K0592">
   <head>
     <unicode>ᠺᠠᠳᠥᠢ</unicode>
@@ -161,15 +161,15 @@
       <page>603</page>
       <examples>
         <example>
-          <uighur>kedüi-yin öni</uighur>
+          <unicode>ᠺᠡᠳᠦᠢ ᠎ᠶᠢᠨ ᠥᠨᠢ</unicode>
           <definition>How long (time)? Since when?</definition>
         </example>
         <example>
-          <uighur>kedüi ber</uighur>
+          <unicode>ᠺᠡᠳᠦᠢ ᠪᠡᠷ</unicode>
           <definition>Although. Notwithstanding</definition>
         </example>
         <example>
-          <uighur>kedüi čineken</uighur>
+          <unicode>ᠺᠡᠳᠦᠢ ᠴᠢᠨᠡᠺᠡᠨ</unicode>
           <definition>HoW much? HoW many? Many or few? Much or little? No matter what. Unspeakable. Untold. A certain quantity.</definition>
         </example>
       </examples>

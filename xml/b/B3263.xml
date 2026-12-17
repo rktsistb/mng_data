@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3263">
   <head>
     <unicode>ᠪᠣᠯᠢᠳᠠᠬᠣ</unicode>
@@ -33,6 +33,13 @@
       <cyrillic>бульдах</cyrillic>
       <definition>юмыг элбэгжүүгээр хэрэглэх; сүүгээр бульдсан цай; гурилаар бульдсан хоол; торгоор бульдаж явдаг хүн.</definition>
       <page>107</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бульдах</cyrillic>
+      <definition>to be extravagant with, to use too much, &#13;
+махаар бульдах to be extravagant with meat</definition>
+      <page>67</page>
     </entry_item>
   </entries>
 </entry>

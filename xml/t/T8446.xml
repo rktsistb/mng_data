@@ -1,16 +1,16 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8446">
   <head>
     <transcript>tübsitgekü</transcript>
     <transcript2>döbsidgegö</transcript2>
     <cyrillic>түвшитгэх</cyrillic>
   </head>
-  <derivatives>
-    <ref>T8448</ref>
-  </derivatives>
   <see_also>
     <ref>T8447</ref>
   </see_also>
+  <derivatives>
+    <ref>T8448</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -24,17 +24,17 @@
         <example>
           <unicode>ᠲᠦᠰᠢᠳᠺᠡᠨ ᠲᠣᠭᠲᠠᠨᠢᠭᠤᠯᠬᠤ</unicode>
           <transcript>--n toγtaniγulxu</transcript>
-          <definition> To pacify.</definition>
+          <definition>To pacify.</definition>
         </example>
         <example>
           <unicode>ᠳᠡᠯᠡᠺᠡᠢ ᠳᠠᠺᠢᠨ ᠢ ᠲᠦᠰᠢᠳᠺᠡᠺᠦ</unicode>
           <transcript>delekei dakin i --ky</transcript>
-          <definition> To establish universal peace and order</definition>
+          <definition>To establish universal peace and order</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠮᠠᠭᠤᠨ ᠢ ᠲᠦᠰᠢᠳᠺᠡᠺᠦ</unicode>
           <transcript>samaγun i --ky</transcript>
-          <definition> To quell the disturbance, restore peace and order.</definition>
+          <definition>To quell the disturbance, restore peace and order.</definition>
         </example>
       </examples>
     </entry_item>
@@ -62,7 +62,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>tüsbidgekü</uighur>
+      <unicode>ᠲᠦᠰᠪᠢᠳᠭᠡᠺᠦ</unicode>
       <definition>v.t. To pacify. To level. To make even. To make straight.</definition>
       <page>1024</page>
     </entry_item>
@@ -76,7 +76,7 @@
     <entry_item>
       <dico>lamrd</dico>
       <cyrillic>ТҮВШИТГЭХ</cyrillic>
-      <definition>төвшитгөх-ийг үз. </definition>
+      <definition>төвшитгөх-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

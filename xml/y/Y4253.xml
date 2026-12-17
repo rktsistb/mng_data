@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4253">
   <head>
     <unicode>ᠵᠣᠳᠣᠩ</unicode>
@@ -47,7 +47,7 @@
       <page>1252</page>
       <examples>
         <example>
-          <uighur>ǰodong ša</uighur>
+          <unicode>ᠵᠣᠳᠣᠩ ᠱᠠ</unicode>
           <definition>n. Thin silk. Gauze.</definition>
         </example>
       </examples>
@@ -63,7 +63,7 @@
       <dico>lamrd</dico>
       <unicode>ᠵᠣᠳᠣᠩ</unicode>
       <cyrillic>ЗОДОН</cyrillic>
-      <definition>протянутая волосяная верёвка (для привязывания скота). </definition>
+      <definition>протянутая волосяная верёвка (для привязывания скота).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

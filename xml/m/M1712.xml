@@ -10,7 +10,7 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠮᠣᠬᠤᠭᠣᠯ ~ ᠮᠤᠬᠤᠭᠠᠯ</unicode>
-      <definition>fin. terme d&apos;une affaire</definition>
+      <definition>fin. terme d'une affaire</definition>
       <page>2033</page>
     </entry_item>
     <entry_item>
@@ -28,7 +28,7 @@
       <page>857</page>
       <examples>
         <example>
-          <uighur>muquγol ügei</uighur>
+          <unicode>ᠮᠤᠬᠤᠭᠣᠯ ᠦᠭᠡᠢ</unicode>
           <definition>Endless</definition>
         </example>
       </examples>
@@ -44,21 +44,21 @@
       <dico>lamrd</dico>
       <unicode>ᠮᠣᠬᠣᠭᠣᠯ</unicode>
       <cyrillic>МОХООЛ</cyrillic>
-      <definition>конец, окончание, предел; истощение. </definition>
+      <definition>конец, окончание, предел; истощение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠮᠣᠬᠣᠭᠣᠯ</unicode>
       <cyrillic>МОХУУЛ</cyrillic>
-      <definition>I тупая, не режущая часть у рукоятки некоторых инструментов. </definition>
+      <definition>I тупая, не режущая часть у рукоятки некоторых инструментов.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠮᠣᠬᠣᠭᠣᠯ</unicode>
       <cyrillic>МОХУУЛ</cyrillic>
-      <definition>II конец, завершение; хэргийн мохуул конец дела; мохуулыг үзэх увидеть конец чего-л. </definition>
+      <definition>II конец, завершение; хэргийн мохуул конец дела; мохуулыг үзэх увидеть конец чего-л.</definition>
       <page>0</page>
     </entry_item>
   </entries>

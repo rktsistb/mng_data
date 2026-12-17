@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3831">
   <head>
     <unicode>ᠪᠣᠶᠢᠯᠠᠰᠣ</unicode>
@@ -26,6 +26,12 @@
       <cyrillic>буйлс</cyrillic>
       <definition>&lt;ургамал&gt;хальс хүрэн, үр нь зууван бөөрөнхий, говь хангай нутгийн уулархаг чулуутай газар ургадаг нэг зүйл бутархаг ургамал; буйлсны сүү.</definition>
       <page>104</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буйлс</cyrillic>
+      <definition>(see Бүйлс)</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

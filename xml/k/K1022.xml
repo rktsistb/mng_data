@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1022">
   <head>
     <unicode>ᠺᠡᠮᠵᠢᠶ ᠡ</unicode>
@@ -92,8 +92,10 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠡᠮᠵᠢᠶ᠎ᠡ ~ ᠺᠡᠮᠵᠢᠶᠡᠨ</unicode>
-      <definition>1 mesure, dimension, échelle à mesurer: 
-2 preuve, autorité: 
+      <definition>1 mesure, dimension, échelle à mesurer: &#13;
+&#13;
+2 preuve, autorité: &#13;
+&#13;
 3 quantité [mesure de syllabes longues on brèves]</definition>
       <page>2486</page>
       <examples>
@@ -146,7 +148,7 @@
       <page>590</page>
       <examples>
         <example>
-          <uighur>kemǰiy-e ügei</uighur>
+          <unicode>ᠺᠡᠮᠵᠢᠶ ᠡ ᠦᠭᠡᠢ</unicode>
           <definition>adj. Unlimited. Immeasurable.</definition>
         </example>
       </examples>

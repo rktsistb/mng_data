@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5427">
   <head>
     <unicode>ᠬᠣᠯᠠᠭᠠᠢ</unicode>
@@ -6,6 +6,11 @@
     <transcript2>golagai</transcript2>
     <cyrillic>хулгай</cyrillic>
   </head>
+  <derivatives>
+    <ref>Q5430</ref>
+    <ref>Q5437</ref>
+    <ref>Q5436</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,42 +24,42 @@
         <example>
           <unicode>ᠬᠣᠯᠠᠭᠠᠢ ᠪᠡᠷ</unicode>
           <transcript>-- ber</transcript>
-          <definition> Stealthily, secretly, surreptitiously</definition>
+          <definition>Stealthily, secretly, surreptitiously</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠯᠠᠭᠠᠢ ᠳᠡᠭᠡᠷᠡᠮ</unicode>
           <transcript>-- degerem</transcript>
-          <definition> Robber, bandit.</definition>
+          <definition>Robber, bandit.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠯᠠᠭᠠᠢ ᠭᠡᠵᠢᠭᠡ</unicode>
           <transcript>-- gezige</transcript>
-          <definition> Hair on the nape.</definition>
+          <definition>Hair on the nape.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠯᠠᠭᠠᠢ ᠎ᠶᠢᠨ ᠡᠳ</unicode>
           <transcript>-- jin ed</transcript>
-          <definition> Stolen goods.</definition>
+          <definition>Stolen goods.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠯᠠᠭᠠᠢ ᠎ᠶᠢᠨ ᠲᠡᠷᠢᠭᠦᠨ</unicode>
           <transcript>-- jin terigyn</transcript>
-          <definition> Bandit chief; leader of a revolt.</definition>
+          <definition>Bandit chief; leader of a revolt.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠯᠠᠭᠠᠢᠺᠢᠺᠦ</unicode>
           <transcript>-- kiky</transcript>
-          <definition> To steal.</definition>
+          <definition>To steal.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠯᠠᠭᠠᠢ ᠬᠤᠳᠠᠯ</unicode>
           <transcript>-- xudal</transcript>
-          <definition> Stealing and deceiving.</definition>
+          <definition>Stealing and deceiving.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠷᠢᠨ ᠬᠣᠯᠠᠭᠠᠢ</unicode>
           <transcript>narin --</transcript>
-          <definition> Petty thief; petty theft.</definition>
+          <definition>Petty thief; petty theft.</definition>
         </example>
       </examples>
     </entry_item>
@@ -62,7 +67,7 @@
       <dico>Lessing</dico>
       <unicode>ᠬᠣᠯᠠᠭᠠᠢ</unicode>
       <uighur>qulaγan</uighur>
-      <transcript>XULAΓAN </transcript>
+      <transcript>XULAΓAN</transcript>
       <definition>anc. plural of xulaγai, q. v.</definition>
       <page>983</page>
     </entry_item>
@@ -141,11 +146,11 @@
       <page>656</page>
       <examples>
         <example>
-          <uighur>qulaγai keǰike</uighur>
+          <unicode>ᠬᠤᠯᠠᠭᠠᠢ ᠺᠡᠵᠢᠺᠡ</unicode>
           <definition>n. The nape of the neck. The hindpart of the neck.</definition>
         </example>
         <example>
-          <uighur>qulaγai qudal</uighur>
+          <unicode>ᠬᠤᠯᠠᠭᠠᠢ ᠬᠤᠳᠠᠯ</unicode>
           <definition>Theft, stealing. Robbery.</definition>
         </example>
       </examples>
@@ -161,28 +166,28 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠯᠠᠭᠠᠢ</unicode>
       <cyrillic>ХУЛГАЙ</cyrillic>
-      <definition>1. 1) воровство, кража; зохиолын хулгай ном. плагиат; илт хулгай разбой; явный вор; морины хулгай конокрад; хулгай дээрэм / хулгай зэлгий / хулгай худал хорш. воровство, кража; грабёж; хулгай дээрэм хийх грабить; хулгай дээрэмчин грабитель, разбойник; хулгай мэдэгдэх / хулгай баригдах быть замеченным в краже; хулгай сэрэх / хулгай сэрдэх подозревать в краже; заявлять о краже; хулгай хийх воровать, красть, совершить кражу, заниматься воровством; хулгай худал хорш. обман, мошенничество; нечестный поступок; 2) смутьян; бунтовщик; 3) вор; бандит; ах хулгай хуучир. атаман воровской шайки; муу хулгай вор, бандит; цагаан намын хулгай түүх. белобандит; хулгай харгис бандит; 2. украдкой, скрытно, незаметно; хулгай нүдээр харах смотреть украдкой; хулгайгаар ирэх прийти незаметно; 3. 1) воровской; бүлэг хулгай воровская шайка; банда; 2) незаметный; хулгай зам незаметная тропа; † хулгай гэзэг бие.зүй. затылочная ямка, затылок; хулгай гэзэгний уг бие.зүй. граница волосатой части затылка и шеи; хулгай цэцэг ург. бородач. </definition>
+      <definition>1. 1) воровство, кража; зохиолын хулгай ном. плагиат; илт хулгай разбой; явный вор; морины хулгай конокрад; хулгай дээрэм / хулгай зэлгий / хулгай худал хорш. воровство, кража; грабёж; хулгай дээрэм хийх грабить; хулгай дээрэмчин грабитель, разбойник; хулгай мэдэгдэх / хулгай баригдах быть замеченным в краже; хулгай сэрэх / хулгай сэрдэх подозревать в краже; заявлять о краже; хулгай хийх воровать, красть, совершить кражу, заниматься воровством; хулгай худал хорш. обман, мошенничество; нечестный поступок; 2) смутьян; бунтовщик; 3) вор; бандит; ах хулгай хуучир. атаман воровской шайки; муу хулгай вор, бандит; цагаан намын хулгай түүх. белобандит; хулгай харгис бандит; 2. украдкой, скрытно, незаметно; хулгай нүдээр харах смотреть украдкой; хулгайгаар ирэх прийти незаметно; 3. 1) воровской; бүлэг хулгай воровская шайка; банда; 2) незаметный; хулгай зам незаметная тропа; † хулгай гэзэг бие.зүй. затылочная ямка, затылок; хулгай гэзэгний уг бие.зүй. граница волосатой части затылка и шеи; хулгай цэцэг ург. бородач.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠯᠠᠭᠠᠢ</unicode>
       <cyrillic>ХУЛГАЙН</cyrillic>
-      <definition>хулгай-н харьяал., 1) воровской; хулгайн анчин браконьер; хулгайн ин клептомания; хулгайн интэй хүн клептоман; хулгайн үүр воровской притон; 2) краденый; хулгайн уяа потайное место, где прячут украденный скот; хулгайн юм краденая вещь. </definition>
+      <definition>хулгай-н харьяал., 1) воровской; хулгайн анчин браконьер; хулгайн ин клептомания; хулгайн интэй хүн клептоман; хулгайн үүр воровской притон; 2) краденый; хулгайн уяа потайное место, где прячут украденный скот; хулгайн юм краденая вещь.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠯᠠᠭᠠᠢ</unicode>
       <cyrillic>ХУЛГАЙГААР</cyrillic>
-      <definition>хулгай-н үйлдэх., воровски, воровским способом, обходными путями, незаконно; хулгайгаар хил нэвтрэх незаконно переходить границу; хулгайгаар чагнах подслушивать; харилцуур утас хулгайгаар чагнах подслушивать чей-л. телефонный разговор. </definition>
+      <definition>хулгай-н үйлдэх., воровски, воровским способом, обходными путями, незаконно; хулгайгаар хил нэвтрэх незаконно переходить границу; хулгайгаар чагнах подслушивать; харилцуур утас хулгайгаар чагнах подслушивать чей-л. телефонный разговор.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хулгай</cyrillic>
-      <definition>1. Diebstahl m; ~ хийх einen Diebstahl begehen; stehlen (etw. -ын)
-2. Dieb m, Räuber m; Bandit m, Schurke m
+      <definition>1. Diebstahl m; ~ хийх einen Diebstahl begehen; stehlen (etw. -ын)&#13;
+2. Dieb m, Räuber m; Bandit m, Schurke m&#13;
 3. diebisch; heimlich; ~гаар ирэх heimlich kommen; ~ нүдээр харах verstohlenen Blicken</definition>
       <page>327</page>
     </entry_item>
@@ -194,9 +199,4 @@
       <page>726</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>Q5430</ref>
-    <ref>Q5437</ref>
-    <ref>Q5436</ref>
-  </derivatives>
 </entry>

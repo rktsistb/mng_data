@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2047">
   <head>
     <unicode>ᠺᠢᠯᠢᠨᠴᠡᠲᠥ</unicode>
@@ -50,7 +50,7 @@
       <page>613</page>
       <examples>
         <example>
-          <uighur>kilinčetü quruqai</uighur>
+          <unicode>ᠺᠢᠯᠢᠨᠴᠡᠲᠦ ᠬᠤᠷᠤᠬᠠᠢ</unicode>
           <definition>n. The scorpion.</definition>
         </example>
       </examples>
@@ -72,7 +72,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хилэнцэт</cyrillic>
-      <definition>1. sündhaft
+      <definition>1. sündhaft&#13;
+&#13;
 2.: ~ хорхой Zool Skorpion m</definition>
       <page>303</page>
     </entry_item>

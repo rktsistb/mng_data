@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C0897">
   <head>
     <unicode>ᠴᠠᠪᠠᠷ</unicode>
@@ -79,7 +79,7 @@
       <page>1295</page>
       <examples>
         <example>
-          <uighur>čeber iǰimdekei</uighur>
+          <unicode>ᠴᠡᠪᠡᠷ ᠢᠵᠢᠮᠳᠡᠺᠡᠢ</unicode>
           <definition>adj. Modest, bashful.</definition>
         </example>
       </examples>
@@ -108,7 +108,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>цэвэр</cyrillic>
-      <definition>1. rein, sauber; ordentlich, sorgfältig; ~ агаар saubere od frische Luft; ~ байдал Sauberkeit f; ~ бичиг saubere Schrift; ~ оёсон sauber od ordentlich genäht; ~ ус[ан] sauberes Wasser; ~ хуудас[ан] reine od unbeschriebene Seite; ~ явдал makellose od untadelige Angelegenheit; ариун ~ Hygiene f
+      <definition>1. rein, sauber; ordentlich, sorgfältig; ~ агаар saubere od frische Luft; ~ байдал Sauberkeit f; ~ бичиг saubere Schrift; ~ оёсон sauber od ordentlich genäht; ~ ус[ан] sauberes Wasser; ~ хуудас[ан] reine od unbeschriebene Seite; ~ явдал makellose od untadelige Angelegenheit; ариун ~ Hygiene f&#13;
 2. pur, rein; Hdl Netto-; ~ алт[ан] reines od pures Gold; ~ архи[н] reiner Alkohol; ~ бүтзэгдэхүүн Nettoprodukt n; ~ жин[э] Nettogewicht n; ~ орлого Nettobetrag m, Reineinkommen n</definition>
       <page>363</page>
     </entry_item>

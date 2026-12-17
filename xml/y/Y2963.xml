@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2963">
   <head>
     <unicode>ᠵᠢᠳᠭᠦᠯᠲᠡᠢ</unicode>
@@ -6,6 +6,12 @@
     <transcript2>yidgöldei</transcript2>
     <cyrillic>зүтгэлтэй</cyrillic>
   </head>
+  <see_also>
+    <ref>Y2965</ref>
+  </see_also>
+  <related_to>
+    <ref>Y2962</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -24,7 +30,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>ǰidgüldei</uighur>
+      <unicode>ᠵᠢᠳᠭᠦᠯᠳᠡᠢ</unicode>
       <definition>adj. Endeavouring. Inciting</definition>
       <page>1231</page>
     </entry_item>
@@ -55,10 +61,4 @@
       <page>292</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>Y2962</ref>
-  </related_to>
-  <see_also>
-    <ref>Y2965</ref>
-  </see_also>
 </entry>

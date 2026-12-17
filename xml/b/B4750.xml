@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4750">
   <head>
     <unicode>ᠪᠥᠺᠠᠷᠠᠺ</unicode>
@@ -52,6 +52,15 @@
       <cyrillic>бөөрөг</cyrillic>
       <definition>уулын хажуу этгээдийн дэвсэг хэлбэртэй газар.</definition>
       <page>99</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөөрөг</cyrillic>
+      <definition>1. hillock, hump, heap, &#13;
+элсэн бөөрөг sand hillock, wind-blown sand hill &#13;
+2. (мөсөнбөөрөг) hydro-laccolite (geog.) , &#13;
+§ олон жилийн цэвдэг бүхий нутагт газар доорхи ус ямагт их даралтанд орших тул гадаргын уян хатан, нимгэн хөлдсөн хэсгийг дээш түрж товойлон гажааж бөөрөг үүсгэх бөгөөд улмаар ан цав үүсгэж түүгээр ус олгойдон гарч хөлддөг. Ийм үзэгдлийг //Гидролакколит,/ нэрлэнэ subterranean water in areas of perennial permafrost is subject to great pressure and distorts flexible or thinly frozen parts of the surface ouwards to form hillocks. As time goes on cracks are produced through which water gushes and freezes. This phenomenon is called a "Hydrolaccolite"</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

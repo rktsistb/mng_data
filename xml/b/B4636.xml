@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4636">
   <head>
     <unicode>ᠪᠥᠺᠠᠰᠥ</unicode>
@@ -115,6 +115,20 @@
       <cyrillic>бөөс</cyrillic>
       <definition>хүн амьтны цусыг сорж амьдрах хорхой.</definition>
       <page>99</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөөс</cyrillic>
+      <definition>Louse, Lice, Sucking Louse (also Ширх) , &#13;
+Бэлэг эрхтний бөөс (see Намилзгана) , &#13;
+Ногооны бөөс(Ургамлын бөөс) Aphis, &#13;
+Нохой бөөс (see БүүрэгI.) , &#13;
+Толгойн бөөс Head Louse, &#13;
+Хувцасны бөөс Body Louse, &#13;
+Бөөсний баг Sucking Lice, Siphunculata, Anoplura,&#13;
+бөөсөн зах	flea market,&#13;
+бөөсөнд хутга гаргах	to take a sledgehammer to crack a nut</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

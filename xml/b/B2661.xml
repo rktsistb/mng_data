@@ -5,7 +5,8 @@
     <transcript>buγou</transcript>
     <transcript2>bogoo</transcript2>
     <cyrillic>бугуй</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B2660</ref>
   </see_also>
   <entries>
@@ -50,6 +51,15 @@
       <cyrillic>БУГУУ</cyrillic>
       <definition>яриа. бугуй-г үз.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бугуй</cyrillic>
+      <definition>wrist, forearm,&#13;
+бугуйн ороолт	archer's bracer, armguard,&#13;
+бугуйн цаг	(see цаг4.) &#13;
+бугуйнүе	wrist-joint,</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

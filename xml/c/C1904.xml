@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C1904">
   <head>
     <unicode>ᠴᠢᠯᠪᠠᠩ</unicode>
@@ -55,7 +55,7 @@
       <page>1324</page>
       <examples>
         <example>
-          <uighur>čilbang čaγan mori</uighur>
+          <unicode>ᠴᠢᠯᠪᠠᠩ ᠴᠠᠭᠠᠨ ᠮᠣᠷᠢ</unicode>
           <definition>n. A white horse with red nose.</definition>
         </example>
       </examples>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3214">
   <head>
     <unicode>ᠪᠣᠯᠠᠰᠢᠯᠠᠬᠣ</unicode>
@@ -55,6 +55,12 @@
       <cyrillic>булшлах</cyrillic>
       <definition>булш болгох, даршлах, хүүр булшлах.</definition>
       <page>107</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булшлах</cyrillic>
+      <definition>to bury, to inter</definition>
+      <page>67</page>
     </entry_item>
   </entries>
   <related_to>

@@ -3,8 +3,9 @@
   <head>
     <transcript>setgükü</transcript>
     <transcript2>sedgögö</transcript2>
-    <cyrillic> ᠰᠡᠳᠭᠥᠭᠥ</cyrillic>
-  </head><derivatives>
+    <cyrillic>ᠰᠡᠳᠭᠥᠭᠥ</cyrillic>
+  </head>
+  <derivatives>
     <ref>S2199</ref>
   </derivatives>
   <entries>
@@ -30,7 +31,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>sedkükü</uighur>
+      <unicode>ᠰᠡᠳᠺᠦᠺᠦ</unicode>
       <definition>To ride courier. To deliver dispatches.</definition>
       <page>1413</page>
     </entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4778">
   <head>
     <unicode>ᠪᠥᠺᠥᠰᠺᠢᠺᠥ</unicode>
@@ -62,6 +62,12 @@
       <cyrillic>бөхөсхийх</cyrillic>
       <definition>түр зуур бөхийх, нахисхийх.</definition>
       <page>101</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөхөсхийх</cyrillic>
+      <definition>to bend, to stoop</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C1611">
   <head>
     <unicode>ᠴᠢᠬᠲᠠᠭᠠᠯᠠᠬᠣ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>cigdagalago</transcript2>
     <cyrillic>чагтгалах</cyrillic>
   </head>
+  <related_to>
+    <ref>C1610</ref>
+  </related_to>
   <derivatives>
     <ref>C1612</ref>
     <ref>C1613</ref>
@@ -32,7 +35,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠴᠢᠬᠳᠠᠭᠠᠯᠠᠬᠤ</unicode>
-      <definition>1 garrotter: 
+      <definition>1 garrotter: &#13;
+&#13;
 2 attacher avec des cordes.</definition>
       <page>2182</page>
       <examples>
@@ -57,7 +61,7 @@
       <page>1317</page>
       <examples>
         <example>
-          <uighur>čiqdaγalan dabiraqu</uighur>
+          <unicode>ᠴᠢᠬᠳᠠᠭᠠᠯᠠᠨ ᠳᠠᠪᠢᠷᠠᠬᠤ</unicode>
           <definition>To climb up by a rope.</definition>
         </example>
       </examples>
@@ -84,7 +88,4 @@
       <page>811</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>C1610</ref>
-  </related_to>
 </entry>

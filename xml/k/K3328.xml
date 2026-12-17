@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K3328">
   <head>
     <unicode>ᠺᠥᠪᠡᠺᠥ</unicode>
@@ -10,6 +10,11 @@
     <ref>K3326</ref>
     <ref>K3327</ref>
   </see_also>
+  <derivatives>
+    <ref>K3341</ref>
+    <ref>K3344</ref>
+    <ref>K3346</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -40,7 +45,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠭᠦᠪᠡᠭᠦᠨ</unicode>
-      <definition>1 fils, garçon. jeune homme; 
+      <definition>1 fils, garçon. jeune homme; &#13;
+&#13;
 2 deux étoiles de la Colombe.</definition>
       <page>2576</page>
       <examples>
@@ -97,7 +103,7 @@
       <page>704</page>
       <examples>
         <example>
-          <uighur>köbegün üy-e</uighur>
+          <unicode>ᠺᠥᠪᠡᠭᠦᠨ ᠦᠶ ᠡ</unicode>
           <definition>n. Juniors. Inferiors.</definition>
         </example>
       </examples>
@@ -138,9 +144,4 @@
       <page>703</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>K3341</ref>
-    <ref>K3344</ref>
-    <ref>K3346</ref>
-  </derivatives>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="ZB170">
   <head>
     <cyrillic>бруцеллёз</cyrillic>
@@ -21,6 +21,12 @@
       <cyrillic>бруцеллёз</cyrillic>
       <definition>үе мөч, яс янгинаж шархирах өвчин; хонь, ямаа, үхэр, гахай зэрэг малд тохиолдож хээл хаяулдаг халдварт өвчний нэр; бас хүнд тусна; бруцеллёзоор өвдсөн мал.</definition>
       <page>101</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бруцеллёз</cyrillic>
+      <definition>brucellosis (Russ.)</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

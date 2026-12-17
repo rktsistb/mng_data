@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0910">
   <head>
     <unicode>ᠬᠠᠪ</unicode>
@@ -23,22 +23,22 @@
         <example>
           <unicode>ᠬᠠᠪ ᠬᠠᠯᠠᠭᠠᠨ</unicode>
           <transcript>-- xalaγan</transcript>
-          <definition> Extremely hot.</definition>
+          <definition>Extremely hot.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠪ ᠬᠠᠷ᠎ᠠ</unicode>
           <transcript>-- xar-a</transcript>
-          <definition> Entirely black.</definition>
+          <definition>Entirely black.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠪ ᠬᠠᠷᠠᠩᠭᠤᠢ</unicode>
           <transcript>-- xarangγui</transcript>
-          <definition> Pitch dark.</definition>
+          <definition>Pitch dark.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠪ ᠬᠠᠲᠠᠭᠤ</unicode>
           <transcript>-- xataγu</transcript>
-          <definition> Stone-hard.</definition>
+          <definition>Stone-hard.</definition>
         </example>
       </examples>
     </entry_item>
@@ -61,7 +61,7 @@
         <example>
           <unicode>ᠬᠠᠪ ᠺᠢᠪ</unicode>
           <transcript>-- kib</transcript>
-          <definition> Onomat. imitative of a dog's snapping at something.</definition>
+          <definition>Onomat. imitative of a dog's snapping at something.</definition>
         </example>
       </examples>
     </entry_item>
@@ -121,31 +121,31 @@
       <page>508</page>
       <examples>
         <example>
-          <uighur>qab</uighur>
+          <unicode>ᠬᠠᠪ</unicode>
           <definition>n. The shell of Abalone.</definition>
         </example>
         <example>
-          <uighur>qab noqai</uighur>
+          <unicode>ᠬᠠᠪ ᠨᠣᠬᠠᠢ</unicode>
           <definition>n. A lap-dog.</definition>
         </example>
         <example>
-          <uighur>qab qar-a</uighur>
+          <unicode>ᠬᠠᠪ ᠬᠠᠷ ᠠ</unicode>
           <definition>adj. Very black. Pitch dark.</definition>
         </example>
         <example>
-          <uighur>qab qarangγui</uighur>
+          <unicode>ᠬᠠᠪ ᠬᠠᠷᠠᠩᠭᠤᠢ</unicode>
           <definition>adj. Pitch dark.</definition>
         </example>
         <example>
-          <uighur>qab kib</uighur>
+          <unicode>ᠬᠠᠪ ᠺᠢᠪ</unicode>
           <definition>The sound of many barking dogs.</definition>
         </example>
         <example>
-          <uighur>qab ǰasal</uighur>
+          <unicode>ᠬᠠᠪ ᠵᠠᠰᠠᠯ</unicode>
           <definition>n. Curse. Imprecation. Conjuring.</definition>
         </example>
         <example>
-          <uighur>qab ǰiγusu</uighur>
+          <unicode>ᠬᠠᠪ ᠵᠢᠭᠤᠰᠤ</unicode>
           <definition>n. A species of clam. The pearl-oister. Oisters in general.</definition>
         </example>
       </examples>
@@ -154,14 +154,14 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠪ</unicode>
       <cyrillic>ХАВ</cyrillic>
-      <definition>VI ха-гаар эхлэсэн үгэнд хүч нэмэгдүүлэх сул үг (усилительная частица к словам с начальным “ха”); хав хагсуу совершенно сухой; хав халуун жаркий, прежаркий; хав хар совершенно чёрный, чёрный пречёрный; черным черно; хав харанхуй тьма кромешная, совершенно тёмный; хав харанхуйд в непроглядной глубокой темноте; хав харласан совершенно почерневший; хав хатуу твёрдый-претвёрдый; совершенно твёрдый. </definition>
+      <definition>VI ха-гаар эхлэсэн үгэнд хүч нэмэгдүүлэх сул үг (усилительная частица к словам с начальным “ха”); хав хагсуу совершенно сухой; хав халуун жаркий, прежаркий; хав хар совершенно чёрный, чёрный пречёрный; черным черно; хав харанхуй тьма кромешная, совершенно тёмный; хав харанхуйд в непроглядной глубокой темноте; хав харласан совершенно почерневший; хав хатуу твёрдый-претвёрдый; совершенно твёрдый.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠪ</unicode>
       <cyrillic>ХАВ</cyrillic>
-      <definition>VII аялга. 1) хап, звук хватания, кусания зубами (о собаке); хав хийж зуув хапнула, схватила зубами (о собаке); 2) хав хив авиа.дуур. арр-арр! (выражение звуков грызения, драки собак); 3) хав хав авиа.дуур. гав-гав (выражение звука собачьего лая). </definition>
+      <definition>VII аялга. 1) хап, звук хватания, кусания зубами (о собаке); хав хийж зуув хапнула, схватила зубами (о собаке); 2) хав хив авиа.дуур. арр-арр! (выражение звуков грызения, драки собак); 3) хав хав авиа.дуур. гав-гав (выражение звука собачьего лая).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

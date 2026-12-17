@@ -5,7 +5,8 @@
     <transcript>bulungdaqu</transcript>
     <transcript2>bolongdago</transcript2>
     <cyrillic>буландах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B3318</ref>
   </derivatives>
   <entries>
@@ -23,5 +24,15 @@
       <definition>быть, оказываться в углу.</definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буландах</cyrillic>
+      <definition>to be cornerways,&#13;
+буландан ажих	to observe out of the corner of the eyes</definition>
+      <page>66</page>
+    </entry_item>
   </entries>
-<related_to><ref>B3313</ref></related_to></entry>
+  <related_to>
+    <ref>B3313</ref>
+  </related_to>
+</entry>

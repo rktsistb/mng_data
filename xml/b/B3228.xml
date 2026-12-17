@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3228">
   <head>
     <unicode>ᠪᠣᠯᠠᠷᠠᠬᠣ</unicode>
@@ -80,6 +80,12 @@
       <cyrillic>булрах</cyrillic>
       <definition>1. хүнд хүчир ажлаас болж бие нозоорон эвгүйрэх; бие булрах;2. морь малын хөл ядарч туйлдан доголох; морь булрах.</definition>
       <page>106</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булрах</cyrillic>
+      <definition>to be exhausted, to be worn out, to be fagged out</definition>
+      <page>67</page>
     </entry_item>
   </entries>
 </entry>

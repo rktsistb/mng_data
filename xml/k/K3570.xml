@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K3570">
   <head>
     <unicode>ᠺᠥᠪᠴᠢ</unicode>
@@ -9,6 +9,13 @@
   <see_also>
     <ref>K3570a</ref>
   </see_also>
+  <derivatives>
+    <ref>K3571</ref>
+    <ref>K3573</ref>
+    <ref>K3575</ref>
+    <ref>K3578</ref>
+    <ref>K3582</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -71,8 +78,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠭᠦᠪᠴᠢ</unicode>
-      <definition>1 la corde de l'arc; corde d'instrument: 
-
+      <definition>1 la corde de l'arc; corde d'instrument: &#13;
+&#13;
 2 fil, enfilade, connexion, rangée, chaine</definition>
       <page>2580</page>
       <examples>
@@ -107,15 +114,15 @@
       <page>707</page>
       <examples>
         <example>
-          <uighur>kübčin</uighur>
+          <unicode>ᠺᠦᠪᠴᠢᠨ</unicode>
           <definition>All, The whole.</definition>
         </example>
         <example>
-          <uighur>kübčin ulus</uighur>
+          <unicode>ᠺᠦᠪᠴᠢᠨ ᠤᠯᠤᠰ</unicode>
           <definition>The whole people .</definition>
         </example>
         <example>
-          <uighur>kübčin bey-e</uighur>
+          <unicode>ᠺᠦᠪᠴᠢᠨ ᠪᠡᠶ ᠡ</unicode>
           <definition>The whole body.</definition>
         </example>
       </examples>
@@ -177,11 +184,4 @@
       <page>703</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>K3571</ref>
-    <ref>K3573</ref>
-    <ref>K3575</ref>
-    <ref>K3578</ref>
-    <ref>K3582</ref>
-  </derivatives>
 </entry>

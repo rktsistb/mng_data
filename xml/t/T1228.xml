@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T1228">
   <head>
     <unicode>ᠲᠠᠪᠲᠠᠢ</unicode>
@@ -22,7 +22,7 @@
         <example>
           <unicode>ᠲᠠᠪᠲᠠᠢ ᠬᠠᠳᠠᠭᠠᠰᠤ</unicode>
           <transcript>-- xadaγasu</transcript>
-          <definition> Nail with a head.</definition>
+          <definition>Nail with a head.</definition>
         </example>
       </examples>
     </entry_item>
@@ -38,12 +38,12 @@
         <example>
           <unicode>ᠲᠠᠪᠲᠠᠢ ᠰᠠᠭᠤᠳᠠᠯ</unicode>
           <transcript>-- saγudal</transcript>
-          <definition> Comfortable seat.</definition>
+          <definition>Comfortable seat.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠪᠲᠠᠢ ᠰᠠᠶᠢᠬᠠᠨ</unicode>
           <transcript>-- saixan</transcript>
-          <definition> Pleasant, comfortable.</definition>
+          <definition>Pleasant, comfortable.</definition>
         </example>
       </examples>
     </entry_item>
@@ -78,11 +78,11 @@
       <page>902</page>
       <examples>
         <example>
-          <uighur>tabdai qadaγasu</uighur>
+          <unicode>ᠲᠠᠪᠳᠠᠢ ᠬᠠᠳᠠᠭᠠᠰᠤ</unicode>
           <definition>Nails with heads.</definition>
         </example>
         <example>
-          <uighur>tabdai ǰaγum-a</uighur>
+          <unicode>ᠲᠠᠪᠳᠠᠢ ᠵᠠᠭᠤᠮ ᠠ</unicode>
           <definition>A splendid thing.</definition>
         </example>
       </examples>
@@ -91,7 +91,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠪᠲᠠᠢ</unicode>
       <cyrillic>ТАВТАЙ</cyrillic>
-      <definition>III 1) имеющий чуб, хохол; 2) отпускающий косу. </definition>
+      <definition>III 1) имеющий чуб, хохол; 2) отпускающий косу.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

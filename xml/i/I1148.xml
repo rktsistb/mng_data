@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="I1148">
   <head>
     <unicode>ᠢᠷᠣᠭᠠᠷ</unicode>
@@ -19,27 +19,27 @@
         <example>
           <unicode>ᠢᠷᠣᠭᠠᠷ ᠢ ᠢᠨᠤ ᠠᠭᠤᠳᠠᠯᠠᠬᠤ</unicode>
           <transcript>-- i inu aγudalaxu</transcript>
-          <definition> To investigate the deeper causes or reasons.</definition>
+          <definition>To investigate the deeper causes or reasons.</definition>
         </example>
         <example>
           <unicode>ᠢᠷᠣᠭᠠᠷ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Bottomless; incomprehensible, inscrutable.</definition>
+          <definition>Bottomless; incomprehensible, inscrutable.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠭᠠᠨ᠎ᠠ ᠎ᠶᠢᠨ ᠢᠷᠣᠭᠠᠷ</unicode>
           <transcript>baγan-a jin ---</transcript>
-          <definition> Pedestal or base of a column:</definition>
+          <definition>Pedestal or base of a column:</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠶᠢᠰᠢᠩ ᠤᠨ ᠢᠷᠣᠭᠠᠷ</unicode>
           <transcript>baising un --</transcript>
-          <definition> Foundation of a house.</definition>
+          <definition>Foundation of a house.</definition>
         </example>
         <example>
           <unicode>ᠲᠩᠷᠢ ᠎ᠶᠢᠨ ᠢᠷᠣᠭᠠᠷ</unicode>
           <transcript>tngri jin --</transcript>
-          <definition> Horizon.</definition>
+          <definition>Horizon.</definition>
         </example>
       </examples>
     </entry_item>
@@ -110,7 +110,7 @@
       <page>154</page>
       <examples>
         <example>
-          <uighur>iruγar-un ger</uighur>
+          <unicode>ᠢᠷᠤᠭᠠᠷ ᠤᠨ ᠭᠡᠷ</unicode>
           <definition>n. A house built behind the front—house.</definition>
         </example>
       </examples>
@@ -125,7 +125,7 @@
       <dico>lamrd</dico>
       <unicode>ᠢᠷᠣᠭᠠᠷ</unicode>
       <cyrillic>ЁРООР</cyrillic>
-      <definition>яриа. ёроол-ыг үз. </definition>
+      <definition>яриа. ёроол-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

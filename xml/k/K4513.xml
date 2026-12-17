@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K4513">
   <head>
     <unicode>ᠺᠥᠺᠡ</unicode>
@@ -88,79 +88,79 @@
       <page>707</page>
       <examples>
         <example>
-          <uighur>köke ebesü</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠡᠪᠡᠰᠦ</unicode>
           <definition>n. Hay</definition>
         </example>
         <example>
-          <uighur>köke nuqdurou</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠨᠤᠬᠳᠤᠷᠣᠤ</unicode>
           <definition>n. The ptarmigan or hazel-grouse.</definition>
         </example>
         <example>
-          <uighur>köke naγur</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠨᠠᠭᠤᠷ</unicode>
           <definition>n. Kuku nor. The province of Ch'inghai</definition>
         </example>
         <example>
-          <uighur>köke bayibang</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠪᠠᠶᠢᠪᠠᠩ</unicode>
           <definition>n. Blue vitriol.</definition>
         </example>
         <example>
-          <uighur>köke ber</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠪᠡᠷ</unicode>
           <definition>n. An ash-coloured pigeon</definition>
         </example>
         <example>
-          <uighur>köke buru</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠪᠤᠷᠤ</unicode>
           <definition>adj. Bluish-gray. Ash-coloured</definition>
         </example>
         <example>
-          <uighur>köke qan</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠬᠠᠨ</unicode>
           <definition>n. The moss or lichens on trees and stones.</definition>
         </example>
         <example>
-          <uighur>köke qadan qadaγ-a</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠬᠠᠳᠠᠨ ᠬᠠᠳᠠᠭ ᠠ</unicode>
           <definition>n. The wild pigeon</definition>
         </example>
         <example>
-          <uighur>köke qas</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠬᠠᠰ</unicode>
           <definition>n. The sapphire.</definition>
         </example>
         <example>
-          <uighur>köke keriy-e</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠺᠡᠷᠢᠶ ᠡ</unicode>
           <definition>n. The heron.</definition>
         </example>
         <example>
-          <uighur>köke qotan</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠬᠣᠲᠠᠨ</unicode>
           <definition>n. The Chinese city of Kweisui</definition>
         </example>
         <example>
-          <uighur>köke kürel</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠺᠦᠷᠡᠯ</unicode>
           <definition>n. Bronze.</definition>
         </example>
         <example>
-          <uighur>köke γalaγu</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠭᠠᠯᠠᠭᠤ</unicode>
           <definition>n. The kingfisher.</definition>
         </example>
         <example>
-          <uighur>köke mori</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠮᠣᠷᠢ</unicode>
           <definition>n. A bluish-grey horse,</definition>
         </example>
         <example>
-          <uighur>köke dekelei</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠳᠡᠺᠡᠯᠡᠢ</unicode>
           <definition>n. The heron. (Ardea cinaran)</definition>
         </example>
         <example>
-          <uighur>köke tngri</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠲᠩᠷᠢ</unicode>
           <definition>The blue sky.</definition>
         </example>
         <example>
-          <uighur>köke doqai</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠳᠣᠬᠠᠢ</unicode>
           <definition>A Mongolian book of history.</definition>
         </example>
         <example>
-          <uighur>köke türü</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠲᠦᠷᠦ</unicode>
           <definition>n. The horse-fly. A gad-fly.</definition>
         </example>
         <example>
-          <uighur>köke čekčekei</uighur>
+          <unicode>ᠺᠥᠺᠡ ᠴᠡᠺᠴᠡᠺᠡᠢ</unicode>
           <definition>n. The water-wagtail.</definition>
         </example>
       </examples>
@@ -189,7 +189,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠥᠺᠡ</unicode>
-      <definition>1 bleu, bleu foncé; 
+      <definition>1 bleu, bleu foncé; &#13;
+&#13;
 2 vert</definition>
       <page>2623</page>
       <examples>

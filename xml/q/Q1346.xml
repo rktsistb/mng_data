@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1346">
   <head>
     <unicode>ᠬᠠᠰᠢᠯᠠᠬ</unicode>
@@ -37,7 +37,7 @@
       <page>574</page>
       <examples>
         <example>
-          <uighur>qasilaq-un tariyalang</uighur>
+          <unicode>ᠬᠠᠰᠢᠯᠠᠬ ᠤᠨ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ</unicode>
           <definition>n. Leased arable land paid for by compulsory service.</definition>
         </example>
       </examples>
@@ -46,14 +46,14 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠰᠢᠯᠠᠬ</unicode>
       <cyrillic>ХАШЛАГ</cyrillic>
-      <definition>I ург. название плода горького на вкус. </definition>
+      <definition>I ург. название плода горького на вкус.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠰᠢᠯᠠᠬ</unicode>
       <cyrillic>ХАШЛАГ</cyrillic>
-      <definition>II хашлага-ыг үз. </definition>
+      <definition>II хашлага-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

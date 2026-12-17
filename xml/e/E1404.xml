@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="E1404">
   <head>
     <unicode>ᠡᠴᠦᠰ</unicode>
@@ -130,11 +130,11 @@
       <page>135</page>
       <examples>
         <example>
-          <uighur>ečüs degen</uighur>
+          <unicode>ᠡᠴᠦᠰ ᠳᠡᠭᠡᠨ</unicode>
           <definition>At the end. After all.</definition>
         </example>
         <example>
-          <uighur>ečüs-dür</uighur>
+          <unicode>ᠡᠴᠦᠰ ᠳ᠋‍‍ᠤ‍ᠷ</unicode>
           <definition>At the end. To the end.</definition>
         </example>
       </examples>

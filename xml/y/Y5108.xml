@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y5108">
   <head>
     <unicode>ᠵᠥᠪᠯᠡᠯ</unicode>
@@ -19,22 +19,22 @@
         <example>
           <unicode>ᠵᠥᠪᠯᠡᠯ ᠤᠨ ᠵᠠᠰᠠᠭ</unicode>
           <transcript>-- yn zasaγ</transcript>
-          <definition> Soviet government.</definition>
+          <definition>Soviet government.</definition>
         </example>
         <example>
           <unicode>ᠵᠥᠪᠯᠡᠯ ᠤᠨ ᠵᠠᠰᠠᠭᠲᠤ ᠬᠣᠯᠪᠤᠭᠠᠲᠤ ᠤᠯᠤᠰ</unicode>
           <transcript>-- yn zasaγtu xolbuγatu ulus</transcript>
-          <definition> Soviet Union.</definition>
+          <definition>Soviet Union.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠶᠢᠳ ᠎ᠨᠠᠷ ᠤᠨ ᠵᠥᠪᠯᠡᠯ</unicode>
-          <transcript>said nar un -- </transcript>
-          <definition> Council of ministers.</definition>
+          <transcript>said nar un --</transcript>
+          <definition>Council of ministers.</definition>
         </example>
         <example>
           <unicode>ᠦᠢᠯᠡᠳᠪᠦᠷᠢᠴᠢᠨ ᠤ ᠡᠪᠯᠡᠯ ᠤᠨ ᠲᠥᠪ ᠵᠥᠪᠯᠡᠯ</unicode>
-          <transcript>yiledbyricin y eblel yn tøb -- </transcript>
-          <definition> Central council of professional unions.</definition>
+          <transcript>yiledbyricin y eblel yn tøb --</transcript>
+          <definition>Central council of professional unions.</definition>
         </example>
       </examples>
     </entry_item>
@@ -59,11 +59,11 @@
       <page>1258</page>
       <examples>
         <example>
-          <uighur>ǰöblel-ün qural</uighur>
+          <unicode>ᠵᠥᠪᠯᠡᠯ ᠤᠨ ᠬᠤᠷᠠᠯ</unicode>
           <definition>n. Congress. A conference. A joint deliberation.</definition>
         </example>
         <example>
-          <uighur>ǰöblel-ün tusiyalda</uighur>
+          <unicode>ᠵᠥᠪᠯᠡᠯ ᠤᠨ ᠲᠤᠰᠢᠶᠠᠯᠳᠠ</unicode>
           <definition>n. A representative for a Congress or a conference</definition>
         </example>
       </examples>
@@ -79,14 +79,14 @@
       <dico>lamrd</dico>
       <unicode>ᠵᠥᠪᠯᠡᠯ</unicode>
       <cyrillic>ЗӨВЛӨЛ</cyrillic>
-      <definition>совет; Сайд нарын зөвлөл хуучир. Совет министров; тосгоны зөвлөл сельсовет; төрийн зөвлөл государственный совет; холбооны зөвлөл Совет союза; хотын зөвлөл городской совет; эрдмийн зөвлөл учёный совет. </definition>
+      <definition>совет; Сайд нарын зөвлөл хуучир. Совет министров; тосгоны зөвлөл сельсовет; төрийн зөвлөл государственный совет; холбооны зөвлөл Совет союза; хотын зөвлөл городской совет; эрдмийн зөвлөл учёный совет.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠵᠥᠪᠯᠡᠯ</unicode>
       <cyrillic>ЗӨВЛӨЛИЙН</cyrillic>
-      <definition>зөвлөл-ийн харьяал., советский; зөвлөлийн засаг түүх. советская власть, власть Советов; зөвлөлийн засагт советский. </definition>
+      <definition>зөвлөл-ийн харьяал., советский; зөвлөлийн засаг түүх. советская власть, власть Советов; зөвлөлийн засагт советский.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

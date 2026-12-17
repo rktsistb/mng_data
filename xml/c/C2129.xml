@@ -5,11 +5,13 @@
     <transcript>čičirekü</transcript>
     <transcript2>ciciregö</transcript2>
     <cyrillic>чичрэх</cyrillic>
-  </head><derivatives>
-    <ref>C2131</ref>
-  </derivatives><see_also>
+  </head>
+  <see_also>
     <ref>C1108</ref>
   </see_also>
+  <derivatives>
+    <ref>C2131</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -72,7 +74,7 @@
       <page>1332</page>
       <examples>
         <example>
-          <uighur>čičiren daγaǰin</uighur>
+          <unicode>ᠴᠢᠴᠢᠷᠡᠨ ᠳᠠᠭᠠᠵᠢᠨ</unicode>
           <definition>To shake violently from fear or cold.</definition>
         </example>
       </examples>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2659">
   <head>
     <unicode>ᠪᠣᠭᠣ</unicode>
@@ -139,6 +139,32 @@
       <cyrillic>буга /2</cyrillic>
       <definition>хорин дөрвөн хүүгээр хоёр бугыг хашин наадах тоглоом; буга тавих.</definition>
       <page>102</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буга /1</cyrillic>
+      <definition>Stag, &#13;
+Халиун Буга Red Deer, Cervus ela-phus,&#13;
+буга намнаач уу булга эгнээч үү	is it a boy or girl?,&#13;
+бугын хөшөө	(=бугын чулуу, бугын чулуун хөшөө) deer-stone (ancient standing stones with depictions of deer) ,&#13;
+бугын эвэр	antler,&#13;
+Бугын язгуур	Deer Family, Cetvidae</definition>
+      <page>64</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буга /2</cyrillic>
+      <definition>game of the type of "Fox and Geese",&#13;
+буга тавих	to play such a game</definition>
+      <page>64</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <definition>бугын зогдор	Birdsfoot Sedge, Carex pedi-formis&#13;
+бугын зуулт	(see Ихзул) &#13;
+бугын үндэс	Rhaponticum carthamnoides (see Ихзул) &#13;
+бугын цагаан	1. Anemone crinita (see Сэгсгэр Яргуйжин,Цагаан Яргуй) 2. Snowdrop Windflower, A. sylvestris</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

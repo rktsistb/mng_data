@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C2771">
   <head>
     <unicode>ᠴᠣᠬᠯᠠᠷᠠᠭᠣᠯᠬᠣ</unicode>
@@ -46,7 +46,7 @@
       <page>1343</page>
       <examples>
         <example>
-          <uighur>čuqlaraγulqu</uighur>
+          <unicode>ᠴᠤᠬᠯᠠᠷᠠᠭᠤᠯᠬᠤ ᠪᠠᠩᠭᠢ</unicode>
           <definition>n. Savings bank.</definition>
         </example>
       </examples>
@@ -68,7 +68,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>цугларуулах</cyrillic>
-      <definition>1. Kaus von цугларах
+      <definition>1. Kaus von цугларах&#13;
 2. versammeln, zusammenholen</definition>
       <page>360</page>
     </entry_item>

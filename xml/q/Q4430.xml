@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4430">
   <head>
     <unicode>ᠬᠣᠭᠣᠰᠣᠨ</unicode>
@@ -113,10 +113,14 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠬᠣᠭᠤᠰᠣᠨ</unicode>
-      <definition>1 le vide. espace vide, néant , nullité, rien, inanité, tout ca qui est depourvu de substance, immatérialité: vanité, futilité: 
-2 vide, qui n'est pas rempli, occupé, vain, futile, 
-3 absence, privation: 
-4 zéro: 
+      <definition>1 le vide. espace vide, néant , nullité, rien, inanité, tout ca qui est depourvu de substance, immatérialité: vanité, futilité: &#13;
+&#13;
+2 vide, qui n'est pas rempli, occupé, vain, futile, &#13;
+&#13;
+3 absence, privation: &#13;
+&#13;
+4 zéro: &#13;
+&#13;
 5 dans le bouddhisme cc qui est étranger à toutes les qualités de la matière ou de l'esprit; la réunion interne et la concentration de l'intelligence; l'état de l'existence la plus parfaitement vraie absolue; abstraction. idée. Existence absolue et ses formes.</definition>
       <page>876</page>
       <examples>
@@ -301,11 +305,11 @@
       <page>650</page>
       <examples>
         <example>
-          <uighur>quγusun-u düil</uighur>
+          <unicode>ᠬᠤᠭᠤᠰᠤᠨ ᠤ ᠳᠦᠢᠯ</unicode>
           <definition>Boundless. Priceless.</definition>
         </example>
         <example>
-          <uighur>quγusun činar</uighur>
+          <unicode>ᠬᠤᠭᠤᠰᠤᠨ ᠴᠢᠨᠠᠷ</unicode>
           <definition>Without. No characteristics. Nothingness. Attribute {Buddh.).</definition>
         </example>
       </examples>
@@ -334,9 +338,9 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хоосон</cyrillic>
-      <definition>1. Leere f; Tech Vakuum n
-2. leer, hohl; taub; übertr nichtig, sinnlos; umsonst; ~ ам ярих umg leere Phrasen dreschen; ~ гар ирэх mit leeren Händen kommen; ~ горьдлого illusorische Hoffnung; ~ зай Hohlraum m, Vakuum n; ~ сав[ан] leeres Gefäß; ~ санаа баримтлагч Idealist m; ~ сум[ан] Platzpatrone f; ~ тал leere Steppe; ~ үг[эн] leere Worte, Phrase f; ~ хий үзэгдэл Halluzination f; ~ хонох mit leerem Magen übernachten; ~ цай уух nur Tee trinken; ~ чулуулар taubes Gestein
-3. Armut f
+      <definition>1. Leere f; Tech Vakuum n&#13;
+2. leer, hohl; taub; übertr nichtig, sinnlos; umsonst; ~ ам ярих umg leere Phrasen dreschen; ~ гар ирэх mit leeren Händen kommen; ~ горьдлого illusorische Hoffnung; ~ зай Hohlraum m, Vakuum n; ~ сав[ан] leeres Gefäß; ~ санаа баримтлагч Idealist m; ~ сум[ан] Platzpatrone f; ~ тал leere Steppe; ~ үг[эн] leere Worte, Phrase f; ~ хий үзэгдэл Halluzination f; ~ хонох mit leerem Magen übernachten; ~ цай уух nur Tee trinken; ~ чулуулар taubes Gestein&#13;
+3. Armut f&#13;
 4. auch ~ нойтон mittellos, arm; ~ хүн Arme m, Besitzlose m; umg armer Schlucker; тэр хүн хоосорсон доо er ist leer ausgegangen</definition>
       <page>311</page>
     </entry_item>

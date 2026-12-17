@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2357">
   <head>
     <unicode>ᠺᠢᠮᠳᠠ</unicode>
@@ -43,7 +43,7 @@
       <page>612</page>
       <examples>
         <example>
-          <uighur>kimda medekü</uighur>
+          <unicode>ᠺᠢᠮᠳᠠ ᠮᠡᠳᠡᠺᠦ</unicode>
           <definition>To comprehend or understand easily.</definition>
         </example>
       </examples>
@@ -65,7 +65,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хямд</cyrillic>
-      <definition>1. billig; ~ үнэ niedriger Preis; ~ үнэтэй preiswert
+      <definition>1. billig; ~ үнэ niedriger Preis; ~ үнэтэй preiswert&#13;
 2. einfach, leicht</definition>
       <page>347</page>
     </entry_item>

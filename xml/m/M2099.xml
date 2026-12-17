@@ -5,11 +5,13 @@
     <transcript>möngkerükü</transcript>
     <transcript2>mönggerögö</transcript2>
     <cyrillic>мөнхрөх</cyrillic>
-  </head><derivatives>
-    <ref>M2100</ref>
-  </derivatives><see_also>
+  </head>
+  <see_also>
     <ref>M2097</ref>
   </see_also>
+  <derivatives>
+    <ref>M2100</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Kowalewski</dico>
@@ -32,7 +34,7 @@
       <page>871</page>
       <examples>
         <example>
-          <uighur>möngkerükü amuγulang</uighur>
+          <unicode>ᠮᠥᠩᠺᠡᠷᠦᠺᠦ ᠠᠮᠤᠭᠤᠯᠠᠩ</unicode>
           <definition>Eternal bliss.</definition>
         </example>
       </examples>

@@ -5,9 +5,11 @@
     <transcript>bulǰaγaraqu</transcript>
     <transcript2>bolcagarago</transcript2>
     <cyrillic>булзаарах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B3523</ref>
-  </derivatives><see_also>
+  </derivatives>
+  <see_also>
     <ref>B3541</ref>
   </see_also>
   <entries>
@@ -30,6 +32,13 @@
       <cyrillic>БУЛЗААРАХУЙ</cyrillic>
       <definition>уклонение.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булзаарах</cyrillic>
+      <definition>to get out of, to take back, &#13;
+ болгоомжгүй хэлсэн үг булзаарах to get out of a carelessly spoken word</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

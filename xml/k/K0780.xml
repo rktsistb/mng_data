@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K0780">
   <head>
     <unicode>ᠺᠠᠯᠪᠠᠷᠢᠯ</unicode>
@@ -31,7 +31,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠡᠯᠪᠡᠷᠢᠯ</unicode>
-      <definition>1 inclination, peuchement; 
+      <definition>1 inclination, peuchement; &#13;
+&#13;
 2 instabilité , inconstance.</definition>
       <page>2475</page>
       <examples>
@@ -60,7 +61,7 @@
       <page>593</page>
       <examples>
         <example>
-          <uighur>kelberil ügei</uighur>
+          <unicode>ᠺᠡᠯᠪᠡᠷᠢᠯ ᠦᠭᠡᠢ</unicode>
           <definition>adj. Inflexible. Firm. Unchangeable. Unmovable.</definition>
         </example>
       </examples>

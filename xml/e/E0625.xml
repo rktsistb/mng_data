@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="E0625">
   <head>
     <unicode>ᠡᠳ᠋</unicode>
@@ -288,48 +288,42 @@
       <page>128</page>
       <examples>
         <example>
-          <uighur>ed aγursun</uighur>
+          <unicode>ᠡᠳ᠋ ᠠᠭᠤᠷᠰᠤᠨ</unicode>
           <definition>n. Property, goods, stores. Goods of merchandise. Treasures.</definition>
         </example>
         <example>
-          <uighur>ed-ün küü</uighur>
+          <unicode>ᠡᠳ᠋ ᠤᠨ ᠺᠦᠦ</unicode>
           <definition>n. A market. A market-place. A store-house</definition>
         </example>
         <example>
-          <uighur>ed-ün kümün</uighur>
+          <unicode>ᠡᠳ᠋ ᠤᠨ ᠺᠦᠮᠦᠨ</unicode>
           <definition>n. A treasurer</definition>
         </example>
         <example>
-          <uighur>ed-ün taruγ-a</uighur>
+          <unicode>ᠡᠳ᠋ ᠤᠨ ᠲᠠᠷᠤᠭ ᠠ</unicode>
           <definition>n. A treasurer</definition>
         </example>
         <example>
-          <uighur>ed-ün ǰasaq</uighur>
+          <unicode>ᠡᠳ᠋ ᠤᠨ ᠵᠠᠰᠠᠬ</unicode>
           <definition>n. Treasury. Financial Department.</definition>
         </example>
         <example>
-          <uighur>ed-ün ǰasaq-un ǰurγan</uighur>
+          <unicode>ᠡᠳ᠋ ᠤᠨ ᠵᠠᠰᠠᠬ ᠤᠨ ᠵᠤᠷᠭᠠᠨ</unicode>
           <definition>n. Secretary of the Treasury</definition>
         </example>
         <example>
-          <uighur>ed-ün ǰurγan-u erkimelegsen</uighur>
+          <unicode>ᠡᠳ᠋ ᠤᠨ ᠵᠤᠷᠭᠠᠨ ᠤ ᠡᠷᠺᠢᠮᠡᠯᠡᠭᠰᠡᠨ</unicode>
           <definition>na Minister of the Board of Finance</definition>
         </example>
+        <example>
+          <unicode>ᠡᠳ᠋ ᠺᠦᠷᠦᠩᠭᠡ</unicode>
+          <definition>n. Possessions</definition>
+        </example>
+        <example>
+          <unicode>ᠡᠳ᠋ ᠲᠠᠸᠠᠷ</unicode>
+          <definition>n. Household furniture. Property. Goods. Merchandise.</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠡᠳ᠋</unicode>
-      <uighur>ed kürüngge</uighur>
-      <definition>n. Possessions</definition>
-      <page>131</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠡᠳ᠋</unicode>
-      <uighur>ed tavar</uighur>
-      <definition>n. Household furniture. Property. Goods. Merchandise.</definition>
-      <page>131</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>

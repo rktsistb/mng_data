@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3726">
   <head>
     <unicode>ᠪᠣᠵᠢᠺᠢᠨᠠᠬᠣ</unicode>
@@ -50,6 +50,14 @@
       <cyrillic>бужигнах</cyrillic>
       <definition>1. хийсч хөдлөх; тоос бужигнах;2. &lt;шилжсэн&gt;үймэн айсан хөдлөх; хүүхэд багачууд бужигнан наадаж байв; цуугилдан бужигнах хэрэг алга.</definition>
       <page>103</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бужигнах</cyrillic>
+      <definition>1. to swirl about, to swirl up, to fly about, &#13;
+тоос бужигнатал in a cloud of dust &#13;
+2. (бум бужигнах) to mill about, to bustle about, to romp</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

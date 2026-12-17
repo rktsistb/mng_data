@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T0012">
   <head>
     <unicode>ᠲᠠᠨ</unicode>
@@ -23,12 +23,12 @@
         <example>
           <unicode>ᠲᠠᠨ ᠳ᠋‍‍ᠤ‍ᠷ</unicode>
           <transcript>-- dur</transcript>
-          <definition> Dative-locative of ta, q.v.</definition>
+          <definition>Dative-locative of ta, q.v.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠨ ᠤ</unicode>
           <transcript>-- u</transcript>
-          <definition> Gen. of ta.</definition>
+          <definition>Gen. of ta.</definition>
         </example>
       </examples>
     </entry_item>
@@ -43,13 +43,13 @@
       <examples>
         <example>
           <unicode>ᠭᠡᠭᠡᠨ ᠎ ᠲᠠᠨ</unicode>
-          <transcript>gegen -- </transcript>
-          <definition> Your eminence (addressing a xubilγan, q.v.).</definition>
+          <transcript>gegen --</transcript>
+          <definition>Your eminence (addressing a xubilγan, q.v.).</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠶᠠᠨ ᠎ᠲᠠᠨ</unicode>
-          <transcript>nojan -- </transcript>
-          <definition> Your (or his) Highness; your (or his) Excellency.</definition>
+          <transcript>nojan --</transcript>
+          <definition>Your (or his) Highness; your (or his) Excellency.</definition>
         </example>
       </examples>
     </entry_item>
@@ -69,27 +69,27 @@
       <page>898</page>
       <examples>
         <example>
-          <uighur>tan nar</uighur>
+          <unicode>ᠲᠠᠨ ᠨᠠᠷ</unicode>
           <definition>You (plural Nom.case).</definition>
         </example>
         <example>
-          <uighur>tan-ača</uighur>
+          <unicode>ᠲᠠᠨ ᠠᠴᠠ</unicode>
           <definition>From you (sing.). (Taller, better, whiter, older etc. than you or yours.</definition>
         </example>
         <example>
-          <uighur>tan-i</uighur>
+          <unicode>ᠲᠠᠨ ᠢ</unicode>
           <definition>You (sing.Acc.case).</definition>
         </example>
         <example>
-          <uighur>tan-u</uighur>
+          <unicode>ᠲᠠᠨ ᠤ</unicode>
           <definition>Your (sing.).</definition>
         </example>
         <example>
-          <uighur>tan-luγ-a</uighur>
+          <unicode>ᠲᠠᠨ ᠯᠤᠭ ᠠ</unicode>
           <definition>Together with you.</definition>
         </example>
         <example>
-          <uighur>tan-iyar</uighur>
+          <unicode>ᠲᠠᠨ ᠢᠶᠠᠷ</unicode>
           <definition>By or through you.</definition>
         </example>
       </examples>
@@ -98,28 +98,28 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠨ</unicode>
       <cyrillic>ТАН</cyrillic>
-      <definition>I хоёрдугаар биеийн төлөөний үгийн ганц тооны үндэс Вы (основа вежливой формы местоимения второго лица единственного числа, употребляющаяся только в косвенных падежах, а также с послелогами и аффиксами множественного числа); би ахаас таныг асуусан я спросљл у (старшего) брата о Вас. </definition>
+      <definition>I хоёрдугаар биеийн төлөөний үгийн ганц тооны үндэс Вы (основа вежливой формы местоимения второго лица единственного числа, употребляющаяся только в косвенных падежах, а также с послелогами и аффиксами множественного числа); би ахаас таныг асуусан я спросљл у (старшего) брата о Вас.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠨ</unicode>
       <cyrillic>ТАНЫ</cyrillic>
-      <definition>та(н)-ы харьяал., вас, ваш,Ваш; таны бие Ваша особа, Вы; таны тэнд там у вас, около вас; энэ таны ном уу? Їта ваша кнљга? </definition>
+      <definition>та(н)-ы харьяал., вас, ваш,Ваш; таны бие Ваша особа, Вы; таны тэнд там у вас, около вас; энэ таны ном уу? Їта ваша кнљга?</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠨ</unicode>
       <cyrillic>ТАНЫХ</cyrillic>
-      <definition>что-лљбо ваше, лљчно вам принадлежащее; энэ минийх, тэр таных Їто – моё, то – ваше. </definition>
+      <definition>что-лљбо ваше, лљчно вам принадлежащее; энэ минийх, тэр таных Їто – моё, то – ваше.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠨ</unicode>
       <cyrillic>ТАНД</cyrillic>
-      <definition>та(н)-ы ө.о., вам, у вас; танд мөнгө бий юү? есть у вас деньги?; би танд энэ номыг дурсгая я дарю вам Їту кнљгу на память. </definition>
+      <definition>та(н)-ы ө.о., вам, у вас; танд мөнгө бий юү? есть у вас деньги?; би танд энэ номыг дурсгая я дарю вам Їту кнљгу на память.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

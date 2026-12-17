@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1445">
   <head>
     <unicode>ᠺᠠᠷ</unicode>
@@ -104,10 +104,16 @@
       <uighur>ker</uighur>
       <definition>How? As</definition>
       <page>596</page>
+      <examples>
+        <example>
+          <unicode>ᠺᠡᠷ ᠪᠦᠷᠦᠨ</unicode>
+          <definition>As it is or was.</definition>
+        </example>
+      </examples>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠺᠠᠷ</unicode>
+      <unicode>ᠺᠡᠷ ᠡ</unicode>
       <uighur>ker-e</uighur>
       <definition>n. The crow. The youngsters said to feed their parents.</definition>
       <page>596</page>
@@ -117,13 +123,6 @@
           <definition>n. A roebuck. A male antelope.</definition>
         </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠺᠠᠷ</unicode>
-      <uighur>ker bürün</uighur>
-      <definition>As it is or was.</definition>
-      <page>600</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>

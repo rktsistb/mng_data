@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3286">
   <head>
     <unicode>ᠪᠣᠯᠢᠶᠠᠯᠳᠣᠭᠠᠨ</unicode>
@@ -43,6 +43,12 @@
       <cyrillic>булаалдаан</cyrillic>
       <definition>мөргөлдөөн, тэмцэлдээн; хэний зөв, хэний буруу болохыг булаалдан ярилцав; эд агуурс булаалдан тэмцэв.</definition>
       <page>104</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булаалдаан</cyrillic>
+      <definition>dispute, quarrel, argument</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

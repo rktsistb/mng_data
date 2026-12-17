@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3247">
   <head>
     <unicode>ᠪᠣᠯᠢᠬᠠᠶᠢᠯᠠᠴᠠᠬᠣ</unicode>
@@ -38,6 +38,12 @@
       <cyrillic>булхайцах</cyrillic>
       <definition>булхайч байдал гаргах, башир арга заль хэрэглэх.</definition>
       <page>107</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булхайцах</cyrillic>
+      <definition>(see булхайлахI.)</definition>
+      <page>67</page>
     </entry_item>
   </entries>
 </entry>

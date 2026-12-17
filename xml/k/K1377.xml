@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1377">
   <head>
     <unicode>ᠺᠠᠶᠢᠰᠺᠠᠺᠥ</unicode>
@@ -34,10 +34,14 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠡᠶᠢᠰᠺᠡᠺᠦ ~ ᠻᠢᠳᠡᠯᠺᠡᠺᠦ</unicode>
-      <definition>1 mouvoir, remuer, ébranler, agiter: 
-2 dissiper en l'air, disperser, jeter çà et là; renverser: 
-3 lancer avec une fronde; 
-4 vanner, nettoyer avec le van: 
+      <definition>1 mouvoir, remuer, ébranler, agiter: &#13;
+&#13;
+2 dissiper en l'air, disperser, jeter çà et là; renverser: &#13;
+&#13;
+3 lancer avec une fronde; &#13;
+&#13;
+4 vanner, nettoyer avec le van: &#13;
+&#13;
 5 confisquer.</definition>
       <page>2440</page>
       <examples>
@@ -78,7 +82,7 @@
       <page>577</page>
       <examples>
         <example>
-          <uighur>keyisken tobdolqu</uighur>
+          <unicode>ᠺᠡᠶᠢᠰᠺᠡᠨ ᠲᠣᠪᠳᠣᠯᠬᠤ</unicode>
           <definition>v.i. To gallop swiftly</definition>
         </example>
       </examples>
@@ -100,8 +104,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хийсгэх</cyrillic>
-      <definition>1. Kaus von хийсэх
-2. [fort-, weg]wehen, [fort-, weg]blasen; салхи цаас хийсгэв der Wind blies das Papier fort
+      <definition>1. Kaus von хийсэх&#13;
+2. [fort-, weg]wehen, [fort-, weg]blasen; салхи цаас хийсгэв der Wind blies das Papier fort&#13;
 3. übertr vergeuден, verschwenden; хийсгэн талах ausplündern, berauben; хорөнгийн нь ~ Vermögen verschwenden</definition>
       <page>302</page>
     </entry_item>

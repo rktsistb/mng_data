@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B5031">
   <head>
     <unicode>ᠪᠥᠷᠲᠥᠺᠠᠷ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>бөртгөр</cyrillic>
       <definition>холоос бүдэг, өчүүхэн үзэгдэж байгаа юм; тэр нэг бөртгөр юм байна.</definition>
       <page>100</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөртгөр</cyrillic>
+      <definition>blurred, fuzzy, indistinct</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

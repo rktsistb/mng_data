@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2835">
   <head>
     <unicode>ᠪᠣᠬᠰᠢᠮᠠᠯ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>бугшмал</cyrillic>
       <definition>бугших үйлийн нэр; бугшмал хэрэг; бугшмал хөрөнгө.</definition>
       <page>102</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бугшмал</cyrillic>
+      <definition>hidden, concealed</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

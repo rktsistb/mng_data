@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4808">
   <head>
     <unicode>ᠪᠥᠺᠥᠺᠠᠷ</unicode>
@@ -61,6 +61,12 @@
       <cyrillic>бөхгөр</cyrillic>
       <definition>бөгтөр, бөгцгөр, бөхийсөн.</definition>
       <page>100</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөхгөр</cyrillic>
+      <definition>bent over, bent forward</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

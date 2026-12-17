@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K4961">
   <head>
     <unicode>ᠺᠥᠷᠢ</unicode>
@@ -56,19 +56,19 @@
       <page>727</page>
       <examples>
         <example>
-          <uighur>küri-yin egür</uighur>
+          <unicode>ᠺᠦᠷᠢ ᠎ᠶᠢᠨ ᠡᠭᠦᠷ</unicode>
           <definition>n. The cocoons of the silkworm.</definition>
         </example>
         <example>
-          <uighur>küri quruqai</uighur>
+          <unicode>ᠺᠦᠷᠢ ᠬᠤᠷᠤᠬᠠᠢ</unicode>
           <definition>The silkworm, moth or any caterpillar that weaves cocoons.</definition>
         </example>
         <example>
-          <uighur>küri ökin tegüü</uighur>
+          <unicode>ᠺᠦᠷᠢ ᠥᠺᠢᠨ ᠲᠡᠭᠦᠦ</unicode>
           <definition>The younger sister of one's wife</definition>
         </example>
         <example>
-          <uighur>küri degüü</uighur>
+          <unicode>ᠺᠦᠷᠢ ᠳᠡᠭᠦᠦ</unicode>
           <definition>The younger brother of one's wife.</definition>
         </example>
       </examples>
@@ -111,7 +111,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠦᠷᠢ</unicode>
-      <definition>1 un bassin avec le manche
+      <definition>1 un bassin avec le manche&#13;
+&#13;
 2 le mûrier blanc</definition>
       <page>2637</page>
       <examples>

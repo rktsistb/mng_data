@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3450">
   <head>
     <unicode>ᠪᠣᠯᠪᠠᠷᠠᠢ</unicode>
@@ -34,6 +34,12 @@
       <cyrillic>булбарай</cyrillic>
       <definition>1. зөөлөн, хатуу болоогүй;2. өсч торниж гүйцээгүй, балчир; булбарай хүүхэд; булбарай биетэй.</definition>
       <page>105</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булбарай</cyrillic>
+      <definition>tender, soft</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

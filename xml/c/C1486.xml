@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C1486">
   <head>
     <unicode>ᠴᠢᠩᠬ ᠠ</unicode>
@@ -44,9 +44,12 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠴᠢᠩᠬᠠ</unicode>
-      <definition>1 éloigné, de très loin; 
-2 dissemblable. très différent ; 
-3 plus profond que. les autres; 
+      <definition>1 éloigné, de très loin; &#13;
+&#13;
+2 dissemblable. très différent ; &#13;
+&#13;
+3 plus profond que. les autres; &#13;
+&#13;
 4 spacieux, étendu.</definition>
       <page>2139</page>
       <examples>
@@ -69,23 +72,20 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠴᠢᠩᠬᠠ</unicode>
+      <unicode>ᠴᠢᠩᠬ ᠠ</unicode>
       <uighur>čingq-a</uighur>
       <definition>Distant. Widely stretched or spread. Universal</definition>
       <page>1305</page>
       <examples>
         <example>
-          <uighur>čingq-a öber-e</uighur>
+          <unicode>ᠴᠢᠩᠬ ᠠ ᠥᠪᠡᠷ ᠡ</unicode>
           <definition>Altogether different. Greatly different.</definition>
         </example>
+        <example>
+          <unicode>ᠴᠢᠩᠬ ᠠ ᠪᠤᠷᠤᠭᠤ</unicode>
+          <definition>Universal wrongs. Everywhere spread evil.</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠴᠢᠩᠬᠠ</unicode>
-      <uighur>čingq-a buruγu</uighur>
-      <definition>Universal wrongs. Everywhere spread evil.</definition>
-      <page>1305</page>
     </entry_item>
     <entry_item>
       <dico>Chinese</dico>

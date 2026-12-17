@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K3937">
   <head>
     <unicode>ᠺᠥᠯ</unicode>
@@ -219,10 +219,14 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠭᠦᠯ</unicode>
-      <definition>1 pied; jambe: 
-2 pied d'une table, étai, étançon : 
-3 base, fondement, soutien: 
-4 aclion, exécution: 
+      <definition>1 pied; jambe: &#13;
+&#13;
+2 pied d'une table, étai, étançon : &#13;
+&#13;
+3 base, fondement, soutien: &#13;
+&#13;
+4 aclion, exécution: &#13;
+&#13;
 5 vers</definition>
       <page>2596</page>
       <examples>
@@ -363,43 +367,43 @@
       <page>719</page>
       <examples>
         <example>
-          <uighur>köl uγuur</uighur>
+          <unicode>ᠺᠥᠯ ᠤᠭᠤᠤᠷ</unicode>
           <definition>A pestle worked with the foot, used to hull rice.</definition>
         </example>
         <example>
-          <uighur>köl-ün ola</uighur>
+          <unicode>ᠺᠥᠯ ᠤᠨ ᠣᠯᠠ</unicode>
           <definition>n. The sole of the foot.</definition>
         </example>
         <example>
-          <uighur>köl-ün üsügei</uighur>
+          <unicode>ᠺᠥᠯ ᠤᠨ ᠦᠰᠦᠭᠡᠢ</unicode>
           <definition>n. The heel of the foot.</definition>
         </example>
         <example>
-          <uighur>köl-ün baγubči</uighur>
+          <unicode>ᠺᠥᠯ ᠤᠨ ᠪᠠᠭᠤᠪᠴᠢ</unicode>
           <definition>n. Foot bracelet.</definition>
         </example>
         <example>
-          <uighur>köl-ünn döngge</uighur>
+          <unicode>ᠺᠥᠯ ᠤᠨ ᠳᠥᠩᠭᠡ</unicode>
           <definition>n. A heavy piece of wood serving as manacles or fetters.</definition>
         </example>
         <example>
-          <uighur>köl-ün silbi</uighur>
+          <unicode>ᠺᠥᠯ ᠤᠨ ᠰᠢᠯᠪᠢ</unicode>
           <definition>n. The shin-bone, tibia</definition>
         </example>
         <example>
-          <uighur>köl bukirqaqu</uighur>
+          <unicode>ᠺᠥᠯ ᠪᠤᠺᠢᠷᠬᠠᠬᠤ</unicode>
           <definition>To kneel down on one knee.</definition>
         </example>
         <example>
-          <uighur>köl küntü</uighur>
+          <unicode>ᠺᠥᠯ ᠺᠦᠨᠲᠦ</unicode>
           <definition>Pregnant, with child.</definition>
         </example>
         <example>
-          <uighur>köl debkilkekü</uighur>
+          <unicode>ᠺᠥᠯ ᠳᠡᠪᠺᠢᠯᠺᠡᠺᠦ</unicode>
           <definition>To dash the feet against each other (feeling cold or getting rid of dust).</definition>
         </example>
         <example>
-          <uighur>köl dabsiqu</uighur>
+          <unicode>ᠺᠥᠯ ᠳᠠᠪᠰᠢᠬᠤ</unicode>
           <definition>To step with the feet.</definition>
         </example>
       </examples>
@@ -456,10 +460,10 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хөл[эн]</cyrillic>
-      <definition>1. Anat Bein n, Fuß m; Wild Lauf m; Gegenstand Stativ n, Basis f, Fuß m; ~ гар Anat Gliedmaßen Pl; ~ бөмбөг[эн] Fußball m; ~ бөмбөгчин Fußballspieler m; ~ ачин суух mit übereinandergeschlagenen Beinen sitzen; ~ жиих die Füße ausstrecken; ~ мэдэн гүйх laufen, was die Beine hergeben; ~ нийлүүлэн явах im Gleichschritt gehen; ~ нүцгэн barfuß, barfüßig; ~ өвчтэй fußkrank; ~ сайтайрах ein Bein od einen Fuß verlieren; ~ бүүнь ~ Gewehrstütze f; гүүрний ~ Brückenpfeiler m; малын ~ Viehbestand m; оёдлын ~ машин Nähmaschine mit Fußantrieb; хийм эл ~ Bein- od Fußprothese f; ширээний ~ Tischbein n
-2. übertr u. idiom: ~ алдах
-1. den Boden unter den Füßen verlieren
-2. aus dem Gleichschritt kommen; Halt verlieren; verdattert sein; ~ алдсан гол ein tiefer Fluß; ~ болох sich besondere Umstände machen; ~ бо-хирохгүй ständig auf den Beinen sein (wörtl die Beine nicht einknicken); ~ газар хүрэхгүй im siebenten Himmel sein (wörtl die Füße berühren nicht die Erde); ~ гишгэх auf die Füße treten (jmdm. -ын); дороонд хүрэх erwachsen werden (wörtl die Füße reichen an die Steigbügel); дуужлэх od залалгах юм[ан] Fortbewegungsmittel n; ~ хөнгөн leichtfüßig, beschwingt; ~ хөнгөрөх Freudensprünge machen; in Stimmung kommen (wörtl leichte Beine bekommen); ~ хүнд байх (wörtl schwere Beine haben); ~д нь суух jmdm. an der Nase herumführen (wörtl jmdm. auf den Füßen sitzen); ~өө олох Gleichschritt wiederfinden; auf die Beine kommen
+      <definition>1. Anat Bein n, Fuß m; Wild Lauf m; Gegenstand Stativ n, Basis f, Fuß m; ~ гар Anat Gliedmaßen Pl; ~ бөмбөг[эн] Fußball m; ~ бөмбөгчин Fußballspieler m; ~ ачин суух mit übereinandergeschlagenen Beinen sitzen; ~ жиих die Füße ausstrecken; ~ мэдэн гүйх laufen, was die Beine hergeben; ~ нийлүүлэн явах im Gleichschritt gehen; ~ нүцгэн barfuß, barfüßig; ~ өвчтэй fußkrank; ~ сайтайрах ein Bein od einen Fuß verlieren; ~ бүүнь ~ Gewehrstütze f; гүүрний ~ Brückenpfeiler m; малын ~ Viehbestand m; оёдлын ~ машин Nähmaschine mit Fußantrieb; хийм эл ~ Bein- od Fußprothese f; ширээний ~ Tischbein n&#13;
+2. übertr u. idiom: ~ алдах&#13;
+1. den Boden unter den Füßen verlieren&#13;
+2. aus dem Gleichschritt kommen; Halt verlieren; verdattert sein; ~ алдсан гол ein tiefer Fluß; ~ болох sich besondere Umstände machen; ~ бо-хирохгүй ständig auf den Beinen sein (wörtl die Beine nicht einknicken); ~ газар хүрэхгүй im siebenten Himmel sein (wörtl die Füße berühren nicht die Erde); ~ гишгэх auf die Füße treten (jmdm. -ын); дороонд хүрэх erwachsen werden (wörtl die Füße reichen an die Steigbügel); дуужлэх od залалгах юм[ан] Fortbewegungsmittel n; ~ хөнгөн leichtfüßig, beschwingt; ~ хөнгөрөх Freudensprünge machen; in Stimmung kommen (wörtl leichte Beine bekommen); ~ хүнд байх (wörtl schwere Beine haben); ~д нь суух jmdm. an der Nase herumführen (wörtl jmdm. auf den Füßen sitzen); ~өө олох Gleichschritt wiederfinden; auf die Beine kommen&#13;
 3. Bewegung f, Getümmel n, Panik f; ~ хорио[н] Quarantäne f; Ausgangssperre f; ~ хөдөлгөөн lebhaftes Treiben, Betrieb m; гудамжинд ~ ихтэй auf der Straße ist viel Verkehr</definition>
       <page>318</page>
     </entry_item>

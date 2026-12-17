@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K3573">
   <head>
     <unicode>ᠺᠥᠪᠴᠢᠳᠡᠺᠥ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>göbcidegö</transcript2>
     <cyrillic>хөвчдөх</cyrillic>
   </head>
+  <related_to>
+    <ref>K3570</ref>
+  </related_to>
   <derivatives>
     <ref>K3574</ref>
     <ref>K3572</ref>
@@ -30,12 +33,12 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠭᠦᠪᠴᠢᠳᠡᠺᠦ</unicode>
-      <definition>1 carder (la laine, le coton): 
-
-2 battre ou pincer un instrument à corde: 
-
-3 tordre, corder: 
-
+      <definition>1 carder (la laine, le coton): &#13;
+&#13;
+2 battre ou pincer un instrument à corde: &#13;
+&#13;
+3 tordre, corder: &#13;
+&#13;
 4 étrangler qn.</definition>
       <page>2581</page>
       <examples>
@@ -60,7 +63,7 @@
       <page>707</page>
       <examples>
         <example>
-          <uighur>kübčiden alaqu</uighur>
+          <unicode>ᠺᠦᠪᠴᠢᠳᠡᠨ ᠠᠯᠠᠬᠤ</unicode>
           <definition>To kill by wrapping a rope around the neck and twisting.</definition>
         </example>
       </examples>
@@ -75,8 +78,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хөвчдөх</cyrillic>
-      <definition>1. zu waldreich zu sein
-2. Wolle, Haar auflockern, mit einem Spezialkamm bearbeiten
+      <definition>1. zu waldreich zu sein&#13;
+2. Wolle, Haar auflockern, mit einem Spezialkamm bearbeiten&#13;
 3.: хөвчлон алах alt strangulieren, erdrosseln</definition>
       <page>316</page>
     </entry_item>
@@ -95,7 +98,4 @@
       <page>703</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>K3570</ref>
-  </related_to>
 </entry>

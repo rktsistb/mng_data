@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K3150">
   <head>
     <unicode>ᠺᠥᠨᠵᠢᠳ</unicode>
@@ -26,7 +26,7 @@
       <page>815</page>
       <examples>
         <example>
-          <uighur>künǰid-ün tusun</uighur>
+          <unicode>ᠺᠦᠨᠵᠢᠳ ᠤᠨ ᠲᠤᠰᠤᠨ</unicode>
           <definition>n. The sesame oil.</definition>
         </example>
       </examples>
@@ -42,14 +42,14 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠥᠨᠵᠢᠳ</unicode>
       <cyrillic>ХҮНЖИД</cyrillic>
-      <definition>ург. кунжут; гүнжид-ийг үз. </definition>
+      <definition>ург. кунжут; гүнжид-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠺᠥᠨᠵᠢᠳ</unicode>
       <cyrillic>ХҮНЖДИЙН</cyrillic>
-      <definition>хүнжид-ийн харьяал., кунжутный; хүнждийн тос кунжутное масло; хүнждийн үр кунжутное семя; хүнждийн цэцэг кунжутный цветок. </definition>
+      <definition>хүнжид-ийн харьяал., кунжутный; хүнждийн тос кунжутное масло; хүнждийн үр кунжутное семя; хүнждийн цэцэг кунжутный цветок.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

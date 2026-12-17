@@ -5,7 +5,8 @@
     <transcript>mögeresü</transcript>
     <transcript2>mögeresö</transcript2>
     <cyrillic>мөгөөрс</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>M2321</ref>
   </see_also>
   <entries>
@@ -66,7 +67,7 @@
       <page>873</page>
       <examples>
         <example>
-          <uighur>möngresün quγulai</uighur>
+          <unicode>ᠮᠥᠩᠷᠡᠰᠦᠨ ᠬᠤᠭᠤᠯᠠᠢ</unicode>
           <definition>n. The trachea, the windpipe</definition>
         </example>
       </examples>

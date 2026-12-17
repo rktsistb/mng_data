@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2923">
   <head>
     <unicode>ᠺᠥᠥ</unicode>
@@ -22,11 +22,11 @@
         <example>
           <unicode>ᠴᠡᠪᠡᠷ ᠠᠰᠢᠭ ᠺᠥᠥ</unicode>
           <transcript>ceber asiγ --</transcript>
-          <definition> Net profit.</definition>
+          <definition>Net profit.</definition>
         </example>
         <example>
           <unicode>ᠮᠥᠩᠭᠦᠨ ᠤ ᠺᠥᠥ ᠲᠥᠯᠦᠺᠦ</unicode>
-          <transcript>mønssyn v -- tølyky </transcript>
+          <transcript>mønssyn v -- tølyky</transcript>
           <definition>To pay interest</definition>
         </example>
       </examples>
@@ -43,12 +43,12 @@
         <example>
           <unicode>ᠺᠥᠥ ᠰᠠᠩ</unicode>
           <transcript>-- sang</transcript>
-          <definition> Treasury</definition>
+          <definition>Treasury</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠩ ᠺᠥᠥ ᠎ᠶᠢ ᠪᠠᠶᠢᠴᠠᠭᠠᠭᠴᠢ</unicode>
           <transcript>sang -- ji baicaγaγci</transcript>
-          <definition> Inspector of finance, auditor.</definition>
+          <definition>Inspector of finance, auditor.</definition>
         </example>
       </examples>
     </entry_item>
@@ -73,7 +73,7 @@
       <page>696</page>
       <examples>
         <example>
-          <uighur>küü sang</uighur>
+          <unicode>ᠺᠦᠦ ᠰᠠᠩ</unicode>
           <definition>A store-house of supplies for a prince, a banner or a Buddhist temple</definition>
         </example>
       </examples>
@@ -82,28 +82,28 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠥᠥ</unicode>
       <cyrillic>ХҮҮ</cyrillic>
-      <definition>I 1) сын, мальчик; дитя; отрок; залуу хүү парень; миний хүү мой сын; өргөмөл хүү приёмный сын; хаан хүү царевич; сын хана; хойт хүү / дагавар хүү пасынок; хуурай хүү приёмный сын, неродной сын; хүү төрөх родить сына; хүү охин хорш. дети; хүү охин хоёр / хүү хүүхэн хоёр мальчик и девочка; хүүгийн сав хуучир., анаг. матка; 2) слуга; 3) яриа. желанный, любимый; † хүү өнгө сыновние цвета (смешанные и оттеночные). </definition>
+      <definition>I 1) сын, мальчик; дитя; отрок; залуу хүү парень; миний хүү мой сын; өргөмөл хүү приёмный сын; хаан хүү царевич; сын хана; хойт хүү / дагавар хүү пасынок; хуурай хүү приёмный сын, неродной сын; хүү төрөх родить сына; хүү охин хорш. дети; хүү охин хоёр / хүү хүүхэн хоёр мальчик и девочка; хүүгийн сав хуучир., анаг. матка; 2) слуга; 3) яриа. желанный, любимый; † хүү өнгө сыновние цвета (смешанные и оттеночные).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠺᠥᠥ</unicode>
       <cyrillic>ХҮҮ</cyrillic>
-      <definition>II процент; прирост; цэвэр ашиг хүү чистый доход; гүйлгээний хүү процент с оборота; хүү авах взимать проценты; мөнгөн хүү төлөх платить проценты; хүү хувь процент; хүүтэй мөнгө ссуженные под проценты деньги; үлэмж хүүтэй өр долг, по которому приходится платить высокие проценты. </definition>
+      <definition>II процент; прирост; цэвэр ашиг хүү чистый доход; гүйлгээний хүү процент с оборота; хүү авах взимать проценты; мөнгөн хүү төлөх платить проценты; хүү хувь процент; хүүтэй мөнгө ссуженные под проценты деньги; үлэмж хүүтэй өр долг, по которому приходится платить высокие проценты.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠺᠥᠥ</unicode>
       <cyrillic>ХҮҮГҮЙ</cyrillic>
-      <definition>I не имеющий сына. </definition>
+      <definition>I не имеющий сына.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠺᠥᠥ</unicode>
       <cyrillic>ХҮҮГҮЙ</cyrillic>
-      <definition>II беспроцентный; хүүгүй зээл беспроцентный заём. </definition>
+      <definition>II беспроцентный; хүүгүй зээл беспроцентный заём.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

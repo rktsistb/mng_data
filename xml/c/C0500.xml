@@ -9,13 +9,12 @@
   <entries>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠴᠠᠯᠺᠢᠮᠠ</unicode>
-      <uighur>čalkim-a</uighur>
+      <unicode>ᠴᠠᠯᠺᠢᠮ ᠠ</unicode>
       <definition>n. A rope. Snares for catching horses</definition>
       <page>1286</page>
       <examples>
         <example>
-          <uighur>čalkim-a uqdoluqu</uighur>
+          <unicode>ᠴᠠᠯᠺᠢᠮ ᠠ ᠤᠬᠳᠣᠯᠤᠬᠤ</unicode>
           <definition>v.t. To cut a five colour string which has been tied around a sick person. Used by Buddhist priests to cure sick persons.</definition>
         </example>
       </examples>
@@ -31,7 +30,7 @@
       <dico>lamrd</dico>
       <unicode>ᠴᠠᠯᠺᠢᠮᠠ</unicode>
       <cyrillic>ЦАЛГИМ</cyrillic>
-      <definition>брызгающий; бьющий о берег (о волнах). </definition>
+      <definition>брызгающий; бьющий о берег (о волнах).</definition>
       <page>0</page>
     </entry_item>
   </entries>

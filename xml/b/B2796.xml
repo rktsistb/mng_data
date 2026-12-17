@@ -5,7 +5,8 @@
     <transcript>buγuči</transcript>
     <transcript2>bogoci</transcript2>
     <cyrillic>бугач</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B2795</ref>
   </see_also>
   <entries>
@@ -15,6 +16,12 @@
       <cyrillic>БУГАЧ</cyrillic>
       <definition>оленевод.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бугачин</cyrillic>
+      <definition>deer-handler</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

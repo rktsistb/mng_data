@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K0708">
   <head>
     <unicode>ᠺᠠᠯᠠᠺᠠᠢ</unicode>
@@ -41,8 +41,10 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠡᠯᠡᠺᠡᠢ</unicode>
-      <definition>1 muet, qui ne saurait parler: 
-2 bégaiement, balbutiement : 
+      <definition>1 muet, qui ne saurait parler: &#13;
+&#13;
+2 bégaiement, balbutiement : &#13;
+&#13;
 3 sot, stupide</definition>
       <page>2473</page>
       <examples>
@@ -79,7 +81,7 @@
       <page>591</page>
       <examples>
         <example>
-          <uighur>kelekei seren-e</uighur>
+          <unicode>ᠺᠡᠯᠡᠺᠡᠢ ᠰᠡᠷᠡᠨ ᠡ</unicode>
           <definition>n. The tuberose. The lily.</definition>
         </example>
       </examples>
@@ -101,7 +103,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хэлгий</cyrillic>
-      <definition>1. stumm; ~ хүн Stumme m; ~ цэцэг Bot Hyazinthe f
+      <definition>1. stumm; ~ хүн Stumme m; ~ цэцэг Bot Hyazinthe f&#13;
 2. stammelnd, stockend, lallend; ~ хэлэх stammeln, lallen; mit schwerer Zunge sprechen</definition>
       <page>341</page>
     </entry_item>

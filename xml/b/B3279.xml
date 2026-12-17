@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3279">
   <head>
     <unicode>ᠪᠣᠯᠢᠶᠠᠬᠣ</unicode>
@@ -136,6 +136,20 @@
       <cyrillic>булиах</cyrillic>
       <definition>булаах.</definition>
       <page>106</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булаах</cyrillic>
+      <definition>(булаан авах) to rob, to capture, to take over, to hijack, &#13;
+нисэх онгоц булаан эзлэгч hijacker, &#13;
+нисэх онгоц булаан эзлэх to hijack a plane, &#13;
+харийн булаан эзлэгч foreign occupier, &#13;
+§ түмэн олны хайр хүндэтгэлийг булаажээ gained the love and respect of the masses&#13;
+булаан эзлэгч	occupier,&#13;
+булаан эзлэлт	occupation,&#13;
+булаан эзлэх	to take over, to hijack, to occupy,&#13;
+булаан эзэгнэх	to take over, to hijack, to occupy,</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

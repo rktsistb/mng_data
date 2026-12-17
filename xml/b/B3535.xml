@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3535">
   <head>
     <unicode>ᠪᠣᠯᠴᠠᠶᠢᠬᠣ</unicode>
@@ -43,6 +43,12 @@
       <cyrillic>булцайх</cyrillic>
       <definition>булцгар болох, булцайж харагдах.</definition>
       <page>107</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булцайх</cyrillic>
+      <definition>to be plump, to be well-rounded, to be swollen</definition>
+      <page>67</page>
     </entry_item>
   </entries>
 </entry>

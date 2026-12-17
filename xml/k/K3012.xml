@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K3012">
   <head>
     <unicode>ᠺᠥᠨᠳᠡᠯᠡᠨ</unicode>
@@ -76,8 +76,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠭᠦᠨᠳᠡᠯᠡᠨ</unicode>
-      <definition>1 à travers. horizontalement: 
-
+      <definition>1 à travers. horizontalement: &#13;
+&#13;
 2 de côté.</definition>
       <page>2566</page>
       <examples>
@@ -126,15 +126,15 @@
       <page>700</page>
       <examples>
         <example>
-          <uighur>kündelen biskigür</uighur>
+          <unicode>ᠺᠦᠨᠳᠡᠯᠡᠨ ᠪᠢᠰᠺᠢᠭᠦᠷ</unicode>
           <definition>n. A flute.</definition>
         </example>
         <example>
-          <uighur>kündelen ker</uighur>
+          <unicode>ᠺᠦᠨᠳᠡᠯᠡᠨ ᠺᠡᠷ</unicode>
           <definition>n. A store-room.</definition>
         </example>
         <example>
-          <uighur>kündelen kümün</uighur>
+          <unicode>ᠺᠦᠨᠳᠡᠯᠡᠨ ᠺᠦᠮᠦᠨ</unicode>
           <definition>n. A middle -man. A go-between. A mediator. An intercessor.</definition>
         </example>
       </examples>

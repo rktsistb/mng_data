@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S2159">
   <head>
     <unicode>ᠰᠠᠲᠠᠷᠺᠠᠢ</unicode>
@@ -19,7 +19,7 @@
         <example>
           <unicode>ᠰᠠᠲᠠᠷᠺᠠᠢ ᠤᠷᠤᠭᠤᠯ</unicode>
           <transcript>-- uruγul</transcript>
-          <definition> Harelip, split lip.</definition>
+          <definition>Harelip, split lip.</definition>
         </example>
       </examples>
     </entry_item>
@@ -44,7 +44,7 @@
       <page>1411</page>
       <examples>
         <example>
-          <uighur>sederkei uruγul</uighur>
+          <unicode>ᠰᠡᠳᠡᠷᠺᠡᠢ ᠤᠷᠤᠭᠤᠯ</unicode>
           <definition>Hare-lipped</definition>
         </example>
       </examples>
@@ -60,13 +60,13 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠲᠠᠷᠺᠠᠢ</unicode>
       <cyrillic>СЭТЭРХИЙ</cyrillic>
-      <definition>1. 1) трещина; щель; щербина; 2) выемка, вырез; углубление; надрез; засмал замын сэтэрхий выемка вдоль шоссе; уулын сэтэрхий седловина (в горном хребте); сэтэрхий онь надрез, вырез; далангийн сэтэрхийг бөглөх заделать прорыв в плотине; 2. 1) разбитый; треснувший, прорванный, пробитый, с пробоиной; сэтэрхий аяга чашка с отбитыми краями; сэтэрхий зүүгий нь хүртэл авах обобрать до нитки; сэтэрхий тэвнэ ч авахгүй не брать даже булавки (клятва); 2) разрезанный; разорванный; сэтэрхий уруул заячья губа; сэтэрхий уруултай имеющий рваную губу; с заячьей губой. </definition>
+      <definition>1. 1) трещина; щель; щербина; 2) выемка, вырез; углубление; надрез; засмал замын сэтэрхий выемка вдоль шоссе; уулын сэтэрхий седловина (в горном хребте); сэтэрхий онь надрез, вырез; далангийн сэтэрхийг бөглөх заделать прорыв в плотине; 2. 1) разбитый; треснувший, прорванный, пробитый, с пробоиной; сэтэрхий аяга чашка с отбитыми краями; сэтэрхий зүүгий нь хүртэл авах обобрать до нитки; сэтэрхий тэвнэ ч авахгүй не брать даже булавки (клятва); 2) разрезанный; разорванный; сэтэрхий уруул заячья губа; сэтэрхий уруултай имеющий рваную губу; с заячьей губой.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>сэтэрхий</cyrillic>
-      <definition>1. Einschnitt m; Bruchstelle f; Riß m
+      <definition>1. Einschnitt m; Bruchstelle f; Riß m&#13;
 2. zersprungen; eingerissen; ~ аяга[н] eine Tasse mit Sprung; ~ уруул aufgesprungene Lippen</definition>
       <page>213</page>
     </entry_item>

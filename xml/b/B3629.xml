@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3629">
   <head>
     <unicode>ᠪᠣᠮᠪᠠ</unicode>
@@ -115,6 +115,16 @@
       <cyrillic>бумба /2</cyrillic>
       <definition>бунхан.</definition>
       <page>107</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бумба</cyrillic>
+      <definition>1. urn, ritual vessel, &#13;
+чандарт бумба funerary urn &#13;
+2.i. cupping-glass, ii. cupping &#13;
+3. main body of a stupa&#13;
+бумба тавих	to cup (by applying a heated cupping vessel to the skin)</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T7598">
   <head>
     <unicode>ᠳᠤᠷ ᠠ</unicode>
@@ -220,23 +220,23 @@
       <page>1124</page>
       <examples>
         <example>
-          <uighur>dor-a ügei</uighur>
+          <unicode>ᠳᠣᠷ ᠠ ᠦᠭᠡᠢ</unicode>
           <definition>Unwilling. Disliking. Unwillingly.</definition>
         </example>
         <example>
-          <uighur>dor-a ber</uighur>
+          <unicode>ᠳᠣᠷ ᠠ ᠪᠡᠷ</unicode>
           <definition>At will. Voluntarily. Freely. Pleasing oneself. Let (himg-aake his course. Your convenience. As (you) like it.</definition>
         </example>
         <example>
-          <uighur>dor-a buliqu</uighur>
+          <unicode>ᠳᠣᠷ ᠠ ᠪᠤᠯᠢᠬᠤ</unicode>
           <definition>To lose one's courage. To feel indisposed.</definition>
         </example>
         <example>
-          <uighur>dor-a buliγulqu</uighur>
+          <unicode>ᠳᠣᠷ ᠠ ᠪᠤᠯᠢᠭᠤᠯᠬᠤ</unicode>
           <definition>v.t. To cause a person to loathe a thing. To disgust a person with something.</definition>
         </example>
         <example>
-          <uighur>dor-a bulildai</uighur>
+          <unicode>ᠳᠣᠷ ᠠ ᠪᠤᠯᠢᠯᠳᠠᠢ</unicode>
           <definition>Against. Repugnant. Disgusting. Loathsome.</definition>
         </example>
       </examples>
@@ -265,7 +265,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>дур</cyrillic>
-      <definition>1. Wille m; Wunsch m; Lust f; ~ гутах Abneigung f (gegen -д); ~ зоргоороо аашлах eigenmächtig od willkürlich handeln; ~ татам sympathisch, nett; ~ татах locken, reizen (jmdm. -ын); ~ хeдлeх Anregung f; ~ хүрэх Lust bekommen (zu tun =ах); ~ хүсэл Lust f, Verlangen n; Neigung f (zu -ын); ~ шуналдаа автах einer Versuchung erliegen
+      <definition>1. Wille m; Wunsch m; Lust f; ~ гутах Abneigung f (gegen -д); ~ зоргоороо аашлах eigenmächtig od willkürlich handeln; ~ татам sympathisch, nett; ~ татах locken, reizen (jmdm. -ын); ~ хeдлeх Anregung f; ~ хүрэх Lust bekommen (zu tun =ах); ~ хүсэл Lust f, Verlangen n; Neigung f (zu -ын); ~ шуналдаа автах einer Versuchung erliegen&#13;
+&#13;
 2. Zuneigung f, Sympathie f; ~ булаам entzückend; ~ булаах bezaubern; verführen (jmdm. -ын)</definition>
       <page>99</page>
     </entry_item>

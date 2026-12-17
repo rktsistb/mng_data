@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2632">
   <head>
     <unicode>ᠪᠣᠬ</unicode>
@@ -99,6 +99,13 @@
       <cyrillic>буг</cyrillic>
       <definition>1. мухар сүсэгтэн, үхсэний хойно хүний сүнс холдож эс чадвал буг болох мэд үздэг ажээ;буг чөтгөр&lt;хорш&gt;;2. тээр тойв болон ад үзэгдэх юм.</definition>
       <page>102</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буг</cyrillic>
+      <definition>(буг чөтгөр, буг шулам) ghost, demon,&#13;
+буг шүглэх	to haunt</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

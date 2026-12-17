@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3835">
   <head>
     <unicode>ᠪᠣᠶᠢᠮᠠᠩ</unicode>
@@ -42,6 +42,12 @@
       <cyrillic>буйман</cyrillic>
       <definition>хөзрийн зүрхэн хэлбэртэй зураг; буйман улаан; бундан ч гэнэ.</definition>
       <page>104</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буйман</cyrillic>
+      <definition>hearts (cards)</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S2196">
   <head>
-    <unicode> ᠰᠡᠳᠭᠥᠯ</unicode>
+    <unicode>ᠰᠡᠳᠭᠥᠯ</unicode>
     <transcript>setgül</transcript>
     <transcript2>sedgöl</transcript2>
     <cyrillic>сэтгүүл</cyrillic>
@@ -19,28 +19,28 @@
         <example>
           <unicode>ᠰᠡᠳᠭᠥᠯ ᠳᠣᠪᠲᠤᠯᠭᠠᠬᠤ</unicode>
           <transcript>-- dobtulγaxu</transcript>
-          <definition> To dispatch a messenger</definition>
+          <definition>To dispatch a messenger</definition>
         </example>
         <example>
           <unicode>ᠰᠡᠳᠭᠥᠯ ᠤᠨ ᠡᠷᠺᠢᠯᠡᠭᠴᠢ</unicode>
           <transcript>--- yn erkllegci</transcript>
-          <definition> Editor of a journal.</definition>
+          <definition>Editor of a journal.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠷ᠎ᠠ ᠎ᠶᠢᠨ ᠰᠡᠳᠭᠥᠯ</unicode>
-          <transcript>sar-a jin -- </transcript>
-          <definition> Monthly journal, magazine.</definition>
+          <transcript>sar-a jin --</transcript>
+          <definition>Monthly journal, magazine.</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠰᠠᠭ ᠤᠨ ᠭᠠᠵᠠᠷ ᠤᠨ ᠠᠯᠪᠠᠨ ᠤ ᠰᠡᠳᠭᠥᠯ</unicode>
           <transcript>zasaγ un γazar un alban u --</transcript>
-          <definition> Government bulletin</definition>
+          <definition>Government bulletin</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
-      <unicode> ᠰᠡᠳᠭᠥᠯ</unicode>
+      <unicode>ᠰᠡᠳᠭᠥᠯ</unicode>
       <uighur>sedgül</uighur>
       <transcript>SEDKYL</transcript>
       <definition>game as sedgyl</definition>
@@ -60,20 +60,20 @@
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
-      <unicode> ᠰᠡᠳᠭᠥᠯ</unicode>
+      <unicode>ᠰᠡᠳᠭᠥᠯ</unicode>
       <uighur>setgül</uighur>
       <definition>ein Kurier, Expresser</definition>
       <page>351</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode> ᠰᠡᠳᠭᠥᠯ</unicode>
+      <unicode>ᠰᠡᠳᠭᠥᠯ</unicode>
       <uighur>sedkül</uighur>
       <definition>n. A publication. A newspaper. A letter. A courier, a letter-carrier. Express.</definition>
       <page>1413</page>
       <examples>
         <example>
-          <uighur>sedkül dobdolaqu</uighur>
+          <unicode>ᠰᠡᠳᠺᠦᠯ ᠳᠣᠪᠳᠣᠯᠠᠬᠤ</unicode>
           <definition>The galloping of a courier when announcing a victory.</definition>
         </example>
       </examples>
@@ -87,23 +87,23 @@
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
-      <unicode> ᠰᠡᠳᠭᠥᠯ</unicode>
+      <unicode>ᠰᠡᠳᠭᠥᠯ</unicode>
       <cyrillic>СЭТГҮҮЛ</cyrillic>
-      <definition>I журнал; засгийн газрын албан сэтгүүл правительственный вестник, официальный журнал; багш нарын сэтгүүл учительский журнал; гадаадын сэтгүүл ревю; зурагтай сэтгүүл журнал с иллюстрациями; кино сэтгүүл киножурнал; сар тутмын сэтгүүл ежемесячный журнал; сонин сэтгүүл периодическая печать (үгчил. газеты и журналы); пресса; журналистика; сэтгүүл захих подписаться на журнал; сэтгүүл захисан хүн подписчик на журнал. </definition>
+      <definition>I журнал; засгийн газрын албан сэтгүүл правительственный вестник, официальный журнал; багш нарын сэтгүүл учительский журнал; гадаадын сэтгүүл ревю; зурагтай сэтгүүл журнал с иллюстрациями; кино сэтгүүл киножурнал; сар тутмын сэтгүүл ежемесячный журнал; сонин сэтгүүл периодическая печать (үгчил. газеты и журналы); пресса; журналистика; сэтгүүл захих подписаться на журнал; сэтгүүл захисан хүн подписчик на журнал.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
-      <unicode> ᠰᠡᠳᠭᠥᠯ</unicode>
+      <unicode>ᠰᠡᠳᠭᠥᠯ</unicode>
       <cyrillic>СЭТГҮҮЛ</cyrillic>
-      <definition>II хуучир. курьер, эстафета; герольд; сэтгүүл довтолгох посылать эстафету, курьера; сэтгүүл тэмээ почтовый верблюд, на котором ездили курьеры. </definition>
+      <definition>II хуучир. курьер, эстафета; герольд; сэтгүүл довтолгох посылать эстафету, курьера; сэтгүүл тэмээ почтовый верблюд, на котором ездили курьеры.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
-      <unicode> ᠰᠡᠳᠭᠥᠯ</unicode>
+      <unicode>ᠰᠡᠳᠭᠥᠯ</unicode>
       <cyrillic>СЭТГҮҮЛИЙН</cyrillic>
-      <definition>сэтгүүл-ийн харьяал., журнальный; сэтгүүлийн дугаар номер журнала; сэтгүүлийн эрхлэгч редактор журнала. </definition>
+      <definition>сэтгүүл-ийн харьяал., журнальный; сэтгүүлийн дугаар номер журнала; сэтгүүлийн эрхлэгч редактор журнала.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

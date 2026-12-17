@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2256">
   <head>
     <unicode>ᠵᠡᠺᠥᠨ</unicode>
@@ -99,10 +99,10 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠵᠡᠭᠦᠨ ~ ᠵᠡᠦ ~ ᠵᠡᠭᠦᠦ</unicode>
-      <definition>1 aiguille: 
-
-2 gauche (S.savya:): 
-
+      <definition>1 aiguille: &#13;
+&#13;
+2 gauche (S.savya:): &#13;
+&#13;
 3 oriental, d'orient, d'est.</definition>
       <page>2320</page>
       <examples>
@@ -163,31 +163,31 @@
       <page>1204</page>
       <examples>
         <example>
-          <uighur>ǰegün edeked</uighur>
+          <unicode>ᠵᠡᠭᠦᠨ ᠡᠳᠡᠺᠡᠳ</unicode>
           <definition>The left side. On the left</definition>
         </example>
         <example>
-          <uighur>ǰegün uruqsi</uighur>
+          <unicode>ᠵᠡᠭᠦᠨ ᠤᠷᠤᠬᠰᠢ</unicode>
           <definition>Towards south-east.</definition>
         </example>
         <example>
-          <uighur>ǰegün-ü sübe</uighur>
+          <unicode>ᠵᠡᠭᠦᠨ ᠤ ᠰᠦᠪᠡ</unicode>
           <definition>n. The eye of a needle.</definition>
         </example>
         <example>
-          <uighur>ǰegün qoyisi</uighur>
+          <unicode>ᠵᠡᠭᠦᠨ ᠬᠣᠶᠢᠰᠢ</unicode>
           <definition>Towards north-east</definition>
         </example>
         <example>
-          <uighur>ǰegün γar</uighur>
+          <unicode>ᠵᠡᠭᠦᠨ ᠭᠠᠷ</unicode>
           <definition>The left hand. A Mongolian banner (tribe) near Altai Mountain. Also a Mongolian banner (tribe) near Paotow.</definition>
         </example>
         <example>
-          <uighur>ǰegün desi</uighur>
+          <unicode>ᠵᠡᠭᠦᠨ ᠳᠡᠰᠢ</unicode>
           <definition>Towards the east.</definition>
         </example>
         <example>
-          <uighur>ǰegün ǰüg</uighur>
+          <unicode>ᠵᠡᠭᠦᠨ ᠵᠦᠭ</unicode>
           <definition>The eastern quarter,</definition>
         </example>
       </examples>
@@ -223,7 +223,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>зүүн</cyrillic>
-      <definition>1. Ost-, östlich; ~ аймтгүй die östlichen Bezirke; ~ зур Osten m, Orient m; ~ зүгт im Osten, östlich; ~ тийш[зэ] nach Osten; ~ урд südöstlich; ~ хойд nordöstlich
+      <definition>1. Ost-, östlich; ~ аймтгүй die östlichen Bezirke; ~ зур Osten m, Orient m; ~ зүгт im Osten, östlich; ~ тийш[зэ] nach Osten; ~ урд südöstlich; ~ хойд nordöstlich&#13;
 2. link[s, -е, -er]; ~ гар linke Hand; ~ гарт linker Hand, auf der linken Seite</definition>
       <page>129</page>
     </entry_item>

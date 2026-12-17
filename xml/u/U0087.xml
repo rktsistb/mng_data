@@ -5,11 +5,10 @@
     <transcript>our</transcript>
     <transcript2>oor</transcript2>
     <cyrillic>уур</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>A0967</ref>
-  
     <ref>U0781</ref>
-  
     <ref>U0086</ref>
   </see_also>
   <entries>
@@ -25,17 +24,17 @@
         <example>
           <unicode>ᠣᠣᠷ ᠮᠥᠩᠭᠡ</unicode>
           <transcript>-- møngge</transcript>
-          <definition> A big birthmark.</definition>
+          <definition>A big birthmark.</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠮᠦᠨ ᠤ ᠣᠣᠷ</unicode>
           <transcript>kymyn y --</transcript>
-          <definition> Goiter</definition>
+          <definition>Goiter</definition>
         </example>
         <example>
           <unicode>ᠮᠣᠳᠤᠨ ᠣᠣᠷ</unicode>
-          <transcript>modun -- </transcript>
-          <definition> An excrescence onatree.</definition>
+          <transcript>modun --</transcript>
+          <definition>An excrescence onatree.</definition>
         </example>
       </examples>
     </entry_item>
@@ -51,7 +50,7 @@
         <example>
           <unicode>ᠣᠣᠷ ᠮᠣᠩᠭᠤᠯ</unicode>
           <transcript>-- mongγul</transcript>
-          <definition> Purely Mongolian.</definition>
+          <definition>Purely Mongolian.</definition>
         </example>
       </examples>
     </entry_item>
@@ -67,7 +66,7 @@
         <example>
           <unicode>ᠣᠣᠷ ᠮᠡᠩᠭᠡ</unicode>
           <transcript>-- mengge</transcript>
-          <definition> Big dark red birthmark.</definition>
+          <definition>Big dark red birthmark.</definition>
         </example>
       </examples>
     </entry_item>
@@ -79,11 +78,11 @@
       <page>170</page>
       <examples>
         <example>
-          <uighur>our mengge</uighur>
+          <unicode>ᠣᠤᠷ ᠮᠡᠩᠭᠡ</unicode>
           <definition>(o)n. A mole. A large birth-mark.</definition>
         </example>
         <example>
-          <uighur>our mongγol</uighur>
+          <unicode>ᠣᠤᠷ ᠮᠣᠩᠭᠣᠯ</unicode>
           <definition>True or pure Mongol.</definition>
         </example>
       </examples>
@@ -92,7 +91,7 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠣᠷ</unicode>
       <cyrillic>УУР</cyrillic>
-      <definition>IV : уур мэнгэ хорш. оор мэнгэ-ийг үз. </definition>
+      <definition>IV : уур мэнгэ хорш. оор мэнгэ-ийг үз.</definition>
       <page>0</page>
     </entry_item>
   </entries>

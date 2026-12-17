@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K4402">
   <head>
     <unicode>ᠺᠥᠴᠢᠷ</unicode>
@@ -61,7 +61,7 @@
       <page>738</page>
       <examples>
         <example>
-          <uighur>küčir kereg</uighur>
+          <unicode>ᠺᠦᠴᠢᠷ ᠺᠡᠷᠡᠭ</unicode>
           <definition>A difficult matter.</definition>
         </example>
       </examples>
@@ -83,7 +83,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠦᠴᠢᠷ</unicode>
-      <definition>1 difficile, pénible, grave, dangereux;
+      <definition>1 difficile, pénible, grave, dangereux;&#13;
+&#13;
 2 la peste</definition>
       <page>2614</page>
       <examples>

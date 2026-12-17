@@ -5,9 +5,9 @@
     <transcript>örigü</transcript>
     <transcript2>örigö</transcript2>
     <cyrillic>өрүү</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>O1873</ref>
-  
     <ref>O1906</ref>
   </see_also>
   <entries>
@@ -25,7 +25,7 @@
       <page>286</page>
       <examples>
         <example>
-          <uighur>ürigüü ügei</uighur>
+          <unicode>ᠦᠷᠢᠭᠦᠦ ᠦᠭᠡᠢ</unicode>
           <definition>adj. Deceitless. Not false. Without injustice. Generous</definition>
         </example>
       </examples>

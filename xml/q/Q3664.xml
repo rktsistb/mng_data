@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3664">
   <head>
     <unicode>ᠬᠠᠷᠴᠠᠭᠠᠢ</unicode>
@@ -21,13 +21,13 @@
       <examples>
         <example>
           <unicode>ᠬᠠᠷᠴᠠᠭᠠᠢ ᠣᠷᠺᠢᠬᠤ</unicode>
-          <transcript>-- orkixu </transcript>
+          <transcript>-- orkixu</transcript>
           <definition>To release a falcon or hawk</definition>
         </example>
         <example>
           <unicode>ᠴᠠᠭᠠᠨ ᠬᠠᠷᠴᠠᠭᠠᠢ</unicode>
-          <transcript>caγan -- </transcript>
-          <definition> White hawk.</definition>
+          <transcript>caγan --</transcript>
+          <definition>White hawk.</definition>
         </example>
       </examples>
     </entry_item>
@@ -66,7 +66,7 @@
       <page>561</page>
       <examples>
         <example>
-          <uighur>qarčaγai nidoraqu</uighur>
+          <unicode>ᠬᠠᠷᠴᠠᠭᠠᠢ ᠨᠢᠳᠣᠷᠠᠬᠤ</unicode>
           <definition>v.t. To hold a hawk on the wrist.</definition>
         </example>
       </examples>
@@ -75,14 +75,14 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠷᠴᠠᠭᠠᠢ</unicode>
       <cyrillic>ХАРЦГАЙ</cyrillic>
-      <definition>шувуу. ястреб; эмэгчин харцгай самка ястреба; харцгай орхих спускать ястреба на птиц. </definition>
+      <definition>шувуу. ястреб; эмэгчин харцгай самка ястреба; харцгай орхих спускать ястреба на птиц.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠷᠴᠠᠭᠠᠢ</unicode>
       <cyrillic>ХАРЦГАЙН</cyrillic>
-      <definition>харцгай-н харьяал., ястребиный; харцгайн ууль шувуу. сова ястребиная. </definition>
+      <definition>харцгай-н харьяал., ястребиный; харцгайн ууль шувуу. сова ястребиная.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

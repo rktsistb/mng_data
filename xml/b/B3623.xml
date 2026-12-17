@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3623">
   <head>
     <unicode>ᠪᠣᠮ</unicode>
@@ -58,6 +58,20 @@
       <cyrillic>бум</cyrillic>
       <definition>арван түм буюу зуун мянга; түм буман хүн; бумт жолооч нарт баяр хүргэв.</definition>
       <page>107</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бум /1</cyrillic>
+      <definition>one hundred thousand (Tib. 'bum)</definition>
+      <page>67</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бум /2</cyrillic>
+      <definition>(intensifying particle) ,&#13;
+бум бужигнаж түм түжигнэсэн	bustling, busy&#13;
+бум бужигнах	to mill about, to bustle about,</definition>
+      <page>67</page>
     </entry_item>
   </entries>
 </entry>

@@ -6,6 +6,11 @@
     <transcript2>gilgaso</transcript2>
     <cyrillic>хялгас</cyrillic>
   </head>
+  <derivatives>
+    <ref>K2128</ref>
+    <ref>K2129</ref>
+    <ref>K2129a</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -91,7 +96,7 @@
       <page>614</page>
       <examples>
         <example>
-          <uighur>kilγasun Sirbigül</uighur>
+          <unicode>ᠺᠢᠯᠭᠠᠰᠤᠨ ᠱᠢᠷᠪᠢᠭᠦᠯ</unicode>
           <definition>A fly-brush of horsehairs</definition>
         </example>
       </examples>
@@ -103,12 +108,11 @@
       <definition>1. 1) волос, волосы (напр. конский); щетина; гахайн хялгас свиная щетина; хорхой хялгас толстые, короткие и свалявшиеся волосы (в хвосте лошади); хялгасанд торж байх держаться на волоске; 2) струна; 2. волосяной, из волоса (конского); хялгасан дэвсгэр волосяной матрац; хялгасан дээс волосяная верёвка; хялгасан оосор верёвка из конского волоса; хялгасан судас волосяные сосуды, капилляры; хялгасан хорхой а) амьт. острица; б) хорхой хялгас-ыг үз.; хялгасан ширвүүл волосяное опахало; хялгасан шүүр половая щётка.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>хялгас[ан]</cyrillic>
-    <definition>starkes Haar; адууны ~ Roßhaar n</definition>
-    <page>347</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>хялгас[ан]</cyrillic>
+      <definition>starkes Haar; адууны ~ Roßhaar n</definition>
+      <page>347</page>
+    </entry_item>
   </entries>
-<derivatives><ref>K2128</ref><ref>K2129</ref><ref>K2129a</ref></derivatives></entry>
+</entry>

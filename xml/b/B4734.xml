@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4734">
   <head>
     <unicode>ᠪᠥᠺᠠᠷᠠᠨᠴᠠᠺ</unicode>
@@ -34,6 +34,15 @@
       <cyrillic>бөөрөнцөг</cyrillic>
       <definition>бяцхан бөмбөрцөг хэлбэртэй юм; бөөрөнцөг шидэх.</definition>
       <page>99</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөөрөнцөг</cyrillic>
+      <definition>sphere, ball,&#13;
+бөөрөнцөг түлхэлт	putting the shot,&#13;
+бөөрөнцөг түлхэх	to put the shot,&#13;
+бөөрөнцөг хэлбэрийн	spherical</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

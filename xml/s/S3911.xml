@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S3911">
   <head>
     <unicode>ᠰᠢᠯᠥᠰᠥ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>silösö</transcript2>
     <cyrillic>шүлс</cyrillic>
   </head>
+  <derivatives>
+    <ref>S3912</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -41,7 +44,7 @@
       <page>1443</page>
       <examples>
         <example>
-          <uighur>silüsü qaǰaqu</uighur>
+          <unicode>ᠰᠢᠯᠦᠰᠦ ᠬᠠᠵᠠᠬᠤ</unicode>
           <definition>The mouth watering with desire</definition>
         </example>
       </examples>
@@ -63,7 +66,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>шүлс</cyrillic>
-      <definition>1. Speichel m; Tier Geifer m; umg Spucke f; ~зэ гоожуулах geifern, sabbern; übertr gierig od lüstern werden; ~зэ залгих den [eigenen] Speichel [herunter]schlucken; übertr von Gier befallen werden; ~зэ хаях speien, spucken; anspeien (jmdm. руу); аалзны ~ Spinnennetz n, Spinngewebe n
+      <definition>1. Speichel m; Tier Geifer m; umg Spucke f; ~зэ гоожуулах geifern, sabbern; übertr gierig od lüstern werden; ~зэ залгих den [eigenen] Speichel [herunter]schlucken; übertr von Gier befallen werden; ~зэ хаях speien, spucken; anspeien (jmdm. руу); аалзны ~ Spinnennetz n, Spinngewebe n&#13;
 2. Vet Maul- und Klauenseuche f</definition>
       <page>393</page>
     </entry_item>
@@ -75,7 +78,4 @@
       <page>862</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>S3912</ref>
-  </derivatives>
 </entry>

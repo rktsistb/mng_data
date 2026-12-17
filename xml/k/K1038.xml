@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1038">
   <head>
     <unicode>ᠺᠡᠮᠺᠡᠳᠡᠭ</unicode>
@@ -26,7 +26,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠡᠮᠺᠡᠳᠡᠩ</unicode>
-      <definition>1 petits morceaux; 
+      <definition>1 petits morceaux; &#13;
+&#13;
 2 copeaux, éclats.</definition>
       <page>2488</page>
       <examples>
@@ -49,13 +50,13 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠺᠠᠮᠺᠠᠳᠠᠺ</unicode>
+      <unicode>ᠺᠠᠮᠺᠠᠳᠡᠭ</unicode>
       <uighur>kemkedeg</uighur>
       <definition>n. A small particle.</definition>
       <page>589</page>
       <examples>
         <example>
-          <uighur>kemkedeg amu</uighur>
+          <unicode>ᠺᠡᠮᠺᠡᠳᠡᠭ ᠠᠮᠤ</unicode>
           <definition>n. Fine grain or sand</definition>
         </example>
       </examples>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S2013">
   <head>
     <unicode>ᠰᠠᠪ</unicode>
@@ -30,13 +30,13 @@
       <examples>
         <example>
           <unicode>ᠰᠠᠪ ᠭᠡᠺᠦ</unicode>
-          <transcript>-- geky </transcript>
+          <transcript>-- geky</transcript>
           <definition>To calm down</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠪ ᠰᠠᠪ ᠭᠡᠺᠦ</unicode>
           <transcript>-- seb geky</transcript>
-          <definition> To get tired (of hands and feet).</definition>
+          <definition>To get tired (of hands and feet).</definition>
         </example>
       </examples>
     </entry_item>
@@ -52,17 +52,17 @@
         <example>
           <unicode>ᠰᠠᠪ ᠡᠷᠢᠺᠦ</unicode>
           <transcript>-- eriky</transcript>
-          <definition> To look for faults.</definition>
+          <definition>To look for faults.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠪ ᠢ ᠳᠠᠷᠤᠬᠤ</unicode>
           <transcript>-- i daruxu</transcript>
-          <definition> To hide faults or defects,</definition>
+          <definition>To hide faults or defects,</definition>
         </example>
         <example>
           <unicode>ᠦᠰᠦᠨ ᠤ ᠰᠠᠪ</unicode>
-          <transcript>ysyn y -- </transcript>
-          <definition> Loose hairs removed by a comb, combings.</definition>
+          <transcript>ysyn y --</transcript>
+          <definition>Loose hairs removed by a comb, combings.</definition>
         </example>
       </examples>
     </entry_item>
@@ -78,12 +78,12 @@
         <example>
           <unicode>ᠰᠠᠪ ᠰᠡᠮ ᠢᠶᠡᠷ ᠠᠬᠤ</unicode>
           <transcript>-- sem ijer axu</transcript>
-          <definition> To keep silence.</definition>
+          <definition>To keep silence.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠪ ᠰᠡᠷᠢᠭᠦᠨ</unicode>
           <transcript>-- serigyn</transcript>
-          <definition> Quite cool, very fresh.</definition>
+          <definition>Quite cool, very fresh.</definition>
         </example>
       </examples>
     </entry_item>
@@ -130,23 +130,23 @@
       <page>1395</page>
       <examples>
         <example>
-          <uighur>seb erikü</uighur>
+          <unicode>ᠰᠡᠪ ᠡᠷᠢᠺᠦ</unicode>
           <definition>v.t. To seek faults‘</definition>
         </example>
         <example>
-          <uighur>seb-i daruqu</uighur>
+          <unicode>ᠰᠡᠪ ᠢ ᠳᠠᠷᠤᠬᠤ</unicode>
           <definition>To remove dirt, stains and spots</definition>
         </example>
         <example>
-          <uighur>seb seb kikü</uighur>
+          <unicode>ᠰᠡᠪ ᠰᠡᠪ ᠺᠢᠺᠦ</unicode>
           <definition>Flying slowly.</definition>
         </example>
         <example>
-          <uighur>seb sem</uighur>
+          <unicode>ᠰᠡᠪ ᠰᠡᠮ</unicode>
           <definition>Very quiet.</definition>
         </example>
         <example>
-          <uighur>seb seregün</uighur>
+          <unicode>ᠰᠡᠪ ᠰᠡᠷᠡᠭᠦᠨ</unicode>
           <definition>Very cool and refreshing.</definition>
         </example>
       </examples>
@@ -155,28 +155,28 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠪ</unicode>
       <cyrillic>СЭВ</cyrillic>
-      <definition>I 1. 1) дефект, недостаток; слабая сторона; больное место; өө сэв хорш. недостатки, слабые стороны других; өө I-г үз.; өө сэв ихтэй хүн у него много недостатков; өө сэв өдөх совершать незаконные поступки; өө сэв эрэх шилж. придираться, искать предлог, чтобы придираться; үг бүрд өө сэв эрэх придираться к каждому слову; өө сэв эрдэг хүн придирчивый человек; сэтгэлийн сэв душевная рана; тангарагийн сэв нарушение клятвы; сэв нь үгүй сэтгэлтэй, хоёр нь үгүй чамайгаа дуу. бесподобный ты мой (из народной песни); тэр ярианаас сэтгэлд муухай сэв суув в душе остался неприятный осадок от разговора; үг нь сэтгэлд сэв суулгана слова его ранят душу; сэв эрэх выискивать слабые стороны, недостатки в другом; 2) неисправность; 3) грязь, нечистота; 4) пятно, порок, трещина; выбоина; изъян; 5) очёски; гэзэгний сэв / үсний сэв очёски; 6) шилж. виновный; сэвтэй хүн сээрээ маажна зүйр. виновный почёсывает затылок; 7) отдых; эв сэв хорш. отдых; эв сэвгүй без отдыха и передышки; сэв хийх а) отдыхать; б) спадать (о жаре); в) снижаться, понижаться (о температуре); бие сэв хийв стал чувствовать себя немного лучше (напр. о больном); халуун жаахан сэв хийв жара немного спала; 8) хуучир. девичье приданое; 9) отруби; 2. слабый, свежий; сэв салхи слабый ветерок; свежий ветерок. </definition>
+      <definition>I 1. 1) дефект, недостаток; слабая сторона; больное место; өө сэв хорш. недостатки, слабые стороны других; өө I-г үз.; өө сэв ихтэй хүн у него много недостатков; өө сэв өдөх совершать незаконные поступки; өө сэв эрэх шилж. придираться, искать предлог, чтобы придираться; үг бүрд өө сэв эрэх придираться к каждому слову; өө сэв эрдэг хүн придирчивый человек; сэтгэлийн сэв душевная рана; тангарагийн сэв нарушение клятвы; сэв нь үгүй сэтгэлтэй, хоёр нь үгүй чамайгаа дуу. бесподобный ты мой (из народной песни); тэр ярианаас сэтгэлд муухай сэв суув в душе остался неприятный осадок от разговора; үг нь сэтгэлд сэв суулгана слова его ранят душу; сэв эрэх выискивать слабые стороны, недостатки в другом; 2) неисправность; 3) грязь, нечистота; 4) пятно, порок, трещина; выбоина; изъян; 5) очёски; гэзэгний сэв / үсний сэв очёски; 6) шилж. виновный; сэвтэй хүн сээрээ маажна зүйр. виновный почёсывает затылок; 7) отдых; эв сэв хорш. отдых; эв сэвгүй без отдыха и передышки; сэв хийх а) отдыхать; б) спадать (о жаре); в) снижаться, понижаться (о температуре); бие сэв хийв стал чувствовать себя немного лучше (напр. о больном); халуун жаахан сэв хийв жара немного спала; 8) хуучир. девичье приданое; 9) отруби; 2. слабый, свежий; сэв салхи слабый ветерок; свежий ветерок.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠪ</unicode>
       <cyrillic>СЭВ</cyrillic>
-      <definition>II “сэ”-гээр эхлэсэн үгэнд хүч нэмэгдүүлэх сул үг (усилительная частица к словам с начальным “сэ”); сэв сэв хийж а) слабо, едва-едва (делать что-л. от слабости); б) порхая, летая (о мотыльках); сэв сэмхэн совсем тихо; сэв сэмээр совершенно тихо; сэв сэрүүн очень прохладный. </definition>
+      <definition>II “сэ”-гээр эхлэсэн үгэнд хүч нэмэгдүүлэх сул үг (усилительная частица к словам с начальным “сэ”); сэв сэв хийж а) слабо, едва-едва (делать что-л. от слабости); б) порхая, летая (о мотыльках); сэв сэмхэн совсем тихо; сэв сэмээр совершенно тихо; сэв сэрүүн очень прохладный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠪ</unicode>
       <cyrillic>СЭВ</cyrillic>
-      <definition>III аялга (выражает неожиданное движение); сэв хийж вдруг, встрепенувшись. </definition>
+      <definition>III аялга (выражает неожиданное движение); сэв хийж вдруг, встрепенувшись.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠪ</unicode>
       <cyrillic>СЭВГҮЙ</cyrillic>
-      <definition>1) гладкий; ровный; өө сэвгүй ни сучка, ни задоринки; гладкий; өө сэвгүй ажил безукоризненная работа; 2) чистый; незапятнанный. </definition>
+      <definition>1) гладкий; ровный; өө сэвгүй ни сучка, ни задоринки; гладкий; өө сэвгүй ажил безукоризненная работа; 2) чистый; незапятнанный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

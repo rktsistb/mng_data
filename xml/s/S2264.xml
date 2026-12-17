@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S2264">
   <head>
     <unicode>ᠰᠠᠯᠪᠢᠺᠥ</unicode>
@@ -24,17 +24,17 @@
         <example>
           <unicode>ᠰᠠᠯᠪᠢᠺᠥ ᠵᠠᠰᠠᠬᠤ</unicode>
           <transcript>--ky zasaxu</transcript>
-          <definition> To refit, overhaul, recondition, repair</definition>
+          <definition>To refit, overhaul, recondition, repair</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠴᠦ ᠰᠠᠯᠪᠢᠺᠥ</unicode>
           <transcript>kycy --ky</transcript>
-          <definition> To strengthen, reinforce</definition>
+          <definition>To strengthen, reinforce</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠰᠠᠵᠤ ᠰᠠᠯᠪᠢᠺᠥ</unicode>
           <transcript>zasazu --ky</transcript>
-          <definition> To mend, repair, supplement, supply something missing.</definition>
+          <definition>To mend, repair, supplement, supply something missing.</definition>
         </example>
       </examples>
     </entry_item>
@@ -50,12 +50,12 @@
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠰᠠᠯᠪᠢᠨ</unicode>
-      <transcript>SELBIN </transcript>
+      <transcript>SELBIN</transcript>
       <page>1183</page>
       <examples>
         <example>
           <unicode>ᠰᠡᠯᠪᠢᠨ ᠠᠷᠢᠯᠭᠠᠬᠤ</unicode>
-          <transcript>arilγaxu; </transcript>
+          <transcript>arilγaxu;</transcript>
           <definition>T. gso sbyong ba ( short for nyes par gso ba dang sbyong ba). To confess and be absolved from one's sins.</definition>
         </example>
       </examples>
@@ -111,7 +111,7 @@
       <page>1404</page>
       <examples>
         <example>
-          <uighur>selbin ǰasaqu</uighur>
+          <unicode>ᠰᠡᠯᠪᠢᠨ ᠵᠠᠰᠠᠬᠤ</unicode>
           <definition>v.t. To repair (of old clothes, houses etc.).</definition>
         </example>
       </examples>
@@ -120,14 +120,14 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠯᠪᠢᠺᠥ</unicode>
       <cyrillic>СЭЛБЭХ</cyrillic>
-      <definition>I грести; онгоц сэлбэх плыть на лодке, гребя вёслами. </definition>
+      <definition>I грести; онгоц сэлбэх плыть на лодке, гребя вёслами.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠯᠪᠢᠺᠥ</unicode>
       <cyrillic>СЭЛБЭХ</cyrillic>
-      <definition>II 1. 1) чинить, ремонтировать, исправлять; дотуур хувцас сэлбэх починить бельё; хашаа сэлбэх поправить забор; бүх шуудайг сэлбэх перечинить все мешки; сэлбэн сайжруулах исправлять, чинить, ремонтировать; 2) обновлять, пополнять, дополнять, заменять одно другим; гэрийн тавил сэлбэх обновить мебель; мэдлэгээ сэлбэх освежить знания; дахин сэлбэж тэгшлэх обновлять, восстановить; сэлбэн байгуулах / сэлбэн засах реконструировать; ремонтировать; восстанавливать; зураг сэлбэн шинэтгэх реставрировать картину; 3) наполнять, прибавлять (жидкость в посуде); 4) помогать, оказывать помощь, поддержку; 2. восстановительный; сэлбэх мэс засал восстановительная хирургия; пластическая операция. </definition>
+      <definition>II 1. 1) чинить, ремонтировать, исправлять; дотуур хувцас сэлбэх починить бельё; хашаа сэлбэх поправить забор; бүх шуудайг сэлбэх перечинить все мешки; сэлбэн сайжруулах исправлять, чинить, ремонтировать; 2) обновлять, пополнять, дополнять, заменять одно другим; гэрийн тавил сэлбэх обновить мебель; мэдлэгээ сэлбэх освежить знания; дахин сэлбэж тэгшлэх обновлять, восстановить; сэлбэн байгуулах / сэлбэн засах реконструировать; ремонтировать; восстанавливать; зураг сэлбэн шинэтгэх реставрировать картину; 3) наполнять, прибавлять (жидкость в посуде); 4) помогать, оказывать помощь, поддержку; 2. восстановительный; сэлбэх мэс засал восстановительная хирургия; пластическая операция.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y3780">
   <head>
     <unicode>ᠵᠣᠨ</unicode>
@@ -138,27 +138,27 @@
       <page>1235</page>
       <examples>
         <example>
-          <uighur>ǰon-u aγur</uighur>
+          <unicode>ᠵᠣᠨ ᠤ ᠠᠭᠤᠷ</unicode>
           <definition>A solar term. Beginning of summer, about May 4-8.</definition>
         </example>
         <example>
-          <uighur>ǰon-u baγoča</uighur>
+          <unicode>ᠵᠣᠨ ᠤ ᠪᠠᠭᠣᠴᠠ</unicode>
           <definition>The declining of the summer and the long days.</definition>
         </example>
         <example>
-          <uighur>ǰon-u düil</uighur>
+          <unicode>ᠵᠣᠨ ᠤ ᠳᠦᠢᠯ</unicode>
           <definition>Summer solstice.</definition>
         </example>
         <example>
-          <uighur>ǰon-u terigüa sar-a</uighur>
+          <unicode>ᠵᠣᠨ ᠤ ᠲᠡᠷᠢᠭᠦᠠ ᠰᠠᠷ ᠠ</unicode>
           <definition>The fourth lunar month.</definition>
         </example>
         <example>
-          <uighur>ǰon-u duomdatu sar-a</uighur>
+          <unicode>ᠵᠣᠨ ᠤ ᠳᠤᠣᠮᠳᠠᠲᠤ ᠰᠠᠷ ᠠ</unicode>
           <definition>The fifth lunar month.</definition>
         </example>
         <example>
-          <uighur>ǰon-u segül sar-a</uighur>
+          <unicode>ᠵᠣᠨ ᠤ ᠰᠡᠭᠦᠯ ᠰᠠᠷ ᠠ</unicode>
           <definition>The sixth lunar month.</definition>
         </example>
       </examples>

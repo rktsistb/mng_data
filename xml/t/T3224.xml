@@ -32,11 +32,11 @@
       <examples>
         <example>
           <unicode>ᠳᠡᠩᠰᠡᠯ ᠦᠭᠡᠢ</unicode>
-          <definition>qui n&apos;a as d&apos;égal, qui n&apos;a pas de supérieur, qui ne peut être comparé à personne, incomparable, immense, infini, inappréciable</definition>
+          <definition>qui n'a as d'égal, qui n'a pas de supérieur, qui ne peut être comparé à personne, incomparable, immense, infini, inappréciable</definition>
         </example>
         <example>
           <unicode>ᠳᠡᠩᠰᠡᠯ ᠦᠭᠡᠢ ᠶᠣᠸᠠᠭ᠎ᠠ ᠎ᠶᠢᠨ ᠦᠨᠳᠦᠰᠦᠨ</unicode>
-          <definition>nom d&apos;une section de tantra</definition>
+          <definition>nom d'une section de tantra</definition>
         </example>
       </examples>
     </entry_item>
@@ -55,7 +55,7 @@
       <page>943</page>
       <examples>
         <example>
-          <uighur>tengsel ügei</uighur>
+          <unicode>ᠲᠡᠩᠰᠡᠯ ᠦᠭᠡᠢ</unicode>
           <definition>Incomparable, raised above comparison. Immeasurable. Imponderable.</definition>
         </example>
       </examples>
@@ -71,14 +71,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠩᠰᠠᠯ</unicode>
       <cyrillic>ТЭНСЭЛ</cyrillic>
-      <definition>сравнение. </definition>
+      <definition>сравнение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠩᠰᠠᠯ</unicode>
       <cyrillic>ТЭНСЭЛГҮЙ</cyrillic>
-      <definition>несравненный. </definition>
+      <definition>несравненный.</definition>
       <page>0</page>
     </entry_item>
   </entries>

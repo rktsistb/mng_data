@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3151">
   <head>
     <unicode>ᠪᠣᠳᠣᠮᠠᠯ</unicode>
@@ -80,6 +80,12 @@
       <cyrillic>будмал</cyrillic>
       <definition>будсан юм; будмал бөс; будмал хээ.</definition>
       <page>103</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>будмал</cyrillic>
+      <definition>painted, dyed</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

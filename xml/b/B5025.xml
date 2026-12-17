@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B5025">
   <head>
     <unicode>ᠪᠥᠷᠲᠥᠯᠵᠠᠺᠥ</unicode>
@@ -30,6 +30,12 @@
       <cyrillic>бөртөлзөх</cyrillic>
       <definition>бөртгөр юмны байн байн хөдлөх үзэгдэх байдал.</definition>
       <page>100</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөртөлзөх</cyrillic>
+      <definition>(see бөртийх)</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

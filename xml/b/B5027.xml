@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B5027">
   <head>
     <unicode>ᠪᠥᠷᠲᠥᠺᠠᠨᠠᠺᠥ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>бөртөгнөх</cyrillic>
       <definition>бөртгөр юмны үргэлжлэн хөдлөх буюу нүдэнд үзэгдэх эсэхийн төдий харагдах; голын наагуур хүн бөртөгнөн хөдөлж байв.</definition>
       <page>100</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөртөгнөх</cyrillic>
+      <definition>(see бөртийх)</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

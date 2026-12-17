@@ -5,7 +5,8 @@
     <transcript>meči</transcript>
     <transcript2>meci</transcript2>
     <cyrillic>мэч</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B1863</ref>
   </see_also>
   <entries>
@@ -30,7 +31,7 @@
         <example>
           <unicode>ᠮᠠᠴᠢᠳ ᠣᠳᠤ</unicode>
           <transcript>-- odu</transcript>
-          <definition> Pleiades; comet.</definition>
+          <definition>Pleiades; comet.</definition>
         </example>
       </examples>
     </entry_item>
@@ -73,11 +74,11 @@
       <dico>Boberg</dico>
       <unicode>ᠮᠠᠴᠢ</unicode>
       <uighur>mečin</uighur>
-      <definition>n. The monkey. The 9th of the 12 earthly branches. </definition>
+      <definition>n. The monkey. The 9th of the 12 earthly branches.</definition>
       <page>850</page>
       <examples>
         <example>
-          <uighur>mečin odun</uighur>
+          <unicode>ᠮᠡᠴᠢᠨ ᠣᠳᠤᠨ</unicode>
           <definition>n. A comet.</definition>
         </example>
       </examples>

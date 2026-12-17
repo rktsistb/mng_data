@@ -159,35 +159,32 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠺᠠᠷᠠ</unicode>
+      <unicode>ᠺᠡᠷ ᠡ</unicode>
       <uighur>ker-e</uighur>
       <definition>Day-break. Dawn. A torch. Attestation, security, bail. A contract. Testimony. A testament (will).</definition>
       <page>779</page>
       <examples>
         <example>
-          <uighur>ker-e bičik</uighur>
+          <unicode>ᠺᠡᠷ ᠡ ᠪᠢᠴᠢᠺ</unicode>
           <definition>n. A contract, a deed. a Certificate. A bond. An obligation.</definition>
         </example>
         <example>
-          <uighur>ker-e bolqu</uighur>
+          <unicode>ᠺᠡᠷ ᠡ ᠪᠣᠯᠬᠤ</unicode>
           <definition>To witness. To guarantee.</definition>
         </example>
         <example>
-          <uighur>ker-e bolǰuγ-a</uighur>
+          <unicode>ᠺᠡᠷ ᠡ ᠪᠣᠯᠵᠤᠭ ᠠ</unicode>
           <definition>n. A treaty.</definition>
         </example>
         <example>
-          <uighur>ker-e qačar</uighur>
+          <unicode>ᠺᠡᠷ ᠡ ᠬᠠᠴᠠᠷ</unicode>
           <definition>n. The cheek-bones.</definition>
         </example>
+        <example>
+          <unicode>ᠺᠡᠷ ᠡ ᠰᠢᠷᠠᠯᠠᠬᠤ</unicode>
+          <definition>The breaking forth of day-light.</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠺᠠᠷᠠ</unicode>
-      <uighur>ker-e siralaqu</uighur>
-      <definition>The breaking forth of day-light.</definition>
-      <page>781</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>

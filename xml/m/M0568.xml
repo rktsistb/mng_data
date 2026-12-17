@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="M0568">
   <head>
     <unicode>ᠮᠠᠯᠲᠠᠭᠣᠷ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>maldagor</transcript2>
     <cyrillic>малтуур</cyrillic>
   </head>
+  <derivatives>
+    <ref>M0569</ref>
+    <ref>M0574</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,11 +23,11 @@
         <example>
           <unicode>ᠮᠠᠯᠲᠠᠭᠣᠷ ᠡᠪᠡᠰᠦ</unicode>
           <transcript>-- ebesy</transcript>
-          <definition> An herb coming out before all the others in spring; ivy [Gu] Hedera helix</definition>
+          <definition>An herb coming out before all the others in spring; ivy [Gu] Hedera helix</definition>
         </example>
         <example>
           <unicode>ᠴᠢᠺᠢᠨ ᠮᠠᠯᠲᠠᠭᠣᠷ</unicode>
-          <transcript>cikin – </transcript>
+          <transcript>cikin –</transcript>
           <definition>Earpick</definition>
         </example>
       </examples>
@@ -55,7 +59,7 @@
       <page>836</page>
       <examples>
         <example>
-          <uighur>maldaγur ebesü</uighur>
+          <unicode>ᠮᠠᠯᠳᠠᠭᠤᠷ ᠡᠪᠡᠰᠦ</unicode>
           <definition>n. The Virginia creeper.</definition>
         </example>
       </examples>
@@ -71,7 +75,7 @@
       <dico>lamrd</dico>
       <unicode>ᠮᠠᠯᠲᠠᠭᠣᠷ</unicode>
       <cyrillic>МАЛТУУР</cyrillic>
-      <definition>деревянный скребок, лопата (для чистки снега, навоза и т.д.); төмөр малтуур железный скребок; † малтуур өвс ург. плющ ромбовидный; малтуур хошуут шувуу. кулик-лопатень. </definition>
+      <definition>деревянный скребок, лопата (для чистки снега, навоза и т.д.); төмөр малтуур железный скребок; † малтуур өвс ург. плющ ромбовидный; малтуур хошуут шувуу. кулик-лопатень.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -88,8 +92,4 @@
       <page>329</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>M0569</ref>
-    <ref>M0574</ref>
-  </derivatives>
 </entry>

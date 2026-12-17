@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1290">
   <head>
     <unicode>ᠺᠡᠭᠦᠷ</unicode>
@@ -10,6 +10,9 @@
     <ref>K2951</ref>
     <ref>K1289</ref>
   </see_also>
+  <derivatives>
+    <ref>K1293</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -110,7 +113,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠡᠭᠦᠷ</unicode>
-      <definition>1 cadavre, corps mort, mort, défunt , trépassé: 
+      <definition>1 cadavre, corps mort, mort, défunt , trépassé: &#13;
+&#13;
 2 bruit, rumeur, entretien.</definition>
       <page>2500</page>
       <examples>
@@ -191,11 +195,11 @@
       <page>586</page>
       <examples>
         <example>
-          <uighur>kegür-ün bolasi</uighur>
+          <unicode>ᠺᠡᠭᠦᠷ ᠤᠨ ᠪᠣᠯᠠᠰᠢ</unicode>
           <definition>n. A grave, a tomb, a sepulchre .</definition>
         </example>
         <example>
-          <uighur>kegür orosiγulqu</uighur>
+          <unicode>ᠺᠡᠭᠦᠷ ᠣᠷᠣᠰᠢᠭᠤᠯᠬᠤ</unicode>
           <definition>To bury, to entomb.</definition>
         </example>
       </examples>
@@ -236,7 +240,4 @@
       <page>750</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>K1293</ref>
-  </derivatives>
 </entry>

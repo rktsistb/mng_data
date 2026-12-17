@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S6458">
   <head>
     <unicode>ᠰᠥᠨᠢ</unicode>
@@ -6,6 +6,12 @@
     <transcript2>söni</transcript2>
     <cyrillic>шөнө</cyrillic>
   </head>
+  <derivatives>
+    <ref>S6462</ref>
+    <ref>S6464</ref>
+    <ref>S6465</ref>
+    <ref>S6460</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,17 +25,17 @@
         <example>
           <unicode>ᠰᠥᠨᠢ ᠪᠣᠯᠬᠤ</unicode>
           <transcript>-- bolxu</transcript>
-          <definition> Night falls</definition>
+          <definition>Night falls</definition>
         </example>
         <example>
           <unicode>ᠰᠥᠨᠢ ᠳᠤᠮᠳᠠ</unicode>
           <transcript>-- dumda</transcript>
-          <definition> Midnight; at midnight.</definition>
+          <definition>Midnight; at midnight.</definition>
         </example>
         <example>
           <unicode>ᠰᠥᠨᠢ ᠳᠦᠯᠢᠺᠦ ~ ᠰᠥᠨᠢᠳᠡᠯᠡᠺᠦ</unicode>
-          <transcript>-- dyliky = sønidele- </transcript>
-          <definition> To spend the night doing something; to continue all night</definition>
+          <transcript>-- dyliky = sønidele-</transcript>
+          <definition>To spend the night doing something; to continue all night</definition>
         </example>
       </examples>
     </entry_item>
@@ -100,19 +106,19 @@
       <page>1491</page>
       <examples>
         <example>
-          <uighur>sünin</uighur>
+          <unicode>ᠰᠦᠨᠢᠨ</unicode>
           <definition>adj. Wonderful. Strange, peculiar.</definition>
         </example>
         <example>
-          <uighur>sünin daγusun</uighur>
+          <unicode>ᠰᠦᠨᠢᠨ ᠳᠠᠭᠤᠰᠤᠨ</unicode>
           <definition>The whole night.</definition>
         </example>
         <example>
-          <uighur>süni döli</uighur>
+          <unicode>ᠰᠦᠨᠢ ᠳᠥᠯᠢ</unicode>
           <definition>Midnight . Late at night.</definition>
         </example>
         <example>
-          <uighur>süni dölikü</uighur>
+          <unicode>ᠰᠦᠨᠢ ᠳᠥᠯᠢᠺᠦ</unicode>
           <definition>To watch through the night, to stay up all night.</definition>
         </example>
       </examples>
@@ -128,34 +134,34 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠥᠨᠢ</unicode>
       <cyrillic>ШӨНӨ</cyrillic>
-      <definition>1. ночь; анир чимээгүй шөнө глухая ночь; балар харанхуй шөнө непроглядная ночь; бүрхэг шөнө беззвёздная ночь; бүхэл шөнө целую ночь напролёт; за всю ночь, всю ночь напролёт; тэр хүн бүхэл шөнийн турш унтаагүй он не спал всю ночь напролёт; мөн шөнө в ту же ночь; өдөр шөнө день и ночь; сутки; хаврын өдөр шөнө тэнцэх весеннее равноденствие; өдөр шөнөгүй и днём и ночью, денно и нощно; круглые сутки, все время; өдөр шөнөгүй дүлэн явав шёл и день и ночь напролёт; шөнө болоход гудамжны хөдөлгөөн нам гүм болов к ночи движение на улице замерло; шөнө дунд а) полночь; б) в полночь; шөнө дунд их өнгөрлөө далеко за полночь; шөнө дуусан всю ночь; шөнө дүл ночью, всю ночь; полночь; шөнө орой болтол до глубокой ночи; 2. ночью; нэг шөнө однажды ночью; шөнө өдөргүй и днём и ночью; дни и ночи; галт тэрэг шөнө хөдлөв поезд отошёл ночью; 3. ночной; шөнө бүрийн еженощный; шөнө манах ажил ночное дежурство; шөнө харах багаж приборы ночного видения. </definition>
+      <definition>1. ночь; анир чимээгүй шөнө глухая ночь; балар харанхуй шөнө непроглядная ночь; бүрхэг шөнө беззвёздная ночь; бүхэл шөнө целую ночь напролёт; за всю ночь, всю ночь напролёт; тэр хүн бүхэл шөнийн турш унтаагүй он не спал всю ночь напролёт; мөн шөнө в ту же ночь; өдөр шөнө день и ночь; сутки; хаврын өдөр шөнө тэнцэх весеннее равноденствие; өдөр шөнөгүй и днём и ночью, денно и нощно; круглые сутки, все время; өдөр шөнөгүй дүлэн явав шёл и день и ночь напролёт; шөнө болоход гудамжны хөдөлгөөн нам гүм болов к ночи движение на улице замерло; шөнө дунд а) полночь; б) в полночь; шөнө дунд их өнгөрлөө далеко за полночь; шөнө дуусан всю ночь; шөнө дүл ночью, всю ночь; полночь; шөнө орой болтол до глубокой ночи; 2. ночью; нэг шөнө однажды ночью; шөнө өдөргүй и днём и ночью; дни и ночи; галт тэрэг шөнө хөдлөв поезд отошёл ночью; 3. ночной; шөнө бүрийн еженощный; шөнө манах ажил ночное дежурство; шөнө харах багаж приборы ночного видения.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠥᠨᠢ</unicode>
       <cyrillic>ШӨНИЙН</cyrillic>
-      <definition>шөнө-ийн харьяал., ночной; шөнийн ажил ночной труд; шөнийн амралт ночной отдых; шөнийн амьтан ночные животные; шөнийн байлдаан ночной бой; шөнийн давшилт ночная атака; шөнийн манаач ночной сторож; шөнийн нам гүм тишина ночи, глухая ночь; шөнийн тэнгэрийн хувин хуучир. второй сосуд-банка в водяных часах; шөнийн хагас половина ночи, полночь; шөнийн харанхуй ночной мрак, ночная мгла, ночная тьма; шөнийн харуул ночной караул; шөнийн цаг ночное время; шөнийн цагт в ночное время, ночью; шөнийн цамц ночная сорочка; шөнийн ээлж ночная смена; ночное дежурство; эмээлгүй хүн өдрийн гуйлгачин, эхнэргүй хүн шөнийн гуйлгачин зүйр. не имеющий седла — дневной нищий, а не имеющий жены — ночной нищий. </definition>
+      <definition>шөнө-ийн харьяал., ночной; шөнийн ажил ночной труд; шөнийн амралт ночной отдых; шөнийн амьтан ночные животные; шөнийн байлдаан ночной бой; шөнийн давшилт ночная атака; шөнийн манаач ночной сторож; шөнийн нам гүм тишина ночи, глухая ночь; шөнийн тэнгэрийн хувин хуучир. второй сосуд-банка в водяных часах; шөнийн хагас половина ночи, полночь; шөнийн харанхуй ночной мрак, ночная мгла, ночная тьма; шөнийн харуул ночной караул; шөнийн цаг ночное время; шөнийн цагт в ночное время, ночью; шөнийн цамц ночная сорочка; шөнийн ээлж ночная смена; ночное дежурство; эмээлгүй хүн өдрийн гуйлгачин, эхнэргүй хүн шөнийн гуйлгачин зүйр. не имеющий седла — дневной нищий, а не имеющий жены — ночной нищий.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠥᠨᠢ</unicode>
       <cyrillic>ШӨНӨДӨӨ</cyrillic>
-      <definition>на ночь; ночью; бүхэл шөнөдөө за всю ночь, целую ночь, всю ночь напролёт. </definition>
+      <definition>на ночь; ночью; бүхэл шөнөдөө за всю ночь, целую ночь, всю ночь напролёт.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠥᠨᠢ</unicode>
       <cyrillic>ШӨНӨӨР</cyrillic>
-      <definition>шөнө-ийн үйлдэх., ночью. </definition>
+      <definition>шөнө-ийн үйлдэх., ночью.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>шөнө</cyrillic>
-      <definition>1. Nacht f; ~ дол болтол ажиллах bis spät in die Nacht hinein arbeiten; ~ дунд od дол Mitternacht f; um Mitternacht; ~ дуусан die ganze Nacht hindurch; өнөө ~ heute nacht
+      <definition>1. Nacht f; ~ дол болтол ажиллах bis spät in die Nacht hinein arbeiten; ~ дунд od дол Mitternacht f; um Mitternacht; ~ дуусан die ganze Nacht hindurch; өнөө ~ heute nacht&#13;
 2. nachts, in der Nacht, bei Nacht</definition>
       <page>390</page>
     </entry_item>
@@ -167,10 +173,4 @@
       <page>856</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>S6462</ref>
-    <ref>S6464</ref>
-    <ref>S6465</ref>
-    <ref>S6460</ref>
-  </derivatives>
 </entry>

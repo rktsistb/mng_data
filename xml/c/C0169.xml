@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C0169">
   <head>
     <unicode>ᠴᠠᠬᠠᠷ</unicode>
@@ -33,7 +33,7 @@
       <page>1274</page>
       <examples>
         <example>
-          <uighur>čaqar nayiman qosiγud</uighur>
+          <unicode>ᠴᠠᠬᠠᠷ ᠨᠠᠶᠢᠮᠠᠨ ᠬᠣᠰᠢᠭᠤᠳ</unicode>
           <definition>The eight Mongolian banners (tribes) of Chahar.</definition>
         </example>
       </examples>
@@ -42,14 +42,14 @@
       <dico>lamrd</dico>
       <unicode>ᠴᠠᠬᠠᠷ</unicode>
       <cyrillic>ЦАХАР</cyrillic>
-      <definition>чахары (одно из монгольских племён). </definition>
+      <definition>чахары (одно из монгольских племён).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠴᠠᠬᠠᠷ</unicode>
       <cyrillic>ЦАХАРЫН</cyrillic>
-      <definition>цахар-ын харьяал., чахарский. </definition>
+      <definition>цахар-ын харьяал., чахарский.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

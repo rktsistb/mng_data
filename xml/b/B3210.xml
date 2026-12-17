@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3210">
   <head>
     <unicode>ᠪᠣᠯᠠᠬᠲᠣᠬᠣ</unicode>
@@ -50,6 +50,12 @@
       <cyrillic>булагтах</cyrillic>
       <definition>1. булаг өвчин тохиолдох; чих булагтах;2. алагтах;алагтах булагтах&lt;хорш&gt;.</definition>
       <page>105</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булагтах</cyrillic>
+      <definition>(чих булагтах) to have a discharge from the ears</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

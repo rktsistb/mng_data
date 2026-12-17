@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K4286">
   <head>
     <unicode>ᠺᠥᠮᠥᠰᠺᠡ</unicode>
@@ -6,6 +6,11 @@
     <transcript2>gömösge</transcript2>
     <cyrillic>хөмсөг</cyrillic>
   </head>
+  <derivatives>
+    <ref>K4287</ref>
+    <ref>K4288</ref>
+    <ref>K4288a</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -51,7 +56,7 @@
       <page>719</page>
       <examples>
         <example>
-          <uighur>kümüske kündüyilgekü</uighur>
+          <unicode>ᠺᠦᠮᠦᠰᠺᠡ ᠺᠦᠨᠳᠦᠶᠢᠯᠭᠡᠺᠦ</unicode>
           <definition>v.i. To frown.</definition>
         </example>
       </examples>
@@ -132,9 +137,4 @@
       <page>710</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>K4287</ref>
-    <ref>K4288</ref>
-    <ref>K4288a</ref>
-  </derivatives>
 </entry>

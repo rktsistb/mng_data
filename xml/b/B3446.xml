@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3446">
   <head>
     <unicode>ᠪᠣᠯᠪᠠᠯᠵᠠᠬᠣ</unicode>
@@ -30,6 +30,12 @@
       <cyrillic>булбалзах</cyrillic>
       <definition>булбагар юмны булбас булбас хөдлөх байдал.</definition>
       <page>105</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булбалзах</cyrillic>
+      <definition>to be puffy</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

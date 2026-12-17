@@ -5,9 +5,9 @@
     <transcript>daruγu</transcript>
     <transcript2>darogo</transcript2>
     <cyrillic>даруу</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>T2685</ref>
-  
     <ref>T2710</ref>
   </see_also>
   <entries>
@@ -22,7 +22,7 @@
         <example>
           <unicode>ᠳᠠᠷᠣᠭᠣ ᠠᠭᠠᠰᠢᠲᠠᠢ</unicode>
           <transcript>-- aγasitai</transcript>
-          <definition> Having mild manners, modest.</definition>
+          <definition>Having mild manners, modest.</definition>
         </example>
       </examples>
     </entry_item>
@@ -53,11 +53,11 @@
       <page>1079</page>
       <examples>
         <example>
-          <uighur>daruγu ügei</uighur>
+          <unicode>ᠳᠠᠷᠤᠭᠤ ᠦᠭᠡᠢ</unicode>
           <definition>Rough, ill-mannered.</definition>
         </example>
         <example>
-          <uighur>daruγu ükedei</uighur>
+          <unicode>ᠳᠠᠷᠤᠭᠤ ᠦᠺᠡᠳᠡᠢ</unicode>
           <definition>Gentle, mild or modest in talking.</definition>
         </example>
       </examples>

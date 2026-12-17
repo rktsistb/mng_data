@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T5421">
   <head>
     <unicode>ᠲᠣᠩᠭᠠᠯᠠᠬ</unicode>
@@ -6,6 +6,11 @@
     <transcript2>donggalag</transcript2>
     <cyrillic>тунгалаг</cyrillic>
   </head>
+  <derivatives>
+    <ref>T5422</ref>
+    <ref>T5423</ref>
+    <ref>T5426</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,66 +24,66 @@
         <example>
           <unicode>ᠲᠣᠩᠭᠠᠯᠠᠬ ᠪᠣᠯᠤᠷ</unicode>
           <transcript>-- bolur</transcript>
-          <definition> Pure or transparent crystal.</definition>
+          <definition>Pure or transparent crystal.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠩᠭᠠᠯᠠᠬ ᠴᠠᠢ</unicode>
           <transcript>-- cai</transcript>
-          <definition> Plain tea (without milk).</definition>
+          <definition>Plain tea (without milk).</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠩᠭᠠᠯᠠᠬ ᠡᠳᠦᠷ</unicode>
           <transcript>-- edyr</transcript>
-          <definition> Clear or bright day.</definition>
+          <definition>Clear or bright day.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠩᠭᠠᠯᠠᠬ ᠨᠠᠭᠤᠷ</unicode>
           <transcript>-- naγur</transcript>
-          <definition> Clear lake.</definition>
+          <definition>Clear lake.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠩᠭᠠᠯᠠᠬ ᠣᠭᠲᠠᠷᠭᠤᠢ</unicode>
           <transcript>-- oγtarγui</transcript>
-          <definition> Clear sky.</definition>
+          <definition>Clear sky.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠩᠭᠠᠯᠠᠬ ᠰᠠᠶᠢᠬᠠᠨ</unicode>
           <transcript>-- saixan</transcript>
-          <definition> Bright and clear.</definition>
+          <definition>Bright and clear.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠩᠭᠠᠯᠠᠬ ᠰᠡᠳᠺᠢᠯ</unicode>
           <transcript>-- sedkil</transcript>
-          <definition> Pure heart, clean thought.</definition>
+          <definition>Pure heart, clean thought.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠩᠭᠠᠯᠠᠬ ᠤᠰᠤ</unicode>
           <transcript>-- usu</transcript>
-          <definition> Clear and pure water.</definition>
+          <definition>Clear and pure water.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠩᠭᠠᠯᠠᠬ ᠤᠬᠠᠭᠠᠨ</unicode>
           <transcript>-- uxaγan</transcript>
-          <definition> Clear intellect, clear mind, clear thought[s]</definition>
+          <definition>Clear intellect, clear mind, clear thought[s]</definition>
         </example>
         <example>
           <unicode>ᠠᠷᠢᠭᠤᠨ ᠲᠣᠩᠭᠠᠯᠠᠬ</unicode>
-          <transcript>ariγun -- </transcript>
-          <definition> Pure, clear; good (of health, hon.)</definition>
+          <transcript>ariγun --</transcript>
+          <definition>Pure, clear; good (of health, hon.)</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠭᠡᠭᠡᠨ ᠲᠣᠩᠭᠠᠯᠠᠬ</unicode>
-          <transcript>gegegen – </transcript>
+          <transcript>gegegen –</transcript>
           <definition>Lustrous, illustrious (said of health or mind); bright and shiny</definition>
         </example>
         <example>
           <unicode>ᠯᠠᠭᠱᠠᠨ ᠲᠣᠩᠭᠠᠯᠠᠬ</unicode>
-          <transcript>laγšan -- </transcript>
-          <definition> In good health (hon.).</definition>
+          <transcript>laγšan --</transcript>
+          <definition>In good health (hon.).</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠨ ᠤ ᠪᠡᠶ᠎ᠡ ᠯᠠᠭᠱᠠᠨ ᠠᠷᠢᠭᠤᠨ ᠲᠣᠩᠭᠠᠯᠠᠬ ᠪᠠᠶᠢᠮᠤᠢ᠎ᠠ = ᠲᠠᠨ ᠤ ᠪᠡᠶ᠎ᠡ ᠯᠠᠭᠱᠠᠨ ᠭᠡᠭᠡᠭᠡᠨ ᠲᠣᠩᠭᠠᠯᠠᠬ ᠪᠠᠶᠢᠮᠤᠢ᠎ᠠ</unicode>
-          <transcript>tan u bej-e laγšan ariγun (or gegegen) -- baimui-a </transcript>
+          <transcript>tan u bej-e laγšan ariγun (or gegegen) -- baimui-a</transcript>
           <definition>[I] presume you are in excellent health ( epist , hon. ).</definition>
         </example>
       </examples>
@@ -146,7 +151,7 @@
       <page>979</page>
       <examples>
         <example>
-          <uighur>tungγalaq usu</uighur>
+          <unicode>ᠲᠤᠩᠭᠠᠯᠠᠬ ᠤᠰᠤ</unicode>
           <definition>Pure clear water.</definition>
         </example>
       </examples>
@@ -162,13 +167,13 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠩᠭᠠᠯᠠᠬ</unicode>
       <cyrillic>ТУНГАЛАГ</cyrillic>
-      <definition>1. 1) чљстый, прозрачный, светлый, ясный; ариун тунгалаг хорш. чљстый, прозрачный; толь шиг тунгалаг зеркально-чљстый; цэвэр тунгалаг хорш. чљстый, прозрачный; тунгалаг горхи прозрачная речка; тунгалаг жан соевый соус, прозрачная соя; тунгалаг сар месяц ясный; тунгалаг тэнгэр ясное небо; тунгалаг цай чљстый чай (только заваренный но не уваренный докрасна, без примеси молока); 2) шилж. живой; бодрый; сэрүүн тунгалаг хорш. живой, здравствующий; 2. чистота, прозрачность. </definition>
+      <definition>1. 1) чљстый, прозрачный, светлый, ясный; ариун тунгалаг хорш. чљстый, прозрачный; толь шиг тунгалаг зеркально-чљстый; цэвэр тунгалаг хорш. чљстый, прозрачный; тунгалаг горхи прозрачная речка; тунгалаг жан соевый соус, прозрачная соя; тунгалаг сар месяц ясный; тунгалаг тэнгэр ясное небо; тунгалаг цай чљстый чай (только заваренный но не уваренный докрасна, без примеси молока); 2) шилж. живой; бодрый; сэрүүн тунгалаг хорш. живой, здравствующий; 2. чистота, прозрачность.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тунгалаг</cyrillic>
-      <definition>1. hell, klar, durchsichtig; ~ болор Min Bergkristall m; ~ ус[ан] klares Wasser; ~ ухаан klarer Verstand; ~ хоолой Mus Sopran m; таны лагшин ~ уу? ehrb befinden Sie sich wohl?
+      <definition>1. hell, klar, durchsichtig; ~ болор Min Bergkristall m; ~ ус[ан] klares Wasser; ~ ухаан klarer Verstand; ~ хоолой Mus Sopran m; таны лагшин ~ уу? ehrb befinden Sie sich wohl?&#13;
 2. Anat Lymphe f</definition>
       <page>239</page>
     </entry_item>
@@ -180,9 +185,4 @@
       <page>557</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T5422</ref>
-    <ref>T5423</ref>
-    <ref>T5426</ref>
-  </derivatives>
 </entry>

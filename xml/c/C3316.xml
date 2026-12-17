@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C3316">
   <head>
     <unicode>ᠴᠣᠷᠪᠠ</unicode>
@@ -58,7 +58,7 @@
       <page>1348</page>
       <examples>
         <example>
-          <uighur>čurba nuγuγ-a</uighur>
+          <unicode>ᠴᠤᠷᠪᠠ ᠨᠤᠭᠤᠭ ᠠ</unicode>
           <definition>n. Fresh grass and herbs in spring.</definition>
         </example>
       </examples>
@@ -87,8 +87,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>цурав</cyrillic>
-      <definition>1. Nestling m, Nestvogel m; улаан ~ Brut f
-2. Gras frisch, jung
+      <definition>1. Nestling m, Nestvogel m; улаан ~ Brut f&#13;
+2. Gras frisch, jung&#13;
 3. = цурам</definition>
       <page>360</page>
     </entry_item>

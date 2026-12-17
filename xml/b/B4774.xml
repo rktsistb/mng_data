@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4774">
   <head>
     <unicode>ᠪᠥᠬᠥᠩ</unicode>
@@ -100,6 +100,14 @@
       <cyrillic>бөхөн /2</cyrillic>
       <definition>&lt;зурхай&gt;сарын зурхайн долоон одны долдугаар; бөхөн од.</definition>
       <page>101</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөхөн</cyrillic>
+      <definition>Saiga, Saiga tatarica, &#13;
+Монгол бөхөн S. tatarica mongolica, &#13;
+Соргог бөхөн S. tatarica tatarica (zool.)</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O0706">
   <head>
     <unicode>ᠥᠲᠠᠯᠠ</unicode>
@@ -22,27 +22,27 @@
         <example>
           <unicode>ᠥᠲᠠᠯᠠ ᠠᠷᠠᠳ</unicode>
           <transcript>-- arad</transcript>
-          <definition> Common people.</definition>
+          <definition>Common people.</definition>
         </example>
         <example>
           <unicode>ᠥᠲᠠᠯᠠ ᠢᠳᠡᠭᠡᠨ</unicode>
           <transcript>-- idegen</transcript>
-          <definition> Ordinary food.</definition>
+          <definition>Ordinary food.</definition>
         </example>
         <example>
           <unicode>ᠥᠲᠠᠯᠠ ᠺᠦᠮᠦᠨ</unicode>
           <transcript>-- kymyn</transcript>
-          <definition> Ordinary person.</definition>
+          <definition>Ordinary person.</definition>
         </example>
         <example>
           <unicode>ᠥᠲᠠᠯᠠ ᠬᠤᠪᠴᠠᠰᠤ</unicode>
           <transcript>-- xubcasu</transcript>
-          <definition> Ordinary clothes.</definition>
+          <definition>Ordinary clothes.</definition>
         </example>
         <example>
           <unicode>ᠥᠲᠠᠯᠠ ᠵᠢᠭᠰᠠᠭᠠᠯ</unicode>
           <transcript>-- ziγsaγal</transcript>
-          <definition> Routine inspection of troops.</definition>
+          <definition>Routine inspection of troops.</definition>
         </example>
       </examples>
     </entry_item>
@@ -101,19 +101,19 @@
       <page>297</page>
       <examples>
         <example>
-          <uighur>ütel arad</uighur>
+          <unicode>ᠦᠲᠡᠯ ᠠᠷᠠᠳ</unicode>
           <definition>Common subordinate people. Inferior people.</definition>
         </example>
         <example>
-          <uighur>ütel üri</uighur>
+          <unicode>ᠦᠲᠡᠯ ᠦᠷᠢ</unicode>
           <definition>Debt because of usury.</definition>
         </example>
         <example>
-          <uighur>ütel-e kümün</uighur>
+          <unicode>ᠦᠲᠡᠯ ᠡ ᠺᠦᠮᠦᠨ</unicode>
           <definition>An ordinary man.</definition>
         </example>
         <example>
-          <uighur>ütel-e saγuqu</uighur>
+          <unicode>ᠦᠲᠡᠯ ᠡ ᠰᠠᠭᠤᠬᠤ</unicode>
           <definition>To live at ease.</definition>
         </example>
       </examples>
@@ -129,13 +129,13 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠲᠠᠯᠠ</unicode>
       <cyrillic>ҮТЭЛ</cyrillic>
-      <definition>1. 1) вялый, слабый; 2) простой, обыкновенный, рядовой; үтэл боол хуучир. простой раб; үтэл жагсаал парад, церемония; үтэл өвчин обыкновенная болезнь; үтэл өр хийх делать большље долгљ; брать ростовщљческие проценты; үтэл хүн простой, обыкновенный, заурядный человек; үтэл явах повседневная жизнь; 3) грубый; үтэл идээ простая грубая пљща; 2. просто, по обыкновенному; совсем, бесплатно; үтэл авах брать, получать бесплатно; брать совсем; үтэл суух жить просто так, ничем не занимаясь. </definition>
+      <definition>1. 1) вялый, слабый; 2) простой, обыкновенный, рядовой; үтэл боол хуучир. простой раб; үтэл жагсаал парад, церемония; үтэл өвчин обыкновенная болезнь; үтэл өр хийх делать большље долгљ; брать ростовщљческие проценты; үтэл хүн простой, обыкновенный, заурядный человек; үтэл явах повседневная жизнь; 3) грубый; үтэл идээ простая грубая пљща; 2. просто, по обыкновенному; совсем, бесплатно; үтэл авах брать, получать бесплатно; брать совсем; үтэл суух жить просто так, ничем не занимаясь.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>үтэл</cyrillic>
-      <definition>1. gewöhnlich, einfach, normal; ~ ард gewöhnliche Arate
+      <definition>1. gewöhnlich, einfach, normal; ~ ард gewöhnliche Arate&#13;
 2. schwach, matt</definition>
       <page>276</page>
     </entry_item>

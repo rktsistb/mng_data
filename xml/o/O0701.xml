@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O0701">
   <head>
     <unicode>ᠥᠳᠠᠰᠢ</unicode>
@@ -6,6 +6,11 @@
     <transcript2>ödesi</transcript2>
     <cyrillic>үдэш</cyrillic>
   </head>
+  <derivatives>
+    <ref>O0702</ref>
+    <ref>O0703</ref>
+    <ref>O0704</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -18,48 +23,48 @@
       <examples>
         <example>
           <unicode>ᠥᠳᠠᠰᠢ ᠪᠣᠯᠪᠠ</unicode>
-          <transcript>-- bolba </transcript>
+          <transcript>-- bolba</transcript>
           <definition>It has become evening</definition>
         </example>
         <example>
           <unicode>ᠥᠳᠠᠰᠢ ᠪᠣᠯᠭᠠᠬᠤ</unicode>
-          <transcript>-- bolγaxu </transcript>
-          <definition> To wait for the evening.</definition>
+          <transcript>-- bolγaxu</transcript>
+          <definition>To wait for the evening.</definition>
         </example>
         <example>
           <unicode>ᠥᠳᠠᠰᠢ ᠎ᠶᠢᠨ ᠢᠳᠡᠭᠡ</unicode>
-          <transcript>-- jin idege </transcript>
+          <transcript>-- jin idege</transcript>
           <definition>Evening meal, supper</definition>
         </example>
         <example>
           <unicode>ᠥᠳᠠᠰᠢ ᠎ᠶᠢᠨ ᠺᠢᠷᠢ</unicode>
           <transcript>-- jin kiri</transcript>
-          <definition> Toward evening.</definition>
+          <definition>Toward evening.</definition>
         </example>
         <example>
           <unicode>ᠥᠳᠠᠰᠢ ᠎ᠶᠢᠨ ᠬᠣᠭᠤᠯᠠ</unicode>
           <transcript>-- jin xoγula</transcript>
-          <definition> Evening meal, supper.</definition>
+          <definition>Evening meal, supper.</definition>
         </example>
         <example>
           <unicode>ᠥᠳᠠᠰᠢ ᠎ᠶᠢᠨ ᠵᠣᠭᠤᠭ</unicode>
           <transcript>-- jin zoγuγ</transcript>
-          <definition> Evening meal, supper (hon. ).</definition>
+          <definition>Evening meal, supper (hon. ).</definition>
         </example>
         <example>
           <unicode>ᠥᠳᠠᠰᠢ ᠺᠢᠺᠦᠢ</unicode>
-          <transcript>-- kikyi </transcript>
+          <transcript>-- kikyi</transcript>
           <definition>To have an evening party; to do something in the evening</definition>
         </example>
         <example>
           <unicode>ᠥᠨᠦᠭᠡ ᠥᠳᠠᠰᠢ</unicode>
-          <transcript>ønyge -- </transcript>
-          <definition> This evening.</definition>
+          <transcript>ønyge --</transcript>
+          <definition>This evening.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠤᠴᠢᠨ ᠥᠳᠠᠰᠢ</unicode>
-          <transcript>xaγucin -- </transcript>
-          <definition> New Year's Eve.</definition>
+          <transcript>xaγucin --</transcript>
+          <definition>New Year's Eve.</definition>
         </example>
       </examples>
     </entry_item>
@@ -106,15 +111,15 @@
       <page>299</page>
       <examples>
         <example>
-          <uighur>üdesi-yin kiri</uighur>
+          <unicode>ᠦᠳᠡᠰᠢ ᠎ᠶᠢᠨ ᠺᠢᠷᠢ</unicode>
           <definition>Towards or near evening, around evening time.</definition>
         </example>
         <example>
-          <uighur>üdesi boltal-a</uighur>
+          <unicode>ᠦᠳᠡᠰᠢ ᠪᠣᠯᠲᠠᠯ ᠠ</unicode>
           <definition>Until evening.</definition>
         </example>
         <example>
-          <uighur>üdesi büri</uighur>
+          <unicode>ᠦᠳᠡᠰᠢ ᠪᠦᠷᠢ</unicode>
           <definition>Every evening.</definition>
         </example>
       </examples>
@@ -130,20 +135,20 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠳᠠᠰᠢ</unicode>
       <cyrillic>ҮДЭШ</cyrillic>
-      <definition>1. вечер; бүгчим үдэш душный вечер; хуучин үдэш хуучир. последний вечер года, канун нового года; үдэш болгох дожидаться вечера; үдэш болмогц сейчас же с наступлением вечера; үдэш болох наступать (о вечере); вечереть; үдэш болоход под вечер; үдэш бүр / үдэш болгон каждый вечер; 2. вечером; би үдэш очно я зайду вечерком; тэр хүн өнөө үдэш ирнэ он придёт сегодня вечером. </definition>
+      <definition>1. вечер; бүгчим үдэш душный вечер; хуучин үдэш хуучир. последний вечер года, канун нового года; үдэш болгох дожидаться вечера; үдэш болмогц сейчас же с наступлением вечера; үдэш болох наступать (о вечере); вечереть; үдэш болоход под вечер; үдэш бүр / үдэш болгон каждый вечер; 2. вечером; би үдэш очно я зайду вечерком; тэр хүн өнөө үдэш ирнэ он придёт сегодня вечером.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠥᠳᠠᠰᠢ</unicode>
       <cyrillic>ҮДШИЙН</cyrillic>
-      <definition>үдэш-ийн харьяал., вечерний; үдшийн бүрийд байшин бүүдийж харагдана в сумерках видны тусклые очертания дома; үдшийн бүрэнхий вечерние сумерки; үдшийн гэгээ вечерняя заря; үдшийн цагаан гэгээ тасрах үе полумгла; үдшийн гэгээ тасарлаа заря погасла; үдшийн улаан нар заходящее солнце, вечернее красное солнце; үдшийн саалганаар а) во время вечернего доения; б) вечерний удой; үдшийн сэрүү вечерняя прохлада; үдшийн хир вечером, к вечеру, вечерней порой; үдшийн хонь ирэх цаг время, когда овец пригоняют с пастбища вечером; үдшийн хоол ужин; үдшийн хоол идэх / үдэш хооллох ужинать; үдшийн цаг вечер, вечерний час; † үдшийн нил цэцэг ург. фиалка-вечерница. </definition>
+      <definition>үдэш-ийн харьяал., вечерний; үдшийн бүрийд байшин бүүдийж харагдана в сумерках видны тусклые очертания дома; үдшийн бүрэнхий вечерние сумерки; үдшийн гэгээ вечерняя заря; үдшийн цагаан гэгээ тасрах үе полумгла; үдшийн гэгээ тасарлаа заря погасла; үдшийн улаан нар заходящее солнце, вечернее красное солнце; үдшийн саалганаар а) во время вечернего доения; б) вечерний удой; үдшийн сэрүү вечерняя прохлада; үдшийн хир вечером, к вечеру, вечерней порой; үдшийн хонь ирэх цаг время, когда овец пригоняют с пастбища вечером; үдшийн хоол ужин; үдшийн хоол идэх / үдэш хооллох ужинать; үдшийн цаг вечер, вечерний час; † үдшийн нил цэцэг ург. фиалка-вечерница.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>үдэш</cyrillic>
-      <definition>1. Abend m
+      <definition>1. Abend m&#13;
 2. abends; ~ орой spätabends</definition>
       <page>268</page>
     </entry_item>
@@ -155,9 +160,4 @@
       <page>614</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>O0702</ref>
-    <ref>O0703</ref>
-    <ref>O0704</ref>
-  </derivatives>
 </entry>

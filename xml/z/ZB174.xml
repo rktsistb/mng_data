@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="ZB174">
   <head>
     <cyrillic>буйвол</cyrillic>
@@ -27,6 +27,12 @@
       <cyrillic>буйвол</cyrillic>
       <definition>&lt;амьтан&gt;нэг зүйл үхэр, зэрлэг тэжээмэл хоёр янз бий; тэжээмэл буйволын арьс үнэтэй бөгөөд сүүний тослог нь их болно.</definition>
       <page>104</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буйвол</cyrillic>
+      <definition>Buffalo (Russ.)</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

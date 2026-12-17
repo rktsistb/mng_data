@@ -6,4 +6,15 @@
     <transcript2>bolongnal</transcript2>
     <cyrillic>булагнал</cyrillic>
   </head>
-<related_to><ref>B3314</ref></related_to></entry>
+  <related_to>
+    <ref>B3314</ref>
+  </related_to>
+  <entries>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булагнал</cyrillic>
+      <definition>factionalizing, splintering</definition>
+      <page>66</page>
+    </entry_item>
+  </entries>
+</entry>

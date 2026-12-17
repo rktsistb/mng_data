@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0585">
   <head>
     <unicode>ᠬᠠᠭᠠᠯᠭᠠᠴᠢ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>gagalgaci</transcript2>
     <cyrillic>хаалгач</cyrillic>
   </head>
+  <related_to>
+    <ref>Q0581</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,7 +22,7 @@
         <example>
           <unicode>ᠬᠠᠭᠠᠨ ᠡᠴᠡ ᠬᠠᠭᠠᠯᠭᠠᠴᠢ ᠢᠨᠤ</unicode>
           <transcript>xaγan ece -- inu</transcript>
-          <definition> The gatekeeper  'out-khans' the khan</definition>
+          <definition>The gatekeeper  'out-khans' the khan</definition>
         </example>
       </examples>
     </entry_item>
@@ -50,7 +53,7 @@
       <page>520</page>
       <examples>
         <example>
-          <uighur>qaγalγači noqai</uighur>
+          <unicode>ᠬᠠᠭᠠᠯᠭᠠᠴᠢ ᠨᠣᠬᠠᠢ</unicode>
           <definition>n. A watch-dog</definition>
         </example>
       </examples>
@@ -66,7 +69,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠭᠠᠯᠭᠠᠴᠢ</unicode>
       <cyrillic>ХААЛГАЧ</cyrillic>
-      <definition>1) швейцар; привратник, сторож у ворот; хаанаасаа хаалгач нь цэцэн., үгчил. чем самого хана, лучше привратника; 2) б.т. вратарь. </definition>
+      <definition>1) швейцар; привратник, сторож у ворот; хаанаасаа хаалгач нь цэцэн., үгчил. чем самого хана, лучше привратника; 2) б.т. вратарь.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -83,7 +86,4 @@
       <page>632</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>Q0581</ref>
-  </related_to>
 </entry>

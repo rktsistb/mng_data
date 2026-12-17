@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T7709">
   <head>
     <unicode>ᠳᠣᠷᠢᠭᠣᠨ</unicode>
@@ -19,7 +19,7 @@
         <example>
           <unicode>ᠳᠣᠷᠢᠭᠣᠨ ᠺᠦᠮᠦᠨ</unicode>
           <transcript>-- kymyn</transcript>
-          <definition> A nice person.</definition>
+          <definition>A nice person.</definition>
         </example>
       </examples>
     </entry_item>
@@ -45,11 +45,11 @@
       <page>1127</page>
       <examples>
         <example>
-          <uighur>doriγun üge</uighur>
+          <unicode>ᠳᠣᠷᠢᠭᠤᠨ ᠦᠭᠡ</unicode>
           <definition>n. coarse rude manner in talking,</definition>
         </example>
         <example>
-          <uighur>doriung ǰang</uighur>
+          <unicode>ᠳᠣᠷᠢᠤᠩ ᠵᠠᠩ</unicode>
           <definition>n. Rude and impolite behaviour</definition>
         </example>
       </examples>
@@ -65,7 +65,7 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠣᠷᠢᠭᠣᠨ</unicode>
       <cyrillic>ДОРИУН</cyrillic>
-      <definition>хороший, положительный; бравый; овоо дориун хорш. лучший, замечательный; дориун сайн хорш. замечательный, пригожий. </definition>
+      <definition>хороший, положительный; бравый; овоо дориун хорш. лучший, замечательный; дориун сайн хорш. замечательный, пригожий.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3662">
   <head>
     <unicode>ᠪᠣᠵᠠᠭᠠᠢ</unicode>
@@ -58,6 +58,12 @@
       <cyrillic>бузгай</cyrillic>
       <definition>баахан сайн, ашгүй, овоо, зэгсэн; бузгай дулаан өдөр; бие бузгай байна; бузгай морь; бузгай тарган.</definition>
       <page>104</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бузгай</cyrillic>
+      <definition>(бузгай сайн) pretty good, not so bad, real, proper</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

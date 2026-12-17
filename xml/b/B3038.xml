@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3038">
   <head>
     <unicode>ᠪᠣᠳᠠᠷᠠᠬᠣ</unicode>
@@ -39,6 +39,13 @@
       <cyrillic>будрах</cyrillic>
       <definition>цас борооны бяцхан бурганан орж манарах, цайрах, бурганах; цас бударч байна; тэнгэр будрах.</definition>
       <page>103</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>будрах</cyrillic>
+      <definition>to blow in flurries (snow) , to be squally (rain) , &#13;
+цас будрах to snow in flurries</definition>
+      <page>65</page>
     </entry_item>
   </entries>
 </entry>

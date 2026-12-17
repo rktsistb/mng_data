@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U0515">
   <head>
     <unicode>ᠣᠩᠬᠣᠷ</unicode>
@@ -22,7 +22,7 @@
         <example>
           <unicode>ᠣᠩᠬᠣᠷ ᠠᠶᠠᠭ᠎ᠠ</unicode>
           <transcript>-- ajaγ-a</transcript>
-          <definition> Deep cup, bowl.</definition>
+          <definition>Deep cup, bowl.</definition>
         </example>
       </examples>
     </entry_item>
@@ -53,7 +53,7 @@
       <page>174</page>
       <examples>
         <example>
-          <uighur>ongqur ayaγ-a</uighur>
+          <unicode>ᠣᠩᠬᠤᠷ ᠠᠶᠠᠭ ᠠ</unicode>
           <definition>n. A deep bowl wide in the middle.</definition>
         </example>
       </examples>
@@ -69,13 +69,13 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠩᠬᠣᠷ</unicode>
       <cyrillic>ОНХОР</cyrillic>
-      <definition>1. глубокий; онхор аяга пиала; глубокая чашка, большая чашка; онхор таваг глубокая тарелка; 2. углубление. </definition>
+      <definition>1. глубокий; онхор аяга пиала; глубокая чашка, большая чашка; онхор таваг глубокая тарелка; 2. углубление.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>онхор</cyrillic>
-      <definition>1. Aushöhlung f, Vertiefung f
+      <definition>1. Aushöhlung f, Vertiefung f&#13;
 2. ausgehöhlt; ~ ~аяга[н] tiefe Schale</definition>
       <page>172</page>
     </entry_item>

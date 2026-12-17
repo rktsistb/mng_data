@@ -5,9 +5,9 @@
     <transcript>bökü</transcript>
     <transcript2>bögö</transcript2>
     <cyrillic>бөх</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B4628</ref>
-  
     <ref>B4767</ref>
   </see_also>
   <variants>
@@ -57,6 +57,15 @@
       <cyrillic>бөх /5</cyrillic>
       <definition>见 өө ~ 凹凸不平（的）：өө ~гүй 平坦的，平平的.</definition>
       <page>192</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөх /3</cyrillic>
+      <definition>hump (camel) , &#13;
+нэг бөхт one humped, &#13;
+урд бөх front hump, &#13;
+хоёр бөхт two humped,</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

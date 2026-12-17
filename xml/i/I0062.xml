@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="I0062">
   <head>
     <unicode>ᠢᠨᠢᠶᠠᠳᠥ</unicode>
@@ -6,6 +6,11 @@
     <transcript2>iniyedö</transcript2>
     <cyrillic>инээд</cyrillic>
   </head>
+  <derivatives>
+    <ref>I0063</ref>
+    <ref>I0064</ref>
+    <ref>I0065</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -79,7 +84,7 @@
       <page>139</page>
       <examples>
         <example>
-          <uighur>iniyetün kürkü</uighur>
+          <unicode>ᠢᠨᠢᠶᠡᠲᠦᠨ ᠺᠦᠷᠺᠦ</unicode>
           <definition>v.i. To be on the verge of laughing</definition>
         </example>
       </examples>
@@ -106,9 +111,4 @@
       <page>306</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>I0063</ref>
-    <ref>I0064</ref>
-    <ref>I0065</ref>
-  </derivatives>
 </entry>

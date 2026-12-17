@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y0006">
   <head>
     <unicode>ᠵᠠᠢ</unicode>
@@ -86,12 +86,12 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠵᠠᠢ</unicode>
-      <definition>1 place, endroit, espace; 
-
-2 lacune, intervalle, place lalssée en blanc: 
-
-3 aisance, occasion, circonstance: 
-
+      <definition>1 place, endroit, espace; &#13;
+&#13;
+2 lacune, intervalle, place lalssée en blanc: &#13;
+&#13;
+3 aisance, occasion, circonstance: &#13;
+&#13;
 4 d. tibêt, le manger, un mets.</definition>
       <page>2232</page>
       <examples>
@@ -152,15 +152,15 @@
       <page>1170</page>
       <examples>
         <example>
-          <uighur>ǰai ügei</uighur>
+          <unicode>ᠵᠠᠢ ᠦᠭᠡᠢ</unicode>
           <definition>No space. No time. Crowded, full. Narrow.</definition>
         </example>
         <example>
-          <uighur>ǰai γarγaqu</uighur>
+          <unicode>ᠵᠠᠢ ᠭᠠᠷᠭᠠᠬᠤ</unicode>
           <definition>To make room or space.</definition>
         </example>
         <example>
-          <uighur>ǰai talbiqu</uighur>
+          <unicode>ᠵᠠᠢ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <definition>To give room for.</definition>
         </example>
       </examples>
@@ -203,9 +203,9 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>зай</cyrillic>
-      <definition>1. Raum m, Platz m; Zwischenraum m, Abstand m; ~ завсар freier Platz, Lücke f; ~ завгүй pausenlos; ~ тавих Platz machen; ~ үлдzэх einen Platz freihalten; ~ чолooгүй kontinuierlich; stark beschäftigt; ~ эзлэх einen Platz einnehmen; ~гий нь олох einen günstigen Moment abpassen; ойрын ~ Sport Kurzstrecke f; орон ~ Phil Raum m; орон ~ ба цаг Raum und Zeit; холын ~ Sport Langstrecke f; хоосон ~ Vakuum n
-2. Schlauheit f, Gerissenheit f
-3. Phys Element n; El Batterie f; ~ хурааттүүр Akkumulator m
+      <definition>1. Raum m, Platz m; Zwischenraum m, Abstand m; ~ завсар freier Platz, Lücke f; ~ завгүй pausenlos; ~ тавих Platz machen; ~ үлдzэх einen Platz freihalten; ~ чолooгүй kontinuierlich; stark beschäftigt; ~ эзлэх einen Platz einnehmen; ~гий нь олох einen günstigen Moment abpassen; ойрын ~ Sport Kurzstrecke f; орон ~ Phil Raum m; орон ~ ба цаг Raum und Zeit; холын ~ Sport Langstrecke f; хоосон ~ Vakuum n&#13;
+2. Schlauheit f, Gerissenheit f&#13;
+3. Phys Element n; El Batterie f; ~ хурааттүүр Akkumulator m&#13;
 4. kleinstes Tierchen, Winzigkeit f; ~н тэдий махтай хоол[он] ein Essen mit sehr wenig Fleisch</definition>
       <page>115</page>
     </entry_item>

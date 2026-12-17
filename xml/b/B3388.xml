@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3388">
   <head>
     <unicode>ᠪᠣᠯᠭᠣ</unicode>
@@ -46,6 +46,14 @@
       <cyrillic>булга /2</cyrillic>
       <definition>булга татах, булга цохих, булгалан мултлах.</definition>
       <page>105</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булга /2</cyrillic>
+      <definition>out,&#13;
+булга татах	to pull out, to wrench out,&#13;
+булга цохих	to knock out</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

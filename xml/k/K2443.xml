@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2443">
   <head>
     <unicode>ᠺᠢᠴᠢᠶᠡᠩᠺᠥᠢ</unicode>
@@ -6,6 +6,14 @@
     <transcript2>giciyenggöi</transcript2>
     <cyrillic>хичээнгүй</cyrillic>
   </head>
+  <see_also>
+    <ref>K2442</ref>
+  </see_also>
+  <derivatives>
+    <ref>K2445</ref>
+    <ref>K2446</ref>
+    <ref>K2447</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -31,7 +39,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠢᠴᠢᠶᠡᠩᠭᠦᠢ ~ ᠺᠢᠴᠢᠶᠡᠩᠭᠦ ~ ᠺᠢᠴᠡᠩᠺᠦ</unicode>
-      <definition>1 ferveur , zèle, effort, assiduité, soin, empressement, application, activité : 
+      <definition>1 ferveur , zèle, effort, assiduité, soin, empressement, application, activité : &#13;
+&#13;
 2 respect, hommage extérieur et intérieur, dévouement, attachement.</definition>
       <page>2539</page>
       <examples>
@@ -64,7 +73,7 @@
       <page>623</page>
       <examples>
         <example>
-          <uighur>kičiyenggüi aγ-a</uighur>
+          <unicode>ᠺᠢᠴᠢᠶᠡᠩᠭᠦᠢ ᠠᠭ ᠠ</unicode>
           <definition>n. Wives of officials formerly classed as the fourth rank.</definition>
         </example>
       </examples>
@@ -91,12 +100,4 @@
       <page>679</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>K2445</ref>
-    <ref>K2446</ref>
-    <ref>K2447</ref>
-  </derivatives>
-  <see_also>
-    <ref>K2442</ref>
-  </see_also>
 </entry>

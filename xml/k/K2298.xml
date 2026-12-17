@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2298">
   <head>
     <unicode>ᠺᠢᠮᠠᠭ᠎ᠠ</unicode>
@@ -19,7 +19,7 @@
         <example>
           <unicode>ᠺᠢᠮᠠᠭ᠎ᠠ ᠦᠭᠡᠢ ᠺᠦᠮᠦᠨ</unicode>
           <transcript>-- ygei kymyn</transcript>
-          <definition> Careless or neglectful person</definition>
+          <definition>Careless or neglectful person</definition>
         </example>
       </examples>
     </entry_item>
@@ -37,7 +37,7 @@
       <page>610</page>
       <examples>
         <example>
-          <uighur>kimaγ-a ügei</uighur>
+          <unicode>ᠺᠢᠮᠠᠭ ᠠ ᠦᠭᠡᠢ</unicode>
           <definition>adj. Uncautisus. Thoughtless, inconsiderate. Without foresight. Uneconomical.</definition>
         </example>
       </examples>
@@ -53,14 +53,14 @@
       <dico>lamrd</dico>
       <unicode>ᠺᠢᠮᠠᠭ᠎ᠠ</unicode>
       <cyrillic>ХЯМГА</cyrillic>
-      <definition>1) порядочность; 2) бережливость; 3) забота, заботливость. </definition>
+      <definition>1) порядочность; 2) бережливость; 3) забота, заботливость.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠺᠢᠮᠠᠭ᠎ᠠ</unicode>
       <cyrillic>ХЯМГАГҮЙ</cyrillic>
-      <definition>небережливый; неаккуратный; непорядочный. </definition>
+      <definition>небережливый; неаккуратный; непорядочный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

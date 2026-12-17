@@ -55,7 +55,7 @@
       <page>1287</page>
       <examples>
         <example>
-          <uighur>čarasun-u γarsu</uighur>
+          <unicode>ᠴᠠᠷᠠᠰᠤᠨ ᠤ ᠭᠠᠷᠰᠤ</unicode>
           <definition>n. Acorns.</definition>
         </example>
       </examples>
@@ -74,12 +74,11 @@
       <definition>царс(н)-ы харьяал., дубовый; царсны боргоцой / царсны гарс желудь; царсны навч дубовый лист; царсны холтос дубовая кора.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>царс[ан]</cyrillic>
-    <definition>Bot Eiche f; ~ны самар od боргоцой Eichel f</definition>
-    <page>353</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>царс[ан]</cyrillic>
+      <definition>Bot Eiche f; ~ны самар od боргоцой Eichel f</definition>
+      <page>353</page>
+    </entry_item>
   </entries>
 </entry>

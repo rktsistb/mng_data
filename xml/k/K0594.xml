@@ -5,7 +5,8 @@
     <transcript>gedüsü</transcript>
     <transcript2>gedösö</transcript2>
     <cyrillic>гэдэс</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>K0529</ref>
   </see_also>
   <entries>
@@ -38,7 +39,7 @@
       <page>786</page>
       <examples>
         <example>
-          <uighur>kedüsü dodor</uighur>
+          <unicode>ᠺᠡᠳᠦᠰᠦ ᠳᠣᠳᠣᠷ</unicode>
           <definition>In the stomach</definition>
         </example>
       </examples>

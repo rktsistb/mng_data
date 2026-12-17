@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6470">
   <head>
     <unicode>ᠬᠣᠶᠠᠷᠳᠠᠬᠣ</unicode>
@@ -6,13 +6,13 @@
     <transcript2>goyardago</transcript2>
     <cyrillic>хоёрдох</cyrillic>
   </head>
+  <see_also>
+    <ref>Q6471</ref>
+  </see_also>
   <derivatives>
     <ref>Q6472</ref>
     <ref>Q6475</ref>
   </derivatives>
-  <see_also>
-    <ref>Q6471</ref>
-  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -26,7 +26,7 @@
         <example>
           <unicode>ᠰᠡᠳᠺᠢᠯ ᠬᠣᠶᠠᠷᠳᠠᠬᠣ</unicode>
           <transcript>sedkil --xu</transcript>
-          <definition> To be doubtful or undecided; to waver</definition>
+          <definition>To be doubtful or undecided; to waver</definition>
         </example>
       </examples>
     </entry_item>
@@ -38,7 +38,7 @@
       <page>685</page>
       <examples>
         <example>
-          <uighur>quyardaqu ügei</uighur>
+          <unicode>ᠬᠤᠶᠠᠷᠳᠠᠬᠤ ᠦᠭᠡᠢ</unicode>
           <definition>Single-hearted, sincere, honest</definition>
         </example>
       </examples>
@@ -54,34 +54,34 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠶᠠᠷᠳᠠᠬᠣ</unicode>
       <cyrillic>ХОЁРДОХ</cyrillic>
-      <definition>1. быть двойственным, двуличным, двоиться, раздваиваться; лицемерить; сэтгэл хоёрдох а) оказаться перед какой-л. альтернативой; б) приходить в мысленный разброд, мысленно раздваиваться, терять уверенность; хоёрдон гуравдан непоследовательно, так и эдак (үгчил. раздваиваясь и троясь); хоёрдож хагарах распадаться на двое, раздваиваться; 2. хоёрдохуй-г үз. </definition>
+      <definition>1. быть двойственным, двуличным, двоиться, раздваиваться; лицемерить; сэтгэл хоёрдох а) оказаться перед какой-л. альтернативой; б) приходить в мысленный разброд, мысленно раздваиваться, терять уверенность; хоёрдон гуравдан непоследовательно, так и эдак (үгчил. раздваиваясь и троясь); хоёрдож хагарах распадаться на двое, раздваиваться; 2. хоёрдохуй-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠶᠠᠷᠳᠠᠬᠣ</unicode>
       <cyrillic>ХОЁРДОХГҮЙ</cyrillic>
-      <definition>недвойственный, недвусмысленный; нетерпящий лицемерия. </definition>
+      <definition>недвойственный, недвусмысленный; нетерпящий лицемерия.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠶᠠᠷᠳᠠᠬᠣ</unicode>
       <cyrillic>ХОЁРДОХУЙ</cyrillic>
-      <definition>раздвоение. </definition>
+      <definition>раздвоение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠶᠠᠷᠳᠠᠬᠣ</unicode>
       <cyrillic>ХОЁРДСОН</cyrillic>
-      <definition>раздвоившийся; хоёрдсон чанартай раздвоенный, двоякий, двойственный. </definition>
+      <definition>раздвоившийся; хоёрдсон чанартай раздвоенный, двоякий, двойственный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хоёрдох</cyrillic>
-      <definition>1. zweifach od doppelt werden
+      <definition>1. zweifach od doppelt werden&#13;
 2. zweispältig werden; сэттэл ~ unschlüssig werden; sich im Zwiespalt befinden</definition>
       <page>305</page>
     </entry_item>

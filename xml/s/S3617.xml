@@ -5,9 +5,9 @@
     <transcript>sibqaru</transcript>
     <transcript2>sibgaro</transcript2>
     <cyrillic>шавхруу</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>S3613</ref>
-  
     <ref>S3618</ref>
   </see_also>
   <entries>
@@ -47,7 +47,7 @@
       <page>1426</page>
       <examples>
         <example>
-          <uighur>sibqarun uγuqu</uighur>
+          <unicode>ᠰᠢᠪᠬᠠᠷᠤᠨ ᠤᠭᠤᠬᠤ</unicode>
           <definition>To drink to the last drop. To drink to the dreg.</definition>
         </example>
       </examples>

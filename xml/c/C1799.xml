@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C1799">
   <head>
     <unicode>ᠴᠢᠳᠥᠷ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>cidör</transcript2>
     <cyrillic>чөдөр</cyrillic>
   </head>
+  <derivatives>
+    <ref>C1800</ref>
+    <ref>C1803</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -36,7 +40,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠴᠢᠳᠦᠷ</unicode>
-      <definition>1 entraves qu'on met aux chevaux: 
+      <definition>1 entraves qu'on met aux chevaux: &#13;
+&#13;
 2 chaîne de fer qu'on met aux pieds des criminels.</definition>
       <page>2157</page>
       <examples>
@@ -69,7 +74,7 @@
       <page>1330</page>
       <examples>
         <example>
-          <uighur>čidür ebesü</uighur>
+          <unicode>ᠴᠢᠳᠦᠷ ᠡᠪᠡᠰᠦ</unicode>
           <definition>n. A binding plant. Bindweed.</definition>
         </example>
       </examples>
@@ -91,7 +96,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>чөдөр</cyrillic>
-      <definition>1. Pferd Fußfessel f für die Vorderbeine und ein Hinterbein; ~ галзуу[н] = чөдрэг; ~ оньс[он] Katapult n, Schleuder f; ~ өвс[он] Bot Liane f, Winde f; ~ сэдэргэнэ Bot Ackerwinde f
+      <definition>1. Pferd Fußfessel f für die Vorderbeine und ein Hinterbein; ~ галзуу[н] = чөдрэг; ~ оньс[он] Katapult n, Schleuder f; ~ өвс[он] Bot Liane f, Winde f; ~ сэдэргэнэ Bot Ackerwinde f&#13;
 2. übertr Hemmnis n, Blockierung f; ~ тавих Pferd die Spannfessel anlegen; übertr Knüppel zwischen die Beine werfen (jmdm. -д)</definition>
       <page>373</page>
     </entry_item>
@@ -103,8 +108,4 @@
       <page>822</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>C1800</ref>
-    <ref>C1803</ref>
-  </derivatives>
 </entry>

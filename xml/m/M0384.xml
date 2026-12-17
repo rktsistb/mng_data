@@ -42,7 +42,7 @@
       <page>830</page>
       <examples>
         <example>
-          <uighur>maγular-iyan ebseldekü</uighur>
+          <unicode>ᠮᠠᠭᠤᠯᠠᠷ ᠢᠶᠠᠨ ᠡᠪᠰᠡᠯᠳᠡᠺᠦ</unicode>
           <definition>To remove dissatisfaction or discontent. To make peace between two parties.</definition>
         </example>
       </examples>
@@ -51,7 +51,7 @@
       <dico>lamrd</dico>
       <unicode>ᠮᠠᠭᠣᠯᠠᠷ</unicode>
       <cyrillic>МУУЛАР</cyrillic>
-      <definition>обида, недовольство, ропот. </definition>
+      <definition>обида, недовольство, ропот.</definition>
       <page>0</page>
     </entry_item>
   </entries>

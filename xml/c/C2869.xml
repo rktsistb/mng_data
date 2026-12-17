@@ -6,6 +6,10 @@
     <transcript2>coboril</transcript2>
     <cyrillic>цуврил</cyrillic>
   </head>
+  <derivatives>
+    <ref>C2872</ref>
+    <ref>C2871</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -88,7 +92,7 @@
       <page>1336</page>
       <examples>
         <example>
-          <uighur>čuburil-i bariqu</uighur>
+          <unicode>ᠴᠤᠪᠤᠷᠢᠯ ᠢ ᠪᠠᠷᠢᠬᠤ</unicode>
           <definition>To stop the act of succession. To step out of the act of providence (the end of transmigration of souls.). Buddh.</definition>
         </example>
       </examples>
@@ -101,4 +105,4 @@
       <page>1547</page>
     </entry_item>
   </entries>
-<derivatives><ref>C2872</ref><ref>C2871</ref></derivatives></entry>
+</entry>

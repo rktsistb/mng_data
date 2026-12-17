@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="M2128">
   <head>
     <unicode>ᠮᠥᠰᠥ</unicode>
@@ -6,6 +6,14 @@
     <transcript2>mösö</transcript2>
     <cyrillic>мөс</cyrillic>
   </head>
+  <derivatives>
+    <ref>M2129</ref>
+    <ref>M2130</ref>
+    <ref>M2131</ref>
+    <ref>M2137a</ref>
+    <ref>M2139</ref>
+    <ref>M2140</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -72,35 +80,35 @@
       <page>881</page>
       <examples>
         <example>
-          <uighur>mösün nemegürekü</uighur>
+          <unicode>ᠮᠥᠰᠦᠨ ᠨᠡᠮᠡᠭᠦᠷᠡᠺᠦ</unicode>
           <definition>The ice becoming thin and crisp.</definition>
         </example>
         <example>
-          <uighur>mösün barilduqu</uighur>
+          <unicode>ᠮᠥᠰᠦᠨ ᠪᠠᠷᠢᠯᠳᠤᠬᠤ</unicode>
           <definition>The freezing to ice over the whole river</definition>
         </example>
         <example>
-          <uighur>mösün qayilaqu</uighur>
+          <unicode>ᠮᠥᠰᠦᠨ ᠬᠠᠶᠢᠯᠠᠬᠤ</unicode>
           <definition>The melting of ice.</definition>
         </example>
         <example>
-          <uighur>mösün kemkerekü</uighur>
+          <unicode>ᠮᠥᠰᠦᠨ ᠺᠡᠮᠺᠡᠷᠡᠺᠦ</unicode>
           <definition>Ice crumbling to pieces.</definition>
         </example>
         <example>
-          <uighur>mösün kürükü</uighur>
+          <unicode>ᠮᠥᠰᠦᠨ ᠺᠦᠷᠦᠺᠦ</unicode>
           <definition>To freeze to ice.</definition>
         </example>
         <example>
-          <uighur>mösün čabdaqu</uighur>
+          <unicode>ᠮᠥᠰᠦᠨ ᠴᠠᠪᠳᠠᠬᠤ</unicode>
           <definition>To get cracks in the ice.</definition>
         </example>
         <example>
-          <uighur>mösün čömörekü</uighur>
+          <unicode>ᠮᠥᠰᠦᠨ ᠴᠥᠮᠥᠷᠡᠺᠦ</unicode>
           <definition>The breaking through of a person, cart etc. through weak ice</definition>
         </example>
         <example>
-          <uighur>mösün siker</uighur>
+          <unicode>ᠮᠥᠰᠦᠨ ᠰᠢᠺᠡᠷ</unicode>
           <definition>n. Crystal-sugar in lumps</definition>
         </example>
       </examples>
@@ -148,12 +156,4 @@
       <page>346</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>M2129</ref>
-    <ref>M2130</ref>
-    <ref>M2131</ref>
-    <ref>M2137a</ref>
-    <ref>M2139</ref>
-    <ref>M2140</ref>
-  </derivatives>
 </entry>

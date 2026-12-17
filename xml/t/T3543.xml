@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T3543">
   <head>
     <unicode>ᠳᠠᠪᠰᠢᠺᠥ</unicode>
@@ -6,14 +6,14 @@
     <transcript2>debsigö</transcript2>
     <cyrillic>дэвших</cyrillic>
   </head>
+  <see_also>
+    <ref>T3542</ref>
+  </see_also>
   <derivatives>
     <ref>T3545</ref>
     <ref>T3546</ref>
     <ref>T3541</ref>
   </derivatives>
-  <see_also>
-    <ref>T3542</ref>
-  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -27,12 +27,12 @@
         <example>
           <unicode>ᠳᠠᠪᠰᠢᠨ ᠺᠥᠭᠵᠢᠺᠦ</unicode>
           <transcript>--n køgziky</transcript>
-          <definition> To progress, develop, improve.</definition>
+          <definition>To progress, develop, improve.</definition>
         </example>
         <example>
           <unicode>ᠵᠡᠷᠭᠡ ᠳᠠᠪᠰᠢᠺᠦ</unicode>
           <transcript>zerge --ky</transcript>
-          <definition> To be promoted.</definition>
+          <definition>To be promoted.</definition>
         </example>
       </examples>
     </entry_item>
@@ -57,11 +57,11 @@
       <page>1092</page>
       <examples>
         <example>
-          <uighur>debsin kesükü</uighur>
+          <unicode>ᠳᠡᠪᠰᠢᠨ ᠺᠡᠰᠦᠺᠦ</unicode>
           <definition>To evolve. To develop. To make progress.</definition>
         </example>
         <example>
-          <uighur>debsidel-e</uighur>
+          <unicode>ᠳᠡᠪᠰᠢᠳᠡᠯ ᠡ</unicode>
           <definition>Until rising in office etc.</definition>
         </example>
       </examples>
@@ -77,14 +77,14 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠪᠰᠢᠺᠥ</unicode>
       <cyrillic>ДЭВШИХ</cyrillic>
-      <definition>1. 1) подниматься, восходить; 2) продвигаться вперёд, переходить, перемещаться, возвышаться, выдвигаться; анги дэвших переходить в следующий класс; тушаал дэвших а) повышаться по должности, сделать карьеру; б) карьера; тэнгэрт дэвших возноситься на небо (т.е. умирать); чанагш дэвших / урагш дэвших продвигаться вперёд, идти вперёд, по пути прогресса; развиваться; дэвшин орох вступать, переходить; поступать, атаковать; продвигаться вперёд, идти вперёд; развиваться; дэвшин хөгжих развиваться, расти; 3) прогрессировать; 2. дэвшихүй-г үз. </definition>
+      <definition>1. 1) подниматься, восходить; 2) продвигаться вперёд, переходить, перемещаться, возвышаться, выдвигаться; анги дэвших переходить в следующий класс; тушаал дэвших а) повышаться по должности, сделать карьеру; б) карьера; тэнгэрт дэвших возноситься на небо (т.е. умирать); чанагш дэвших / урагш дэвших продвигаться вперёд, идти вперёд, по пути прогресса; развиваться; дэвшин орох вступать, переходить; поступать, атаковать; продвигаться вперёд, идти вперёд; развиваться; дэвшин хөгжих развиваться, расти; 3) прогрессировать; 2. дэвшихүй-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠪᠰᠢᠺᠥ</unicode>
       <cyrillic>ДЭВШИХҮЙ</cyrillic>
-      <definition>продвигание, прогресс. </definition>
+      <definition>продвигание, прогресс.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

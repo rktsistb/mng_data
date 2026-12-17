@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y3221">
   <head>
     <unicode>ᠵᠢᠺᠡ</unicode>
@@ -71,15 +71,15 @@
       <page>1213</page>
       <examples>
         <example>
-          <uighur>ǰike ači</uighur>
+          <unicode>ᠵᠢᠺᠡ ᠠᠴᠢ</unicode>
           <definition>Son of a daughter.</definition>
         </example>
         <example>
-          <uighur>ǰike ökin</uighur>
+          <unicode>ᠵᠢᠺᠡ ᠥᠺᠢᠨ</unicode>
           <definition>n. A daughter's daughter.</definition>
         </example>
         <example>
-          <uighur>ǰike köbegün</uighur>
+          <unicode>ᠵᠢᠺᠡ ᠺᠥᠪᠡᠭᠦᠨ</unicode>
           <definition>n. Daughter's son.</definition>
         </example>
       </examples>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K0814">
   <head>
     <unicode>ᠺᠠᠯᠲᠠᠺᠠᠢ</unicode>
@@ -56,7 +56,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠡᠯᠳᠡᠺᠡᠢ</unicode>
-      <definition>1 de travers, de biais, de côté: 
+      <definition>1 de travers, de biais, de côté: &#13;
+&#13;
 2 inégalement, disproportionnément 3 semi, demi</definition>
       <page>2476</page>
       <examples>
@@ -97,7 +98,7 @@
       <page>595</page>
       <examples>
         <example>
-          <uighur>keldekei kengkerke</uighur>
+          <unicode>ᠺᠡᠯᠳᠡᠺᠡᠢ ᠺᠡᠩᠺᠡᠷᠺᠡ</unicode>
           <definition>n. A single-sided drum. A drum that is beaten only on one side.</definition>
         </example>
       </examples>
@@ -119,7 +120,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хэлтгий</cyrillic>
-      <definition>1. seitlich; abweichend, unsymmetrisch, ungleichmäßig; ~ сар Halbmond m; ~ тавих schräg stellen; замаас ~ vom Weg abweichend; малгай ~ өмсөх den Hut schief aufsetzen
+      <definition>1. seitlich; abweichend, unsymmetrisch, ungleichmäßig; ~ сар Halbmond m; ~ тавих schräg stellen; замаас ~ vom Weg abweichend; малгай ~ өмсөх den Hut schief aufsetzen&#13;
 2. unfair; voreingenommen, einseitig, parteiisch; ~ үзэх parteiisch betrachten; ~ хуваах ungleichmäßig aufteilen</definition>
       <page>341</page>
     </entry_item>

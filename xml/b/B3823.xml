@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3823">
   <head>
     <unicode>ᠪᠣᠶᠢᠯᠠ</unicode>
@@ -80,6 +80,20 @@
       <cyrillic>буйл /2</cyrillic>
       <definition>бүйл.</definition>
       <page>104</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буйл /1</cyrillic>
+      <definition>(буйл мод) camel's nose-peg, &#13;
+ацат буйл (ацтай буйл) nose-peg with a fork at the blunt end, &#13;
+мөнгөн буйл silver nose-peg (prize awarded to outstanding camel-herders) , &#13;
+мөөгөн буйл (шорон буйл) nose-peg with a knob (мөөг, тээглүүр) at the blunt end</definition>
+      <page>65</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буйл /2</cyrillic>
+      <definition>(see бүйл)</definition>
     </entry_item>
   </entries>
 </entry>

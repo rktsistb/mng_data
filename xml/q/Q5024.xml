@@ -5,7 +5,8 @@
     <transcript>qosiyaγad</transcript>
     <transcript2>gosiyagad</transcript2>
     <cyrillic>хошоод</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q5026</ref>
   </see_also>
   <entries>
@@ -38,7 +39,7 @@
       <page>690</page>
       <examples>
         <example>
-          <uighur>qusiyaγad qusiyaγad</uighur>
+          <unicode>ᠬᠤᠰᠢᠶᠠᠭᠠᠳ ᠬᠤᠰᠢᠶᠠᠭᠠᠳ</unicode>
           <definition>Two to each. In pairs two and two</definition>
         </example>
       </examples>

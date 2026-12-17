@@ -9,6 +9,12 @@
   <see_also>
     <ref>S2381</ref>
   </see_also>
+  <related_to>
+    <ref>C1076</ref>
+  </related_to>
+  <derivatives>
+    <ref>C1096</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -37,24 +43,24 @@
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
-      <unicode>ᠴᠠᠴᠠᠺᠯᠢᠺ</unicode>
+      <unicode>ᠴᠡᠴᠡᠭᠯᠢᠭ</unicode>
       <uighur>čečeklik</uighur>
       <definition>der Garten, Blumengarten</definition>
       <page>322</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠴᠠᠴᠠᠺᠯᠢᠺ</unicode>
+      <unicode>ᠴᠡᠴᠡᠭᠯᠢᠭ</unicode>
       <uighur>čečeklik</uighur>
       <definition>n. A flower garden.</definition>
       <page>1300</page>
       <examples>
         <example>
-          <uighur>čečeklik-ün küriyeleng</uighur>
+          <unicode>ᠴᠡᠴᠡᠭᠯᠢᠭ ᠤᠨ ᠺᠦᠷᠢᠶᠡᠯᠡᠩ</unicode>
           <definition>n. An enclosure around a garden. A wall.</definition>
         </example>
         <example>
-          <uighur>čečeklik doroγ-a</uighur>
+          <unicode>ᠴᠡᠴᠡᠭᠯᠢᠭ ᠳᠣᠷᠣᠭ ᠠ</unicode>
           <definition>n. A gardener.</definition>
         </example>
       </examples>
@@ -68,14 +74,14 @@
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
-      <unicode>ᠴᠠᠴᠠᠺᠯᠢᠺ</unicode>
+      <unicode>ᠴᠡᠴᠡᠭᠯᠢᠭ</unicode>
       <cyrillic>ЦЭЦЭГЛЭГ</cyrillic>
       <definition>1. цветник; сад; 2. 1) цветущий (о растениях); 2) цветниковый; † цэцэглэг дэн люстра.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
-      <unicode>ᠴᠠᠴᠠᠺᠯᠢᠺ</unicode>
+      <unicode>ᠴᠡᠴᠡᠭᠯᠢᠭ ᠤᠨ</unicode>
       <cyrillic>ЦЭЦЭГЛЭГИЙН</cyrillic>
       <definition>цэцэглэг-ийн харьяал., цветниковый, садовый; † цэцэглэгийн зэржгэнэ шувуу. славка садовая.</definition>
       <page>0</page>
@@ -88,10 +94,4 @@
       <page>808</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>C1076</ref>
-  </related_to>
-  <derivatives>
-    <ref>C1096</ref>
-  </derivatives>
 </entry>

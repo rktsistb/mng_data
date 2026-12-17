@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y3363">
   <head>
     <unicode>ᠵᠢᠺᠳᠡᠯᠡᠺᠥ</unicode>
@@ -57,11 +57,11 @@
       <page>1217</page>
       <examples>
         <example>
-          <uighur>ǰikdeleksen aldan kükürge</uighur>
+          <unicode>ᠵᠢᠺᠳᠡᠯᠡᠭᠰᠡᠨ ᠠᠯᠳᠠᠨ ᠺᠦᠺᠦᠷᠭᠡ</unicode>
           <definition>n. A set of sixteen bells, hung in two rows.</definition>
         </example>
         <example>
-          <uighur>ǰikdeleksen biskigür</uighur>
+          <unicode>ᠵᠢᠺᠳᠡᠯᠡᠭᠰᠡᠨ ᠪᠢᠰᠺᠢᠭᠦᠷ</unicode>
           <definition>n. Ancient pan-pipes.</definition>
         </example>
       </examples>

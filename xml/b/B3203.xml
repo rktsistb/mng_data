@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3203">
   <head>
     <unicode>ᠪᠣᠯᠠᠭ᠎ᠠ</unicode>
@@ -94,6 +94,12 @@
       <cyrillic>булга /1</cyrillic>
       <definition>&lt;амьтан&gt;үс зохистой зөөлөн бөгөөд ихэнхдээ бор, хүрэн, хар; зарим нь сортой, арьс нь үнэтэй, бие багавтар амьтан; булган дахын чинь хариуд бутарсан улсыг чинь цуглуулж өгье;бутан дээр булган малгай&lt;оньсого&gt;булганы идээ &lt;ургамал&gt;(өнгө улаан, амт хүчтэй жимс); булган таваг &lt;ургамал&gt;(навч булганы тавагтай адил бөгөөд жижиг, хээр ургана).</definition>
       <page>105</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булга /1</cyrillic>
+      <definition>Sable, Martes zibellina</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

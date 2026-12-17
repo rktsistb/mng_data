@@ -6,6 +6,9 @@
     <transcript2>garabdor</transcript2>
     <cyrillic>харавтар</cyrillic>
   </head>
+  <derivatives>
+    <ref>Q3243</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,7 +22,7 @@
         <example>
           <unicode>ᠬᠠᠷᠠᠪᠲᠣᠷ ᠨᠣᠭᠤᠭᠠᠨ</unicode>
           <transcript>-- noγuγan</transcript>
-          <definition> Dark green.</definition>
+          <definition>Dark green.</definition>
         </example>
       </examples>
     </entry_item>
@@ -58,15 +61,15 @@
       <page>547</page>
       <examples>
         <example>
-          <uighur>qarabtur ulaγan</uighur>
+          <unicode>ᠬᠠᠷᠠᠪᠲᠤᠷ ᠤᠯᠠᠭᠠᠨ</unicode>
           <definition>adj. Dark brown. Purple.</definition>
         </example>
         <example>
-          <uighur>qarabtur nuγuγan</uighur>
+          <unicode>ᠬᠠᠷᠠᠪᠲᠤᠷ ᠨᠤᠭᠤᠭᠠᠨ</unicode>
           <definition>adj. Blackish green.</definition>
         </example>
         <example>
-          <uighur>qarabtur sibaγu</uighur>
+          <unicode>ᠬᠠᠷᠠᠪᠲᠤᠷ ᠰᠢᠪᠠᠭᠤ</unicode>
           <definition>A specimen of black eagle.</definition>
         </example>
       </examples>
@@ -82,7 +85,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠷᠠᠪᠲᠣᠷ</unicode>
       <cyrillic>ХАРАВТАР</cyrillic>
-      <definition>черноватый, темноватый; харавтар бор темносерый черноватосерый; харавтар улаан тёмнокрасный. </definition>
+      <definition>черноватый, темноватый; харавтар бор темносерый черноватосерый; харавтар улаан тёмнокрасный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -99,4 +102,4 @@
       <page>662</page>
     </entry_item>
   </entries>
-<derivatives><ref>Q3243</ref></derivatives></entry>
+</entry>

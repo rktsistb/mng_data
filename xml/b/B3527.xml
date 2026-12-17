@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3527">
   <head>
     <unicode>ᠪᠣᠯᠵᠠᠬᠣ</unicode>
@@ -54,6 +54,14 @@
       <cyrillic>булзах</cyrillic>
       <definition>бултах, зайлах, займрах, буцах; бие булзах хэрэггүй.</definition>
       <page>106</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булзах</cyrillic>
+      <definition>(булзан бултах, булзан зувчуулах) to try to get out of, to evade, to shirk, &#13;
+илчлэхээсбулзах to funk exposing, &#13;
+§ элдвээр булзан зувчуулж байсан боловч хэрэгтэн хэргээ хүлээхээс өөр арга замгүй боллоо although he did his very best to get out of it, the accused had to admit his guilt</definition>
+      <page>66</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,7 +5,8 @@
     <transcript>muquliq</transcript>
     <transcript2>mogolig</transcript2>
     <cyrillic>мухлиг</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>M1737</ref>
   </see_also>
   <entries>
@@ -21,12 +22,12 @@
         <example>
           <unicode>ᠮᠣᠬᠣᠯᠢᠬ ᠷᠢᠯᠦ</unicode>
           <transcript>-- rily</transcript>
-          <definition> Pill, globule, small ball.</definition>
+          <definition>Pill, globule, small ball.</definition>
         </example>
         <example>
           <unicode>ᠮᠣᠬᠣᠯᠢᠬ ᠲᠡᠷᠭᠡ</unicode>
           <transcript>-- terge</transcript>
-          <definition> A covered cart.</definition>
+          <definition>A covered cart.</definition>
         </example>
       </examples>
     </entry_item>
@@ -44,7 +45,7 @@
       <page>860</page>
       <examples>
         <example>
-          <uighur>muγuliq derke</uighur>
+          <unicode>ᠮᠤᠭᠤᠯᠢᠬ ᠳᠡᠷᠺᠡ</unicode>
           <definition>A covered cart.</definition>
         </example>
       </examples>

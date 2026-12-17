@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T9410">
   <head>
     <unicode>ᠳᠥᠷᠪᠠᠯᠵᠢ</unicode>
@@ -132,11 +132,11 @@
       <page>1143</page>
       <examples>
         <example>
-          <uighur>dörbelǰin keǰiy-e</uighur>
+          <unicode>ᠳᠥᠷᠪᠡᠯᠵᠢᠨ ᠺᠡᠵᠢᠶ ᠡ</unicode>
           <definition>One quare .</definition>
         </example>
         <example>
-          <uighur>dörbelǰin sireke</uighur>
+          <unicode>ᠳᠥᠷᠪᠡᠯᠵᠢᠨ ᠰᠢᠷᠡᠺᠡ</unicode>
           <definition>A square. table for eight persons.</definition>
         </example>
       </examples>

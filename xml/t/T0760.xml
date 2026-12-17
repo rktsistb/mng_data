@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠳᠠᠭᠣᠴᠢᠨ ᠡᠺᠡᠨᠡᠷ</unicode>
           <transcript>-- ekener</transcript>
-          <definition> Woman-singer.</definition>
+          <definition>Woman-singer.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠶᠢᠨ ᠳᠠᠭᠣᠴᠢᠨ</unicode>
-          <transcript>sain -- </transcript>
-          <definition> A good singer.</definition>
+          <transcript>sain --</transcript>
+          <definition>A good singer.</definition>
         </example>
       </examples>
     </entry_item>
@@ -46,11 +46,11 @@
       <page>1067</page>
       <examples>
         <example>
-          <uighur>daγuči em-e</uighur>
+          <unicode>ᠳᠠᠭᠤᠴᠢ ᠡᠮ ᠡ</unicode>
           <definition>n. A female singer. A harlot or prostitute. A public girl. A singing-girl.</definition>
         </example>
         <example>
-          <uighur>daγuči kümün</uighur>
+          <unicode>ᠳᠠᠭᠤᠴᠢ ᠺᠦᠮᠦᠨ</unicode>
           <definition>n. A singer.</definition>
         </example>
       </examples>
@@ -59,14 +59,14 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠭᠣᠴᠢ</unicode>
       <cyrillic>ДУУЧ</cyrillic>
-      <definition>1. певчий; дууч шувуу певчая птица; 2. певун; певец; гоцлол дууч солист; найрал дууч хорист; сайн дууч хороший певец; дууч хөгжимчин хорш. певцы и музыканты; дууч хүүхэн певунья, певица; † дууч эм хуучир. проститутка. </definition>
+      <definition>1. певчий; дууч шувуу певчая птица; 2. певун; певец; гоцлол дууч солист; найрал дууч хорист; сайн дууч хороший певец; дууч хөгжимчин хорш. певцы и музыканты; дууч хүүхэн певунья, певица; † дууч эм хуучир. проститутка.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠭᠣᠴᠢ</unicode>
       <cyrillic>ДУУЧИН</cyrillic>
-      <definition>(дуучид) певец, певица. </definition>
+      <definition>(дуучид) певец, певица.</definition>
       <page>0</page>
     </entry_item>
   </entries>

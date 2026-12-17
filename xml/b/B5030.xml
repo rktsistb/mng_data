@@ -7,7 +7,6 @@
     <cyrillic>бөртийх</cyrillic>
   </head>
   <see_also>
-    <ref>B5033</ref>
     <ref>B5030a</ref>
   </see_also>
   <entries>
@@ -23,6 +22,19 @@
       <cyrillic>бөртийх</cyrillic>
       <definition>in Umrissen zu erkennen sein</definition>
       <page>59</page>
+    </entry_item>
+    <entry_item>
+      <dico>Chinese</dico>
+      <unicode>ᠪᠥᠷᠲᠥᠢᠬᠦ</unicode>
+      <cyrillic>бөртийх</cyrillic>
+      <definition>〔动〕迷离，变朦胧，隐约可见：алст нэг юм ~н харагдав 远处一个东西隐约可见.</definition>
+      <page>192</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөртийх</cyrillic>
+      <definition>to be seen fleetingly, to show up indistinctly</definition>
+      <page>63</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3478">
   <head>
     <unicode>ᠪᠣᠯᠲᠠᠯᠵᠠᠬᠣ</unicode>
@@ -39,6 +39,12 @@
       <cyrillic>булталзах</cyrillic>
       <definition>бултгар юмны бултас бултас хийх; хулгана нүхний амсраар булталзаж байв.</definition>
       <page>106</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булталзах</cyrillic>
+      <definition>to keep popping out</definition>
+      <page>67</page>
     </entry_item>
   </entries>
 </entry>

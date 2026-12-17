@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6096">
   <head>
     <unicode>ᠬᠤᠮᠬ ᠠ</unicode>
@@ -92,13 +92,13 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠬᠣᠮᠬᠠ</unicode>
+      <unicode>ᠬᠤᠮᠬ ᠠ</unicode>
       <uighur>qumq-a</uighur>
       <definition>n. A pot, a jug. A vessel for consecrated (holy) water (Buddhism)</definition>
       <page>654</page>
       <examples>
         <example>
-          <uighur>qumq-a dügürgekü</uighur>
+          <unicode>ᠬᠤᠮᠬ ᠠ ᠳᠦᠭᠦᠷᠭᠡᠺᠦ</unicode>
           <definition>v.t. To fill a jug with water</definition>
         </example>
       </examples>

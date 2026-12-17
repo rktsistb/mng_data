@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C2000">
   <head>
     <unicode>ᠴᠢᠮᠦᠭᠡ</unicode>
@@ -86,7 +86,7 @@
       <page>1320</page>
       <examples>
         <example>
-          <uighur>čimüken BiriI t</uighur>
+          <unicode>ᠴᠢᠮᠦᠺᠡᠨ ᠪᠦᠷᠢᠶ ᠡ</unicode>
           <definition>n. A wind instrument made from a marrow-bone.</definition>
         </example>
       </examples>
@@ -115,7 +115,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>чөмөг</cyrillic>
-      <definition>1. Anat Knochenmark n, Mark n; ~ алдах übertr abmagern; ~ суух übertr Fett ansetzen, kräftig werden
+      <definition>1. Anat Knochenmark n, Mark n; ~ алдах übertr abmagern; ~ суух übertr Fett ansetzen, kräftig werden&#13;
 2. auch ~ яс[ан] Anat Markknochen m, Röhrenknochen m; ~ таших od хагалах Markknochen aufschlagen um das Mark zu essen</definition>
       <page>374</page>
     </entry_item>

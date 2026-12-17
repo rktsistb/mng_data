@@ -3,8 +3,9 @@
   <head>
     <unicode>ᠪᠣᠷᠧᠼᠧᠨᠲ</unicode>
     <transcript>bürečent</transcript>
+    <exact_transcript>bürêçênt</exact_transcript>
     <transcript2>börecend</transcript2>
-    <cyrillic>брезент(эн)</cyrillic>
+    <cyrillic>брезент</cyrillic>
   </head>
   <entries>
     <entry_item>
@@ -19,6 +20,12 @@
       <cyrillic>брезент</cyrillic>
       <definition>Zeltplane f</definition>
       <page>59</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>брезент</cyrillic>
+      <definition>tarpaulin (Russ.)</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

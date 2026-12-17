@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1952">
   <head>
     <unicode>ᠺᠢᠲᠠᠳ</unicode>
@@ -6,6 +6,12 @@
     <transcript2>gidad</transcript2>
     <cyrillic>хятад</cyrillic>
   </head>
+  <derivatives>
+    <ref>K1953</ref>
+    <ref>K1954</ref>
+    <ref>K1955</ref>
+    <ref>K1958</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -56,7 +62,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠺᠢᠳᠠᠳ</unicode>
-      <definition>1 Chine, Chinois: 
+      <definition>1 Chine, Chinois: &#13;
+&#13;
 2 esclave. Dans Chou - king la nation chinoise s'appelle "la nation aux cheveux noirs".</definition>
       <page>2526</page>
       <examples>
@@ -97,31 +104,31 @@
       <page>619</page>
       <examples>
         <example>
-          <uighur>kidad ayas ügei</uighur>
+          <unicode>ᠺᠢᠳᠠᠳ ᠠᠶᠠᠰ ᠦᠭᠡᠢ</unicode>
           <definition>Without Chinese manners or appearance.</definition>
         </example>
         <example>
-          <uighur>kidad-iyar kelekü</uighur>
+          <unicode>ᠺᠢᠳᠠᠳ ᠢᠶᠠᠷ ᠺᠡᠯᠡᠺᠦ</unicode>
           <definition>To speak Chinese.</definition>
         </example>
         <example>
-          <uighur>kidad üril</uighur>
+          <unicode>ᠺᠢᠳᠠᠳ ᠦᠷᠢᠯ</unicode>
           <definition>n. The red hibiscus</definition>
         </example>
         <example>
-          <uighur>kidad üsüg</uighur>
+          <unicode>ᠺᠢᠳᠠᠳ ᠦᠰᠦᠭ</unicode>
           <definition>n. Chinese writings.</definition>
         </example>
         <example>
-          <uighur>kidad bolγaqu</uighur>
+          <unicode>ᠺᠢᠳᠠᠳ ᠪᠣᠯᠭᠠᠬᠤ</unicode>
           <definition>To enslave. To treat as a slave.</definition>
         </example>
         <example>
-          <uighur>kidad γaǰar</uighur>
+          <unicode>ᠺᠢᠳᠠᠳ ᠭᠠᠵᠠᠷ</unicode>
           <definition>n. China.</definition>
         </example>
         <example>
-          <uighur>kidad ǰar-a</uighur>
+          <unicode>ᠺᠢᠳᠠᠳ ᠵᠠᠷ ᠠ</unicode>
           <definition>n. Venaranl diseases.</definition>
         </example>
       </examples>
@@ -154,10 +161,4 @@
       <page>774</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>K1953</ref>
-    <ref>K1954</ref>
-    <ref>K1955</ref>
-    <ref>K1958</ref>
-  </derivatives>
 </entry>

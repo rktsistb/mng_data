@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="E2116">
   <head>
     <unicode>ᠡᠷᠢᠺᠦ</unicode>
@@ -6,14 +6,14 @@
     <transcript2>erigö</transcript2>
     <cyrillic>эрэх</cyrillic>
   </head>
-  <derivatives>
-    <ref>E2118</ref>
-    <ref>E2120</ref>
-  </derivatives>
   <see_also>
     <ref>E2055</ref>
     <ref>E2175</ref>
   </see_also>
+  <derivatives>
+    <ref>E2118</ref>
+    <ref>E2120</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -27,46 +27,46 @@
         <example>
           <unicode>ᠡᠷᠢᠵᠦ ᠦᠵᠡᠺᠦ</unicode>
           <transcript>--zy yzeky</transcript>
-          <definition> To try to find out, investigate.</definition>
+          <definition>To try to find out, investigate.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠤᠭᠤᠯᠠᠩ ᠡᠷᠢᠺᠦ</unicode>
-          <transcript>amuγulang i --ky </transcript>
+          <transcript>amuγulang i --ky</transcript>
           <definition>To inquire after the health, express good wishes (very formal).</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠤᠷ ᠢ ᠡᠷᠢᠺᠦ</unicode>
-          <transcript>amur i --ky </transcript>
+          <transcript>amur i --ky</transcript>
           <definition>To greet, inquire after someone's health; to seek to avoid difficulties</definition>
         </example>
         <example>
           <unicode>ᠠᠷᠭ᠎ᠠ ᠡᠷᠢᠺᠦ</unicode>
-          <transcript>arγ-a --ky </transcript>
+          <transcript>arγ-a --ky</transcript>
           <definition>To explore ways and means, look. for possibilities.</definition>
         </example>
         <example>
           <unicode>ᠠᠵᠢᠯ ᠡᠷᠢᠺᠦ</unicode>
-          <transcript>azil --ky </transcript>
+          <transcript>azil --ky</transcript>
           <definition>To look or ask for a job</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠮᠦᠨ ᠎ᠯᠦᠭᠡ ᠰᠠᠨᠠᠭ᠎ᠠ ᠡᠷᠢᠨ ᠺᠡᠯᠡᠯᠴᠡᠺᠦ</unicode>
           <transcript>kymyn lyge sanaγ-a --n kelelceky</transcript>
-          <definition> To talk with someone with the intention of finding out his opinion; to sound out.</definition>
+          <definition>To talk with someone with the intention of finding out his opinion; to sound out.</definition>
         </example>
         <example>
           <unicode>ᠥᠪᠡᠷ ᠤᠨ ᠪᠡᠶ᠎ᠡ ᠳᠡᠭᠡᠨ ᠺᠦᠨᠳᠦᠯᠡᠯ ᠡᠷᠢᠺᠦ</unicode>
-          <transcript>øber yn bej-e degell kyndylel --kyo </transcript>
+          <transcript>øber yn bej-e degell kyndylel --kyo</transcript>
           <definition>To seek fame, honor, be ambitious</definition>
         </example>
         <example>
           <unicode>ᠰᠤᠷᠴᠤ ᠡᠷᠢᠺᠦ</unicode>
           <transcript>surcu --ky</transcript>
-          <definition> To search or hunt for, try to find out.</definition>
+          <definition>To search or hunt for, try to find out.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠭᠤᠯᠠᠢ ᠡᠷᠢᠺᠦ</unicode>
-          <transcript>xoγulai --ky </transcript>
+          <transcript>xoγulai --ky</transcript>
           <definition>To earn one's bread</definition>
         </example>
       </examples>
@@ -136,11 +136,11 @@
       <page>117</page>
       <examples>
         <example>
-          <uighur>erir-e irekü</uighur>
+          <unicode>ᠡᠷᠢᠷ ᠡ ᠢᠷᠡᠺᠦ</unicode>
           <definition>To come with the purpose to seek</definition>
         </example>
         <example>
-          <uighur>erir-e odqu</uighur>
+          <unicode>ᠡᠷᠢᠷ ᠡ ᠣᠳᠬᠤ</unicode>
           <definition>To go seeking</definition>
         </example>
       </examples>
@@ -149,14 +149,14 @@
       <dico>lamrd</dico>
       <unicode>ᠡᠷᠢᠺᠥ</unicode>
       <cyrillic>ЭРЭХ</cyrillic>
-      <definition>I 1. 1) искать, поискать, разыскивать, разведывать; арга эрэх изыскивать возможности; ашиг эрэх искать выгоду; газрын тостой газар эрэх разведать участок на нефть; завшаан эрэх искать удобного случая; шалан дээр унасан зоосыг эрэх искать на полу упавшую монету; номоо эрэх поискать книгу; нэгжин эрэх обыскивать, делать обыск; үнэнийг эрэх искать правду; эрж байхгүйн тулд би энд юм хийчихсэн я положил сюда, чтобы не искать; сураг ажиггүй бологсдыг эрж олох разыскать пропавших без вести; нуугдсан жаалыг тэр удаан эржээ он долго искал спрятавшегося ребёнка; чухал захидлыг нэг л юманд хийчихсэн юм, эрээд ер олохгүй байна куда-то заложил нужное письмо и никак не могу найти; 2) просить, домогаться; гомдол эрэх подать жалобу; 3) надеяться; 4) спрашивать, просить; амгаланг эрэх здороваться; амрыг эрье здравия желаю; 2. эрэхүй-г үз., ашигт малтмалыг эрж хайх поиски полезных ископаемых; разведка полезных ископаемых; хэрэгтэн этгээдийг эрж олох арга хэмжээ авах принять меры к разысканию преступника. </definition>
+      <definition>I 1. 1) искать, поискать, разыскивать, разведывать; арга эрэх изыскивать возможности; ашиг эрэх искать выгоду; газрын тостой газар эрэх разведать участок на нефть; завшаан эрэх искать удобного случая; шалан дээр унасан зоосыг эрэх искать на полу упавшую монету; номоо эрэх поискать книгу; нэгжин эрэх обыскивать, делать обыск; үнэнийг эрэх искать правду; эрж байхгүйн тулд би энд юм хийчихсэн я положил сюда, чтобы не искать; сураг ажиггүй бологсдыг эрж олох разыскать пропавших без вести; нуугдсан жаалыг тэр удаан эржээ он долго искал спрятавшегося ребёнка; чухал захидлыг нэг л юманд хийчихсэн юм, эрээд ер олохгүй байна куда-то заложил нужное письмо и никак не могу найти; 2) просить, домогаться; гомдол эрэх подать жалобу; 3) надеяться; 4) спрашивать, просить; амгаланг эрэх здороваться; амрыг эрье здравия желаю; 2. эрэхүй-г үз., ашигт малтмалыг эрж хайх поиски полезных ископаемых; разведка полезных ископаемых; хэрэгтэн этгээдийг эрж олох арга хэмжээ авах принять меры к разысканию преступника.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠡᠷᠢᠺᠥ</unicode>
       <cyrillic>ЭРЭХҮЙ</cyrillic>
-      <definition>поиск, разыскание; разведывание, разведка. </definition>
+      <definition>поиск, разыскание; разведывание, разведка.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

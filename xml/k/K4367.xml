@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K4367">
   <head>
     <unicode>ᠺᠥᠴᠢᠯ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>göcil</transcript2>
     <cyrillic>хүчил</cyrillic>
   </head>
+  <derivatives>
+    <ref>K4375</ref>
+    <ref>K4378</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -54,11 +58,11 @@
       <page>738</page>
       <examples>
         <example>
-          <uighur>küčil amtan</uighur>
+          <unicode>ᠺᠦᠴᠢᠯ ᠠᠮᠲᠠᠨ</unicode>
           <definition>Sour, sour taste.</definition>
         </example>
         <example>
-          <uighur>küčil dourlik</uighur>
+          <unicode>ᠺᠦᠴᠢᠯ ᠳᠣᠤᠷᠯᠢᠺ</unicode>
           <definition>n. Plums, prunes.</definition>
         </example>
       </examples>
@@ -126,8 +130,4 @@
       <page>752</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>K4375</ref>
-    <ref>K4378</ref>
-  </derivatives>
 </entry>

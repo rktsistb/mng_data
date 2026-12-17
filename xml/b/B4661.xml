@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4661">
   <head>
     <unicode>ᠪᠥᠺᠠᠯᠠᠺᠥ</unicode>
@@ -13,6 +13,7 @@
   </derivatives>
   <see_also>
     <ref>B4662</ref>
+    <ref>B9091</ref>
   </see_also>
   <entries>
     <entry_item>
@@ -84,6 +85,12 @@
       <cyrillic>бөхлөх</cyrillic>
       <definition>1. бат бэх болгох; майхны хэцийг бөхөлж орхив; уяагий нь бөхлөв;2. тэсвэрлэх; чанар сайтай эд эдлэхэд заавал бөхөлдөг юм.</definition>
       <page>101</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бөхлөх /1</cyrillic>
+      <definition>to fix, to strengthen, to reinforce</definition>
+      <page>64</page>
     </entry_item>
   </entries>
 </entry>

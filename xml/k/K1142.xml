@@ -108,27 +108,24 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠺᠠᠺᠠᠨ</unicode>
+      <unicode>ᠭᠡᠭᠡᠨ</unicode>
       <uighur>keken</uighur>
       <definition>Light. The lustre of light. Refined and elegant. Title of respect.</definition>
       <page>774</page>
       <examples>
         <example>
-          <uighur>keken abčiqu</uighur>
+          <unicode>ᠭᠡᠭᠡᠨ ᠠᠪᠴᠢᠬᠤ</unicode>
           <definition>To excuse. To forgive</definition>
         </example>
         <example>
-          <uighur>keken dungγalaq</uighur>
+          <unicode>ᠭᠡᠭᠡᠨ ᠳᠤᠩᠭᠠᠯᠠᠬ</unicode>
           <definition>The Chinese "ch'ing ming"</definition>
         </example>
+        <example>
+          <unicode>ᠭᠡᠭᠡ ᠳᠠᠰᠣᠷᠠᠬᠤ</unicode>
+          <definition>Getting dark after sunset. Twilight, eventide.</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠺᠠᠺᠠᠨ</unicode>
-      <uighur>keke dasoraqu</uighur>
-      <definition>Getting dark after sunset. Twilight, eventide.</definition>
-      <page>777</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>

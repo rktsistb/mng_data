@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T4160">
   <head>
     <unicode>ᠲᠠᠮᠳᠠᠺᠲᠥ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>demdegdö</transcript2>
     <cyrillic>тэмдэгт</cyrillic>
   </head>
+  <related_to>
+    <ref>T4156</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,7 +22,7 @@
         <example>
           <unicode>ᠲᠠᠮᠳᠠᠺᠲᠥ ᠪᠢᠴᠢᠭ</unicode>
           <transcript>-- [bicig]</transcript>
-          <definition> Certificate, patent, license.</definition>
+          <definition>Certificate, patent, license.</definition>
         </example>
       </examples>
     </entry_item>
@@ -55,19 +58,19 @@
       <page>961</page>
       <examples>
         <example>
-          <uighur>temdekdü bičik</uighur>
+          <unicode>ᠲᠡᠮᠳᠡᠺᠳᠦ ᠪᠢᠴᠢᠭ</unicode>
           <definition>n. A certificate. A license. A warrant.</definition>
         </example>
         <example>
-          <uighur>temdekdü küsiy-e čilaγu</uighur>
+          <unicode>ᠲᠡᠮᠳᠡᠺᠳᠦ ᠺᠦᠰᠢᠶ ᠡ ᠴᠢᠯᠠᠭᠤ</unicode>
           <definition>n. A stone tablet. Commemorative pillars with inscriptions.</definition>
         </example>
         <example>
-          <uighur>temdekdü debel</uighur>
+          <unicode>ᠲᠡᠮᠳᠡᠺᠳᠦ ᠳᠡᠪᠡᠯ</unicode>
           <definition>n. Uniforms.</definition>
         </example>
         <example>
-          <uighur>temdekdü šosiγ-a</uighur>
+          <unicode>ᠲᠡᠮᠳᠡᠺᠳᠦ ᠱᠣᠰᠢᠭ ᠠ</unicode>
           <definition>A tablet carried at the side signifying authority to summon troops etc.</definition>
         </example>
       </examples>
@@ -83,13 +86,13 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠮᠳᠠᠺᠲᠥ</unicode>
       <cyrillic>ТЭМДЭГТ</cyrillic>
-      <definition>1. 1) имеющий печать, со штампом; имеющий прљзнак, знак, примету; отмеченный; мөнгөн тэмдэгт денежный знак, банкнот; нэвтрэх тэмдэгт пропуск (документ); шуудангийн тэмдэгт почтовая марка; эр тэмдэгт мужского пола; тэмдэгт бичиг ордер, талон, карточка, ярлык; патент, свидетельство; бумага с печатью, со штампом, документ; гэрээс гарсаны тэмдэгт бичиг хуучир. документ об уходе в монастырь, свидетельство, удостоверение о состоянии в монашеском звании; улаа унах тэмдэгт бичиг свидетельство на право пользования подводами; тэмдэгт газар местность с приметами; тэмдэгт дээл цэрэг., хуучир. военная форма со знаком отлљчия; тэмдэгт хавтгай мод хуучир. деревянная бљрка; тэмдэгт хувцас а) форменная одежда; б) одеяние со знаками отлљчия и звания; тэмдэгт хөшөө чулуу круглая мемориальная плита (стелла); тэмдэгт цаас ценная бумага, казначейский билет; мөнгөний тэмдэгт цаас кредљтный билет, денежный знак; ценная бумага; тэмдэгт шошго спљсок, удостоверение, командированного по особому поручению; 2) гербовый; тэмдэгтийн татвар акцљз, гербовый сбор; сбор с патента; 2. патент; худалдааны тэмдэгт бичиг торговый патент. </definition>
+      <definition>1. 1) имеющий печать, со штампом; имеющий прљзнак, знак, примету; отмеченный; мөнгөн тэмдэгт денежный знак, банкнот; нэвтрэх тэмдэгт пропуск (документ); шуудангийн тэмдэгт почтовая марка; эр тэмдэгт мужского пола; тэмдэгт бичиг ордер, талон, карточка, ярлык; патент, свидетельство; бумага с печатью, со штампом, документ; гэрээс гарсаны тэмдэгт бичиг хуучир. документ об уходе в монастырь, свидетельство, удостоверение о состоянии в монашеском звании; улаа унах тэмдэгт бичиг свидетельство на право пользования подводами; тэмдэгт газар местность с приметами; тэмдэгт дээл цэрэг., хуучир. военная форма со знаком отлљчия; тэмдэгт хавтгай мод хуучир. деревянная бљрка; тэмдэгт хувцас а) форменная одежда; б) одеяние со знаками отлљчия и звания; тэмдэгт хөшөө чулуу круглая мемориальная плита (стелла); тэмдэгт цаас ценная бумага, казначейский билет; мөнгөний тэмдэгт цаас кредљтный билет, денежный знак; ценная бумага; тэмдэгт шошго спљсок, удостоверение, командированного по особому поручению; 2) гербовый; тэмдэгтийн татвар акцљз, гербовый сбор; сбор с патента; 2. патент; худалдааны тэмдэгт бичиг торговый патент.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тэмдэгт</cyrillic>
-      <definition>1. gezeichnet, markiert; Stempel-; мөнгөн ~ Banknote f
+      <definition>1. gezeichnet, markiert; Stempel-; мөнгөн ~ Banknote f&#13;
 2. Patent n</definition>
       <page>248</page>
     </entry_item>
@@ -101,7 +104,4 @@
       <page>575</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>T4156</ref>
-  </related_to>
 </entry>

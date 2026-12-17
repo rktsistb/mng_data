@@ -6,6 +6,12 @@
     <transcript2>odaso</transcript2>
     <cyrillic>утас</cyrillic>
   </head>
+  <derivatives>
+    <ref>U1333</ref>
+    <ref>U1334a</ref>
+    <ref>U1335</ref>
+    <ref>U1337</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -170,11 +176,11 @@
       <page>232</page>
       <examples>
         <example>
-          <uighur>udasu niidgekü</uighur>
+          <unicode>ᠤᠳᠠᠰᠤ ᠨᠢᠢᠳᠭᠡᠺᠦ</unicode>
           <definition>To twist or twine threads.</definition>
         </example>
         <example>
-          <uighur>udasu egüreküfkerokü</uighur>
+          <unicode>ᠤᠳᠠᠰᠤ ᠡᠭᠦᠷᠡᠺᠦ</unicode>
           <definition>(oo) To Spin threads</definition>
         </example>
       </examples>
@@ -210,4 +216,4 @@
       <page>262</page>
     </entry_item>
   </entries>
-<derivatives><ref>U1333</ref><ref>U1334a</ref><ref>U1335</ref><ref>U1337</ref></derivatives></entry>
+</entry>

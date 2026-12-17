@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S3023">
   <head>
     <unicode>ᠰᠢᠨ ᠡ</unicode>
@@ -182,24 +182,18 @@
       <page>1415</page>
       <examples>
         <example>
-          <uighur>sin-e nigen</uighur>
+          <unicode>ᠰᠢᠨ ᠡ ᠨᠢᠭᠡᠨ</unicode>
           <definition>The first day of the month.</definition>
         </example>
+        <example>
+          <unicode>ᠰᠢᠨ ᠡ ᠵᠣᠰᠤ</unicode>
+          <definition>New customs. New improved methods or styles.</definition>
+        </example>
+        <example>
+          <unicode>ᠰᠢᠨ ᠡ ᠰᠠᠷ ᠠ</unicode>
+          <definition>A new month.</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠢᠨᠠ</unicode>
-      <uighur>sin-e ǰosu</uighur>
-      <definition>New customs. New improved methods or styles.</definition>
-      <page>1417</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠢᠨᠠ</unicode>
-      <uighur>sin-e sar-a</uighur>
-      <definition>A new month.</definition>
-      <page>1417</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>

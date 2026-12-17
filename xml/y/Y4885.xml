@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4885">
   <head>
     <unicode>ᠵᠣᠷᠪᠣᠰ</unicode>
@@ -18,7 +18,7 @@
       <examples>
         <example>
           <unicode>ᠵᠣᠷᠪᠣᠰ ᠭᠠᠵᠠᠷ</unicode>
-          <transcript>-- γazar </transcript>
+          <transcript>-- γazar</transcript>
           <definition>Zone</definition>
         </example>
       </examples>
@@ -44,7 +44,7 @@
       <page>1250</page>
       <examples>
         <example>
-          <uighur>ǰorbus-un bidegümǰi</uighur>
+          <unicode>ᠵᠣᠷᠪᠤᠰ ᠤᠨ ᠪᠢᠳᠡᠭᠦᠮᠵᠢ</unicode>
           <definition>n. Strip of paper pasted on or across letters, parcels, doors etc. as seals</definition>
         </example>
       </examples>
@@ -60,14 +60,14 @@
       <dico>lamrd</dico>
       <unicode>ᠵᠣᠷᠪᠣᠰ</unicode>
       <cyrillic>ЗУРВАС</cyrillic>
-      <definition>1) полоса; полоска; лоскут; галын зурвас цэрэг. полоса обстрела; цэрэггүй зурвас цэрэг. демаркация; цэрэггүй зурвасын шугам цэрэг. демаркационная линия; зурвас битүүмж полоски бумаги для надписания адреса, наклеиваемые на конверт; зурвас газар полоса земли; зурвас гэрэл а) полоса света; б) просвет; зурвас ой / ойн зурвас лесополоса; зурвас цаас полоса бумаги; 2) записка. </definition>
+      <definition>1) полоса; полоска; лоскут; галын зурвас цэрэг. полоса обстрела; цэрэггүй зурвас цэрэг. демаркация; цэрэггүй зурвасын шугам цэрэг. демаркационная линия; зурвас битүүмж полоски бумаги для надписания адреса, наклеиваемые на конверт; зурвас газар полоса земли; зурвас гэрэл а) полоса света; б) просвет; зурвас ой / ойн зурвас лесополоса; зурвас цаас полоса бумаги; 2) записка.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>зурвас</cyrillic>
-      <definition>1. Streifen m; Zone f; ойн ~ Waldschneise f; тариалангийн ~ Ackerstreifen m; хилийн ~ Grenzzone f
-2. Kolumne f
+      <definition>1. Streifen m; Zone f; ойн ~ Waldschneise f; тариалангийн ~ Ackerstreifen m; хилийн ~ Grenzzone f&#13;
+2. Kolumne f&#13;
 3. Zettel m; ~ бичих einen Zettel schreiben</definition>
       <page>126</page>
     </entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T1575">
   <head>
     <unicode>ᠲᠠᠲᠠᠯᠭ᠎ᠠ</unicode>
@@ -81,11 +81,11 @@
       <page>928</page>
       <examples>
         <example>
-          <uighur>tadalγan-u degesü</uighur>
+          <unicode>ᠲᠠᠳᠠᠯᠭᠠᠨ ᠤ ᠳᠡᠭᠡᠰᠦ</unicode>
           <definition>n. A rope for binding together a load.</definition>
         </example>
         <example>
-          <uighur>tadalγan bičikü</uighur>
+          <unicode>ᠲᠠᠳᠠᠯᠭᠠᠨ ᠪᠢᠴᠢᠺᠦ</unicode>
           <definition>To write the free running style of handwriting.</definition>
         </example>
       </examples>
@@ -121,8 +121,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>татлага</cyrillic>
-      <definition>1. Leine f, Seil n, Strick m; Kabel n; ~т зам Seilbahn f; ган ~ Stahltrosse f
-
+      <definition>1. Leine f, Seil n, Strick m; Kabel n; ~т зам Seilbahn f; ган ~ Stahltrosse f&#13;
+&#13;
 2. Mil Einberufung f, Mobilisierung f; цэрэг ~ Einberufung zur Armee</definition>
       <page>223</page>
     </entry_item>

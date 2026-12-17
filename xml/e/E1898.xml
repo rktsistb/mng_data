@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="E1898">
   <head>
     <unicode>ᠡᠶᠡᠷ</unicode>
@@ -18,7 +18,7 @@
       <examples>
         <example>
           <unicode>ᠡᠶᠠᠷ ᠦᠭᠡᠢ</unicode>
-          <transcript>-- ygei </transcript>
+          <transcript>-- ygei</transcript>
           <definition>Gluttonous</definition>
         </example>
       </examples>
@@ -58,7 +58,7 @@
       <page>132</page>
       <examples>
         <example>
-          <uighur>eyer qariγu</uighur>
+          <unicode>ᠡᠶᠡᠷ ᠬᠠᠷᠢᠭᠤ</unicode>
           <definition>v.i. To look or watch for time or opportunity.</definition>
         </example>
       </examples>
@@ -67,28 +67,28 @@
       <dico>lamrd</dico>
       <unicode>ᠠᠶᠠᠷ</unicode>
       <cyrillic>ЭЕР</cyrillic>
-      <definition>I рыбий жир. </definition>
+      <definition>I рыбий жир.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠠᠶᠠᠷ</unicode>
       <cyrillic>ЭЕР</cyrillic>
-      <definition>II вкусовые свойства пищи; эер харих портиться (о пище). </definition>
+      <definition>II вкусовые свойства пищи; эер харих портиться (о пище).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠠᠶᠠᠷ</unicode>
       <cyrillic>ЭЕЭР</cyrillic>
-      <definition>эе-ийн үйлдэх., мирно, миролюбиво; эеэр засагч түүх. название годов правления первого императора Дайцинской династии Шунь-чжи (1644-1661гг.). </definition>
+      <definition>эе-ийн үйлдэх., мирно, миролюбиво; эеэр засагч түүх. название годов правления первого императора Дайцинской династии Шунь-чжи (1644-1661гг.).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>эер</cyrillic>
-      <definition>1. Tran m, Lebertran m
-2. Sättigung f
+      <definition>1. Tran m, Lebertran m&#13;
+2. Sättigung f&#13;
 3. Nahrhaftigkeit f</definition>
       <page>396</page>
     </entry_item>

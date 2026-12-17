@@ -5,14 +5,14 @@
     <transcript>yeketgekü</transcript>
     <transcript2>yegedgegö</transcript2>
     <cyrillic>ихтгэх</cyrillic>
-  </head><derivatives>
-    <ref>Y2157</ref>
-  
-    <ref>Y2158</ref>
-  </derivatives>
+  </head>
   <see_also>
     <ref>Y2145</ref>
   </see_also>
+  <derivatives>
+    <ref>Y2157</ref>
+    <ref>Y2158</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -50,15 +50,15 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>yekedgekü</uighur>
+      <unicode>ᠶᠡᠺᠡᠳᠭᠡᠺᠦ</unicode>
       <definition>To grow big, To expand, to enlarge. To magnify</definition>
       <page>1162</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <uighur>yekedgekü doli</uighur>
-      <definition>n. A microscope</definition>
-      <page>1163</page>
+      <examples>
+        <example>
+          <unicode>ᠶᠡᠺᠡᠳᠭᠡᠺᠦ ᠳᠣᠯᠢ</unicode>
+          <definition>n. A microscope</definition>
+        </example>
+      </examples>
     </entry_item>
     <entry_item>
       <dico>Chinese</dico>

@@ -5,11 +5,10 @@
     <transcript>qusu</transcript>
     <transcript2>goso</transcript2>
     <cyrillic>хус</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q4980</ref>
-  
     <ref>Q5040</ref>
-  
     <ref>Q5042</ref>
   </see_also>
   <entries>
@@ -24,12 +23,12 @@
       <examples>
         <example>
           <unicode>ᠬᠣᠰᠣᠨ ᠤ ᠬᠠᠯᠢᠰᠤ</unicode>
-          <transcript>--n u xalisu </transcript>
+          <transcript>--n u xalisu</transcript>
           <definition>Birch bark</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠰᠣᠨ ᠤ ᠦᠢᠰᠦ</unicode>
-          <transcript>--n u yisy </transcript>
+          <transcript>--n u yisy</transcript>
           <definition>Birch bark</definition>
         </example>
       </examples>
@@ -57,11 +56,11 @@
       <dico>Boberg</dico>
       <unicode>ᠬᠣᠰᠣ</unicode>
       <uighur>qusun</uighur>
-      <definition>n. The birch tree. </definition>
+      <definition>n. The birch tree.</definition>
       <page>690</page>
       <examples>
         <example>
-          <uighur>qusun-u oyisun</uighur>
+          <unicode>ᠬᠤᠰᠤᠨ ᠤ ᠣᠶᠢᠰᠤᠨ</unicode>
           <definition>n. The bark of the birch-tree.</definition>
         </example>
       </examples>
@@ -70,14 +69,14 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠰᠣ</unicode>
       <cyrillic>ХУС(АН)</cyrillic>
-      <definition>I 1. ург. берёза; 2. берёзовый; хусан ой березняк; хусан төгөл берёзовая роща; хусан уурга берёзовый укрюк. </definition>
+      <definition>I 1. ург. берёза; 2. берёзовый; хусан ой березняк; хусан төгөл берёзовая роща; хусан уурга берёзовый укрюк.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠰᠣ</unicode>
       <cyrillic>ХУСНЫ</cyrillic>
-      <definition>хус(н)-ы харьяал., 1) берестяной; хусны бичиг берестяная грамота; 2) берёзовый; хусны гөлөг / хусны нахиа берёзовые почки; хусны давирхай берёзовый дёготь; хусны үйс берёста; хусны төөлүүр хүрэнцэр шавж. берёзовая пяденица. </definition>
+      <definition>хус(н)-ы харьяал., 1) берестяной; хусны бичиг берестяная грамота; 2) берёзовый; хусны гөлөг / хусны нахиа берёзовые почки; хусны давирхай берёзовый дёготь; хусны үйс берёста; хусны төөлүүр хүрэнцэр шавж. берёзовая пяденица.</definition>
       <page>0</page>
     </entry_item>
   </entries>

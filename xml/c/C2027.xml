@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C2027">
   <head>
     <unicode>ᠴᠢᠮᠺᠢᠯᠠᠺᠥ</unicode>
@@ -64,7 +64,7 @@
       <page>1321</page>
       <examples>
         <example>
-          <uighur>čimkilen idekü</uighur>
+          <unicode>ᠴᠢᠮᠺᠢᠯᠡᠨ ᠢᠳᠡᠺᠦ</unicode>
           <definition>v.t. To taste. To eat in small quantities</definition>
         </example>
       </examples>
@@ -86,7 +86,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>чимхлэх</cyrillic>
-      <definition>1. wiederholt kneifen od zwicken, zupfen
+      <definition>1. wiederholt kneifen od zwicken, zupfen&#13;
 2. in kleinen Mengen od prisenweise nehmen; чимхлэн идэх in kleinen Mengen essen</definition>
       <page>371</page>
     </entry_item>

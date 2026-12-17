@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="M0198">
   <head>
     <unicode>ᠮᠠᠩᠯᠠᠢ</unicode>
@@ -19,37 +19,37 @@
         <example>
           <unicode>ᠮᠠᠩᠯᠠᠢ ᠎ᠳᠤ ᠶᠠᠪᠤᠬᠤ</unicode>
           <transcript>-- du jabuxu</transcript>
-          <definition> To march at the head, lead, guide</definition>
+          <definition>To march at the head, lead, guide</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠩᠯᠠᠢ ᠎ᠶᠢᠨ ᠴᠡᠷᠢᠭ</unicode>
           <transcript>-- jin cerig</transcript>
-          <definition> Vanguard.</definition>
+          <definition>Vanguard.</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠩᠯᠠᠢ ᠮᠣᠷᠢ</unicode>
           <transcript>-- mori</transcript>
-          <definition> The best horse.</definition>
+          <definition>The best horse.</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠩᠯᠠᠢ ᠣᠲᠷᠢᠶᠠᠳ</unicode>
           <transcript>-- otrijad</transcript>
-          <definition> Vanguard detachment</definition>
+          <definition>Vanguard detachment</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠩᠯᠠᠢ ᠤᠳᠤᠷᠢᠳᠤᠭᠴᠢ</unicode>
           <transcript>-- uduriduγci</transcript>
-          <definition> Leader</definition>
+          <definition>Leader</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠮ ᠤᠨ ᠶᠡᠺᠡ ᠮᠠᠩᠯᠠᠢ</unicode>
           <transcript>nom un jeke --</transcript>
-          <definition> Great religious leader, chief of the faithful ( of the Buddha, etc. ).</definition>
+          <definition>Great religious leader, chief of the faithful ( of the Buddha, etc. ).</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠢᠯ ᠤᠨ ᠳᠣᠲᠤᠷ᠎ᠠ ᠳᠡᠭᠡᠳᠦ ᠮᠠᠩᠯᠠᠢ</unicode>
           <transcript>takil un dotur-a degedy --</transcript>
-          <definition> The supreme sacrifice.</definition>
+          <definition>The supreme sacrifice.</definition>
         </example>
       </examples>
     </entry_item>
@@ -123,15 +123,14 @@
       <page>826</page>
       <examples>
         <example>
-          <uighur>manglai mori</uighur>
+          <unicode>ᠮᠠᠩᠯᠠᠢ ᠮᠣᠷᠢ</unicode>
           <definition>n. A horse that wins the race. The winner (of a horse).</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠮᠠᠩᠯᠠᠢ</unicode>
-      <uighur>manglayibči</uighur>
+      <unicode>ᠮᠠᠩᠯᠠᠶᠢᠪᠴᠢ</unicode>
       <definition>n. The front-strap on a bridle crossing the forehead.</definition>
       <page>826</page>
     </entry_item>
@@ -146,21 +145,21 @@
       <dico>lamrd</dico>
       <unicode>ᠮᠠᠩᠯᠠᠢ</unicode>
       <cyrillic>МАНЛАЙ</cyrillic>
-      <definition>I 1. глава, вождь; манлай удирдагч вождь, руководитель; 2. 1) первый, авангардный, передовой; главный, главенствующий; адуун сүргийн манлай, агт морьдын тэргүүн лидер среди скакунов, вожак табуна (о лошади); манлай морь лидер в состязаниях (о лошади); бичгийн манлай одон хуучир. орден выдававшийся за заслуги в канцелярском деле; цувааны манлай болгон томилох назначить головным колонны; цэнгэлийн манлай вершина славы и счастья; манлай зориг основное, главное стремление; манлай харуул авангардный пост, аванпост; манлайд явах идти в первых рядах, быть в авангарде, быть впереди; тэр алдрын манлайд хүрлээ он достиг славы; он наверху славы; хувьсгалын манлайд во главе революции; 2) шилж. самый лучший; эрдэнийн манлай наивысшая из драгоценностей; манлай гэгээн самый мудрый; манлай хүчит самый сильный. </definition>
+      <definition>I 1. глава, вождь; манлай удирдагч вождь, руководитель; 2. 1) первый, авангардный, передовой; главный, главенствующий; адуун сүргийн манлай, агт морьдын тэргүүн лидер среди скакунов, вожак табуна (о лошади); манлай морь лидер в состязаниях (о лошади); бичгийн манлай одон хуучир. орден выдававшийся за заслуги в канцелярском деле; цувааны манлай болгон томилох назначить головным колонны; цэнгэлийн манлай вершина славы и счастья; манлай зориг основное, главное стремление; манлай харуул авангардный пост, аванпост; манлайд явах идти в первых рядах, быть в авангарде, быть впереди; тэр алдрын манлайд хүрлээ он достиг славы; он наверху славы; хувьсгалын манлайд во главе революции; 2) шилж. самый лучший; эрдэнийн манлай наивысшая из драгоценностей; манлай гэгээн самый мудрый; манлай хүчит самый сильный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠮᠠᠩᠯᠠᠢ</unicode>
       <cyrillic>МАНЛАЙ</cyrillic>
-      <definition>II 1. лоб, чело; магнай-г үз.; 2. высокий; манлай цагаан дуулга высокий белый шлем. </definition>
+      <definition>II 1. лоб, чело; магнай-г үз.; 2. высокий; манлай цагаан дуулга высокий белый шлем.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠮᠠᠩᠯᠠᠢ</unicode>
       <cyrillic>МАНЛАЙ</cyrillic>
-      <definition>III зарим. мыс горы; уулын манлай мыс, нос горы, отрог, упирающийся в реку. </definition>
+      <definition>III зарим. мыс горы; уулын манлай мыс, нос горы, отрог, упирающийся в реку.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

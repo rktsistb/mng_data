@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="L0027">
   <head>
     <unicode>ᠯᠠᠩ</unicode>
@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠯᠠᠩ ᠠᠯᠲᠠ</unicode>
           <transcript>-- alta</transcript>
-          <definition> An ounce of gold.</definition>
+          <definition>An ounce of gold.</definition>
         </example>
         <example>
           <unicode>ᠠᠷᠪᠠᠨ ᠯᠠᠩ</unicode>
-          <transcript>arban -- </transcript>
-          <definition> Ten taels or ounces of silver.</definition>
+          <transcript>arban --</transcript>
+          <definition>Ten taels or ounces of silver.</definition>
         </example>
       </examples>
     </entry_item>
@@ -49,7 +49,7 @@
       <page>883</page>
       <examples>
         <example>
-          <uighur>lang altan</uighur>
+          <unicode>ᠯᠠᠩ ᠠᠯᠲᠠᠨ</unicode>
           <definition>One ounce of gold.</definition>
         </example>
       </examples>
@@ -65,14 +65,14 @@
       <dico>lamrd</dico>
       <unicode>ᠯᠠᠩ</unicode>
       <cyrillic>ЛАН(Г)</cyrillic>
-      <definition>I 1) лан (мера веса, равная 37,3 г); таван лангийн алтан ембүү слиток золота весом в пять лан; 2) хуучир. лан (денежная единица); гурван мянган лангийн үнэтэй бэлэг подарок стоимостью в три тысячи лан. </definition>
+      <definition>I 1) лан (мера веса, равная 37,3 г); таван лангийн алтан ембүү слиток золота весом в пять лан; 2) хуучир. лан (денежная единица); гурван мянган лангийн үнэтэй бэлэг подарок стоимостью в три тысячи лан.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠯᠠᠩ</unicode>
       <cyrillic>ЛАН</cyrillic>
-      <definition>II: лан тахиа шувуу. курица маленькая китайская. </definition>
+      <definition>II: лан тахиа шувуу. курица маленькая китайская.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

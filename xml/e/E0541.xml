@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="E0541">
   <head>
     <unicode>ᠡᠰᠡᠨᠢᠺᠦ</unicode>
@@ -24,7 +24,7 @@
       <page>135</page>
       <examples>
         <example>
-          <uighur>esenigsen edür</uighur>
+          <unicode>ᠡᠰᠡᠨᠢᠭᠰᠡᠨ ᠡᠳᠦᠷ</unicode>
           <definition>n. A birthday.</definition>
         </example>
       </examples>
@@ -40,21 +40,21 @@
       <dico>lamrd</dico>
       <unicode>ᠠᠰᠠᠨᠢᠺᠥ</unicode>
       <cyrillic>ЭСНЭХ</cyrillic>
-      <definition>1. 1) выздоравливать; 2) эрхэм. рожать, разрешиться от бремени; 2. эснэхүй-г үз. </definition>
+      <definition>1. 1) выздоравливать; 2) эрхэм. рожать, разрешиться от бремени; 2. эснэхүй-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠠᠰᠠᠨᠢᠺᠥ</unicode>
       <cyrillic>ЭСНЭХҮЙ</cyrillic>
-      <definition>выздоровление. </definition>
+      <definition>выздоровление.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>эснэх</cyrillic>
-      <definition>alt
-1. genesen
+      <definition>alt&#13;
+1. genesen&#13;
 2. ehrerb zur Welt kommen</definition>
       <page>406</page>
     </entry_item>

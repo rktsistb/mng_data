@@ -5,7 +5,8 @@
     <transcript>bulčou</transcript>
     <transcript2>bolcoo</transcript2>
     <cyrillic>булцуу</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B3573</ref>
   </see_also>
   <entries>
@@ -23,12 +24,19 @@
       <definition>закруглённый конец тупой стрелы, луковица; болцуу-г үз.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>булцуу[н]</cyrillic>
-    <definition>Bot Knolle f; ~т ургамал Zwiebelgewächs n</definition>
-    <page>62</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>булцуу[н]</cyrillic>
+      <definition>Bot Knolle f; ~т ургамал Zwiebelgewächs n</definition>
+      <page>62</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>булцуу</cyrillic>
+      <definition>knob, lump, node, nodule, tuber, &#13;
+үндэсний булцуу root nodule&#13;
+булцуу үндэс	tuber,</definition>
+      <page>67</page>
+    </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="M1940">
   <head>
     <unicode>ᠮᠣᠵᠢ</unicode>
@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠮᠣᠵᠢ ᠎ᠶᠢᠨ ᠨᠣᠶᠠᠨ</unicode>
           <transcript>-- jin nojan</transcript>
-          <definition> Governor of a province or district, local chief</definition>
+          <definition>Governor of a province or district, local chief</definition>
         </example>
         <example>
           <unicode>ᠮᠣᠵᠢ ᠬᠤᠪᠢᠶᠠᠬᠤ</unicode>
           <transcript>-- xubijaxu</transcript>
-          <definition> To divide into provinces.</definition>
+          <definition>To divide into provinces.</definition>
         </example>
       </examples>
     </entry_item>
@@ -49,11 +49,11 @@
       <page>868</page>
       <examples>
         <example>
-          <uighur>moǰi-yin tüsimel</uighur>
+          <unicode>ᠮᠣᠵᠢ ᠎ᠶᠢᠨ ᠲᠦᠰᠢᠮᠡᠯ</unicode>
           <definition>n. A Provincial Governor.</definition>
         </example>
         <example>
-          <uighur>moǰi-yin sayid</uighur>
+          <unicode>ᠮᠣᠵᠢ ᠎ᠶᠢᠨ ᠰᠠᠶᠢᠳ</unicode>
           <definition>n. A Provincial officer</definition>
         </example>
       </examples>
@@ -62,21 +62,21 @@
       <dico>lamrd</dico>
       <unicode>ᠮᠣᠵᠢ</unicode>
       <cyrillic>МУЖ</cyrillic>
-      <definition>I 1) область; провинция; губерния; департамент; олон аймаг муж провинции; Хятадын нэг мужид в одной из провинций Китая; муж хязгаар хорш. область, край; 2) зона. </definition>
+      <definition>I 1) область; провинция; губерния; департамент; олон аймаг муж провинции; Хятадын нэг мужид в одной из провинций Китая; муж хязгаар хорш. область, край; 2) зона.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠮᠣᠵᠢ</unicode>
       <cyrillic>МУЖ</cyrillic>
-      <definition>II чудаковатый, капризный. </definition>
+      <definition>II чудаковатый, капризный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠮᠣᠵᠢ</unicode>
       <cyrillic>МУЖИЙН</cyrillic>
-      <definition>муж I-ийн харьяал., областной; мужийн ардын гэгээрлийн хэлтэс областной отдел народного образования; мужийн бага хурал областная конференция; мужийн гүйцэтгэх хороо хуучир. облисполком; мужийн намын хороо хуучир. обком партии; мужийн сонин областная газета; мужийн төв областной центр. </definition>
+      <definition>муж I-ийн харьяал., областной; мужийн ардын гэгээрлийн хэлтэс областной отдел народного образования; мужийн бага хурал областная конференция; мужийн гүйцэтгэх хороо хуучир. облисполком; мужийн намын хороо хуучир. обком партии; мужийн сонин областная газета; мужийн төв областной центр.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

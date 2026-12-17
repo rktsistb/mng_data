@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="L0063">
   <head>
     <unicode>ᠯᠠᠬᠱᠠ</unicode>
@@ -80,11 +80,11 @@
       <page>886</page>
       <examples>
         <example>
-          <uighur>laqša üliger</uighur>
+          <unicode>ᠯᠠᠬᠱᠠ ᠦᠯᠢᠭᠡᠷ</unicode>
           <definition>n. Sign or token for proving the reality of deity.</definition>
         </example>
         <example>
-          <uighur>laqša čimeg</uighur>
+          <unicode>ᠯᠠᠬᠱᠠ ᠴᠢᠮᠡᠭ</unicode>
           <definition>Significant ornaments.</definition>
         </example>
       </examples>

@@ -9,6 +9,13 @@
   <see_also>
     <ref>K3164</ref>
   </see_also>
+  <derivatives>
+    <ref>K4275</ref>
+    <ref>K4276</ref>
+    <ref>K4277</ref>
+    <ref>K4280</ref>
+    <ref>K4282</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -122,38 +129,38 @@
       <page>716</page>
       <examples>
         <example>
-          <uighur>kümün am</uighur>
+          <unicode>ᠺᠦᠮᠦᠨ ᠠᠮ</unicode>
           <definition>n. Population.</definition>
         </example>
         <example>
-          <uighur>kümün amitan</uighur>
+          <unicode>ᠺᠦᠮᠦᠨ ᠠᠮᠢᠲᠠᠨ</unicode>
           <definition>Humanity</definition>
         </example>
         <example>
-          <uighur>kümün urqutai</uighur>
+          <unicode>ᠺᠦᠮᠦᠨ ᠤᠷᠬᠤᠲᠠᠢ</unicode>
           <definition>Ginseng, a tonic medicine. Panax schinseng.</definition>
         </example>
         <example>
-          <uighur>kümün orčilang</uighur>
+          <unicode>ᠺᠦᠮᠦᠨ ᠣᠷᠴᠢᠯᠠᠩ</unicode>
           <definition>Siciety</definition>
         </example>
         <example>
-          <uighur>kümün orčilanγ-un ǰorilta</uighur>
+          <unicode>ᠺᠦᠮᠦᠨ ᠣᠷᠴᠢᠯᠠᠨᠭ ᠤᠨ ᠵᠣᠷᠢᠯᠲᠠ</unicode>
         </example>
         <example>
-          <uighur>kümün-ü baγadal ger</uighur>
+          <unicode>ᠺᠦᠮᠦᠨ ᠤ ᠪᠠᠭᠠᠳᠠᠯ ᠭᠡᠷ</unicode>
           <definition>n. An inn, a hotel</definition>
         </example>
         <example>
-          <uighur>kümün qudaldugči</uighur>
+          <unicode>ᠺᠦᠮᠦᠨ ᠬᠤᠳᠠᠯᠳᠤᠭᠴᠢ</unicode>
           <definition>n. A slaver. A slave-trader.</definition>
         </example>
         <example>
-          <uighur>kümün kürügesü</uighur>
+          <unicode>ᠺᠦᠮᠦᠨ ᠺᠦᠷᠦᠭᠡᠰᠦ</unicode>
           <definition>n. A chimpanzee.</definition>
         </example>
         <example>
-          <uighur>kümün ǰiγasu</uighur>
+          <unicode>ᠺᠦᠮᠦᠨ ᠵᠢᠭᠠᠰᠤ</unicode>
           <definition>n. A fabulous sea-monster half man half fish.</definition>
         </example>
       </examples>
@@ -279,4 +286,4 @@
       </examples>
     </entry_item>
   </entries>
-<derivatives><ref>K4275</ref><ref>K4276</ref><ref>K4277</ref><ref>K4280</ref><ref>K4282</ref></derivatives></entry>
+</entry>

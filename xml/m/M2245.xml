@@ -5,9 +5,9 @@
     <transcript>möče</transcript>
     <transcript2>möce</transcript2>
     <cyrillic>мөч</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>M2263</ref>
-  
     <ref>M2246</ref>
   </see_also>
   <entries>
@@ -74,11 +74,11 @@
       <page>879</page>
       <examples>
         <example>
-          <uighur>möče-yin qobi</uighur>
+          <unicode>ᠮᠥᠴᠡ ᠎ᠶᠢᠨ ᠬᠣᠪᠢ</unicode>
           <definition>n. Premium. Prize.</definition>
         </example>
         <example>
-          <uighur>möče-yin qobing</uighur>
+          <unicode>ᠮᠥᠴᠡ ᠎ᠶᠢᠨ ᠬᠣᠪᠢᠩ</unicode>
           <definition>A clepsydra or water-clock</definition>
         </example>
       </examples>

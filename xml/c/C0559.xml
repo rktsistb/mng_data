@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="C0559">
   <head>
     <unicode>ᠴᠠᠴᠠᠷ</unicode>
@@ -54,7 +54,7 @@
       <page>1290</page>
       <examples>
         <example>
-          <uighur>čačar ker</uighur>
+          <unicode>ᠴᠠᠴᠠᠷ ᠺᠡᠷ</unicode>
           <definition>A tent with walls.</definition>
         </example>
       </examples>
