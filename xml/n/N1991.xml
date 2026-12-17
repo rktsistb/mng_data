@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N1991">
   <head>
     <unicode>ᠨᠣᠭᠤᠭ ᠠ</unicode>
@@ -124,44 +124,41 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠨᠣᠭᠣᠭ᠎ᠠ</unicode>
+      <unicode>ᠨᠤᠭᠤᠭᠠᠨ</unicode>
       <uighur>nuγuγan</uighur>
       <definition>adj. Green.</definition>
       <page>363</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠨᠣᠭᠣᠭ᠎ᠠ</unicode>
-      <uighur>nuγuγan-u burčaq</uighur>
-      <definition>n. The yam. Dioscorea Sativa.</definition>
-      <page>364</page>
       <examples>
         <example>
-          <uighur>nuγuγan erdeni čilaγun</uighur>
+          <unicode>ᠨᠤᠭᠤᠭᠠᠨ ᠤ ᠪᠤᠷᠴᠠᠬ</unicode>
+          <definition>n. The yam. Dioscorea Sativa.</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠤᠭᠤᠭᠠᠨ ᠡᠷᠳᠡᠨᠢ ᠴᠢᠯᠠᠭᠤᠨ</unicode>
           <definition>n. Emerald.</definition>
         </example>
         <example>
-          <uighur>nuγuγan ilaγ-a</uighur>
+          <unicode>ᠨᠤᠭᠤᠭᠠᠨ ᠢᠯᠠᠭ ᠠ</unicode>
           <definition>n. The blue-bottle fly</definition>
         </example>
         <example>
-          <uighur>nuγuγan burčaq</uighur>
+          <unicode>ᠨᠤᠭᠤᠭᠠᠨ ᠪᠤᠷᠴᠠᠬ</unicode>
           <definition>n. Green lentils.</definition>
         </example>
         <example>
-          <uighur>nuγuγan kies</uighur>
+          <unicode>ᠨᠤᠭᠤᠭᠠᠨ ᠺᠢᠡᠰ</unicode>
           <definition>n. Green jade. Emerald. Beryl.</definition>
         </example>
         <example>
-          <uighur>nuγuγan kürelǰegen-e</uighur>
+          <unicode>ᠨᠤᠭᠤᠭᠠᠨ ᠺᠦᠷᠡᠯᠵᠡᠭᠡᠨ ᠡ</unicode>
           <definition>A large kind of cicada</definition>
         </example>
         <example>
-          <uighur>nuγuγan γalaγu</uighur>
+          <unicode>ᠨᠤᠭᠤᠭᠠᠨ ᠭᠠᠯᠠᠭᠤ</unicode>
           <definition>The Diodon holocanthus</definition>
         </example>
         <example>
-          <uighur>nuγuγan melekei</uighur>
+          <unicode>ᠨᠤᠭᠤᠭᠠᠨ ᠮᠡᠯᠡᠺᠡᠢ</unicode>
           <definition>n. Green frogs.</definition>
         </example>
       </examples>
@@ -190,7 +187,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>ногоо[н]</cyrillic>
-      <definition>1. Grün n, Gras n
+      <definition>1. Grün n, Gras n&#13;
+&#13;
 2. Gemüse n; ~той шол[ɵн] Gemüsesuppe f; хүнсний ~ тариx Gemüse anbauen</definition>
       <page>157</page>
     </entry_item>

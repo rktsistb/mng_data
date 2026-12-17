@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N1486">
   <head>
     <unicode>ᠨᠢᠰᠺᠥ</unicode>
@@ -22,32 +22,32 @@
         <example>
           <unicode>ᠨᠢᠰᠴᠦ ᠭᠠᠷᠬᠤ</unicode>
           <transcript>--cy γarxu</transcript>
-          <definition> To fly out.</definition>
+          <definition>To fly out.</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠰᠴᠦ ᠢᠷᠡᠺᠦ</unicode>
           <transcript>--cy ireky</transcript>
-          <definition> To come flying.</definition>
+          <definition>To come flying.</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠰᠺᠦ ᠴᠡᠷᠢᠭ ᠤᠨ ᠪᠦᠯᠦᠭ</unicode>
           <transcript>--ky cerig yn bylyg</transcript>
-          <definition> Flying squadron.</definition>
+          <definition>Flying squadron.</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠰᠺᠦ ᠎ᠶᠢᠨ ᠤᠬᠠᠭᠠᠨ</unicode>
           <transcript>--ky jin uxaγan</transcript>
-          <definition> Aviation.</definition>
+          <definition>Aviation.</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠰᠺᠦ ᠣᠩᠭᠤᠴᠠ</unicode>
           <transcript>-- ky ongγuca</transcript>
-          <definition> Airplane.</definition>
+          <definition>Airplane.</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠰᠺᠦ ᠣᠩᠭᠤᠴᠠ ᠎ᠶᠢᠨ ᠪᠦᠯᠦᠭ</unicode>
           <transcript>--ky ongγuca jin bylyg</transcript>
-          <definition> Flying squadron</definition>
+          <definition>Flying squadron</definition>
         </example>
       </examples>
     </entry_item>
@@ -94,15 +94,15 @@
       <page>359</page>
       <examples>
         <example>
-          <uighur>niskü altan</uighur>
+          <unicode>ᠨᠢᠰᠺᠦ ᠠᠯᠲᠠᠨ</unicode>
           <definition>n. Tinsel. False gold-leaf.</definition>
         </example>
         <example>
-          <uighur>niskü utu</uighur>
+          <unicode>ᠨᠢᠰᠺᠦ ᠤᠲᠤ</unicode>
           <definition>n. A shooting star.</definition>
         </example>
         <example>
-          <uighur>niskü quluγan-a</uighur>
+          <unicode>ᠨᠢᠰᠺᠦ ᠬᠤᠯᠤᠭᠠᠨ ᠠ</unicode>
           <definition>n. The bat. The flying squirrel.</definition>
         </example>
       </examples>
@@ -118,21 +118,21 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠢᠰᠺᠥ</unicode>
       <cyrillic>НИСЭХ</cyrillic>
-      <definition>1. 1) лететь, летать; халин нисэх парить в воздухе (о птицах); цаг хугацаа нисэх мэт өнгөрнө время летит; нисэн ирэх прилетать; нисэн одох улетать; отлетать; нисэж үзэх летать когда-л. на самолёте; нисэж хүрэх долетать; нисэж явах лететь; нисэж явах зуураа во время полёта; 2) шилж. упасть с высоты; нисэж үхэх упав, разбиться насмерть; 3) нутг. скакать; 2. нисэхүй-г үз.; сансарт нисэх полёт в космос; тонгорон нисэх фигурный полёт, пилотаж; 3. летающий; летательный; нисэх алт сусальное золото; золото в тонких листочках; нисэх аппарат летательный аппарат; нисэх бөмбөг воздушный шар; нисэх од падающая звезда; метеор; нисэх онгоц самолёт, аэроплан; нисэх онгоц зөөгч авианосец; нисэх онгоцны байр ангар; нисэх онгоцны буудал аэродром; нисэх онгоцны сургууль лётная школа; нисэх онгоцны хөлөг авиаматка, авианосец; нисэх тэрэг / нисдэг тэрэг вертолёт; нисэх хүч а) сила полёта, лётная сила; подъёмная сила (самолёта, птицы); б) авиация, воздушные силы; нисэх хүчний лётный, авиационный; шувууны нисэх чадвар летательная способность птиц. </definition>
+      <definition>1. 1) лететь, летать; халин нисэх парить в воздухе (о птицах); цаг хугацаа нисэх мэт өнгөрнө время летит; нисэн ирэх прилетать; нисэн одох улетать; отлетать; нисэж үзэх летать когда-л. на самолёте; нисэж хүрэх долетать; нисэж явах лететь; нисэж явах зуураа во время полёта; 2) шилж. упасть с высоты; нисэж үхэх упав, разбиться насмерть; 3) нутг. скакать; 2. нисэхүй-г үз.; сансарт нисэх полёт в космос; тонгорон нисэх фигурный полёт, пилотаж; 3. летающий; летательный; нисэх алт сусальное золото; золото в тонких листочках; нисэх аппарат летательный аппарат; нисэх бөмбөг воздушный шар; нисэх од падающая звезда; метеор; нисэх онгоц самолёт, аэроплан; нисэх онгоц зөөгч авианосец; нисэх онгоцны байр ангар; нисэх онгоцны буудал аэродром; нисэх онгоцны сургууль лётная школа; нисэх онгоцны хөлөг авиаматка, авианосец; нисэх тэрэг / нисдэг тэрэг вертолёт; нисэх хүч а) сила полёта, лётная сила; подъёмная сила (самолёта, птицы); б) авиация, воздушные силы; нисэх хүчний лётный, авиационный; шувууны нисэх чадвар летательная способность птиц.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠢᠰᠺᠥ</unicode>
       <cyrillic>НИСЭХҮЙ</cyrillic>
-      <definition>полёт. </definition>
+      <definition>полёт.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>нисэх</cyrillic>
-      <definition>1. fliegen; онгодоор ~ mit dem Flugzeug fliegen
-2. Flug-; ~ од[он] Sternschnuppe f; ~ ɵнгɵт[он] Flugzeug n; ~ ɵнгɵны буудал Flughafen m; ~ ɵнгɵны загвар Flugsimulator m; ~ ɵнгɵны нийгэмлэг Luftfahrtgesellschaft f; ~ ɵнгɵны талбай Rollfeld n; нисдэг тэрэг[эн] Hubschrauber m
+      <definition>1. fliegen; онгодоор ~ mit dem Flugzeug fliegen&#13;
+2. Flug-; ~ од[он] Sternschnuppe f; ~ ɵнгɵт[он] Flugzeug n; ~ ɵнгɵны буудал Flughafen m; ~ ɵнгɵны загвар Flugsimulator m; ~ ɵнгɵны нийгэмлэг Luftfahrtgesellschaft f; ~ ɵнгɵны талбай Rollfeld n; нисдэг тэрэг[эн] Hubschrauber m&#13;
 3. ~ алт[ан] Blattgold n</definition>
       <page>157</page>
     </entry_item>

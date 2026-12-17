@@ -352,52 +352,96 @@
       <page>354</page>
       <examples>
         <example>
-          <uighur>nidün imnekü</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠢᠮᠨᠡᠺᠦ</unicode>
           <definition>v.i. To wink assent with the eyes.</definition>
         </example>
         <example>
-          <uighur>nidün irmaqu</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠢᠷᠮᠠᠬᠤ</unicode>
           <definition>To wink or blink with the eyes.</definition>
         </example>
         <example>
-          <uighur>nidün ulanggir</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠤᠯᠠᠩᠭᠢᠷ</unicode>
           <definition>Inflamed eyes. Running eyes. bolaar eyes.</definition>
         </example>
         <example>
-          <uighur>nidün eriyelčilekü</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠡᠷᠢᠶᠡᠯᠴᠢᠯᠡᠺᠦ</unicode>
           <definition>The blurring of the eyes</definition>
         </example>
         <example>
-          <uighur>nidün-ü ebüdüg</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠤ ᠡᠪᠦᠳᠦᠭ</unicode>
           <definition>n. Sty of the eyes</definition>
         </example>
         <example>
-          <uighur>nidün-ü uqurqai</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠤ ᠤᠬᠤᠷᠬᠠᠢ</unicode>
           <definition>n. The orbit or socket of an eye</definition>
         </example>
         <example>
-          <uighur>nidün-ü naγasu</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠤ ᠨᠠᠭᠠᠰᠤ</unicode>
           <definition>n. Glutinous pus in the eyes</definition>
         </example>
         <example>
-          <uighur>nidün-ü louq-a</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠤ ᠯᠣᠤᠬ ᠠ</unicode>
           <definition>n. Glutinous matter on infected eye-lids</definition>
         </example>
         <example>
-          <uighur>nidün-ü tar</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠤ ᠲᠠᠷ</unicode>
           <definition>The edge of the eye-lids.</definition>
         </example>
         <example>
-          <uighur>nidün-ü ǰobki</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠤ ᠵᠣᠪᠺᠢ</unicode>
           <definition>The corner of the eye. The canthus.</definition>
         </example>
         <example>
-          <uighur>nidün-ü čečegei</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠤ ᠴᠡᠴᠡᠭᠡᠢ</unicode>
           <definition>The pupil of the eye.</definition>
         </example>
         <example>
-          <uighur>nidün-ü sumursu</uighur>
+          <unicode>ᠨᠢᠳᠦᠨ ᠤ ᠰᠤᠮᠤᠷᠰᠤ</unicode>
           <definition>n. The eye-lash.</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠢᠳᠦᠨ ᠪᠦᠲᠡᠭᠢ</unicode>
+          <definition>Dim eyes.</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠢᠳᠦᠨ ᠺᠢᠯᠦᠷᠡᠺᠦ</unicode>
+          <definition>Staring with the eyes. Goggle-eyed.</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠢᠳᠦᠨ ᠬᠤᠷᠤᠬᠠᠶᠢᠳᠠᠬᠤ</unicode>
+          <definition>To look greedily, enviously, covetously or thievishly on something.</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠢᠳᠦᠨ ᠬᠤᠷᠤᠬᠠᠶᠢᠲᠤ</unicode>
+          <definition>Envious greedy look.</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠢᠳᠦᠨ ᠬᠤᠷᠭᠤᠳᠠᠬᠤ</unicode>
+          <definition>v.i. To turn sway or withdraw the eyes from. To east down the eyes.</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠢᠳᠦᠨ ᠺᠦᠰᠢᠺᠦ</unicode>
+          <definition>Burning in the eyes, when some foreign body enters therein.</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠢᠳᠦᠨ ᠳᠣᠺᠢᠶᠠᠯᠠᠬᠤ</unicode>
+          <definition>To wink with the eyes.</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠢᠳᠦᠨ ᠳᠥᠷᠳᠡᠭᠡᠷ</unicode>
+          <definition>Projecting eyes. Staring eyes.</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠢᠳᠦᠨ ᠴᠢᠯᠢᠢᠺᠦ</unicode>
+          <definition>Projecting or outstanding eyes</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠢᠳᠦᠨ ᠰᠦᠮᠡᠺᠦ</unicode>
+          <definition>Indistinct-looking eyes</definition>
+        </example>
+        <example>
+          <unicode>ᠨᠢᠳᠦ ᠴᠠᠪᠴᠢᠬᠤ</unicode>
+          <definition>The natural involuntary opening and shutting movements of the eye-lids.</definition>
         </example>
       </examples>
     </entry_item>
@@ -443,17 +487,16 @@
       <definition>нүд(н)-ий харьяал., глазной; зрительный; нүдний анисга веки; нүдний баримжаа глазомер; нүдний бөөрөнхий глазной шарик, глазное яблоко; нүдний булай шилж. что-либо неприятное, отвратительное; нүдний булай болох быть посмещищем у других; нүдний булан внутренние углы глаз; нүдний гэм большая редкость; хоёр нүдний дуран бинокль; нүдний дусаалга глазные капли; нүдний дээрхи ёгт. ресницы; нүдний зовхи глазные веки (верхние и нижние); нүдний мэдэхүй зрительное восприятие; нүдний тийн мэдэхүй способность видеть; нүдний нулимс слёзы; нүдний нуух гной в глазах; нүдний өвдөг ячмень на глазу; нүдний өвчин глазная болезнь; нүдний өмнө на глазах, перед глазами, в присутствии кого-л., открыто; нүдний тар края век; нүдний төмөр хуучир. оправа; оправа на колчане из трёх железных блях в виде звёзд; нүдний уг глазное дно; нүдний ус яриа. слеза, слёзы; нүдний ухархай бие.зүй. орбита, глазная впадина; нүдний үзүүрт в поле зрения; нүдний үзүүрт хүрэх попадать в поле зрения; нүдний үүл / нүдний хоруу бельмо; нүдний хар зрачок; нүдний хараа зрение; взор; взгляд; нүдний хүүхэн хараа зрачок; нүдний харц взгляд; нүдний хор гаргах прикорнуть, вздремнуть; чуточку поспать (после бессонной ночи); шуурганы үеэр нүдний хор гаргаагүй не сомкнул глаз во время бури; нүдний хор орох хар. запускать глаза, проявлять корыстный интерес к чему-л.; быть сглазенным, быть обольщённым другим; нүдний хөлх название глазной болезни; нүдний цагаан бие.зүй. белок глаза, глазной белок; нүдний цагаанаар үзэх хар. не удостоить даже взглядом, смотреть свысока, не обращать внимания; нүдний цэцгий бие.зүй. а) хрусталик; б) зеница ока, зрачок, радужная оболочка глаза; нүдний цэцгий мэт словно зеницу ока; нүдний цэцгий мэт хайрлах беречь, хранить как зеницу ока; ард түмний эд хөрөнгийг нүдний цэцгий мэт хайрлан хамгаалах как зеницу ока беречь народное достояние; нүдний шил очки; бариултай нүдний шил лорнет; өрөөсөн нүдний шил монокль; нүдний хавчуурт шил пенсне; нүдний эм глазное лекарство; нүдний их эмч глазной врач, окулист; нүдний эндүүрэл обман зрения; нүдний эрхтэн орган зрения; † нүдний эмийн бурхан ург. гераний, журавлинник.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>нүд[эн]</cyrillic>
-    <definition>1. Anat Auge n; Blick m, Sehvermögen n; ~ аних
-1. die Augen schließen; übertr sterben
-2. ein Auge zudrücken, nachsichtig sein; ~ гялбах blenden; Med Lichtscheu f; ~ сайтай байх gute Augen haben, gut sehen können; ~ улайх rote Augen haben; übertr gierig sein; ~ цавчих od ирмэх mit den Augen blinzeln od zwinkern; хурц ~ scharfe Augen
-2. idiom: ~ алдах nicht alles übersehen; ~ бүлтийх od том [их] болгох große Augen machen, staunen; ~ дүүрэн anziehend; schön anzusehen; ~ далд außer Sicht, nicht anwesend; ~ ирмэх od цавчих зүүр in einem Augenblick, im Nu; ~ нь орой дээрээ гарах seinen Augen kaum trauen; ~ нээх die Augen öffnen (jmdm. -ын, über -ын тухай); ~ тайлсан хүн bewanderte, erfahrene Person; ~ тусах od булаах in die Augen fallen od springen (jmdm. -ын); ~ үзүүрлэх die Nase rümpfen, verachten; ~ хɵхрɵх sich die Augen aussehen; ~ хужирлах die Augen weiden (an -аар); ~ хуурах od залилах übertr den Blick trüben (jmdm. -ын); ~ний нь олох den Nagel auf den Kopf treffen; ~энд бүү үзэгд! hinweg!, verschwindle!; ~энд дулаан angenehm, sympathisch; ~энд хүйтэн unangenehm; ~ээ сайн харж бай! sei auf der Hut!
-3. Fach n; Feld n; Masche f; ханын ~ Gittermasche f in der Jurtenwand; ширээний ~ Tischschublade f
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>нүд[эн]</cyrillic>
+      <definition>1. Anat Auge n; Blick m, Sehvermögen n; ~ аних&#13;
+1. die Augen schließen; übertr sterben&#13;
+2. ein Auge zudrücken, nachsichtig sein; ~ гялбах blenden; Med Lichtscheu f; ~ сайтай байх gute Augen haben, gut sehen können; ~ улайх rote Augen haben; übertr gierig sein; ~ цавчих od ирмэх mit den Augen blinzeln od zwinkern; хурц ~ scharfe Augen&#13;
+2. idiom: ~ алдах nicht alles übersehen; ~ бүлтийх od том [их] болгох große Augen machen, staunen; ~ дүүрэн anziehend; schön anzusehen; ~ далд außer Sicht, nicht anwesend; ~ ирмэх od цавчих зүүр in einem Augenblick, im Nu; ~ нь орой дээрээ гарах seinen Augen kaum trauen; ~ нээх die Augen öffnen (jmdm. -ын, über -ын тухай); ~ тайлсан хүн bewanderte, erfahrene Person; ~ тусах od булаах in die Augen fallen od springen (jmdm. -ын); ~ үзүүрлэх die Nase rümpfen, verachten; ~ хɵхрɵх sich die Augen aussehen; ~ хужирлах die Augen weiden (an -аар); ~ хуурах od залилах übertr den Blick trüben (jmdm. -ын); ~ний нь олох den Nagel auf den Kopf treffen; ~энд бүү үзэгд! hinweg!, verschwindle!; ~энд дулаан angenehm, sympathisch; ~энд хүйтэн unangenehm; ~ээ сайн харж бай! sei auf der Hut!&#13;
+3. Fach n; Feld n; Masche f; ханын ~ Gittermasche f in der Jurtenwand; ширээний ~ Tischschublade f&#13;
 4.: ~ загас[ан] Zool Neunаuge n; хонины ~ Bot Margerite f</definition>
-    <page>162</page>
-  </entry_item>
+      <page>162</page>
+    </entry_item>
   </entries>
 </entry>

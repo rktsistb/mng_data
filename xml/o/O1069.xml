@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O1069">
   <head>
     <unicode>ᠥᠯᠵᠠᠢ</unicode>
@@ -6,6 +6,13 @@
     <transcript2>ölcei</transcript2>
     <cyrillic>өлзий</cyrillic>
   </head>
+  <derivatives>
+    <ref>O1070</ref>
+    <ref>O1071</ref>
+    <ref>O1072</ref>
+    <ref>O1073</ref>
+    <ref>O1074</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,17 +26,17 @@
         <example>
           <unicode>ᠥᠯᠵᠠᠢ ᠪᠤᠰᠤ</unicode>
           <transcript>-- busu</transcript>
-          <definition> Unlucky, inauspicious.</definition>
+          <definition>Unlucky, inauspicious.</definition>
         </example>
         <example>
           <unicode>ᠥᠯᠵᠠᠢ ᠤᠲᠠᠰᠤ</unicode>
           <transcript>-- utasu</transcript>
-          <definition> The endless knot, emblem of good luck</definition>
+          <definition>The endless knot, emblem of good luck</definition>
         </example>
         <example>
           <unicode>ᠥᠯᠵᠠᠢ ᠬᠤᠲᠤᠭ</unicode>
           <transcript>-- xutuγ</transcript>
-          <definition> Happiness, blessing</definition>
+          <definition>Happiness, blessing</definition>
         </example>
         <example>
           <unicode>ᠥᠯᠵᠠᠢ ᠵᠠᠩᠭᠢᠶ᠎ᠠ = ᠥᠯᠵᠠᠢ ᠣᠲᠠᠰᠤ</unicode>
@@ -37,7 +44,7 @@
         </example>
         <example>
           <unicode>ᠰᠠᠶᠢᠨ ᠥᠯᠵᠠᠢ</unicode>
-          <transcript>sain – </transcript>
+          <transcript>sain –</transcript>
           <definition>Good luck, good fortune, merit</definition>
         </example>
       </examples>
@@ -45,18 +52,18 @@
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠥᠯᠵᠠᠢ</unicode>
-      <transcript>ØLZEI </transcript>
-      <definition>T. bkra çis; S. mangala - Blessing; a farewell wish found at the end of religious books. </definition>
+      <transcript>ØLZEI</transcript>
+      <definition>T. bkra çis; S. mangala - Blessing; a farewell wish found at the end of religious books.</definition>
       <page>1181</page>
       <examples>
         <example>
           <unicode>ᠨᠠᠶᠢᠮᠠᠨ ᠥᠯᠵᠡᠢ</unicode>
-          <transcript>+++ naiman --; </transcript>
-          <definition>T. bkra cis brgyad; S. ashta-mangalani. Eight objects permanently placed on altar tables. See takil. </definition>
+          <transcript>+++ naiman --;</transcript>
+          <definition>T. bkra cis brgyad; S. ashta-mangalani. Eight objects permanently placed on altar tables. See takil.</definition>
         </example>
         <example>
           <unicode>ᠥᠯᠵᠡᠢ ᠦᠭᠦᠯᠡᠺᠦ</unicode>
-          <transcript>+++ -- ygyleky; </transcript>
+          <transcript>+++ -- ygyleky;</transcript>
           <definition>T. çis brjod; S. mangala . Wish of good luck, blessing spoken in chorus by all the lamas present at the conclusion of a zang yile.</definition>
         </example>
       </examples>
@@ -120,7 +127,7 @@
       <page>283</page>
       <examples>
         <example>
-          <uighur>ülǰei oroqiγulqu</uighur>
+          <unicode>ᠦᠯᠵᠡᠢ ᠣᠷᠣᠬᠢᠭᠤᠯᠬᠤ</unicode>
           <definition>To establish prosperity and happiness. To bless.</definition>
         </example>
       </examples>
@@ -136,14 +143,14 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠯᠵᠠᠢ</unicode>
       <cyrillic>ӨЛЗИЙ</cyrillic>
-      <definition>I мир и счастье; благоденствие; блаженство; благо; благополучие; буян өлзий хорш. благодеяние и счастье; өлзий болгох делать счастливым; өлзий болж по счастливой случайности; к счастью; өлзий болох становиться счастливым; получить благословение; өлзий бус а) несчастный, несчастливый, приносящий несчастье; б) несчастье; дурное предзнаменование; өлзий давхар шашин. название одной из молитв; өлзий оршуулах водворять счастье; благодать; өлзий өгүүлэх прославлять; благословлять; өлзий учрал счастье, благодать; счастливый случай; өлзий хутаг а) счастье и благоденствие; б) шашин. название одной буддистской молитвы; өлзий хутаг ерөөх желать счастья; өлзий хутаг жавхлантай бүтсэн местопребывание Банчина-богда (монгольское название тибетского монастыря Даши-Лхүмбэ); өлзий хутаг нь өршөөжээ счастье ему благоприятствовало; өлзий хутаг оршсон орон страна мира и счастья. </definition>
+      <definition>I мир и счастье; благоденствие; блаженство; благо; благополучие; буян өлзий хорш. благодеяние и счастье; өлзий болгох делать счастливым; өлзий болж по счастливой случайности; к счастью; өлзий болох становиться счастливым; получить благословение; өлзий бус а) несчастный, несчастливый, приносящий несчастье; б) несчастье; дурное предзнаменование; өлзий давхар шашин. название одной из молитв; өлзий оршуулах водворять счастье; благодать; өлзий өгүүлэх прославлять; благословлять; өлзий учрал счастье, благодать; счастливый случай; өлзий хутаг а) счастье и благоденствие; б) шашин. название одной буддистской молитвы; өлзий хутаг ерөөх желать счастья; өлзий хутаг жавхлантай бүтсэн местопребывание Банчина-богда (монгольское название тибетского монастыря Даши-Лхүмбэ); өлзий хутаг нь өршөөжээ счастье ему благоприятствовало; өлзий хутаг оршсон орон страна мира и счастья.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠥᠯᠵᠠᠢ</unicode>
       <cyrillic>ӨЛЗИЙ</cyrillic>
-      <definition>II улдзуй, плетёнка (символический орнамент благополучия); символическая фигура в виде нити, сплетённой крестом; особого рода клетчатый узел; давхар өлзий а) сдвоенный улдзуй, двойная плетёнка, сдвоенный ромб; б) значок в петлице (командного состава Монгольской армии); дан өлзий простой улдзуй (вроде ромба); өлзий утас символ мира и счастья (орнамент состоящий из узора в виде нити, из которой сплетено нечто похожее на крест). </definition>
+      <definition>II улдзуй, плетёнка (символический орнамент благополучия); символическая фигура в виде нити, сплетённой крестом; особого рода клетчатый узел; давхар өлзий а) сдвоенный улдзуй, двойная плетёнка, сдвоенный ромб; б) значок в петлице (командного состава Монгольской армии); дан өлзий простой улдзуй (вроде ромба); өлзий утас символ мира и счастья (орнамент состоящий из узора в виде нити, из которой сплетено нечто похожее на крест).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -161,11 +168,4 @@
       <page>435</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>O1070</ref>
-    <ref>O1071</ref>
-    <ref>O1072</ref>
-    <ref>O1073</ref>
-    <ref>O1074</ref>
-  </derivatives>
 </entry>

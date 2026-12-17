@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4799">
   <head>
     <unicode>ᠵᠣᠷᠢᠬ</unicode>
@@ -111,10 +111,10 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠵᠣᠷᠢᠬ</unicode>
-      <definition>1 intention, dessein; volonté, le gré; désir, souhait; 
-
-2 bravoure, courage, détermination: 
-
+      <definition>1 intention, dessein; volonté, le gré; désir, souhait; &#13;
+&#13;
+2 bravoure, courage, détermination: &#13;
+&#13;
 3 but</definition>
       <page>2403</page>
       <examples>
@@ -171,31 +171,31 @@
       <page>1248</page>
       <examples>
         <example>
-          <uighur>ǰoriq bayiγulqu</uighur>
+          <unicode>ᠵᠣᠷᠢᠬ ᠪᠠᠶᠢᠭᠤᠯᠬᠤ</unicode>
           <definition>To determine. To resolve</definition>
         </example>
         <example>
-          <uighur>ǰoriq medekü</uighur>
+          <unicode>ᠵᠣᠷᠢᠬ ᠮᠡᠳᠡᠺᠦ</unicode>
           <definition>Depends upon his courage</definition>
         </example>
         <example>
-          <uighur>ǰoriq-taγan</uighur>
+          <unicode>ᠵᠣᠷᠢᠬ ᠎ᠲᠠᠭᠠᠨ</unicode>
           <definition>According to one's wishes. A person free from oppression and taxes. One who is his own master. Independent. A commoner.</definition>
         </example>
         <example>
-          <uighur>ǰoriq-iyar</uighur>
+          <unicode>ᠵᠣᠷᠢᠬ ᠢᠶᠠᠷ</unicode>
           <definition>According to one's own idea or boldness, not paying any ragard to others. Privately.</definition>
         </example>
         <example>
-          <uighur>ǰoriq deǰikekü</uighur>
+          <unicode>ᠵᠣᠷᠢᠬ ᠳᠡᠵᠢᠺᠡᠺᠦ</unicode>
           <definition>To cherish one's own ideals</definition>
         </example>
         <example>
-          <uighur>ǰoriq dor-a</uighur>
+          <unicode>ᠵᠣᠷᠢᠬ ᠳᠣᠷ ᠠ</unicode>
           <definition>n. Liberty.</definition>
         </example>
         <example>
-          <uighur>ǰoriq dor-a ber bolqu</uighur>
+          <unicode>ᠵᠣᠷᠢᠬ ᠳᠣᠷ ᠠ ᠪᠡᠷ ᠪᠣᠯᠬᠤ</unicode>
           <definition>Automatically</definition>
         </example>
       </examples>

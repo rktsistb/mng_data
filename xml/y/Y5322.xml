@@ -1,9 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y5322">
   <head>
+    <unicode>ᠵᠥᠭᠡᠳᠭᠡᠷᠢᠺᠦ</unicode>
     <transcript>ǰögetgerikü</transcript>
     <transcript2>yögedgerigö</transcript2>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>Y5325</ref>
   </derivatives>
   <entries>
@@ -21,7 +23,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>ǰökedgerikü</uighur>
+      <unicode>ᠵᠥᠺᠡᠳᠭᠡᠷᠢᠺᠦ</unicode>
       <definition>v.i. To get consoled. To feel comforted or encouraged.</definition>
       <page>1261</page>
     </entry_item>

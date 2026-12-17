@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y5182">
   <head>
+    <unicode>ᠵᠦᠳᠺᠦᠭᠡ</unicode>
     <transcript>ǰütküge</transcript>
     <transcript2>yödgöge</transcript2>
   </head>
@@ -21,7 +22,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>ǰödgüke</uighur>
+      <unicode>ᠵᠥᠳᠭᠦᠺᠡ</unicode>
       <definition>adj. Obstinate. Having self-opinion</definition>
       <page>1267</page>
     </entry_item>

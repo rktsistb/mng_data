@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O0698">
   <head>
     <unicode>ᠥᠳᠠ</unicode>
@@ -27,31 +27,31 @@
         <example>
           <unicode>ᠥᠳᠠ ᠡᠴᠡ ᠬᠣᠶᠢᠰᠢ = ᠥᠳᠠ ᠎ᠶᠢᠨ ᠬᠣᠶᠢᠨ᠎ᠠ</unicode>
           <transcript>-- ece xoisi = -- jin xoin-a</transcript>
-          <definition> Afternoon, in the afternoon</definition>
+          <definition>Afternoon, in the afternoon</definition>
         </example>
         <example>
           <unicode>ᠥᠳᠠ ᠎ᠶᠢᠨ ᠴᠠᠭ</unicode>
           <transcript>-- jin caγ</transcript>
-          <definition> Noontime.</definition>
+          <definition>Noontime.</definition>
         </example>
         <example>
           <unicode>ᠥᠳᠠ ᠎ᠶᠢᠨ ᠡᠮᠦᠨ᠎ᠡ</unicode>
           <transcript>-- jin emyn-e</transcript>
-          <definition> Before noon, A. M.</definition>
+          <definition>Before noon, A. M.</definition>
         </example>
         <example>
           <unicode>ᠥᠳᠠ ᠎ᠶᠢᠨ ᠺᠢᠷᠢ</unicode>
-          <transcript>-- jin kiri </transcript>
+          <transcript>-- jin kiri</transcript>
           <definition>Around noon</definition>
         </example>
         <example>
           <unicode>ᠥᠳᠠ ᠎ᠶᠢᠨ ᠬᠣᠭᠤᠯᠠ</unicode>
-          <transcript>-- jin xoγula </transcript>
+          <transcript>-- jin xoγula</transcript>
           <definition>Noon meal, lunch</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠭ᠎ᠠ ᠥᠳᠠ</unicode>
-          <transcript>baγ-a – </transcript>
+          <transcript>baγ-a –</transcript>
           <definition>'Small noon' (around 11 oÄclock)</definition>
         </example>
       </examples>
@@ -67,8 +67,8 @@
       <examples>
         <example>
           <unicode>ᠤᠯᠠᠭᠠᠨ ᠥᠳᠠ</unicode>
-          <transcript>ulaγan -- </transcript>
-          <definition> Ulan-Ude ( capital of Buryat Mongol Autonomous Soviet Socialist Republic).</definition>
+          <transcript>ulaγan --</transcript>
+          <definition>Ulan-Ude ( capital of Buryat Mongol Autonomous Soviet Socialist Republic).</definition>
         </example>
       </examples>
     </entry_item>
@@ -119,19 +119,19 @@
       <page>297</page>
       <examples>
         <example>
-          <uighur>üde-yin emün-e</uighur>
+          <unicode>ᠦᠳᠡ ᠎ᠶᠢᠨ ᠡᠮᠦᠨ ᠡ</unicode>
           <definition>Forenoon.</definition>
         </example>
         <example>
-          <uighur>üde-yin kiri</uighur>
+          <unicode>ᠦᠳᠡ ᠎ᠶᠢᠨ ᠺᠢᠷᠢ</unicode>
           <definition>Towards noon.</definition>
         </example>
         <example>
-          <uighur>üde-yin qoyin-a</uighur>
+          <unicode>ᠦᠳᠡ ᠎ᠶᠢᠨ ᠬᠣᠶᠢᠨ ᠠ</unicode>
           <definition>Afternoon, past noon.</definition>
         </example>
         <example>
-          <uighur>üde-yin čaq</uighur>
+          <unicode>ᠦᠳᠡ ᠎ᠶᠢᠨ ᠴᠠᠬ</unicode>
           <definition>Noon, at noon.</definition>
         </example>
       </examples>
@@ -147,21 +147,21 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠳᠠ</unicode>
       <cyrillic>ҮД</cyrillic>
-      <definition>1) полдень; бага үд малый полдень (время около 10-11 часов утра); жин үд полдень; үд хүртэл / үд болтол до полудня; үд болтол унтах проспать до полудня; үд болно полдень наступит; нар үд болов наступљл полдень; үд хазайтал до заката солнца; үд хазайх склоняться к вечеру (о солнце); үд хэвийхэд на склоне дня; насны үд хэвийхэд на склоне лет (жизни); үдийн алд / үдийн алдад к полудню, около полудня; үдийн хэм полдень; үдэд уулзъя встретимся в полдень; үдээс хойш после полудня; 2) обед; яг үдэд ирэх приехать в самый обед. </definition>
+      <definition>1) полдень; бага үд малый полдень (время около 10-11 часов утра); жин үд полдень; үд хүртэл / үд болтол до полудня; үд болтол унтах проспать до полудня; үд болно полдень наступит; нар үд болов наступљл полдень; үд хазайтал до заката солнца; үд хазайх склоняться к вечеру (о солнце); үд хэвийхэд на склоне дня; насны үд хэвийхэд на склоне лет (жизни); үдийн алд / үдийн алдад к полудню, около полудня; үдийн хэм полдень; үдэд уулзъя встретимся в полдень; үдээс хойш после полудня; 2) обед; яг үдэд ирэх приехать в самый обед.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠥᠳᠠ</unicode>
       <cyrillic>ҮДАА</cyrillic>
-      <definition>эрхэм. волос. </definition>
+      <definition>эрхэм. волос.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠥᠳᠠ</unicode>
       <cyrillic>ҮДИЙН</cyrillic>
-      <definition>үд-ийн харьяал., полуденный, полдневный; үдийн газар полудневное расстояние, расстояние, которое проезжают за полдня; расстояние путљ, требующее остановки на обед; үдийн мөргөл обедня; үдийн нар полуденное солнце; үдийн унтлага мёртвый час; үдийн халуун полуденный жар, полуденный зной; үдийн хонь ирэх цаг полдень, когда летом пригоняют овец с пастбища для доения; үдийн хоол обед; үдийн хоол идэх пообедать, полдничать; үдийн хоолны дараа хажуулах полежать после обеда; үдийн хэм полдень; үдийн цаг полуденное время, полдень. </definition>
+      <definition>үд-ийн харьяал., полуденный, полдневный; үдийн газар полудневное расстояние, расстояние, которое проезжают за полдня; расстояние путљ, требующее остановки на обед; үдийн мөргөл обедня; үдийн нар полуденное солнце; үдийн унтлага мёртвый час; үдийн халуун полуденный жар, полуденный зной; үдийн хонь ирэх цаг полдень, когда летом пригоняют овец с пастбища для доения; үдийн хоол обед; үдийн хоол идэх пообедать, полдничать; үдийн хоолны дараа хажуулах полежать после обеда; үдийн хэм полдень; үдийн цаг полуденное время, полдень.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O0191">
   <head>
     <unicode>ᠥᠨᠢ</unicode>
@@ -22,22 +22,22 @@
         <example>
           <unicode>ᠥᠨᠢ ᠡᠭᠦᠷᠢᠳᠡ</unicode>
           <transcript>-- egyride</transcript>
-          <definition> For a long time, forever.</definition>
+          <definition>For a long time, forever.</definition>
         </example>
         <example>
           <unicode>ᠥᠨᠢ ᠡᠷᠲᠡ</unicode>
           <transcript>-- erte</transcript>
-          <definition> A long time ago, in days of yore</definition>
+          <definition>A long time ago, in days of yore</definition>
         </example>
         <example>
           <unicode>ᠥᠨᠢ ᠤᠳᠠᠭᠠᠨ</unicode>
           <transcript>-- udaγan</transcript>
-          <definition> Very long time; enternally</definition>
+          <definition>Very long time; enternally</definition>
         </example>
         <example>
           <unicode>ᠥᠨᠢ ᠤᠷᠲᠤᠳᠠ</unicode>
           <transcript>-- urtuda</transcript>
-          <definition> For a long time.</definition>
+          <definition>For a long time.</definition>
         </example>
       </examples>
     </entry_item>
@@ -80,7 +80,7 @@
       <page>251</page>
       <examples>
         <example>
-          <uighur>öni udaγan</uighur>
+          <unicode>ᠥᠨᠢ ᠤᠳᠠᠭᠠᠨ</unicode>
           <definition>adv. A long time, for a long time, long ago. Permanently, consistently.</definition>
         </example>
       </examples>
@@ -96,7 +96,7 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠨᠢ</unicode>
       <cyrillic>ӨНӨ</cyrillic>
-      <definition>1. давно; долго; өнө болох а) долго длиться; б) медлить, мешкать, задерживаться; өнө мөнхөд на веки вечные; навечно; өнө удаан очень давно, очень долго; вечность; өнө удах долго длиться, долго задерживаться; өнө үүр давно, издавна, испокон веков; өнө үүрд во веки веков; өнө үүрдийн вековечный; өнө эрт давным давно; өнө эртнээс издавна; 2. давний; өнө цаг давнее время; өнө өнгөрсөн цаг отдалённое прошлое; өнө цагаас с давнего времени; энэ бол өнийн явдал билээ Їто было давно. </definition>
+      <definition>1. давно; долго; өнө болох а) долго длиться; б) медлить, мешкать, задерживаться; өнө мөнхөд на веки вечные; навечно; өнө удаан очень давно, очень долго; вечность; өнө удах долго длиться, долго задерживаться; өнө үүр давно, издавна, испокон веков; өнө үүрд во веки веков; өнө үүрдийн вековечный; өнө эрт давным давно; өнө эртнээс издавна; 2. давний; өнө цаг давнее время; өнө өнгөрсөн цаг отдалённое прошлое; өнө цагаас с давнего времени; энэ бол өнийн явдал билээ Їто было давно.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

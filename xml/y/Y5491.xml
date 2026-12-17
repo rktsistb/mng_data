@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y5491">
   <head>
     <unicode>ᠵᠥᠷᠢᠺᠥᠥ</unicode>
@@ -41,8 +41,10 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠵᠦᠷᠢᠭᠦᠦ</unicode>
-      <definition>1 de travers, qui est de côté, obliqne: 
-2 fig. opiniâtre, obstiné, révolté, insurgé: 
+      <definition>1 de travers, qui est de côté, obliqne: &#13;
+&#13;
+2 fig. opiniâtre, obstiné, révolté, insurgé: &#13;
+&#13;
 3 contradiction, opposition.</definition>
       <page>2425</page>
       <examples>
@@ -79,15 +81,15 @@
       <page>1264</page>
       <examples>
         <example>
-          <uighur>ǰörigüü ügei</uighur>
+          <unicode>ᠵᠥᠷᠢᠭᠦᠦ ᠦᠭᠡᠢ</unicode>
           <definition>Not departing from the subject. Unfailing.</definition>
         </example>
         <example>
-          <uighur>ǰörigüü kelekü</uighur>
+          <unicode>ᠵᠥᠷᠢᠭᠦᠦ ᠺᠡᠯᠡᠺᠦ</unicode>
           <definition>To contradict. To talk against.</definition>
         </example>
         <example>
-          <uighur>ǰörigüü ǰam</uighur>
+          <unicode>ᠵᠥᠷᠢᠭᠦᠦ ᠵᠠᠮ</unicode>
           <definition>Slanting road</definition>
         </example>
       </examples>

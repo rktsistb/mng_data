@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N0986">
   <head>
     <unicode>ᠨᠠᠯᠢᠶᠠᠳ</unicode>
@@ -19,42 +19,42 @@
         <example>
           <unicode>ᠨᠠᠯᠢᠶᠠᠳ ᠪᠣᠯᠪᠠ</unicode>
           <transcript>-- bolba</transcript>
-          <definition> [That] was long ago; [the number or amount] has become considerable.</definition>
+          <definition>[That] was long ago; [the number or amount] has become considerable.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠯᠢᠶᠠᠳ ᠡᠷᠲᠡᠨ ᠡᠴᠡ</unicode>
           <transcript>-- erten ece</transcript>
-          <definition> Since long ago.</definition>
+          <definition>Since long ago.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠯᠢᠶᠠᠳ ᠶᠡᠺᠡ</unicode>
           <transcript>-- jeke</transcript>
-          <definition> Significant, quite substantial, big.</definition>
+          <definition>Significant, quite substantial, big.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠯᠢᠶᠠᠳ ᠣᠯᠠᠨ</unicode>
           <transcript>-- olan</transcript>
-          <definition> Great many, considerable in number, quite a lot, quite a few.</definition>
+          <definition>Great many, considerable in number, quite a lot, quite a few.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠯᠢᠶᠠᠳ ᠲᠣᠭ᠎ᠠ</unicode>
-          <transcript>toγ -a </transcript>
+          <transcript>toγ -a</transcript>
           <definition>A considerable amount, number</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠯᠢᠶᠠᠳ ᠲᠣᠭᠠᠨ ᠤ</unicode>
-          <transcript>-- toγan u </transcript>
+          <transcript>-- toγan u</transcript>
           <definition>numerous</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠯᠢᠶᠠᠳ ᠤᠳᠠᠭᠠᠨ ᠡᠳᠦᠷ ᠪᠣᠯᠪᠠ</unicode>
           <transcript>-- udaγan edyr bolba</transcript>
-          <definition> It has been some time</definition>
+          <definition>It has been some time</definition>
         </example>
         <example>
           <unicode>ᠴᠠᠰᠤᠨ ᠨᠠᠯᠢᠶᠠᠳ ᠣᠷᠤᠪᠠ</unicode>
           <transcript>casun -- oruba</transcript>
-          <definition> It snowed a lot.</definition>
+          <definition>It snowed a lot.</definition>
         </example>
       </examples>
     </entry_item>
@@ -89,7 +89,7 @@
       <page>341</page>
       <examples>
         <example>
-          <uighur>neliyed čaq-ača</uighur>
+          <unicode>ᠨᠡᠯᠢᠶᠡᠳ ᠴᠠᠬ ᠠᠴᠠ</unicode>
           <definition>Long ago. Long time since.</definition>
         </example>
       </examples>
@@ -105,14 +105,14 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠯᠢᠶᠠᠳ</unicode>
       <cyrillic>НЭЛЭЭД</cyrillic>
-      <definition>1. значительное количество, много; 2. довольно; значительно; порядочно; нэлээд болов прошло довольно много времени, с тех пор, как случилось что-л.; нэлээд сайн ажиллав работал довольно хорошо; нэлээд олон хонь довольно много овец; 3. 1) значительный, порядочный, довольный; нэлээд их солидный; нэлээд их мөнгө солидная сумма денег; нэлээд өдөр значительное количество дней; нэлээд тоо значительное количество, большое количество; нэлээд орлого порядочный доход; нэлээд тооны многочисленный, в большом количестве; 2) большой, обширный. </definition>
+      <definition>1. значительное количество, много; 2. довольно; значительно; порядочно; нэлээд болов прошло довольно много времени, с тех пор, как случилось что-л.; нэлээд сайн ажиллав работал довольно хорошо; нэлээд олон хонь довольно много овец; 3. 1) значительный, порядочный, довольный; нэлээд их солидный; нэлээд их мөнгө солидная сумма денег; нэлээд өдөр значительное количество дней; нэлээд тоо значительное количество, большое количество; нэлээд орлого порядочный доход; нэлээд тооны многочисленный, в большом количестве; 2) большой, обширный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠯᠢᠶᠠᠳ</unicode>
       <cyrillic>НИЛЭЭД</cyrillic>
-      <definition>нэлээд-ийг үз. </definition>
+      <definition>нэлээд-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

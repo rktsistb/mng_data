@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4093">
   <head>
     <unicode>ᠵᠣᠪᠠᠯᠭ᠎ᠠ</unicode>
@@ -6,6 +6,12 @@
     <transcript2>yobalga</transcript2>
     <cyrillic>зовлого</cyrillic>
   </head>
+  <derivatives>
+    <ref>Y4094</ref>
+    <ref>Y4095</ref>
+    <ref>Y4096</ref>
+    <ref>Y4097</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -44,7 +50,7 @@
       <page>1237</page>
       <examples>
         <example>
-          <uighur>ǰobalγ-a Miq-a</uighur>
+          <unicode>ᠵᠣᠪᠠᠯᠭ ᠠ ᠮᠢᠬ ᠠ</unicode>
           <definition>Meat of dead animal (not butchered).</definition>
         </example>
       </examples>
@@ -77,10 +83,4 @@
       <page>271</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>Y4094</ref>
-    <ref>Y4095</ref>
-    <ref>Y4096</ref>
-    <ref>Y4097</ref>
-  </derivatives>
 </entry>

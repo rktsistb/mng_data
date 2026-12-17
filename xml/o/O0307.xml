@@ -5,7 +5,8 @@
     <transcript>öndügen</transcript>
     <transcript2>öndögen</transcript2>
     <cyrillic>өндөг</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>O0269</ref>
   </see_also>
   <entries>
@@ -38,23 +39,23 @@
       <page>256</page>
       <examples>
         <example>
-          <uighur>öndügen-ü qalisu</uighur>
+          <unicode>ᠥᠨᠳᠦᠭᠡᠨ ᠤ ᠬᠠᠯᠢᠰᠤ</unicode>
           <definition>n. The shell of an egg</definition>
         </example>
         <example>
-          <uighur>öndügen-ü čaγan uγuruq</uighur>
+          <unicode>ᠥᠨᠳᠦᠭᠡᠨ ᠤ ᠴᠠᠭᠠᠨ ᠤᠭᠤᠷᠤᠬ</unicode>
           <definition>n. The white of an egg</definition>
         </example>
         <example>
-          <uighur>öndügen-ü sir-a uγuruq</uighur>
+          <unicode>ᠥᠨᠳᠦᠭᠡᠨ ᠤ ᠰᠢᠷ ᠠ ᠤᠭᠤᠷᠤᠬ</unicode>
           <definition>n. The Yolk of an egg.</definition>
         </example>
         <example>
-          <uighur>öndügen degüǰikü</uighur>
+          <unicode>ᠥᠨᠳᠦᠭᠡᠨ ᠳᠡᠭᠦᠵᠢᠺᠦ</unicode>
           <definition>v.t. To brood over eggs, to hatch.</definition>
         </example>
         <example>
-          <uighur>öndügen delberikü</uighur>
+          <unicode>ᠥᠨᠳᠦᠭᠡᠨ ᠳᠡᠯᠪᠡᠷᠢᠺᠦ</unicode>
           <definition>The breaking of eggs, the coming forth of the young chickens.</definition>
         </example>
       </examples>

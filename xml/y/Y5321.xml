@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y5321">
   <head>
+    <unicode>ᠵᠥᠭᠡᠳᠭᠡᠷᠢᠯ</unicode>
     <transcript>ǰögetgeril</transcript>
     <transcript2>yögedgeril</transcript2>
     <cyrillic>зөөтгөрөл</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Y5318</ref>
   </see_also>
   <entries>
@@ -22,7 +24,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>ǰökedgeril</uighur>
+      <unicode>ᠵᠥᠺᠡᠳᠭᠡᠷᠢᠯ</unicode>
       <definition>Consolation. Comforting. Encouraging.</definition>
       <page>1262</page>
     </entry_item>

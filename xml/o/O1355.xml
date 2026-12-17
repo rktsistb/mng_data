@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O1355">
   <head>
     <unicode>ᠥᠵᠥᠮ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>öcöm</transcript2>
     <cyrillic>үзэм</cyrillic>
   </head>
+  <derivatives>
+    <ref>O1356</ref>
+    <ref>O1357</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,37 +23,37 @@
         <example>
           <unicode>ᠥᠵᠥᠮ ᠤᠨ ᠠᠷᠢᠺᠢ</unicode>
           <transcript>-- yn ariki</transcript>
-          <definition> Wine.</definition>
+          <definition>Wine.</definition>
         </example>
         <example>
           <unicode>ᠥᠵᠥᠮ ᠤᠨ ᠳᠠᠷᠠᠰᠤ</unicode>
           <transcript>-- yn darasu</transcript>
-          <definition> Wine.</definition>
+          <definition>Wine.</definition>
         </example>
         <example>
           <unicode>ᠥᠵᠥᠮ ᠤᠨ ᠺᠦᠷᠢᠶᠡᠯᠡᠩ</unicode>
           <transcript>-- yn kyrijeleng</transcript>
-          <definition> Vineyard.</definition>
+          <definition>Vineyard.</definition>
         </example>
         <example>
           <unicode>ᠥᠵᠥᠮ ᠤᠨ ᠮᠣᠳᠤ</unicode>
           <transcript>-- yn modu</transcript>
-          <definition> Vine.</definition>
+          <definition>Vine.</definition>
         </example>
         <example>
           <unicode> ᠤᠨ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ</unicode>
           <transcript>-- yn tarijalang</transcript>
-          <definition> Vineyard.</definition>
+          <definition>Vineyard.</definition>
         </example>
         <example>
           <unicode>ᠥᠵᠥᠮ ᠤᠨ ᠤᠮᠳᠠᠭᠠᠨ</unicode>
           <transcript>-- yn umdaγan</transcript>
-          <definition> Grape juice.</definition>
+          <definition>Grape juice.</definition>
         </example>
         <example>
           <unicode>ᠪᠣᠷᠤ ᠥᠵᠥᠮ</unicode>
-          <transcript>boru -- </transcript>
-          <definition> Dry brown raisin.</definition>
+          <transcript>boru --</transcript>
+          <definition>Dry brown raisin.</definition>
         </example>
       </examples>
     </entry_item>
@@ -108,11 +112,11 @@
       <page>307</page>
       <examples>
         <example>
-          <uighur>üǰüm-ün umtaγan</uighur>
+          <unicode>ᠦᠵᠦᠮ ᠤᠨ ᠤᠮᠲᠠᠭᠠᠨ</unicode>
           <definition>n. wine Grape-juice</definition>
         </example>
         <example>
-          <uighur>üǰüm siγaqu</uighur>
+          <unicode>ᠦᠵᠦᠮ ᠰᠢᠭᠠᠬᠤ</unicode>
           <definition>To tread or press wine</definition>
         </example>
       </examples>
@@ -128,14 +132,14 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠵᠥᠮ</unicode>
       <cyrillic>ҮЗЭМ</cyrillic>
-      <definition>ург. виноград, изюм, сабза; сушёные ягоды, кишмљш; борлосон үзэм чёрный виноград; зэрлэг үзэм дљкий виноград; усан үзэм ург. виноград (несушёный); дотроо үргүй үзэм сабза; кишмљш; хатаасан үзэм изюм (сушёный); ширхэг үзэм изюминка; үзэм шахах дављть виноград; үзэмтэй талх булочка с изюмом; кекс; үзэмтэй үрэл крокет с изюмом. </definition>
+      <definition>ург. виноград, изюм, сабза; сушёные ягоды, кишмљш; борлосон үзэм чёрный виноград; зэрлэг үзэм дљкий виноград; усан үзэм ург. виноград (несушёный); дотроо үргүй үзэм сабза; кишмљш; хатаасан үзэм изюм (сушёный); ширхэг үзэм изюминка; үзэм шахах дављть виноград; үзэмтэй талх булочка с изюмом; кекс; үзэмтэй үрэл крокет с изюмом.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠥᠵᠥᠮ</unicode>
       <cyrillic>ҮЗМИЙН</cyrillic>
-      <definition>үзэм-ийн харьяал., виноградный, изюмный; үзмийн дарс виноградное вино, изюмное вино, портвейн; үзмийн ороонго / үзмийн залаа виноградная лоза; үзмийн хонгорцог гроздь винограда; үзмийн хүрээлэн виноградник; үзмийн чихэр глюкоза, виноградный сахар; үзмийн шилбэ чубук; үзмийн шүүс виноградный сок. </definition>
+      <definition>үзэм-ийн харьяал., виноградный, изюмный; үзмийн дарс виноградное вино, изюмное вино, портвейн; үзмийн ороонго / үзмийн залаа виноградная лоза; үзмийн хонгорцог гроздь винограда; үзмийн хүрээлэн виноградник; үзмийн чихэр глюкоза, виноградный сахар; үзмийн шилбэ чубук; үзмийн шүүс виноградный сок.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -152,8 +156,4 @@
       <page>617</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>O1356</ref>
-    <ref>O1357</ref>
-  </derivatives>
 </entry>

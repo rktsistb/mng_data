@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N0959">
   <head>
     <unicode>ᠨᠠᠪᠲᠠᠷᠺᠠᠢ</unicode>
@@ -19,17 +19,17 @@
         <example>
           <unicode>ᠨᠠᠪᠲᠠᠷᠺᠠᠢ ᠶᠠᠷ᠎ᠠ</unicode>
           <transcript>-- jar-a</transcript>
-          <definition> [Ko.] Fistula; open boil.</definition>
+          <definition>[Ko.] Fistula; open boil.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠪᠲᠠᠷᠺᠠᠢ ᠮᠡᠳᠡᠺᠦ</unicode>
           <transcript>-- medeky</transcript>
-          <definition> To know thoroughly.</definition>
+          <definition>To know thoroughly.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠪᠲᠠᠷᠺᠠᠢ ᠲᠣᠯᠢ</unicode>
           <transcript>-- toli</transcript>
-          <definition> Encyclopedia.</definition>
+          <definition>Encyclopedia.</definition>
         </example>
       </examples>
     </entry_item>
@@ -54,7 +54,7 @@
       <page>337</page>
       <examples>
         <example>
-          <uighur>nebderkei yer-e</uighur>
+          <unicode>ᠨᠡᠪᠳᠡᠷᠺᠡᠢ ᠶᠡᠷ ᠡ</unicode>
           <definition>n. A fistulous abscess. Gonorrhoea.</definition>
         </example>
       </examples>
@@ -70,7 +70,7 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠪᠲᠠᠷᠺᠠᠢ</unicode>
       <cyrillic>НЭВТЭРХИЙ</cyrillic>
-      <definition>1. сквозной, проницаемый, проницательный, понятливый; вразумительный; основательный; нэвтэрхий журам повсеместные, всеобщие правила; нэвтэрхий зовлон невыносимые страдания; нэвтэрхий толь а) энциклопедический словарь, энциклопедия; б) шог. ходячий университет; нэвтэрхий тольч энциклопедист; нэвтэрхий яр анаг. фистула, открытый чирей; 2. в совершенстве, досконально; основательно; нэвтэрхий мэдэх знать в совершенстве; хэлийг нэвтэрхий мэдэгч владеющий языком в совершенстве. </definition>
+      <definition>1. сквозной, проницаемый, проницательный, понятливый; вразумительный; основательный; нэвтэрхий журам повсеместные, всеобщие правила; нэвтэрхий зовлон невыносимые страдания; нэвтэрхий толь а) энциклопедический словарь, энциклопедия; б) шог. ходячий университет; нэвтэрхий тольч энциклопедист; нэвтэрхий яр анаг. фистула, открытый чирей; 2. в совершенстве, досконально; основательно; нэвтэрхий мэдэх знать в совершенстве; хэлийг нэвтэрхий мэдэгч владеющий языком в совершенстве.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N0985">
   <head>
     <unicode>ᠨᠠᠯᠢᠶᠠᠨ</unicode>
@@ -42,11 +42,11 @@
       <page>341</page>
       <examples>
         <example>
-          <uighur>neliyen bolbai</uighur>
+          <unicode>ᠨᠡᠯᠢᠶᠡᠨ ᠪᠣᠯᠪᠠᠢ</unicode>
           <definition>Being a long time since. (it has) continued or lasted for a long time.</definition>
         </example>
         <example>
-          <uighur>neliyen γaǰar</uighur>
+          <unicode>ᠨᠡᠯᠢᠶᠡᠨ ᠭᠠᠵᠠᠷ</unicode>
           <definition>Quite a great vast land.</definition>
         </example>
       </examples>
@@ -62,14 +62,14 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠯᠢᠶᠠᠨ</unicode>
       <cyrillic>НЭЛЭЭН</cyrillic>
-      <definition>нэлээд-ийг үз. </definition>
+      <definition>нэлээд-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠯᠢᠶᠠᠨ</unicode>
       <cyrillic>НИЛЭЭН</cyrillic>
-      <definition>нэлээн-г үз. </definition>
+      <definition>нэлээн-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -6,6 +6,11 @@
     <transcript2>döimer</transcript2>
     <cyrillic>түймэр</cyrillic>
   </head>
+  <derivatives>
+    <ref>T8123</ref>
+    <ref>T8120</ref>
+    <ref>T8121</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,27 +24,27 @@
         <example>
           <unicode>ᠲᠥᠢᠮᠠᠷ ᠠᠯᠳᠠᠬᠤ</unicode>
           <transcript>-- aldaxu</transcript>
-          <definition> To cause a fire by carelessness.</definition>
+          <definition>To cause a fire by carelessness.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠢᠮᠠᠷ ᠲᠠᠯᠪᠢᠭᠴᠢ</unicode>
           <transcript>-- talbiγci</transcript>
-          <definition> One who starts a steppe or forest fire</definition>
+          <definition>One who starts a steppe or forest fire</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠢᠮᠠᠷ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <transcript>-- talbixu</transcript>
-          <definition> To set a steppe or forest on fire.</definition>
+          <definition>To set a steppe or forest on fire.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠢᠮᠠᠷ ᠤᠨ ᠭᠠᠯ</unicode>
           <transcript>-- yn γal</transcript>
-          <definition> Forest or steppe fire.</definition>
+          <definition>Forest or steppe fire.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠯ ᠲᠥᠢᠮᠠᠷ</unicode>
-          <transcript>γal -- </transcript>
-          <definition> Fire , conflagration.</definition>
+          <transcript>γal --</transcript>
+          <definition>Fire , conflagration.</definition>
         </example>
       </examples>
     </entry_item>
@@ -82,15 +87,15 @@
       <page>1020</page>
       <examples>
         <example>
-          <uighur>tüimer sidaqu</uighur>
+          <unicode>ᠲᠦᠢᠮᠡᠷ ᠰᠢᠳᠠᠬᠤ</unicode>
           <definition>The arising of a forest- or prairie-fire.</definition>
         </example>
         <example>
-          <uighur>tüimer sünükekü</uighur>
+          <unicode>ᠲᠦᠢᠮᠡᠷ ᠰᠦᠨᠦᠺᠡᠺᠦ</unicode>
           <definition>v.t. To quench forest- or prairie-fire.</definition>
         </example>
         <example>
-          <uighur>tüimer sünükü</uighur>
+          <unicode>ᠲᠦᠢᠮᠡᠷ ᠰᠦᠨᠦᠺᠦ</unicode>
           <definition>To get quenched (forest- or prairie-fire).</definition>
         </example>
       </examples>
@@ -106,14 +111,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠢᠮᠠᠷ</unicode>
       <cyrillic>ТҮЙМЭР</cyrillic>
-      <definition>пожар; гал түймэр хорш. пожар; ойн ба тал хээрийн түймэр лесные и степные пожары; түймэр алдах вызывать пожар (по неосторожности); сделать пожар; түймэр тавих поджигать; устраивать пожар; зажигать, делать поджог; түймэр цохих тушљть пожар; түймэр цуравдах выжигать; түймэрт идэгдсэн сгоревший, обгоревший при пожаре (үгчил. съеденный пожаром); түймэрт хормойгоо шатаагаагүй, төрд нүүрээ бараагүй зүйр., үгчил. в пожаре подол свой не спалљл, перед государством лицом в грязь не ударил; түймрээс хамгаалах завсар противопожарные промежутки. </definition>
+      <definition>пожар; гал түймэр хорш. пожар; ойн ба тал хээрийн түймэр лесные и степные пожары; түймэр алдах вызывать пожар (по неосторожности); сделать пожар; түймэр тавих поджигать; устраивать пожар; зажигать, делать поджог; түймэр цохих тушљть пожар; түймэр цуравдах выжигать; түймэрт идэгдсэн сгоревший, обгоревший при пожаре (үгчил. съеденный пожаром); түймэрт хормойгоо шатаагаагүй, төрд нүүрээ бараагүй зүйр., үгчил. в пожаре подол свой не спалљл, перед государством лицом в грязь не ударил; түймрээс хамгаалах завсар противопожарные промежутки.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠢᠮᠠᠷ</unicode>
       <cyrillic>ТҮЙМРИЙН</cyrillic>
-      <definition>түймэр-ийн харьяал., пожарный; түймрийн аюул опасность пожара; түймрийн аюулаас хамгаалах противопожарная безопасность; түймрийн дохио цэрэг. пожарный сигнал; түймрийн утаа дым от пожара; түймрийн уулга очаг, наиболее сљльный участок пожара, разгар пожара; түймрийн цурав / түймрийн цурам погорелое место, пожарище, пепелљще; место, где был пожар, выгоревшее место; түймрийн шат пожарная лестница. </definition>
+      <definition>түймэр-ийн харьяал., пожарный; түймрийн аюул опасность пожара; түймрийн аюулаас хамгаалах противопожарная безопасность; түймрийн дохио цэрэг. пожарный сигнал; түймрийн утаа дым от пожара; түймрийн уулга очаг, наиболее сљльный участок пожара, разгар пожара; түймрийн цурав / түймрийн цурам погорелое место, пожарище, пепелљще; место, где был пожар, выгоревшее место; түймрийн шат пожарная лестница.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -124,4 +129,4 @@
       <page>565</page>
     </entry_item>
   </entries>
-<derivatives><ref>T8123</ref><ref>T8120</ref><ref>T8121</ref></derivatives></entry>
+</entry>

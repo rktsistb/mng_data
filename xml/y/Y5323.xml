@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y5323">
   <head>
+    <unicode>ᠵᠥᠭᠡᠳᠭᠡᠷᠢᠭᠦᠯᠦᠭᠳᠡᠺᠦ</unicode>
     <transcript>ǰögetgerigülügdekü</transcript>
     <transcript2>yögedgerigölögdegö</transcript2>
   </head>
@@ -19,7 +20,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>ǰökedgerigülügdekü</uighur>
+      <unicode>ᠵᠥᠺᠡᠳᠭᠡᠷᠢᠭᠦᠯᠦᠭᠳᠡᠺᠦ</unicode>
       <definition>v.p. To be comforted or consoled.</definition>
       <page>1261</page>
     </entry_item>

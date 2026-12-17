@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y5320">
   <head>
+    <unicode>ᠵᠥᠭᠡᠳᠭᠡᠷᠡᠭᠦᠯᠺᠦ</unicode>
     <transcript>ǰögetgeregülkü</transcript>
     <transcript2>yögedgeregölgö</transcript2>
     <cyrillic>зөөтгөрүүлэх</cyrillic>
-  </head><related_to>
+  </head>
+  <related_to>
     <ref>Y5319</ref>
   </related_to>
   <entries>
@@ -18,7 +20,7 @@
     <entry_item>
       <dico>lamrd</dico>
       <cyrillic>ЗӨӨТГӨРҮҮЛЭХ</cyrillic>
-      <definition>зөөтгөрөх-ийн үйлдүүл., успокаивать, утихомирить, остудить (пыл, гнев). </definition>
+      <definition>зөөтгөрөх-ийн үйлдүүл., успокаивать, утихомирить, остудить (пыл, гнев).</definition>
       <page>0</page>
     </entry_item>
   </entries>

@@ -5,9 +5,17 @@
     <transcript>niγurčilaqu</transcript>
     <transcript2>nigorcilago</transcript2>
     <cyrillic>нүүрчлэх</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>N1843</ref>
   </see_also>
+  <related_to>
+    <ref>N1389</ref>
+  </related_to>
+  <derivatives>
+    <ref>N1395</ref>
+    <ref>N1396</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -21,7 +29,7 @@
         <example>
           <unicode>ᠨᠢᠭᠣᠷᠴᠢᠯᠠᠭᠴᠢ</unicode>
           <transcript>--gci</transcript>
-          <definition> A partial, biased person</definition>
+          <definition>A partial, biased person</definition>
         </example>
       </examples>
     </entry_item>
@@ -52,10 +60,10 @@
       <page>348</page>
       <examples>
         <example>
-          <uighur>niγurčilaqu ügei</uighur>
+          <unicode>ᠨᠢᠭᠤᠷᠴᠢᠯᠠᠬᠤ ᠦᠭᠡᠢ</unicode>
           <definition>Not to be influenced by feelings. Not to show favour and connive at wrong.</definition>
         </example>
       </examples>
     </entry_item>
   </entries>
-<related_to><ref>N1389</ref></related_to><derivatives><ref>N1395</ref><ref>N1396</ref></derivatives></entry>
+</entry>

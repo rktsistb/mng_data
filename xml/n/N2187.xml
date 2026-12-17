@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N2187">
   <head>
     <unicode>ᠨᠣᠲᠣᠬ</unicode>
@@ -19,87 +19,87 @@
         <example>
           <unicode>ᠨᠣᠲᠣᠬ ᠪᠡᠯᠴᠢᠷ</unicode>
           <transcript>-- belcir</transcript>
-          <definition> Native pasture grounds.</definition>
+          <definition>Native pasture grounds.</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠲᠣᠬ ᠳᠡᠪᠢᠰᠺᠡᠷ</unicode>
           <transcript>-- debisker</transcript>
-          <definition> Territory, area.</definition>
+          <definition>Territory, area.</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠲᠣᠬ ᠭᠠᠵᠠᠷ</unicode>
           <transcript>-- γazar</transcript>
-          <definition> Nomad grounds, home.</definition>
+          <definition>Nomad grounds, home.</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠲᠣᠬ ᠣᠷᠤᠨ</unicode>
           <transcript>-- orun</transcript>
-          <definition> Region, area.</definition>
+          <definition>Region, area.</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠲᠣᠬ ᠰᠠᠭᠤᠷᠢ</unicode>
           <transcript>-- saγuri</transcript>
-          <definition> Home, permanent residence.</definition>
+          <definition>Home, permanent residence.</definition>
         </example>
         <example>
-          <unicode>ᠨᠣᠲᠣᠬ ᠤᠨ </unicode>
+          <unicode>ᠨᠣᠲᠣᠬ ᠤᠨ</unicode>
           <transcript>-- un</transcript>
-          <definition> Native; local.</definition>
+          <definition>Native; local.</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠲᠣᠬ ᠤᠨ ᠠᠷᠠᠳ</unicode>
           <transcript>-- un arad</transcript>
-          <definition> Natives, local people.</definition>
+          <definition>Natives, local people.</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠲᠣᠬ ᠤᠨ ᠵᠠᠺᠢᠷᠭᠠᠨ</unicode>
           <transcript>-- un zakirγan</transcript>
-          <definition> Local govermnent.</definition>
+          <definition>Local govermnent.</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠲᠣᠬ ᠤᠰᠤᠨ</unicode>
           <transcript>-- usun</transcript>
-          <definition> The geomantic condition of a place (Ch. feng-shui).</definition>
+          <definition>The geomantic condition of a place (Ch. feng-shui).</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠲᠣᠬ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Without a country, homeless.</definition>
+          <definition>Without a country, homeless.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠵᠠᠷ ᠨᠣᠲᠣᠬ</unicode>
-          <transcript>γazar -- </transcript>
-          <definition> Country, region, territory.</definition>
+          <transcript>γazar --</transcript>
+          <definition>Country, region, territory.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠵᠠᠷ ᠨᠣᠲᠣᠬ ᠤᠨ ᠪᠠᠶᠠᠯᠢᠭ</unicode>
           <transcript>γazar -- un bajaliγ</transcript>
-          <definition> Natural resources.</definition>
+          <definition>Natural resources.</definition>
         </example>
         <example>
           <unicode>ᠺᠥᠳᠡᠭᠡ ᠨᠣᠲᠣᠬ</unicode>
-          <transcript>kødege -- , </transcript>
+          <transcript>kødege -- ,</transcript>
           <definition>Country, rural region</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠭᠡᠨ ᠨᠣᠲᠣᠬ ᠤᠨ ᠺᠦᠮᠦᠨ = ᠨᠣᠲᠣᠬ ᠤᠨ ᠺᠦᠮᠦᠨ</unicode>
           <transcript>[nige] -- un kymyn</transcript>
-          <definition> Compatriot, person from the same town, etc.</definition>
+          <definition>Compatriot, person from the same town, etc.</definition>
         </example>
         <example>
           <unicode>ᠣᠷᠤᠨ ᠨᠣᠲᠣᠬ ᠤᠨ</unicode>
           <transcript>orun -- un</transcript>
-          <definition> Local, territorial</definition>
+          <definition>Local, territorial</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠦᠭᠰᠡᠨ ᠨᠣᠲᠣᠬ</unicode>
-          <transcript>tørygsen —- </transcript>
-          <definition> Place of birth, native place, home</definition>
+          <transcript>tørygsen —-</transcript>
+          <definition>Place of birth, native place, home</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠲᠤ ᠨᠣᠲᠣᠬ</unicode>
-          <transcript>xamtu -- </transcript>
-          <definition> Same- country, town, etc.</definition>
+          <transcript>xamtu --</transcript>
+          <definition>Same- country, town, etc.</definition>
         </example>
       </examples>
     </entry_item>
@@ -146,7 +146,7 @@
       <page>372</page>
       <examples>
         <example>
-          <uighur>nuduq-un čoutu</uighur>
+          <unicode>ᠨᠤᠳᠤᠬ ᠤᠨ ᠴᠣᠤᠲᠤ</unicode>
           <definition>n Ruffian, a local bully</definition>
         </example>
       </examples>
@@ -162,21 +162,21 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠣᠲᠣᠬ</unicode>
       <cyrillic>НУТАГ</cyrillic>
-      <definition>1) родное место; родные кочевья; родина; орон нутаг место, местность; төрсөн нутаг родина, место рождения; родной край; энэ бол миний төрсөн нутаг Монголын сайхан орон это моя родина – Монголия, прекрасная страна; нутаг голомт родной очаг, семья; нутаг заах у.т. высылать; нутаг зааж суулгах ял хууль. ссылка; нутаг хураах хуучир. забрать место кочевья; нутагтаа буцах возвращаться на родину, репатриироваться; нутагтаа суух жить на родине, на родном месте; 2) территория; область; регион, зона; газар нутаг хорш. страна, земля, территория; дэвсгэр нутаг хорш. территория; пространство; Сүхбаатар аймгийн нутагт на территории Сухэ-Баторского аймака; орчны нутаг дэвсгэр окрестности; суух нутаг местожительство; Европын умард нутаг северные области Европы; хамтралын нутаг колхозная земля; хүний нутаг / харийн нутаг чужие земли; хүний нутагт амьдрах жить на чужой стороне; 3) местность, ландшафт; сайхан нутаг красивая, живописная местность; хөдөө нутаг сельская местность; нутаг бэлчээр пастбище. </definition>
+      <definition>1) родное место; родные кочевья; родина; орон нутаг место, местность; төрсөн нутаг родина, место рождения; родной край; энэ бол миний төрсөн нутаг Монголын сайхан орон это моя родина – Монголия, прекрасная страна; нутаг голомт родной очаг, семья; нутаг заах у.т. высылать; нутаг зааж суулгах ял хууль. ссылка; нутаг хураах хуучир. забрать место кочевья; нутагтаа буцах возвращаться на родину, репатриироваться; нутагтаа суух жить на родине, на родном месте; 2) территория; область; регион, зона; газар нутаг хорш. страна, земля, территория; дэвсгэр нутаг хорш. территория; пространство; Сүхбаатар аймгийн нутагт на территории Сухэ-Баторского аймака; орчны нутаг дэвсгэр окрестности; суух нутаг местожительство; Европын умард нутаг северные области Европы; хамтралын нутаг колхозная земля; хүний нутаг / харийн нутаг чужие земли; хүний нутагт амьдрах жить на чужой стороне; 3) местность, ландшафт; сайхан нутаг красивая, живописная местность; хөдөө нутаг сельская местность; нутаг бэлчээр пастбище.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠣᠲᠣᠬ</unicode>
       <cyrillic>НУТГИЙН</cyrillic>
-      <definition>нутаг-ийн харьяал., местный, территориальный; областной; нэг нутгийн хүн земляк, землячка; орон нутгийн местный, территориальный; орон нутгийн судлал краеведение; орон нутгийн судлалын музей краеведческий музей; орон нутгийн цаг местное время; орон нутгийн чанартай местного значения; нутгийн ардууд местное население, местные жители; нутгийн аялгуу местные говоры, местные диалекты; орон нутгийн аялгуу территориальный диалект; нутгийн захиргаа местное самоуправление, органы местной власти; нутгийн үг областное слово; нутгийн хүн местный уроженец; земляк. </definition>
+      <definition>нутаг-ийн харьяал., местный, территориальный; областной; нэг нутгийн хүн земляк, землячка; орон нутгийн местный, территориальный; орон нутгийн судлал краеведение; орон нутгийн судлалын музей краеведческий музей; орон нутгийн цаг местное время; орон нутгийн чанартай местного значения; нутгийн ардууд местное население, местные жители; нутгийн аялгуу местные говоры, местные диалекты; орон нутгийн аялгуу территориальный диалект; нутгийн захиргаа местное самоуправление, органы местной власти; нутгийн үг областное слово; нутгийн хүн местный уроженец; земляк.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠣᠲᠣᠬ</unicode>
       <cyrillic>НУТГИЙНХАН</cyrillic>
-      <definition>земляки, жители местности, где родился, живущие в местности, где родился. </definition>
+      <definition>земляки, жители местности, где родился, живущие в местности, где родился.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

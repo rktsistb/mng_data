@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y3249">
   <head>
     <unicode>ᠵᠢᠺᠡᠺᠥᠨ</unicode>
@@ -49,15 +49,15 @@
       <page>1214</page>
       <examples>
         <example>
-          <uighur>ǰikegün buaq</uighur>
+          <unicode>ᠵᠢᠺᠡᠭᠦᠨ ᠪᠤᠠᠬ</unicode>
           <definition>n. A well with cold water.</definition>
         </example>
         <example>
-          <uighur>ǰikegün selkin</uighur>
+          <unicode>ᠵᠢᠺᠡᠭᠦᠨ ᠰᠡᠯᠺᠢᠨ</unicode>
           <definition>n. Bitterly cold northern wind</definition>
         </example>
         <example>
-          <uighur>ǰikegün següderi</uighur>
+          <unicode>ᠵᠢᠺᠡᠭᠦᠨ ᠰᠡᠭᠦᠳᠡᠷᠢ</unicode>
           <definition>n Cold dew - a solar term from October 8 to 22</definition>
         </example>
       </examples>

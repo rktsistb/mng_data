@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N1872">
   <head>
     <unicode>ᠨᠢᠷᠣᠭᠣ</unicode>
@@ -6,6 +6,14 @@
     <transcript2>nirogo</transcript2>
     <cyrillic>нуруу</cyrillic>
   </head>
+  <derivatives>
+    <ref>N1873</ref>
+    <ref>N1874</ref>
+    <ref>N1877</ref>
+    <ref>N1878</ref>
+    <ref>N1879</ref>
+    <ref>N1881</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -138,15 +146,15 @@
       <page>353</page>
       <examples>
         <example>
-          <uighur>niruγun-iyan egürekü</uighur>
+          <unicode>ᠨᠢᠷᠤᠭᠤᠨ ᠢᠶᠠᠨ ᠡᠭᠦᠷᠡᠺᠦ</unicode>
           <definition>To place the hands behind the back.</definition>
         </example>
         <example>
-          <uighur>niruγun-u üy-e</uighur>
+          <unicode>ᠨᠢᠷᠤᠭᠤᠨ ᠤ ᠦᠶ ᠡ</unicode>
           <definition>The vertebra of the back.</definition>
         </example>
         <example>
-          <uighur>niruγun küdelge</uighur>
+          <unicode>ᠨᠢᠷᠤᠭᠤᠨ ᠺᠦᠳᠡᠯᠭᠡ</unicode>
           <definition>Twisting the back.</definition>
         </example>
       </examples>
@@ -175,8 +183,10 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>нуруу[н]</cyrillic>
-      <definition>1. Anat Rücken m, Rückgrat n; Statur f; ~ авах Med Laminektomie f; ~ гулзайх od мурийх Med Rückgratverkrümmung f; ~гаа авсан морь[ийн] ein Pferd mit wundgerichenem Rücken; гол хүндийг ~ндаа үүрэх die Hauptlast auf seinen Schultern tragen; дунд зэргийн ~тай хүн mittelgroße Person
-2. Geogr Gebirge n, Gebirgsrücken m; Arch First m; ~ ɵвс[ɵн] Heuschober m; байшингийн ~ Dachgrat m; Хангайн ~ Changaigebirge n
+      <definition>1. Anat Rücken m, Rückgrat n; Statur f; ~ авах Med Laminektomie f; ~ гулзайх od мурийх Med Rückgratverkrümmung f; ~гаа авсан морь[ийн] ein Pferd mit wundgerichenem Rücken; гол хүндийг ~ндаа үүрэх die Hauptlast auf seinen Schultern tragen; дунд зэргийн ~тай хүн mittelgroße Person&#13;
+&#13;
+2. Geogr Gebirge n, Gebirgsrücken m; Arch First m; ~ ɵвс[ɵн] Heuschober m; байшингийн ~ Dachgrat m; Хангайн ~ Changaigebirge n&#13;
+&#13;
 3. übertr Sachlage f, Zustand m; ажил ~тай байна die Arbeit geht voran; дүн od гол ~ allgemeine Lage</definition>
       <page>161</page>
     </entry_item>
@@ -188,12 +198,4 @@
       <page>389</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>N1873</ref>
-    <ref>N1874</ref>
-    <ref>N1877</ref>
-    <ref>N1878</ref>
-    <ref>N1879</ref>
-    <ref>N1881</ref>
-  </derivatives>
 </entry>

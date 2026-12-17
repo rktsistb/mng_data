@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N1063">
   <head>
     <unicode>ᠨᠠᠺᠠᠢ</unicode>
@@ -19,17 +19,17 @@
         <example>
           <unicode>ᠨᠠᠺᠠᠢ ᠳᠡᠪᠡᠯ</unicode>
           <transcript>-- debel</transcript>
-          <definition> Sheepskin coat, furcoat.</definition>
+          <definition>Sheepskin coat, furcoat.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠺᠠᠢ ᠪᠦᠭᠦᠳᠦᠨ</unicode>
-          <transcript>bydygyn -- </transcript>
+          <transcript>bydygyn --</transcript>
           <definition>Coarse sheepskin</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠷᠢᠨ ᠨᠠᠺᠠᠢ</unicode>
-          <transcript>narin -- </transcript>
-          <definition> Fine sheepskin</definition>
+          <transcript>narin --</transcript>
+          <definition>Fine sheepskin</definition>
         </example>
       </examples>
     </entry_item>
@@ -60,7 +60,7 @@
       <page>337</page>
       <examples>
         <example>
-          <uighur>negei debel</uighur>
+          <unicode>ᠨᠡᠭᠡᠢ ᠳᠡᠪᠡᠯ</unicode>
           <definition>A coat lined with sheepskin, a sheepskin fur.</definition>
         </example>
       </examples>
@@ -76,7 +76,7 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠺᠠᠢ</unicode>
       <cyrillic>НЭХИЙ</cyrillic>
-      <definition>1. овчина (выделанная); бүдүүн нэхий овчина со взрослой овцы; нарийн нэхий мерлушка; хяргаж будсан нэхий цигейка; ямааны нэхий козлиная шкура; нэхий хэдрэгдэх а) cкрести скребком овчину; б) шилж. задавать храпака, храповицкого; 2. 1) овчинный; нэхий дээл овчинный тулуп; шуба из овчины; дублёнка; өнгө нэхий дээл нагольная шуба; нэхий, нэхий эдлэлийн үйлдвэр фабрика овчинно-шубных изделий, овчинно-шубная фабрика; 2) бараний; нэхий малгай баранья шапка. </definition>
+      <definition>1. овчина (выделанная); бүдүүн нэхий овчина со взрослой овцы; нарийн нэхий мерлушка; хяргаж будсан нэхий цигейка; ямааны нэхий козлиная шкура; нэхий хэдрэгдэх а) cкрести скребком овчину; б) шилж. задавать храпака, храповицкого; 2. 1) овчинный; нэхий дээл овчинный тулуп; шуба из овчины; дублёнка; өнгө нэхий дээл нагольная шуба; нэхий, нэхий эдлэлийн үйлдвэр фабрика овчинно-шубных изделий, овчинно-шубная фабрика; 2) бараний; нэхий малгай баранья шапка.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

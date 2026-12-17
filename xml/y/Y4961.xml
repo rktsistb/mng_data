@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4961">
   <head>
     <unicode>ᠵᠥᠢ</unicode>
@@ -108,15 +108,15 @@
       <page>1255</page>
       <examples>
         <example>
-          <uighur>ǰöi inu</uighur>
+          <unicode>ᠵᠥᠢ ᠢᠨᠤ</unicode>
           <definition>Ought, should.</definition>
         </example>
         <example>
-          <uighur>ǰöi ügei</uighur>
+          <unicode>ᠵᠥᠢ ᠦᠭᠡᠢ</unicode>
           <definition>Improper, unbecoming.</definition>
         </example>
         <example>
-          <uighur>ǰöi ǰüider</uighur>
+          <unicode>ᠵᠥᠢ ᠵᠦᠢᠳᠡᠷ</unicode>
           <definition>adj. Clear, lucid.</definition>
         </example>
       </examples>
@@ -145,7 +145,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>зүй</cyrillic>
-      <definition>1. Anstand m, Schicklichkeit f; ~ бус unschicklich; ~ ёсгой болох gehörige Ordnung; ~ баримтлах ёс[он] Loyalität f; ~ зохис Angemessenheit f; ~ нь wie es sich gebührt, eigentlich; ~ тогтоол Gesetzmäßigkeit f
+      <definition>1. Anstand m, Schicklichkeit f; ~ бус unschicklich; ~ ёсгой болох gehörige Ordnung; ~ баримтлах ёс[он] Loyalität f; ~ зохис Angemessenheit f; ~ нь wie es sich gebührt, eigentlich; ~ тогтоол Gesetzmäßigkeit f&#13;
 3. Lehre f, Kunde f; авиа[ны] ~ Phonetik f; арга ~ Methodologie f; газар ~ Geographie f; хэл ~ Grammatik f</definition>
       <page>128</page>
     </entry_item>

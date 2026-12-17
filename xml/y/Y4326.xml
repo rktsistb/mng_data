@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4326">
   <head>
     <unicode>ᠵᠣᠯᠢᠬᠣ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>yoligo</transcript2>
     <cyrillic>золих</cyrillic>
   </head>
+  <related_to>
+    <ref>Y4324</ref>
+  </related_to>
   <derivatives>
     <ref>Y4327</ref>
     <ref>Y4328</ref>
@@ -36,7 +39,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠵᠣᠯᠢᠬᠤ</unicode>
-      <definition>1 rançonner, racheter , reprendre tout ce qu'on avait mis en gage: 
+      <definition>1 rançonner, racheter , reprendre tout ce qu'on avait mis en gage: &#13;
+&#13;
 2 faire payer, condamner à une amende.</definition>
       <page>2387</page>
       <examples>
@@ -77,7 +81,7 @@
       <page>1244</page>
       <examples>
         <example>
-          <uighur>nigen üge ber ǰoliǰu ögülebesü</uighur>
+          <unicode>ᠨᠢᠭᠡᠨ ᠦᠭᠡ ᠪᠡᠷ ᠵᠣᠯᠢᠵᠤ ᠥᠭᠦᠯᠡᠪᠡᠰᠦ</unicode>
           <definition>In other words.</definition>
         </example>
       </examples>
@@ -110,7 +114,4 @@
       <page>274</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>Y4324</ref>
-  </related_to>
 </entry>

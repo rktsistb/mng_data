@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N0290">
   <head>
     <unicode>ᠨᠠᠳᠠ</unicode>
@@ -19,16 +19,16 @@
         <example>
           <unicode>ᠨᠠᠳᠠ ᠳ᠋‍‍ᠤ‍ᠷ</unicode>
           <transcript>-- dur</transcript>
-          <definition> Dative-locative of bi,I.</definition>
+          <definition>Dative-locative of bi,I.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠳᠠ ᠡᠴᠡ = ᠨᠠᠳᠠᠴᠠ</unicode>
           <transcript>-- ece = nadaca</transcript>
-          <definition> Ablative of bi, I.</definition>
+          <definition>Ablative of bi, I.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠳᠠ ᠎ᠯᠤᠭ᠎ᠠ</unicode>
-          <transcript>-- luγ-a </transcript>
+          <transcript>-- luγ-a</transcript>
           <definition>Comitative of bi, I</definition>
         </example>
       </examples>
@@ -68,15 +68,15 @@
       <page>330</page>
       <examples>
         <example>
-          <uighur>nada-ača</uighur>
+          <unicode>ᠨᠠᠳᠠ ᠠᠴᠠ</unicode>
           <definition>From me</definition>
         </example>
         <example>
-          <uighur>nada ber</uighur>
+          <unicode>ᠨᠠᠳᠠ ᠪᠡᠷ</unicode>
           <definition>Through me</definition>
         </example>
         <example>
-          <uighur>nada-luγ-a</uighur>
+          <unicode>ᠨᠠᠳᠠ ᠯᠤᠭ ᠠ</unicode>
           <definition>With me</definition>
         </example>
       </examples>
@@ -92,28 +92,28 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠳᠠ</unicode>
       <cyrillic>НАД</cyrillic>
-      <definition>би-ийн ө.о., мне; у меня; ко мне; для меня; над байхгүй у меня нет; над зав алга у меня нет свободного времени; над өгөөч дайте, пожалуйста, мне; над тустай мне полезно; над хэрэгтэй мне нужно, мне надо; над шиг как я, подобно мне; тэр над сайн он относится ко мне хорошо; над сайн байна для меня хорошо; над руу ир иди ко мне; над шөл нэмнэ үү добавьте мне супу; над лугаа со мной. </definition>
+      <definition>би-ийн ө.о., мне; у меня; ко мне; для меня; над байхгүй у меня нет; над зав алга у меня нет свободного времени; над өгөөч дайте, пожалуйста, мне; над тустай мне полезно; над хэрэгтэй мне нужно, мне надо; над шиг как я, подобно мне; тэр над сайн он относится ко мне хорошо; над сайн байна для меня хорошо; над руу ир иди ко мне; над шөл нэмнэ үү добавьте мне супу; над лугаа со мной.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠳᠠ</unicode>
       <cyrillic>НАДААР</cyrillic>
-      <definition>би-ийн үйлдэх., от меня, у меня; через меня, мной, мною; при моём участии; надаар дамжуулан өгөв передали через меня; надаар уламжлан мэдэгдэв сообщили через меня; чи надаар юу хийнэ? зачем я тебе нужен? </definition>
+      <definition>би-ийн үйлдэх., от меня, у меня; через меня, мной, мною; при моём участии; надаар дамжуулан өгөв передали через меня; надаар уламжлан мэдэгдэв сообщили через меня; чи надаар юу хийнэ? зачем я тебе нужен?</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠳᠠ</unicode>
       <cyrillic>НАДААС</cyrillic>
-      <definition>би-ийн гарах., от меня, у меня; из меня; надаас аваарай возьми у меня; надаас авав взял у меня; надаас дээр лучше меня; энэ бүхэн надаас боллоо всё это из-за меня. </definition>
+      <definition>би-ийн гарах., от меня, у меня; из меня; надаас аваарай возьми у меня; надаас авав взял у меня; надаас дээр лучше меня; энэ бүхэн надаас боллоо всё это из-за меня.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠳᠠ</unicode>
       <cyrillic>НАДАД</cyrillic>
-      <definition>над-ыг үз. </definition>
+      <definition>над-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

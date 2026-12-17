@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N2458">
   <head>
     <unicode>ᠨᠣᠶᠢᠷ</unicode>
@@ -19,32 +19,32 @@
         <example>
           <unicode>ᠨᠣᠶᠢᠷ ᠶᠡᠺᠡᠲᠡᠢ</unicode>
           <transcript>-- jeketei</transcript>
-          <definition> Somnolent, inclined to sleep.</definition>
+          <definition>Somnolent, inclined to sleep.</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠶᠢᠷ ᠺᠦᠷᠺᠦ</unicode>
           <transcript>-- kyrky</transcript>
-          <definition> To become sleepy.</definition>
+          <definition>To become sleepy.</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠶᠢᠷ ᠮᠠᠭᠤᠲᠠᠢ</unicode>
-          <transcript>-- maγutai </transcript>
-          <definition> [One] who does or did not get enough sleep; suffering from insomnia.</definition>
+          <transcript>-- maγutai</transcript>
+          <definition>[One] who does or did not get enough sleep; suffering from insomnia.</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠶᠢᠷ ᠰᠠᠶᠢᠲᠠᠢ</unicode>
           <transcript>-- saitai</transcript>
-          <definition> [One] who sleeps well.</definition>
+          <definition>[One] who sleeps well.</definition>
         </example>
         <example>
           <unicode>ᠨᠣᠶᠢᠷ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Insomnia; sleepless.</definition>
+          <definition>Insomnia; sleepless.</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠭᠦᠨ ᠤ ᠢᠯᠡᠳᠺᠡᠯ ᠳᠥᠩᠳᠡᠭᠦᠦ ᠤᠷᠲᠤ ᠪᠣᠯᠤᠭᠰᠠᠨ ᠢᠶᠠᠷ ᠰᠣᠨᠤᠰᠤᠭᠴᠢ ᠺᠦᠮᠦᠰ ᠤᠨ ᠨᠣᠶᠢᠷ ᠺᠦᠷᠪᠡ</unicode>
           <transcript>tegyn y iledkel døngdegyy urtu boluγsan ijer sonusuγci kymys yn -- kyrbe</transcript>
-          <definition> His speech was so long that the audience became sleepy.</definition>
+          <definition>His speech was so long that the audience became sleepy.</definition>
         </example>
       </examples>
     </entry_item>
@@ -120,15 +120,15 @@
       <page>360</page>
       <examples>
         <example>
-          <uighur>noyir kürgekü</uighur>
+          <unicode>ᠨᠣᠶᠢᠷ ᠺᠦᠷᠭᠡᠺᠦ</unicode>
           <definition>v.t. To cause someone to get sleepy</definition>
         </example>
         <example>
-          <uighur>noyir kürkü</uighur>
+          <unicode>ᠨᠣᠶᠢᠷ ᠺᠦᠷᠺᠦ</unicode>
           <definition>v.i. To get sleepy</definition>
         </example>
         <example>
-          <uighur>noyir sergüleng</uighur>
+          <unicode>ᠨᠣᠶᠢᠷ ᠰᠡᠷᠭᠦᠯᠡᠩ</unicode>
           <definition>Easily awakened (of sleeping person).</definition>
         </example>
       </examples>
@@ -137,21 +137,21 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠣᠶᠢᠷ</unicode>
       <cyrillic>НОЙР</cyrillic>
-      <definition>I сон; бөх нойр / сайн нойр крепкий сон, здоровый сон; зүүд нойр хорш. сон; нойр авах яриа. поспать, вздремнуть; засыпать; нойр дарах хотеть спать; нойр дутуу невыспавшийся (мало спавший); недостаточно сна; нойр зузаан тяжёлый сон; нойр ихтэй сонливый, любящий много спать; нойрт муу сонливый; нойр муутай а) страдающий бессонницей; б) невыспавшийся (плохо спавший); нойр муутай болох / нойр хүрэхээ болих / нойр хүрэхгүй болох страдать бессонницей; нойр өвчин сонная болезнь; нойр сайн крепкий сон; нойр сайтай хорошо спящий, не страдающий бессонницей; обладающий чутким сном; нойр сэргэг чуткий во сне; нойр сэргээх очнуться от сна; нойр ханах выспаться; нойр холин спросонья, сквозь сон; нойр хулжив не спится; сон не приходит; нойр хүргэх наводить сон; вгонять в сон; нойр хүргэх яриа усыпляющий рассказ; нойр хүрмээр шилж. скучный; нойр хүрэх клонить ко сну; хотеться спать, захотеть спать; нойр хүрэхгүй байна не спится; нойр хүрэхгүй болох страдать бессонницей; нойрон дундаа / зүүдэндээ во сне; нойрон дундаа сонсох сквозь сон слышать; нойроос сэрэх просыпаться; хүнийг нойроос нь сэрээх пробудить кого-л. от сна. </definition>
+      <definition>I сон; бөх нойр / сайн нойр крепкий сон, здоровый сон; зүүд нойр хорш. сон; нойр авах яриа. поспать, вздремнуть; засыпать; нойр дарах хотеть спать; нойр дутуу невыспавшийся (мало спавший); недостаточно сна; нойр зузаан тяжёлый сон; нойр ихтэй сонливый, любящий много спать; нойрт муу сонливый; нойр муутай а) страдающий бессонницей; б) невыспавшийся (плохо спавший); нойр муутай болох / нойр хүрэхээ болих / нойр хүрэхгүй болох страдать бессонницей; нойр өвчин сонная болезнь; нойр сайн крепкий сон; нойр сайтай хорошо спящий, не страдающий бессонницей; обладающий чутким сном; нойр сэргэг чуткий во сне; нойр сэргээх очнуться от сна; нойр ханах выспаться; нойр холин спросонья, сквозь сон; нойр хулжив не спится; сон не приходит; нойр хүргэх наводить сон; вгонять в сон; нойр хүргэх яриа усыпляющий рассказ; нойр хүрмээр шилж. скучный; нойр хүрэх клонить ко сну; хотеться спать, захотеть спать; нойр хүрэхгүй байна не спится; нойр хүрэхгүй болох страдать бессонницей; нойрон дундаа / зүүдэндээ во сне; нойрон дундаа сонсох сквозь сон слышать; нойроос сэрэх просыпаться; хүнийг нойроос нь сэрээх пробудить кого-л. от сна.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠣᠶᠢᠷ</unicode>
       <cyrillic>НОЙР</cyrillic>
-      <definition>II: нойр булчирхай бие.зүй. поджелудочная железа. </definition>
+      <definition>II: нойр булчирхай бие.зүй. поджелудочная железа.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠣᠶᠢᠷ</unicode>
       <cyrillic>НОЙРНЫ</cyrillic>
-      <definition>нойр(н)-ы харьяал., сонный; нойрны тулам жигш. сонная тетеря; нойрын эм снотворное средство. </definition>
+      <definition>нойр(н)-ы харьяал., сонный; нойрны тулам жигш. сонная тетеря; нойрын эм снотворное средство.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

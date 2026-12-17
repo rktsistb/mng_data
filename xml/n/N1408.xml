@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N1408">
   <head>
     <unicode>ᠨᠢᠬᠲᠠᠯᠠᠬᠣ</unicode>
@@ -24,12 +24,12 @@
         <example>
           <unicode>ᠨᠢᠬᠲᠠᠯᠠᠨ ᠪᠣᠳᠤᠭᠴᠢ</unicode>
           <transcript>--n boduγci</transcript>
-          <definition> Bookkeeper.</definition>
+          <definition>Bookkeeper.</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠬᠲᠠᠯᠠᠨ ᠰᠢᠭᠦᠮᠵᠢᠯᠡᠺᠦ</unicode>
           <transcript>--n sigymzileky</transcript>
-          <definition> To discuss in detail.</definition>
+          <definition>To discuss in detail.</definition>
         </example>
       </examples>
     </entry_item>
@@ -72,11 +72,11 @@
       <page>350</page>
       <examples>
         <example>
-          <uighur>niqtalan ögülekü</uighur>
+          <unicode>ᠨᠢᠬᠲᠠᠯᠠᠨ ᠥᠭᠦᠯᠡᠺᠦ</unicode>
           <definition>v.i. To talk briefly. To mention the main points</definition>
         </example>
         <example>
-          <uighur>niqtalan sigümǰilekü</uighur>
+          <unicode>ᠨᠢᠬᠲᠠᠯᠠᠨ ᠰᠢᠭᠦᠮᠵᠢᠯᠡᠺᠦ</unicode>
           <definition>v.t. To investigate. To make a thorough search into</definition>
         </example>
       </examples>
@@ -99,14 +99,14 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠢᠬᠲᠠᠯᠠᠬᠣ</unicode>
       <cyrillic>НЯГТЛАХ</cyrillic>
-      <definition>точно исследовать; тонко разбирать; доискиваться, уточнять, проверять. </definition>
+      <definition>точно исследовать; тонко разбирать; доискиваться, уточнять, проверять.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠢᠬᠲᠠᠯᠠᠬᠣ</unicode>
       <cyrillic>НЯГТЛАН</cyrillic>
-      <definition>нягтлах-ын хамж., основательно, внимательно, тщательно, детально, точно; нягтлан байцаах тщательно расследовать; нягтлан бодох а) тщательно считать; вести счетоводство; б) бухгалтер; нягтлан бодох ажилчид а) счётные работники; б) бухгалтеры; нягтлан бодогч бухгалтер; нягтлан зажлах тщательно разжёвывать; нягтлан өгүүлэх точно рассказать; нягтлан үзэх тщательно, внимательно рассматривать. </definition>
+      <definition>нягтлах-ын хамж., основательно, внимательно, тщательно, детально, точно; нягтлан байцаах тщательно расследовать; нягтлан бодох а) тщательно считать; вести счетоводство; б) бухгалтер; нягтлан бодох ажилчид а) счётные работники; б) бухгалтеры; нягтлан бодогч бухгалтер; нягтлан зажлах тщательно разжёвывать; нягтлан өгүүлэх точно рассказать; нягтлан үзэх тщательно, внимательно рассматривать.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

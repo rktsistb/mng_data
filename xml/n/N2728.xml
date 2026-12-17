@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N2728">
   <head>
     <unicode>ᠨᠥᠺᠥᠷ</unicode>
@@ -19,44 +19,44 @@
         <example>
           <unicode>ᠨᠥᠺᠥᠷ ᠪᠣᠯᠬᠤ</unicode>
           <transcript>-- bolxu</transcript>
-          <definition> To be[come] a friend; to accompany</definition>
+          <definition>To be[come] a friend; to accompany</definition>
         </example>
         <example>
           <unicode>ᠨᠥᠺᠥᠷ ᠰᠠᠳᠤᠨ</unicode>
           <transcript>-- sadun</transcript>
-          <definition> Friends and relatives.</definition>
+          <definition>Friends and relatives.</definition>
         </example>
         <example>
           <unicode>ᠨᠥᠺᠥᠷ ᠲᠠᠲᠠᠬᠤ</unicode>
           <transcript>-- tataxu</transcript>
-          <definition> To win friends, adherents; to seek a companion; to seek support or cooperation from a friend.</definition>
+          <definition>To win friends, adherents; to seek a companion; to seek support or cooperation from a friend.</definition>
         </example>
         <example>
           <unicode>ᠨᠥᠺᠥᠷ ᠤᠨ ᠶᠣᠰᠤᠭᠠᠷ</unicode>
           <transcript>-- yn josuγar</transcript>
-          <definition> As a friend, by way of friendship.</definition>
+          <definition>As a friend, by way of friendship.</definition>
         </example>
         <example>
           <unicode>ᠡᠷ᠎ᠡ ᠨᠥᠺᠥᠷ</unicode>
-          <transcript>er-e -- </transcript>
+          <transcript>er-e --</transcript>
           <definition>Husband</definition>
         </example>
         <example>
           <unicode>ᠢᠨᠠᠭ ᠨᠥᠺᠥᠷ</unicode>
-          <transcript>inaγ -- </transcript>
+          <transcript>inaγ --</transcript>
           <definition>Close friend, good friend</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠨᠢ ᠨᠥᠺᠥᠷ = ᠨᠥᠺᠥᠷ ᠬᠠᠨᠢ</unicode>
           <transcript>xani -- = -- xani</transcript>
-          <definition> Friends, companions, comrades.</definition>
+          <definition>Friends, companions, comrades.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠨᠥᠺᠥᠷ</unicode>
-      <transcript>NØKYR, NØKYD </transcript>
+      <transcript>NØKYR, NØKYD</transcript>
       <definition>Retainer, group or conclave of gods, demigods, etc. evoked as associates of the chief deity, their lord (ezen), in the bytygel yn arγ-a. +++ -- sadun; T. bces gnyen; S. kalyana-mitra. Spiritual friend or guide. ED 174 a.</definition>
       <page>1179</page>
     </entry_item>
@@ -127,15 +127,15 @@
       <page>376</page>
       <examples>
         <example>
-          <uighur>nökür gergei</uighur>
+          <unicode>ᠨᠥᠺᠦᠷ ᠭᠡᠷᠭᠡᠢ</unicode>
           <definition>n. Husband and wife.</definition>
         </example>
         <example>
-          <uighur>nökür daγalda</uighur>
+          <unicode>ᠨᠥᠺᠦᠷ ᠳᠠᠭᠠᠯᠳᠠ</unicode>
           <definition>n. . Escort, followers. A servant</definition>
         </example>
         <example>
-          <uighur>nökür dadaqu</uighur>
+          <unicode>ᠨᠥᠺᠦᠷ ᠳᠠᠳᠠᠬᠤ</unicode>
           <definition>To get or draw followers</definition>
         </example>
       </examples>
@@ -151,35 +151,35 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠥᠺᠥᠷ</unicode>
       <cyrillic>НӨХӨР</cyrillic>
-      <definition>(нөхөд) I 1. 1) товарищ, друг; приятель; спутник; ай, нөхөр (нөхөөр)! гражданин!; дайчин нөхөр боевой товарищ; итгэлтэй нөхөр надёжный, задушевный друг; намын нөхөр товарищ по партии; үеийн нөхөр сверстник; үнэнч нөхөр верный друг, искренний друг; хуучин нөхөр старый друг; эрхэм нөхөр уважаемый товарищ; нөхөр Бадралын илтгэлийг сонсоод заслушав доклад товарища Бадрала; нөхөр дагалт хорш. свита; нөхөр сүүдэр хорш. а) товарищ, спутник; б) түүх. дружинник; нөхөр татах сделать соумышленником, привлечь к себе друзей, приверженцев; нөхөр хань хорш. друг, приятель; товарищи, друзья; нөхөр хоршоо / хоршоо нөхөр хорш. товарищ, компаньон, спутник; нөхрөө нөхрөөр нь шинж цэцэн. познавай друга по его друзьям; 2) муж, супруг; эр нөхөр муж; нөхөр садан хорш. близкие, родственники; нөхөрт очих / нөхөрт гарах выйти замуж; 3) түүх. нукэр, член военной дружины; 2. дружеский, товарищеский; нөхөр ёсны дружеский, товарищеский; нөхөр ёсны мэнд дружеский привет; нөхөр ёсны тусламж дружеская помощь, дружеская услуга. </definition>
+      <definition>(нөхөд) I 1. 1) товарищ, друг; приятель; спутник; ай, нөхөр (нөхөөр)! гражданин!; дайчин нөхөр боевой товарищ; итгэлтэй нөхөр надёжный, задушевный друг; намын нөхөр товарищ по партии; үеийн нөхөр сверстник; үнэнч нөхөр верный друг, искренний друг; хуучин нөхөр старый друг; эрхэм нөхөр уважаемый товарищ; нөхөр Бадралын илтгэлийг сонсоод заслушав доклад товарища Бадрала; нөхөр дагалт хорш. свита; нөхөр сүүдэр хорш. а) товарищ, спутник; б) түүх. дружинник; нөхөр татах сделать соумышленником, привлечь к себе друзей, приверженцев; нөхөр хань хорш. друг, приятель; товарищи, друзья; нөхөр хоршоо / хоршоо нөхөр хорш. товарищ, компаньон, спутник; нөхрөө нөхрөөр нь шинж цэцэн. познавай друга по его друзьям; 2) муж, супруг; эр нөхөр муж; нөхөр садан хорш. близкие, родственники; нөхөрт очих / нөхөрт гарах выйти замуж; 3) түүх. нукэр, член военной дружины; 2. дружеский, товарищеский; нөхөр ёсны дружеский, товарищеский; нөхөр ёсны мэнд дружеский привет; нөхөр ёсны тусламж дружеская помощь, дружеская услуга.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠥᠺᠥᠷ</unicode>
       <cyrillic>НӨХӨР</cyrillic>
-      <definition>II: хүчин нөхөр тоо. десять в сорок третьей степени; их хүчин нөхөр тоо. десять в сорок четвёртой степени. </definition>
+      <definition>II: хүчин нөхөр тоо. десять в сорок третьей степени; их хүчин нөхөр тоо. десять в сорок четвёртой степени.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠥᠺᠥᠷ</unicode>
       <cyrillic>НӨХӨРГҮЙ</cyrillic>
-      <definition>незамужняя; нөхөргүй эмэгтэй женщина, не имеющая мужа. </definition>
+      <definition>незамужняя; нөхөргүй эмэгтэй женщина, не имеющая мужа.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠥᠺᠥᠷ</unicode>
       <cyrillic>НӨХРИЙН</cyrillic>
-      <definition>нөхөр-ийн харьяал., 1) товарищеский, дружеский; дружественный; нөхрийн шүүх товарищеский суд; 2) мужнин; нөхрийн төрөл садан мужнина родня. </definition>
+      <definition>нөхөр-ийн харьяал., 1) товарищеский, дружеский; дружественный; нөхрийн шүүх товарищеский суд; 2) мужнин; нөхрийн төрөл садан мужнина родня.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠨᠥᠺᠥᠷ</unicode>
       <cyrillic>НӨХРҮҮД</cyrillic>
-      <definition>түүх. воины-дружинники. </definition>
+      <definition>түүх. воины-дружинники.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

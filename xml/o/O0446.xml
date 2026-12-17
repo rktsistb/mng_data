@@ -4,7 +4,8 @@
     <unicode>ᠥᠩᠺᠠᠷᠥᠺᠥ</unicode>
     <transcript>önggerükü</transcript>
     <transcript2>önggerögö</transcript2>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>O0449</ref>
   </derivatives>
   <entries>
@@ -29,11 +30,11 @@
       <page>254</page>
       <examples>
         <example>
-          <uighur>önggerügsen ǰil</uighur>
+          <unicode>ᠥᠩᠭᠡᠷᠦᠭᠰᠡᠨ ᠵᠢᠯ</unicode>
           <definition>n. Past year, last year.</definition>
         </example>
         <example>
-          <uighur>önggerügsen sar-a</uighur>
+          <unicode>ᠥᠩᠭᠡᠷᠦᠭᠰᠡᠨ ᠰᠠᠷ ᠠ</unicode>
           <definition>n. Last month.</definition>
         </example>
       </examples>

@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4602">
   <head>
-    <unicode>ᠵᠤᠵᠠᠭᠠᠲᠬᠠᠬᠤ</unicode>
+    <unicode>ᠵᠤᠵᠠᠭᠠᠳᠬᠠᠬᠤ</unicode>
     <transcript>ǰuǰaγatqaqu</transcript>
     <transcript2>yocagadgago</transcript2>
     <cyrillic>зузаатгах</cyrillic>
@@ -51,7 +51,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠵᠣᠵᠠᠭᠠᠳᠬᠠᠬᠤ</unicode>
-      <definition>1 rendre gros, grossier, épais; épaissir, 
+      <definition>1 rendre gros, grossier, épais; épaissir, &#13;
+&#13;
 2 corroborer, raffermir.</definition>
       <page>2393</page>
       <examples>
@@ -73,7 +74,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>ǰoǰaγadqaqu</uighur>
+      <unicode>ᠵᠣᠵᠠᠭᠠᠳᠬᠠᠬᠤ</unicode>
       <definition>v.t. To thicken. To make thick or stout.</definition>
       <page>1253</page>
     </entry_item>

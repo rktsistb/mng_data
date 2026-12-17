@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="N0897">
   <head>
     <unicode>ᠨᠠᠩ</unicode>
@@ -19,76 +19,76 @@
         <example>
           <unicode>ᠨᠠᠩ ᠪᠠᠭ᠎ᠠ</unicode>
           <transcript>-- baγ-a</transcript>
-          <definition> Much smaller than.</definition>
+          <definition>Much smaller than.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠩ ᠳᠠᠷᠤᠢ</unicode>
           <transcript>-- darui</transcript>
-          <definition> Immediately, right away; in hurried succession.</definition>
+          <definition>Immediately, right away; in hurried succession.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠩ ᠳᠠᠷᠤᠢ ᠎ᠶᠢᠨ</unicode>
           <transcript>-- darui jin</transcript>
-          <definition> The very next, immediate.</definition>
+          <definition>The very next, immediate.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠩ ᠢᠯᠡᠭᠦᠦ</unicode>
           <transcript>-- ilegyy</transcript>
-          <definition> Evermore.</definition>
+          <definition>Evermore.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠩ ᠶᠡᠺᠡ</unicode>
           <transcript>-- jeke</transcript>
-          <definition> Still bigger.</definition>
+          <definition>Still bigger.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠩ ᠶᠡᠺᠡᠳᠺᠦ</unicode>
           <transcript>-- jekedky</transcript>
-          <definition> To become still greater, larger, more grave.</definition>
+          <definition>To become still greater, larger, more grave.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠩ ᠣᠯᠠᠨ</unicode>
           <transcript>-- olan</transcript>
-          <definition> Multitude; more and more.</definition>
+          <definition>Multitude; more and more.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠩ ᠰᠠᠶᠢᠨ</unicode>
           <transcript>-- sain</transcript>
-          <definition> Better yet.</definition>
+          <definition>Better yet.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠩ ᠲᠡᠷᠢᠭᠦᠨ᠎ᠡ = ᠨᠠᠩ ᠲᠡᠷᠢᠭᠦᠨ ᠳ᠋‍‍ᠤ‍ᠷ</unicode>
           <transcript>-- terigyn-e = -- terigyn dyr</transcript>
-          <definition> Above all, first of all.</definition>
+          <definition>Above all, first of all.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠩ ᠬᠤᠷᠳᠤᠨ</unicode>
-          <transcript>-- xurdun </transcript>
-          <definition> More quickly.</definition>
+          <transcript>-- xurdun</transcript>
+          <definition>More quickly.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠩ ᠦᠯᠡᠮᠵᠢ</unicode>
           <transcript>-- ylemzi</transcript>
-          <definition> Much more.</definition>
+          <definition>Much more.</definition>
         </example>
         <example>
           <unicode>ᠤᠷᠢᠳ ᠡᠴᠡ ᠨᠠᠩ ᠪᠠᠭ᠎ᠠ ᠪᠣᠯᠪᠠ</unicode>
           <transcript>urid ece -- baγ-a bolba</transcript>
-          <definition> [It] became still smaller than the previous one ( of than before).</definition>
+          <definition>[It] became still smaller than the previous one ( of than before).</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠨᠠᠩ</unicode>
-      <transcript>NENG </transcript>
-      <definition>Very, transl. S. prefix ati-. </definition>
+      <transcript>NENG</transcript>
+      <definition>Very, transl. S. prefix ati-.</definition>
       <page>1177</page>
       <examples>
         <example>
           <unicode>ᠨᠡᠩ ᠺᠡᠲᠦᠷᠡᠭᠰᠡᠨ</unicode>
           <transcript>+++ -- ketyregsen;</transcript>
-          <definition> T. thal ches par gyur; S. atiprasanga. An overstatement, exaggeration.</definition>
+          <definition>T. thal ches par gyur; S. atiprasanga. An overstatement, exaggeration.</definition>
         </example>
       </examples>
     </entry_item>
@@ -135,11 +135,11 @@
       <page>335</page>
       <examples>
         <example>
-          <uighur>neng ülemǰi</uighur>
+          <unicode>ᠨᠡᠩ ᠦᠯᠡᠮᠵᠢ</unicode>
           <definition>Much more.</definition>
         </example>
         <example>
-          <uighur>neng masida</uighur>
+          <unicode>ᠨᠡᠩ ᠮᠠᠰᠢᠳᠠ</unicode>
           <definition>Very unsurpassable. Unconquerable.</definition>
         </example>
       </examples>
@@ -155,7 +155,7 @@
       <dico>lamrd</dico>
       <unicode>ᠨᠠᠩ</unicode>
       <cyrillic>НЭН</cyrillic>
-      <definition>ещё более; более всего; очень, весьма, чрезвычайно; особенно; нэн бага минимум; нэн даруй срочно, немедля, сразу же, тут же, быстро; вскоре; нэн хэрцгий догшноор чрезвычайно жестоко; нэн дөт наикратчайший; нэн дөт зам наикратчайший путь; нэн их очень много; нэн машид чрезвычайно; нэн олон особенно много; нэн сайн самый хороший; нэн сайн арга наиболее удачный способ; нэн түрүүнд прежде всего; нэн тэргүүн үүрэг первейшая обязанность; нэн тэргүүнээ в первую очередь; прежде всего; нэн үлэмж гораздо больше; ещё больше; нэн хол гораздо дальше; нэн ялангуяа главным образом, в особенности, особенно; прежде всего. </definition>
+      <definition>ещё более; более всего; очень, весьма, чрезвычайно; особенно; нэн бага минимум; нэн даруй срочно, немедля, сразу же, тут же, быстро; вскоре; нэн хэрцгий догшноор чрезвычайно жестоко; нэн дөт наикратчайший; нэн дөт зам наикратчайший путь; нэн их очень много; нэн машид чрезвычайно; нэн олон особенно много; нэн сайн самый хороший; нэн сайн арга наиболее удачный способ; нэн түрүүнд прежде всего; нэн тэргүүн үүрэг первейшая обязанность; нэн тэргүүнээ в первую очередь; прежде всего; нэн үлэмж гораздо больше; ещё больше; нэн хол гораздо дальше; нэн ялангуяа главным образом, в особенности, особенно; прежде всего.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

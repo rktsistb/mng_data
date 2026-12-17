@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O1004">
   <head>
     <unicode>ᠥᠯᠥᠺᠴᠢᠨ</unicode>
@@ -19,22 +19,22 @@
         <example>
           <unicode>ᠥᠯᠥᠺᠴᠢᠨ ᠠᠷᠰᠯᠠᠨ</unicode>
           <transcript>--arslan</transcript>
-          <definition> Lioness.</definition>
+          <definition>Lioness.</definition>
         </example>
         <example>
           <unicode>ᠥᠯᠥᠺᠴᠢᠨ ᠪᠠᠷᠰ</unicode>
           <transcript>-- bars</transcript>
-          <definition> Tigress .</definition>
+          <definition>Tigress .</definition>
         </example>
         <example>
           <unicode>ᠥᠯᠥᠺᠴᠢᠨ ᠴᠢᠨᠤ᠎ᠠ</unicode>
           <transcript>-- cinu-a</transcript>
-          <definition> Female vvolf.</definition>
+          <definition>Female vvolf.</definition>
         </example>
         <example>
           <unicode>ᠥᠯᠥᠺᠴᠢᠨ ᠨᠣᠬᠠᠢ</unicode>
           <transcript>-- noxai</transcript>
-          <definition> Bitch.</definition>
+          <definition>Bitch.</definition>
         </example>
       </examples>
     </entry_item>
@@ -73,7 +73,7 @@
       <page>281</page>
       <examples>
         <example>
-          <uighur>ülügčin noqai</uighur>
+          <unicode>ᠦᠯᠦᠭᠴᠢᠨ ᠨᠣᠬᠠᠢ</unicode>
           <definition>n. A she-dog, a bitch.</definition>
         </example>
       </examples>
@@ -89,7 +89,7 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠯᠥᠺᠴᠢᠨ</unicode>
       <cyrillic>ӨЛӨГЧИН</cyrillic>
-      <definition>самка плотоядных животных; сука; өлөгчин арслан львица; өлөгчин барс тигрица; өлөгчин нохой, өнчин хүүхэд үлдээлгүй туув аман.зох. он погнал всех, никого не оставив на месте: ни голодной собаки (үгчил. суки), ни осиротевшего ребёнка; өлөгчин чоно волчица. </definition>
+      <definition>самка плотоядных животных; сука; өлөгчин арслан львица; өлөгчин барс тигрица; өлөгчин нохой, өнчин хүүхэд үлдээлгүй туув аман.зох. он погнал всех, никого не оставив на месте: ни голодной собаки (үгчил. суки), ни осиротевшего ребёнка; өлөгчин чоно волчица.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

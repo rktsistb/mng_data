@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4967">
   <head>
     <unicode>ᠵᠥᠢᠯ</unicode>
@@ -147,11 +147,11 @@
       <page>1255</page>
       <examples>
         <example>
-          <uighur>ǰöil</uighur>
+          <unicode>ᠵᠥᠢᠯ</unicode>
           <definition>Various sorts.</definition>
         </example>
         <example>
-          <uighur>ǰöil büri</uighur>
+          <unicode>ᠵᠥᠢᠯ ᠪᠦᠷᠢ</unicode>
           <definition>Every kind or sort. All inds.</definition>
         </example>
       </examples>
@@ -173,8 +173,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>зүйл</cyrillic>
-      <definition>1. Art f, Sorte f; ~ бурийн ногоо[н] verschiedene Gemüsesorten; ~ээр auf jede Weise; mit verschiedenen Mitteln; архины ~ alkoholische Getränke; элдэв ~ийн allerlei, verschieden
-2. Artikel m, Punkt m, Paragraph m; ~ дараалан Punkt für Punkt; нэгдүгзэр ~ Artikel od Paragraph eins; хэлэлцэх ~ Tagesordnung f
+      <definition>1. Art f, Sorte f; ~ бурийн ногоо[н] verschiedene Gemüsesorten; ~ээр auf jede Weise; mit verschiedenen Mitteln; архины ~ alkoholische Getränke; элдэв ~ийн allerlei, verschieden&#13;
+2. Artikel m, Punkt m, Paragraph m; ~ дараалан Punkt für Punkt; нэгдүгзэр ~ Artikel od Paragraph eins; хэлэлцэх ~ Tagesordnung f&#13;
 3. Ding n, Sache f; би чамд нэг ~ийн хэлье ich werde dir etwas sagen; жижиг ~ Kleinigkeit f; өөр ~ etwas anderes, eine andere Sache; тийм ~ so etwas</definition>
       <page>128</page>
     </entry_item>

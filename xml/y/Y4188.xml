@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4188">
   <head>
     <unicode>ᠶᠣᠰᠣᠯᠠᠯ</unicode>
@@ -94,11 +94,11 @@
       <page>1169</page>
       <examples>
         <example>
-          <uighur>yosolal-un dörim</uighur>
+          <unicode>ᠶᠣᠰᠣᠯᠠᠯ ᠤᠨ ᠳᠥᠷᠢᠮ</unicode>
           <definition>Rules of propriety. Ceremonies. Rules for governing official meetings.</definition>
         </example>
         <example>
-          <uighur>yosolal-un ǰiqsaγal</uighur>
+          <unicode>ᠶᠣᠰᠣᠯᠠᠯ ᠤᠨ ᠵᠢᠬᠰᠠᠭᠠᠯ</unicode>
           <definition>n. Insignia carried before the emperor.</definition>
         </example>
       </examples>

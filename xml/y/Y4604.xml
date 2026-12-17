@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y4604">
   <head>
-    <unicode>ᠵᠤᠵᠠᠭᠠᠲᠬᠠᠬᠳᠠᠬᠤ</unicode>
+    <unicode>ᠵᠤᠵᠠᠭᠠᠳᠬᠠᠬᠳᠠᠬᠤ</unicode>
     <transcript>ǰuǰaγatqaγdaqu</transcript>
     <transcript2>yocagadgagdago</transcript2>
   </head>
@@ -23,7 +23,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>ǰoǰaγadqaqdaqu</uighur>
+      <unicode>ᠵᠣᠵᠠᠭᠠᠳᠬᠠᠬᠳᠠᠬᠤ</unicode>
       <definition>To be made thick or stout.</definition>
       <page>1253</page>
     </entry_item>

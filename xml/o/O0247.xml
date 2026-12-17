@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O0247">
   <head>
     <unicode>ᠥᠨᠥᠷᠲᠥ</unicode>
@@ -79,11 +79,11 @@
       <page>252</page>
       <examples>
         <example>
-          <uighur>ünürtü nuγuγ-a</uighur>
+          <unicode>ᠦᠨᠦᠷᠲᠦ ᠨᠤᠭᠤᠭ ᠠ</unicode>
           <definition>n. Coriander.</definition>
         </example>
         <example>
-          <uighur>ünürtü ničügün qubulu</uighur>
+          <unicode>ᠦᠨᠦᠷᠲᠦ ᠨᠢᠴᠦᠭᠦᠨ ᠬᠤᠪᠤᠯᠤ</unicode>
           <definition>n. Cedrela odorata.</definition>
         </example>
       </examples>
