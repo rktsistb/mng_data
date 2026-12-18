@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3999">
   <head>
     <unicode>ᠪᠣᠷᠭᠣᠢ</unicode>
@@ -42,6 +42,13 @@
       <cyrillic>бургуй</cyrillic>
       <definition>1. юмны нүх сүвийг цэвэрлэх хөндийлөх хэрэгсэл; гансны бургуй;2. шээс хаагдахад гаргах хэрэгсэл; шээсний бургуй;3. гэдэсний доторхи өтгөнийг цэвэрлэх хэрэгсэл; бургуй тавих.</definition>
       <page>108</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бургуй</cyrillic>
+      <definition>syringe, catheter,&#13;
+бургуй тавих	to give an enema, to syringe</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

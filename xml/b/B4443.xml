@@ -5,9 +5,9 @@
     <transcript>bülü</transcript>
     <transcript2>bölö</transcript2>
     <cyrillic>бүл</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B4402</ref>
-  
     <ref>B4444</ref>
   </see_also>
   <entries>
@@ -72,6 +72,12 @@
       <cyrillic>бүл /3</cyrillic>
       <definition>〔名〕姨表：~ ах 姨表兄；~эгч 姨表姐；~ охин дүү 姨表妹：~ бэргэн 姨表嫂；~ зээ ураг 姑表亲；~ ач 姑表两姨孙.</definition>
       <page>225</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүл /3</cyrillic>
+      <definition>cousins whose mothers are sisters</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

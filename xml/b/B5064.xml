@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B5064">
   <head>
     <unicode>ᠪᠥᠷᠺᠢᠺᠥ</unicode>
@@ -72,6 +72,19 @@
       <cyrillic>бүргэх</cyrillic>
       <definition>бургих, шороо бүргэх,олны яаран сандрах, дайсны хэлмэн самуурах.</definition>
       <page>117</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүргэх /1</cyrillic>
+      <definition>to swirl</definition>
+      <page>74</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүргэх /2</cyrillic>
+      <definition>to be alarmed, to be in confusion,&#13;
+бүргэн баргин	in confusion</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2592">
   <head>
     <unicode>ᠪᠣᠨᠳᠠᠶᠢᠬᠣ</unicode>
@@ -40,6 +40,12 @@
       <cyrillic>бундайх</cyrillic>
       <definition>бундгар болох, бундайж харагдах; бундайсан хөөрхөн хацартай хүүхэд.</definition>
       <page>108</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бундайх</cyrillic>
+      <definition>to be round, to be rounded</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

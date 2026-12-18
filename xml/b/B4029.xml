@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4029">
   <head>
     <unicode>ᠪᠣᠷᠲᠠᠬᠯᠠᠬᠣ</unicode>
@@ -73,6 +73,13 @@
       <cyrillic>буртаглах</cyrillic>
       <definition>юмыг бузар муухай болгох.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буртаглах</cyrillic>
+      <definition>1. to dirty, to make dirty, to soil &#13;
+2. to profane</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

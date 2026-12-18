@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4934">
   <head>
     <unicode>ᠪᠥᠷᠢᠳᠥ</unicode>
@@ -42,6 +42,13 @@
       <cyrillic>бүрд</cyrillic>
       <definition>газраас ундран гарч хол урсахгүй тогтсон баахан ус;шанд бүрд&lt;хорш&gt;.</definition>
       <page>117</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрд</cyrillic>
+      <definition>standing spring water, &#13;
+баян бүрд (see баянбүрд)</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

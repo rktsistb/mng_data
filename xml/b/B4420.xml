@@ -5,7 +5,8 @@
     <transcript>büligürdekü</transcript>
     <transcript2>böligördegö</transcript2>
     <cyrillic>бүлүүрдэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B4421</ref>
   </derivatives>
   <entries>
@@ -22,6 +23,12 @@
       <cyrillic>БҮЛҮҮРДЭХ</cyrillic>
       <definition>бүлэх-ийг үз.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлүүрдэх</cyrillic>
+      <definition>to churn (milk, etc.)</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

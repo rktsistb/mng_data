@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4055">
   <head>
     <unicode>ᠪᠣᠷᠵᠠᠩ</unicode>
@@ -26,6 +26,12 @@
       <cyrillic>бурзан</cyrillic>
       <definition>1. үлээвэр хөгжмийн аманд зуух буюу уруулд тулгах хэсэг нь; бүрээний бурзан;2. гансны соруулын аманд зуух хэсэг; соруул бурзангаараа хугарав.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бурзан</cyrillic>
+      <definition>mouthpiece (musical instrument, etc.)</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

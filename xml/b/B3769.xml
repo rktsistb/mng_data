@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3769">
   <head>
     <unicode>ᠪᠣᠺᠢᠮᠳᠠᠭᠣ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>бухимдуу</cyrillic>
       <definition>бачим, тэвдүү, сандруу, бухимдуу хүн өөртөө зовлонтой.</definition>
       <page>113</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бухимдуу</cyrillic>
+      <definition>(see бухимдалт)</definition>
+      <page>71</page>
     </entry_item>
   </entries>
 </entry>

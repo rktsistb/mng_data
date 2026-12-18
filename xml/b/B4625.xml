@@ -5,7 +5,8 @@
     <transcript>büǰüng</transcript>
     <transcript2>böcöng</transcript2>
     <cyrillic>бүжин</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B4624</ref>
   </see_also>
   <entries>
@@ -22,6 +23,12 @@
       <cyrillic>БҮЖИН</cyrillic>
       <definition>II тө. маленький ребёнок.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүжин</cyrillic>
+      <definition>cub (hare, rabbit, corsac, etc.)</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

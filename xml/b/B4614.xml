@@ -36,5 +36,15 @@
       <definition>танцы, пляска.</definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүжиглэл</cyrillic>
+      <definition>dancing</definition>
+      <page>73</page>
+    </entry_item>
   </entries>
-<derivatives><ref>B4615</ref><ref>B9007</ref></derivatives></entry>
+  <derivatives>
+    <ref>B4615</ref>
+    <ref>B9007</ref>
+  </derivatives>
+</entry>

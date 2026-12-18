@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2941">
   <head>
     <unicode>ᠪᠣᠰᠣᠳ</unicode>
@@ -169,6 +169,23 @@
       <cyrillic>бусад</cyrillic>
       <definition>өөр, үлдсэн; бусад хүмүүс; бусад хэрэг; бусдын хамт явжээ; бусдын хүчинд автагдах; үүнээс бусад нь явсан.</definition>
       <page>110</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бусад</cyrillic>
+      <definition>1. other, others, the others, &#13;
+Улаанбаатар болон бусад хот Ulaanbaatar and other towns, &#13;
+2. except, &#13;
+даваа гаригаас бусад өдөр every day except Mondays&#13;
+бусдын адил	like the others</definition>
+      <page>69</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бусдын</cyrillic>
+      <definition>other people's, &#13;
+§ бусдын амыг харж хуулбарлах to take one's line from others</definition>
+      <page>69</page>
     </entry_item>
   </entries>
 </entry>

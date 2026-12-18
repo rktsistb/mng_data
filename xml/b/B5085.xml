@@ -42,5 +42,17 @@
       <definition>имеющий чехол, прикрытый; покрытый; бүрхүүлтэй зул фонарь; бүрхүүлтэй тэрэг а) закрытый экипаж; б) арба; в) фургон.</definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрхүүлтэй тэрэг</cyrillic>
+      <definition>covered cart,</definition>
+      <page>75</page>
+    </entry_item>
   </entries>
-<related_to><ref>B5084</ref></related_to><see_also><ref>B5086</ref></see_also></entry>
+  <related_to>
+    <ref>B5084</ref>
+  </related_to>
+  <see_also>
+    <ref>B5086</ref>
+  </see_also>
+</entry>

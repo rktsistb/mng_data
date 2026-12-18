@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4949">
   <head>
     <unicode>ᠪᠥᠷᠢᠯᠥᠺᠠᠴᠢ</unicode>
@@ -33,6 +33,13 @@
       <cyrillic>бүрлээч</cyrillic>
       <definition>1. бүрлэгч;2. бүрэлгэгч, сүйтгэгч.</definition>
       <page>117</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрлээч</cyrillic>
+      <definition>the dead, the departed,&#13;
+бүрлээч болох	to die</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

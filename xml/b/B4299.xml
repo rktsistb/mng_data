@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4299">
   <head>
     <unicode>ᠪᠥᠳᠠᠺᠢᠺᠠᠨ</unicode>
@@ -33,6 +33,13 @@
       <cyrillic>бүдэгхэн</cyrillic>
       <definition>баахан бүдэг.</definition>
       <page>115</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүдэгхэн</cyrillic>
+      <definition>quite dull, quite dim, quite vague,&#13;
+бүдэгхэн гэрэлтэй	rather dimly lit</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

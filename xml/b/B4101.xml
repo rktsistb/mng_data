@@ -5,9 +5,11 @@
     <transcript>burgiγulqu</transcript>
     <transcript2>borgigolgo</transcript2>
     <cyrillic>бургиулах</cyrillic>
-  </head><related_to>
+  </head>
+  <related_to>
     <ref>B4099</ref>
-  </related_to><see_also>
+  </related_to>
+  <see_also>
     <ref>B4102</ref>
   </see_also>
   <entries>
@@ -54,12 +56,18 @@
       <definition>бургих-ын үйлдүүл., будоражить, вздымать; тоос бургиулах поднимать пыль.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бургиулах</cyrillic>
-    <definition>Kaus von бургих; тоос ~ Staub aufwirbeln</definition>
-    <page>62</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бургиулах</cyrillic>
+      <definition>Kaus von бургих; тоос ~ Staub aufwirbeln</definition>
+      <page>62</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бургиулах</cyrillic>
+      <definition>to raise, to stir up, to kick up (dust, etc.) , &#13;
+үнс бургиулах to make the ashes fly</definition>
+      <page>68</page>
+    </entry_item>
   </entries>
 </entry>

@@ -5,7 +5,8 @@
     <transcript>bülüngnekü</transcript>
     <transcript2>bölöngnegö</transcript2>
     <cyrillic>бүлэгнэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B4451</ref>
   </derivatives>
   <entries>
@@ -29,6 +30,13 @@
       <cyrillic>БҮЛЭГНЭХҮЙ</cyrillic>
       <definition>свёртываемость.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлэгнэх</cyrillic>
+      <definition>to clot, to coagulate, &#13;
+цус бүлэгнэх to clot (blood)</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4470">
   <head>
     <unicode>ᠪᠥᠯᠪᠠᠺᠠᠨᠠᠺᠥ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>бүлбэгнэх</cyrillic>
       <definition>1. бүлбэгэр юмны үргэлжлэн хөдлөх;2. &lt;шилжсэн&gt;шийдэмгий биш байдал гаргах.</definition>
       <page>115</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлбэгнэх</cyrillic>
+      <definition>to mutter, to mumble (Bur.)</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

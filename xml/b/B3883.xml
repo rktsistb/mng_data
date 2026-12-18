@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3883">
   <head>
     <unicode>ᠪᠣᠷᠢᠶᠠᠳ</unicode>
@@ -69,6 +69,14 @@
       <cyrillic>буриад</cyrillic>
       <definition>Зөвлөлийн Засагт Нийгэм Журамт Өөртөө засах Бүгд Найрамдах Буриад Улсын олонхи хүн ам болон Бүгд Найрамдах Монгол Ард Улс, Бүгд Найрамдах Хятад Ард Улсын зарим нутагт байгаа хүн амын нэр; Ага буриад; Хорь буриад; Шинэхээний буриад.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буриад</cyrillic>
+      <definition>1. Buryat, Хорийн &#13;
+2. Buryatia&#13;
+буриадын арван нэгэн овог	the eleven Khori Buryat clans</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

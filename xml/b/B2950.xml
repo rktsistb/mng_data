@@ -5,7 +5,8 @@
     <transcript>busučir</transcript>
     <transcript2>bosocir</transcript2>
     <cyrillic>бусцар</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B2949</ref>
   </see_also>
   <entries>
@@ -29,6 +30,13 @@
       <cyrillic>БУСЦАР</cyrillic>
       <definition>иной, другой; иначе, иным образом, по-другому, по-иному; бусцар хэлбэл иначе, то есть, иными словами; бусцар авиа хэл.шинж. аллофон.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бусцар</cyrillic>
+      <definition>differently, otherwise,&#13;
+бусцар хэлбэл	in other words</definition>
+      <page>69</page>
     </entry_item>
   </entries>
 </entry>

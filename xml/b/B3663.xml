@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3663">
   <head>
     <unicode>ᠪᠣᠴᠠᠭᠠᠬᠣ</unicode>
@@ -87,6 +87,19 @@
       <cyrillic>буцаах</cyrillic>
       <definition>буцахын үйлдүүлэх хэв.</definition>
       <page>113</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буцаах</cyrillic>
+      <definition>to put back, to send back, to let go back, to give back, to return,&#13;
+буцаах механизм	return mechanism (gun) ,&#13;
+буцааж өгөх	to give back,&#13;
+буцааж тоолох	to count backwards,&#13;
+буцааж төлөх	to repay,&#13;
+буцаан хадах	to renail, to nail down again, to nail back,&#13;
+буцаан хэрэглэх хүчинтэй	applicable retrospectively (jur.) &#13;
+буцаан хэрэглэхгүй	to be non-retrospective (jur.) ,</definition>
+      <page>71</page>
     </entry_item>
   </entries>
 </entry>

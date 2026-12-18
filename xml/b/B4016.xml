@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4016">
   <head>
     <unicode>ᠪᠣᠷᠭᠣᠶᠢᠳᠠᠬᠣ</unicode>
@@ -59,6 +59,12 @@
       <cyrillic>бургуйдах</cyrillic>
       <definition>бургуйгаар цэвэрлэх; ганс бургуйдах.</definition>
       <page>108</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бургуйдах</cyrillic>
+      <definition>to give an enema, to syringe</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

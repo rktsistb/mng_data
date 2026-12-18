@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4940">
   <head>
     <unicode> ᠪᠥᠷᠢᠳᠬᠡᠯ</unicode>
@@ -75,6 +75,16 @@
       <cyrillic>бүртгэл</cyrillic>
       <definition>байвал зохих юм бүхэн, уг тоондоо буй эсэхийг шалган бичих тэмдэглэгээ;тоо бүртгэл&lt;хорш&gt;. бүртгэл гаргах, хүн амын бүртгэл, малын тоо бүртгэл, тоо бүртгэлийн газар, төлөвлөгөө тоо бүртгэл.</definition>
       <page>117</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүртгэл</cyrillic>
+      <definition>1. bookkeeping, accounting, registration, &#13;
+2. list, register, log, catalogue, record,&#13;
+бүртгэл зүй	statistics,&#13;
+бүртгэл тооцоо	accounting&#13;
+бүртгэл хөтлөх	to keep a record</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

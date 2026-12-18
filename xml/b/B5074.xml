@@ -5,7 +5,8 @@
     <transcript>bürkümel</transcript>
     <transcript2>börgömel</transcript2>
     <cyrillic>бүрхмэл</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>X0433</ref>
   </derivatives>
   <entries>
@@ -22,6 +23,13 @@
       <cyrillic>БҮРХМЭЛ</cyrillic>
       <definition>покрытый, прикрытый, накрытый; обёрнутый; окутанный; обсыпанный.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрхмэл</cyrillic>
+      <definition>covered, &#13;
+§ цасанд бүрхмэл snow-covered</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

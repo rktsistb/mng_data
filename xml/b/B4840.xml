@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4840">
   <head>
     <unicode>ᠪᠥᠺᠲᠠ</unicode>
@@ -39,6 +39,12 @@
       <cyrillic>бүгт</cyrillic>
       <definition>илэрхийгүй, бүрхэг; бүгт өнгө; бүгт хэрэг.</definition>
       <page>114</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүгт</cyrillic>
+      <definition>(see бүхт)</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

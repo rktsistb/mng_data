@@ -44,12 +44,17 @@
       <definition>удушливый, вызывающий духоту; бүгнэм халуун хорш. духота; парит; жарко, как в бане.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бүгнэм</cyrillic>
-    <definition>= бүгчим</definition>
-    <page>65</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бүгнэм</cyrillic>
+      <definition>= бүгчим</definition>
+      <page>65</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүгнэм</cyrillic>
+      <definition>(see бүгчим)</definition>
+      <page>72</page>
+    </entry_item>
   </entries>
 </entry>

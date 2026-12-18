@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3870">
   <head>
     <unicode>ᠪᠣᠷᠠᠬᠣ</unicode>
@@ -40,6 +40,13 @@
       <cyrillic>бурах</cyrillic>
       <definition>1. хөөсрөх; хөөс бурж байна;2. &lt;шилжсэн&gt;дэмий олон үг ярих; ямар их бурдаг амьтан бэ.</definition>
       <page>108</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бурах</cyrillic>
+      <definition>1. to foam, to froth &#13;
+2. (хамаагүй хэрэгтэй хэрэггүй юм бурах) to talk nonsense</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

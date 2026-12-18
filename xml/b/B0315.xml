@@ -5,9 +5,11 @@
     <transcript>baγudalaqu</transcript>
     <transcript2>bagodalago</transcript2>
     <cyrillic>буудаллах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B0316</ref>
-  </derivatives><see_also>
+  </derivatives>
+  <see_also>
     <ref>B0320</ref>
   </see_also>
   <entries>
@@ -36,6 +38,12 @@
       <uighur>baγudalaqu</uighur>
       <definition>To pitch a camp. To encamp.</definition>
       <page>392</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буудаллах</cyrillic>
+      <definition>to camp, to stop, to stay</definition>
+      <page>70</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4478">
   <head>
     <unicode>ᠪᠥᠯᠲᠠᠩ</unicode>
@@ -59,6 +59,12 @@
       <cyrillic>бүлтэн</cyrillic>
       <definition>нүд зэрэг юмны бүлтгэр, нүд бүлтэн, хамар шулуун.</definition>
       <page>116</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлтэн</cyrillic>
+      <definition>pop-eyed</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

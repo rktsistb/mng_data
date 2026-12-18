@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2554">
   <head>
     <unicode>ᠪᠣᠣᠳᠠᠯᠴᠠᠬᠣ</unicode>
@@ -51,6 +51,12 @@
       <cyrillic>буудалцах</cyrillic>
       <definition>буудахын үйлдэлцэх хэв.</definition>
       <page>111</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буудалцах</cyrillic>
+      <definition>to shoot at each other, to exchange fire</definition>
+      <page>70</page>
     </entry_item>
   </entries>
 </entry>

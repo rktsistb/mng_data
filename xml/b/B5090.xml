@@ -5,9 +5,9 @@
     <transcript>bürkügdegülkü</transcript>
     <transcript2>börgögdegölgö</transcript2>
     <cyrillic>бүрхэгдүүлэх</cyrillic>
-  </head><related_to>
+  </head>
+  <related_to>
     <ref>B5088</ref>
-  
     <ref>B5087</ref>
   </related_to>
   <entries>
@@ -30,6 +30,12 @@
       <cyrillic>БҮРХЭГДҮҮЛЭХ</cyrillic>
       <definition>бүрхэгдэх-ийн үйл­дүүл., покрывать, прикрывать, загораживать (от взора), делать неясным, невидным; завуалировать, затушёвывать; бүрхэгдүүлэн балруулах затушёвывать, замазывать; бүрхэгдүүлэн битүүлэх замуровать; бүрхэгдүүлэн далдлах замазывать, замаскировать.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрхэгдүүлэх</cyrillic>
+      <definition>to cover up, to conceal, to gloss over</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

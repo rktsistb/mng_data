@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3924">
   <head>
     <unicode>ᠪᠣᠷᠣᠭᠣᠲᠠᠢ</unicode>
@@ -65,6 +65,14 @@
       <cyrillic>буруутай</cyrillic>
       <definition>буруу бүхий этгээд, солгой ёс, зүйгээс гажуу.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буруутай</cyrillic>
+      <definition>in the wrong, guilty,&#13;
+буруутай хүн	culprit, miscreant,&#13;
+буруутай этгээд	guilty party</definition>
+      <page>69</page>
     </entry_item>
   </entries>
 </entry>

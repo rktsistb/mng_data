@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3918">
   <head>
     <unicode>ᠪᠣᠷᠣᠭᠣᠰᠢᠶᠠᠬᠣ</unicode>
@@ -71,6 +71,13 @@
       <cyrillic>буруушаах</cyrillic>
       <definition>буруутган зэмлэх, муушаах; битгий буруушаагаарай; төлөвлөгөөт ажлыг эс биелүүлбэл буруушаах болно.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буруушаах</cyrillic>
+      <definition>1. to reprove, to scold, to criticize, to condemn, to blame &#13;
+2. (буруушаан зэмлэх) to reprimand (jur.) , олон нийтийн өмнө буруушаах public reprimand</definition>
+      <page>69</page>
     </entry_item>
   </entries>
 </entry>

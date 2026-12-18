@@ -2,9 +2,9 @@
 <entry ref="ZB233">
   <head>
     <cyrillic>бүрсгэр</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>ZB232</ref>
-  
     <ref>ZB234</ref>
   </see_also>
   <entries>
@@ -14,6 +14,12 @@
       <cyrillic>бүрсгэр</cyrillic>
       <definition>〔形〕恍恍惚惚的，隐隐约约的，影影绰绰的.</definition>
       <page>231</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрсгэр</cyrillic>
+      <definition>dark, gloomy</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

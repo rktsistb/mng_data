@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4417">
   <head>
     <unicode>ᠪᠥᠯᠢᠺᠥ</unicode>
@@ -82,6 +82,13 @@
       <cyrillic>бүлэх</cyrillic>
       <definition>1. бүлүүрээр дээш доош цохилон хутгах: айраг бүяэх;2. чичих хатгах; шөвгөөр бүлах; хутгаар булэх.</definition>
       <page>116</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлэх /1</cyrillic>
+      <definition>to churn (kumis) , &#13;
+айраг бүлэх to churn kumis</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

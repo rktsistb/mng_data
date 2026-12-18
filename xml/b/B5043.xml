@@ -5,7 +5,8 @@
     <transcript>bürǰüger</transcript>
     <transcript2>börcöger</transcript2>
     <cyrillic>бүрзгэр</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B5042</ref>
   </see_also>
   <entries>
@@ -22,6 +23,12 @@
       <cyrillic>БҮРЗГЭР</cyrillic>
       <definition>1. взъерошенный (напр. о волосах); пасмурный (напр. о погоде); 2. похмелье.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрзгэр</cyrillic>
+      <definition>tangled, ruffled</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

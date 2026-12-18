@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3675">
   <head>
     <unicode>ᠪᠣᠴᠠᠬᠣ</unicode>
@@ -96,6 +96,17 @@
       <cyrillic>буцах</cyrillic>
       <definition>1. гэдрэг эргэх, нутагтаа буцах, гэртээ ирээд буцаж явав;2. &lt;шилжсэн&gt;няцах, ухрах, хэлсэн амаа буцав, хийхээс буцахгүй.</definition>
       <page>113</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буцах</cyrillic>
+      <definition>1. to go back, to return, &#13;
+2. to refrain from, to shrink from, &#13;
+хийхээс буцахгүй not to refrain from doing, not to hold back from doing&#13;
+буцах билет	return ticket,&#13;
+буцах давших хөдөлгөөн	reciprocal motion,&#13;
+буцаж эргэх	to make a U-turn</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

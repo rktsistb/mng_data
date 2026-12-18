@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4955">
   <head>
     <unicode>ᠪᠥᠷᠢᠯᠳᠥᠺᠥᠨ</unicode>
@@ -52,6 +52,18 @@
       <cyrillic>бүрэлдэхүүн</cyrillic>
       <definition>бүрдэл болсон юм. намын гишүүдийн бүрэлдэхүүн, удирдах зөвлөлийн бүрэлдэхүүн, нийгмийн ангийн бүрэлдэхүүн,, аршааны химийн бүрэлдэхүүн.</definition>
       <page>118</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэлдэхүүн</cyrillic>
+      <definition>1. composition, make-up, &#13;
+химийн бүрэлдэхүүн chemical composition, &#13;
+хүн амын нийгмийн бүрэлдэхүүн social composition of the population, &#13;
+хүн амын үндэстний бүрэлдэхүүн national composition of the population, &#13;
+2. personnel, &#13;
+нисэх бүрэлдэхүүн flight personnel&#13;
+бүрэлдэхүүн хэсэг	constituent part</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

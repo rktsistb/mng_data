@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4067">
   <head>
     <unicode>ᠪᠣᠷᠵᠠᠶᠢᠬᠣ</unicode>
@@ -38,6 +38,14 @@
       <cyrillic>бурзайх</cyrillic>
       <definition>бурзгар болох, бурзайж харагдах; энэ монсноос мойл жимс бурзайтал ургажээ; голын захаар хужир бурзайж байв.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бурзайх</cyrillic>
+      <definition>to pearl, to be covered with drops, to be spotted, &#13;
+зэвэрч бурзайх to be spotted with rust, &#13;
+хөлс бурзайж гарах to be running with sweat</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

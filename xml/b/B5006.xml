@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B5006">
   <head>
     <unicode>ᠪᠥᠷᠥᠺᠠᠯᠵᠠᠺᠥᠯᠺᠥ</unicode>
@@ -30,6 +30,13 @@
       <cyrillic>бүргэлзүүлэх</cyrillic>
       <definition>бүртэлзэхийн үйлдүүлэх хэв.</definition>
       <page>117</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүргэлзүүлэх</cyrillic>
+      <definition>to cause to swim, to confuse, &#13;
+§ нүдий нь бүргэлзүүлэв everything swam before his eyes</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

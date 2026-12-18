@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4518">
   <head>
     <unicode>ᠪᠥᠯᠺᠥᠯᠵᠠᠺᠥ</unicode>
@@ -30,6 +30,12 @@
       <cyrillic>бүлхэлзэх</cyrillic>
       <definition>бүлхгэр юмны бүлхэс бүлхэс хөдлөх.</definition>
       <page>116</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлхэлзэх</cyrillic>
+      <definition>to heave, to pulsate</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2647">
   <head>
     <unicode>ᠪᠣᠬᠠᠯ</unicode>
@@ -33,6 +33,13 @@
       <cyrillic>бухал</cyrillic>
       <definition>хэсэг хэсэг шовойлгон овоолсон өвс, тариа; олон бухал холоос харагдав.</definition>
       <page>112</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бухал</cyrillic>
+      <definition>shock, stook, haycock,&#13;
+бухал дотроос зүү эрэхтэй адил	like looking for a needle in a haystack</definition>
+      <page>71</page>
     </entry_item>
   </entries>
 </entry>

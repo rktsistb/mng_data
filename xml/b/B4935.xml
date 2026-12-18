@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4935">
   <head>
     <unicode>ᠪᠥᠷᠢᠳᠥᠯ</unicode>
@@ -61,6 +61,17 @@
       <cyrillic>бүрдэл</cyrillic>
       <definition>бүрэн төгс байдал, бүрдэл болов, бүрдэл болсонгүй.</definition>
       <page>117</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрдэл</cyrillic>
+      <definition>1. composition, make-up, totality, complement, range, &#13;
+2. completeness, &#13;
+§ оршил, дөрвөн бүлэг, төгсгөлөөс бүрдэл болох энэ ном this book, which comprises an introduction, four chapters and a conclusion&#13;
+бүрдэл болох	to comprise, to consist of,&#13;
+бүрдэл болох	to be complete&#13;
+бүрдэл хэсэг	component part,</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

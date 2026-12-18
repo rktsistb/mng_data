@@ -2,9 +2,9 @@
 <entry ref="ZB205">
   <head>
     <cyrillic>бургидас</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>ZB204</ref>
-  
     <ref>ZB206</ref>
   </see_also>
   <entries>
@@ -14,6 +14,12 @@
       <cyrillic>бургидас</cyrillic>
       <definition>〔名〕（涌冒出的）泉水，涌流；沸腾的水.</definition>
       <page>209</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бургидас</cyrillic>
+      <definition>speck</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4321">
   <head>
     <unicode>ᠪᠥᠳᠥᠴᠢᠺᠥ</unicode>
@@ -34,6 +34,13 @@
       <cyrillic>бүдчих</cyrillic>
       <definition>байн байн бүдрэх.</definition>
       <page>115</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүдчих</cyrillic>
+      <definition>1. to stumble along, to stagger about &#13;
+2. to keep getting in a muddle</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

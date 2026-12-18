@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<entry ref="B3049a">
+<entry ref="B3049A">
   <head>
-    <unicode>ᠪᠣᠲᠠᠷᠭᠠᠨᠠ</unicode>
-    <transcript>butarγana</transcript>
+    <unicode>ᠪᠤᠲᠠᠷᠭᠠᠨ ᠠ</unicode>
+    <transcript>butarγan-a</transcript>
     <transcript2>bodargana</transcript2>
     <cyrillic>бутаргана</cyrillic>
   </head>
@@ -14,12 +14,17 @@
       <definition>〔名〕〈植〉红沙属.</definition>
       <page>213</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бутаргана</cyrillic>
-    <definition>Bot bitterer Wermut</definition>
-    <page>63</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бутаргана</cyrillic>
+      <definition>Bot bitterer Wermut</definition>
+      <page>63</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бутаргана</cyrillic>
+      <definition>(see Улаанбударгана)</definition>
+      <page>69</page>
+    </entry_item>
   </entries>
 </entry>

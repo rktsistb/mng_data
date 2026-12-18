@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3684">
   <head>
     <unicode>ᠪᠣᠴᠠᠯᠣᠮᠠᠭᠠᠢ</unicode>
@@ -27,6 +27,13 @@
       <cyrillic>буцламгай</cyrillic>
       <definition>буцалж байгаа, буцламгай халуун ус.</definition>
       <page>113</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буцламгай</cyrillic>
+      <definition>boiling,&#13;
+буцламгай сүү	boiling milk</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0341">
   <head>
     <unicode>ᠪᠠᠭᠣᠯᠲᠠ</unicode>
@@ -41,6 +41,23 @@
       <cyrillic>буулт /2</cyrillic>
       <definition>шүү.</definition>
       <page>111</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буулт /1</cyrillic>
+      <definition>sodium carbonate, soda</definition>
+      <page>70</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буулт /2</cyrillic>
+      <definition>1. fall, drop, jump (parachute) ,&#13;
+дадлагын буулт practice-jump &#13;
+2. concession, giv-ing-in, surrender, &#13;
+3. landing (aircraft) &#13;
+4. shaman's entrance into a trance&#13;
+буулт хийх	to compromise</definition>
+      <page>70</page>
     </entry_item>
   </entries>
 </entry>

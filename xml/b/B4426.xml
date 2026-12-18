@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4426">
   <head>
     <unicode>ᠪᠥᠯᠢᠶᠠᠪᠲᠥᠷ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бүлээвтэр</cyrillic>
       <definition>дөнгөж бүлээн; бүлээвтэр цай.</definition>
       <page>116</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлээвтэр</cyrillic>
+      <definition>warmish</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

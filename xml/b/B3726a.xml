@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3726a">
   <head>
     <unicode>ᠪᠣᠴᠢᠺᠢᠨᠠᠬᠣ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бучигнах</cyrillic>
       <definition>бужигнах, үймэх, үймцэх, олон амьтан бучигналдаж хөл хөдөлгөөн ихтэй байгаа бололтой, шороо бучигнах.</definition>
       <page>113</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бучигнах</cyrillic>
+      <definition>(see бужигнах)</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

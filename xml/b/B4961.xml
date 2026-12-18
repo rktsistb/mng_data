@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4961">
   <head>
     <unicode>ᠪᠥᠷᠢᠯᠺᠠᠨᠠ</unicode>
@@ -33,6 +33,13 @@
       <cyrillic>бүрэлгэнэ</cyrillic>
       <definition>&lt;ургамал&gt;, гашуувтар улаан жимстэй, цагаан цэцэгтэй, бутархаг ургамал, мөн жимсий нь бүрэлзгэнэ гэнэ. бүрэлгэний төрөл.</definition>
       <page>118</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэлгэнэ</cyrillic>
+      <definition>Viburnum (bot,) , &#13;
+Монгол бүрэлгэнэ V. mongolicum (also Морин Улаагана)</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

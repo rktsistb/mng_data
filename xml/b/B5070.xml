@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B5070">
   <head>
     <unicode>ᠪᠥᠷᠺᠥᠳ</unicode>
@@ -65,6 +65,17 @@
       <cyrillic>бүргэд</cyrillic>
       <definition>&lt;амьтан&gt;харцагын аймгийн махир хошуутай, маш их чадалтай, махчин том шувуу, уул талд оршино; бүргэдийн дэвэлтээр дэвэн.</definition>
       <page>117</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүргэд</cyrillic>
+      <definition>Eagle, Aquila, &#13;
+Усны Нөмрөг бүргэд Pallas's Sea Eagle, Haliaeetus leucoryphus, &#13;
+Цагаан сүүлтбүргэд White-tailed Eagle, Sea Eagle, H. albi-cilla, &#13;
+Цармын бүргэд Golden Eagle, A. chrysaetus,&#13;
+бүргэд хамартай	aquiline nosed&#13;
+бүргдээр агнах	to hunt with eagles,</definition>
+      <page>74</page>
     </entry_item>
   </entries>
   <derivatives>

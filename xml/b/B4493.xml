@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4493">
   <head>
     <unicode>ᠪᠥᠯᠲᠠᠶᠢᠺᠥ</unicode>
@@ -82,6 +82,12 @@
       <cyrillic>бүлтийх</cyrillic>
       <definition>бүлтгэр болох; уурлан нүд нь бүлтийв.</definition>
       <page>115</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлтийх</cyrillic>
+      <definition>to protrude, to bulge out, to swell</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

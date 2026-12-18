@@ -29838,7 +29838,7 @@
 <item><ref>B2802</ref><unicode>ᠪᠣᠭᠣᠶᠢᠯᠳᠠᠬᠣ</unicode><transcript>buγuyildaqu</transcript><transcript2>bogoyildago</transcript2><cyrillic>бугуйлдах</cyrillic></item>
 <item><ref>B2803</ref><unicode>ᠪᠣᠭᠣᠶᠢᠴᠢ</unicode><transcript>buγuyiči</transcript><transcript2>bogoyici</transcript2><cyrillic>бугуйч</cyrillic></item>
 <item><ref>B2804</ref><unicode>ᠪᠣᠬᠣᠷ</unicode><transcript>buqur</transcript><transcript2>bogor</transcript2><cyrillic>бухуур</cyrillic></item>
-<item><ref>B2805</ref><unicode>ᠪᠤᠭᠤᠷ ᠠ</unicode><transcript>buγur-a</transcript><transcript2>bogor-a</transcript2><cyrillic>буур</cyrillic><variants><v t="unicode">ᠪᠣᠭᠣᠷᠠ</v><v t="unicode">ᠪᠣᠭᠣᠷᠠᠨ</v><v t="unicode">бууран</v></variants></item>
+<item><ref>B2805</ref><unicode>ᠪᠤᠭᠤᠷ ᠠ</unicode><transcript>buγur-a</transcript><transcript2>bogor-a</transcript2><cyrillic>буур</cyrillic><variants><v t="unicode">ᠪᠣᠭᠣᠷᠠ</v><v t="unicode">ᠪᠣᠭᠣᠷᠠᠨ</v><v t="cyrillic">бууран</v></variants></item>
 <item><ref>B2806</ref><unicode>ᠪᠣᠭᠣᠷᠠᠰᠠᠬᠣ</unicode><transcript>buγurasaqu</transcript><transcript2>bogorasago</transcript2><cyrillic>буурсах</cyrillic></item>
 <item><ref>B2807</ref><unicode>ᠪᠣᠭᠣᠷᠠᠯ</unicode><transcript>buγural</transcript><transcript2>bogoral</transcript2><cyrillic>буурал</cyrillic></item>
 <item><ref>B2808</ref><unicode>ᠪᠣᠭᠣᠷᠠᠯᠰᠢᠬᠣ</unicode><transcript>buγuralsiqu</transcript><transcript2>bogoralsigo</transcript2><cyrillic></cyrillic></item>
@@ -72880,4 +72880,5 @@
 <item><ref>B9091</ref><unicode>ᠪᠥᠺᠦᠯᠡᠺᠦ</unicode><transcript>bökülekü</transcript><transcript2></transcript2><cyrillic>бөхлөх</cyrillic></item>
 <item><ref>B9092</ref><unicode>ᠪᠤᠯᠠᠩᠭᠢᠷᠲᠤ</unicode><transcript>bulanggirtu</transcript><transcript2></transcript2><cyrillic>булингарт</cyrillic></item>
 <item><ref>B9093</ref><unicode>ᠪᠤᠯᠴᠢᠩᠲᠤ</unicode><transcript>bulčingtu</transcript><transcript2></transcript2><cyrillic>булчинт</cyrillic><variants><v t="unicode">ᠪᠤᠯᠴᠢᠩ ᠎ᠲᠤ</v></variants></item>
+<item><ref>B3049A</ref><unicode>ᠪᠤᠲᠠᠷᠭᠠᠨ ᠠ</unicode><transcript>butarγan-a</transcript><transcript2>bodargana</transcript2><cyrillic>бутаргана</cyrillic><variants><v t="unicode">ᠪᠣᠲᠠᠷᠭᠠᠨᠠ</v></variants></item>
 </list>

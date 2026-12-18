@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4504">
   <head>
     <unicode>ᠪᠥᠯᠴᠥᠩ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>бүлцэн</cyrillic>
       <definition>нүд зовхи бүлцгэр: бүлцэн хүдтэй.</definition>
       <page>116</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлцэн</cyrillic>
+      <definition>bulging, popping (eyes, etc.)</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,11 +5,10 @@
     <transcript>büleǰeg</transcript>
     <transcript2>böleceg</transcript2>
     <cyrillic>бүлзэг</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B4389</ref>
-  
     <ref>B4387</ref>
-  
     <ref>B4387b</ref>
   </see_also>
   <entries>
@@ -40,6 +39,12 @@
       <cyrillic>БҮЛЗЭГ</cyrillic>
       <definition>яриа. бэлзэг-ийг үз.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлзэг</cyrillic>
+      <definition>(see бөлзөг)</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

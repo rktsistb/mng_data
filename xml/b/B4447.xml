@@ -5,9 +5,9 @@
     <transcript>bülünčir</transcript>
     <transcript2>bölöncir</transcript2>
     <cyrillic>бүлэнцэр</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B4446</ref>
-  
     <ref>B4447a</ref>
   </see_also>
   <variants>
@@ -34,6 +34,12 @@
       <cyrillic>бөлөнчөр</cyrillic>
       <definition>〔名〕见 бүлэнцэр.</definition>
       <page>185</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлэнцэр</cyrillic>
+      <definition>colony (bees)</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

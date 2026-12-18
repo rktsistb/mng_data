@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4844">
   <head>
     <unicode>ᠪᠥᠺᠲᠠᠷᠠᠺᠥ</unicode>
@@ -44,6 +44,12 @@
       <cyrillic>бүгтрэх</cyrillic>
       <definition>1. бүгт болох, тодорхой биш болох;2. үгдрэх; ханиад бүгтрэх.</definition>
       <page>114</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүгтрэх</cyrillic>
+      <definition>to suffocate</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

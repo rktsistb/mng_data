@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4481">
   <head>
     <unicode>ᠪᠥᠯᠲᠠᠯᠵᠠᠺᠥ</unicode>
@@ -36,6 +36,13 @@
       <cyrillic>бүлтэлзэх</cyrillic>
       <definition>бүлтгэр юмны бүлтэс бүлтэс хөдлөх; хоёр нүд нь бүлтэлзэн нааш цааш харав.</definition>
       <page>116</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлтэлзэх</cyrillic>
+      <definition>to goggle, to stare,&#13;
+бүлтэлзэн харах	to look wide-eyed at, to stare at, to goggle at</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

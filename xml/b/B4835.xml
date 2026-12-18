@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4835">
   <head>
     <unicode>ᠪᠥᠺᠰᠢᠺᠥ</unicode>
@@ -48,6 +48,18 @@
       <cyrillic>бүгших</cyrillic>
       <definition>1. бүгчимдэх; бүгшин инээх; бүгшин ханиах;2. нуугдах, сэм хуйвалдах, бүүрлэх; бүгшсэн хулгай; цэрэг бүгших.</definition>
       <page>114</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүгших /1</cyrillic>
+      <definition>to choke, to suffocate (intrans.)</definition>
+      <page>72</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүгших /2</cyrillic>
+      <definition>to lurk, to lie in wait</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

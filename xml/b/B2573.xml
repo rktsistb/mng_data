@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2573">
   <head>
     <unicode>ᠪᠣᠣᠺᠢᠶᠠ</unicode>
@@ -34,6 +34,19 @@
       <cyrillic>буухиа</cyrillic>
       <definition>&lt;хуучирсан&gt;1. зарлиг мэдээг биечлэн хүргэх элч;2. чухал яаралтай бичиг; буухиа бичиг; буухиа дамжуулах;борооны түрүүнд шороо, богдын түрүүнд буухиа&lt;зүйр&gt;;3. шинэ ямар нэг тодорхой хэмжээний газар хурдлан гүйж, халаа авах хүмүүст юмыг дамжуулан өгөх зэргээр өртөөлөн уралдах уралдаан.</definition>
       <page>112</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буухиа</cyrillic>
+      <definition>1. (буухиа элч) courier, &#13;
+2. (буухиа бичиг) urgent message, &#13;
+§ буухиа гэдэг нь Чин улсын хаанаас буулгах зарлиг, Хүрээний сайдаас айлтгах бичгийг үгүүлжээ Orders sent down from the Qing Emperor and letters submitted by the Resident of Urga were called буухиа &#13;
+3. буухиа гүйлт (буухиа уралдаан) relay-race,&#13;
+буухиа атгуулах	to hand on the baton&#13;
+буухиа галт тэрэг	express train,&#13;
+буухиа өртөө	the main relay-sen/ices,&#13;
+буухиа шуудан	courier service, courier mail</definition>
+      <page>71</page>
     </entry_item>
   </entries>
 </entry>

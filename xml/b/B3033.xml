@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3033">
   <head>
     <unicode>ᠪᠣᠲᠠᠷᠠᠭᠠᠬᠣ</unicode>
@@ -74,6 +74,12 @@
       <cyrillic>бутраах</cyrillic>
       <definition>бутрахын үйлдүүлэх хэв; бутаргах.</definition>
       <page>110</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бутаргах</cyrillic>
+      <definition>(бутарган сарниулах) to disperse, to scatter, to splinter (frans.)</definition>
+      <page>69</page>
     </entry_item>
   </entries>
 </entry>

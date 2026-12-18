@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4105">
   <head>
     <unicode>ᠪᠣᠷᠺᠢᠯᠠᠬᠣ</unicode>
@@ -94,6 +94,12 @@
       <cyrillic>бургилах</cyrillic>
       <definition>1. оргилон ундрах; бургилан байгаа булгийн хүйтэн ус;2. ширүүн буцлах; цай бургилж байхад нь гаргав;3. бургилдах.</definition>
       <page>108</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бургилах</cyrillic>
+      <definition>to spurt, to fly up, to bubble, to bubble up</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

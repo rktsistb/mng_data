@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3920">
   <head>
     <unicode>ᠪᠣᠷᠣᠭᠣᠰᠢᠶᠠᠯ</unicode>
@@ -55,6 +55,12 @@
       <cyrillic>буруушаал</cyrillic>
       <definition>буруушаах, зэмлэл, муушаал; буруушаал хүлээлгэх.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буруушаал</cyrillic>
+      <definition>blame, rebuke</definition>
+      <page>69</page>
     </entry_item>
   </entries>
 </entry>

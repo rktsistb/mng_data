@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4897">
   <head>
     <unicode>ᠪᠥᠺᠴᠢᠮ</unicode>
@@ -72,6 +72,13 @@
       <cyrillic>бүгчим</cyrillic>
       <definition>бүгнэм, бачим; бүгчим халуун; бүгчим амьсгах.</definition>
       <page>114</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүгчим</cyrillic>
+      <definition>stuffy, stifling, close,&#13;
+бүгчим халуун	hot and sultry</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

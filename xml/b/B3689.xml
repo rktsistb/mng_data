@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3689">
   <head>
     <unicode>ᠪᠣᠴᠠᠯᠭᠠᠭᠣᠷ</unicode>
@@ -49,6 +49,12 @@
       <cyrillic>буцалгуур</cyrillic>
       <definition>ус буцалгах сав, багажингэний сүүнд айраг буюу хоормог самарч хийдэг нэгэн зүйл цагаан идээ.</definition>
       <page>113</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буцалгуур</cyrillic>
+      <definition>water-heater</definition>
+      <page>72</page>
     </entry_item>
   </entries>
   <related_to>

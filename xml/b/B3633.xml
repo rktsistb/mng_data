@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3633">
   <head>
     <unicode>ᠪᠣᠮᠪᠠᠭᠠᠷ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бумбагар</cyrillic>
       <definition>бөөрөнхийдүү хэлбэртэй юм; бумбагар хацар; бумбагар сав.</definition>
       <page>107</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бумбагар</cyrillic>
+      <definition>rotund, plump</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4294">
   <head>
     <unicode>ᠪᠥᠳᠠᠺᠢ</unicode>
@@ -31,6 +31,18 @@
       <cyrillic>бүдэг</cyrillic>
       <definition>1. тод биш; бүдэг гэрэл; бүдэг харагдах;2. &lt;шилжсэн&gt; мунхаг, хөтх,бүдэг хөтх&lt;хорш&gt;.</definition>
       <page>115</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүдэг</cyrillic>
+      <definition>dull, dim, low, subdued,&#13;
+бүдэг бадаг	(=бүдэг балархай) vague, obscure,&#13;
+бүдэг бадаг дам сураг	vague rumours,&#13;
+бүдэг бүрхэг	obscure,&#13;
+бүдэг гэрэл	a dim light,&#13;
+бүдэг дуу	a low voice,&#13;
+бүдэг улаан	dull red</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

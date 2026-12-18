@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3993">
   <head>
     <unicode>ᠪᠣᠷᠬᠠᠩᠺᠥᠶᠢᠴᠣᠳ</unicode>
@@ -49,6 +49,13 @@
       <cyrillic>бурхангүйчүүд</cyrillic>
       <definition>шажингүйн үзлийг баримтлагчид.</definition>
       <page>110</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бурхангүйчүүд</cyrillic>
+      <definition>atheists,&#13;
+Бурхангүйчүүдийн эвлэл	League of Atheists, League of the Godless</definition>
+      <page>69</page>
     </entry_item>
   </entries>
 </entry>

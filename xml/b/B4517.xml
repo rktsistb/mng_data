@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4517">
   <head>
     <unicode>ᠪᠥᠯᠴᠥᠶᠢᠺᠥ</unicode>
@@ -43,6 +43,13 @@
       <cyrillic>бүлцийх</cyrillic>
       <definition>бүлигэр болох; бүлцийтэл уйлах.</definition>
       <page>116</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлцийх</cyrillic>
+      <definition>to be swollen,&#13;
+бүлцийтэл уйлах	to have eyes swollen with weeping</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

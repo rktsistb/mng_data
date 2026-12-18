@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4530">
   <head>
     <unicode>ᠪᠥᠯᠺᠥᠶᠢᠺᠥ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>бүлхийх</cyrillic>
       <definition>1. бүлхгэр болох, улцгар, улхгар юм багашиг овойх; цэр бүлхийж хараглав;2. &lt;шилжсэн&gt;дотор аягуй болох, булбийх; дотор бүлхийх.</definition>
       <page>116</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлхийх</cyrillic>
+      <definition>to protrude, to stick out, to bulge out</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

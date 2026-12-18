@@ -5,7 +5,8 @@
     <transcript>bürilgeči</transcript>
     <transcript2>börilgeci</transcript2>
     <cyrillic>бүрлэгч</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B4950</ref>
   </see_also>
   <variants>
@@ -61,6 +62,12 @@
       <cyrillic>бүрэлгээч</cyrillic>
       <definition>〔名〕浪费者，挥霍者，损坏者，败家子.</definition>
       <page>233</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрлэгч</cyrillic>
+      <definition>(see бүрлээч)</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

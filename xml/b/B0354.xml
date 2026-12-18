@@ -5,7 +5,8 @@
     <transcript>baγural</transcript>
     <transcript2>bagoral</transcript2>
     <cyrillic>буурал</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B2807</ref>
   </see_also>
   <entries>
@@ -45,5 +46,20 @@
       <definition>II депрессия, понижение, снижение, упадок; эдийн засгийн буурал упадок экономики, экономический упадок.</definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буурал</cyrillic>
+      <definition>1. grey, grizzled, &#13;
+цал буурал snow-white (hair) , &#13;
+2. greybeard, ancient (n.) &#13;
+буурал орох	to go grey,&#13;
+буурал үстэй	grey-haired</definition>
+      <page>70</page>
+    </entry_item>
   </entries>
-<derivatives><ref>B0355</ref><ref>B0355a</ref><ref>B0356</ref></derivatives></entry>
+  <derivatives>
+    <ref>B0355</ref>
+    <ref>B0355a</ref>
+    <ref>B0356</ref>
+  </derivatives>
+</entry>

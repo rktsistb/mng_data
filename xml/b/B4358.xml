@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4358">
   <head>
     <unicode>ᠪᠥᠳᠥᠺᠥᠯᠢᠺ</unicode>
@@ -102,6 +102,14 @@
       <cyrillic>бүдүүлэг</cyrillic>
       <definition>1. уран биш, болхи; бүдүүлэг хийцтэй эдлэл;2. &lt;шилжсэн&gt;эрдэм соёлгүй, боловсон биш, харанхуй хоцрогдсон; бүдүүлэг хүн.</definition>
       <page>114</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүдүүлэг</cyrillic>
+      <definition>rude, rough, coarse, primitive,&#13;
+бүдүүлэг алдаа	gross error,&#13;
+бүдүүлэг биетэн	protozoa</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

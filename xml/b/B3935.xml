@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3935">
   <head>
     <unicode>ᠪᠣᠷᠣᠭᠣᠯᠠᠬᠣ</unicode>
@@ -76,6 +76,13 @@
       <cyrillic>буруулах</cyrillic>
       <definition>1. зайлах, зугтах;2. зугтаах, оргон зайлах; би буруулах хэрэг хийгээгүй, хэрэв буруулбал буруудна.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буруулах</cyrillic>
+      <definition>1. (зам зүг мөр to flee, to run away, to make one's getaway, to take another course, to double back &#13;
+2. нүд буруулах (нүүрээ харц буруулах) to avert the eyes, to look away</definition>
+      <page>69</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,9 +5,11 @@
     <transcript>büǰiglekü</transcript>
     <transcript2>böciglegö</transcript2>
     <cyrillic>бүжиглэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B4619</ref>
-  </derivatives><see_also>
+  </derivatives>
+  <see_also>
     <ref>B4616</ref>
   </see_also>
   <entries>
@@ -41,12 +43,18 @@
       <definition>танцевать, плясать; бүжиг бүжиглэх танцевать, плясать.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бүжиглэх</cyrillic>
-    <definition>tanzen (mit -тай); ~ талбай Tanzfläche f</definition>
-    <page>65</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бүжиглэх</cyrillic>
+      <definition>tanzen (mit -тай); ~ талбай Tanzfläche f</definition>
+      <page>65</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүжиглэх</cyrillic>
+      <definition>to dance,&#13;
+бүжиглэн наргих	to go dancing</definition>
+      <page>73</page>
+    </entry_item>
   </entries>
 </entry>

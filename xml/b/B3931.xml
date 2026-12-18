@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3931">
   <head>
     <unicode> ᠪᠣᠷᠣᠭᠣᠳᠬᠣᠬᠣ</unicode>
@@ -66,6 +66,12 @@
       <cyrillic>буруутгах</cyrillic>
       <definition>буруутахын үйлдүүлэх хэв, зэмлэх, бурууг хүлээлгэх; шууд чамайг буруутгах ёстой.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буруутгах</cyrillic>
+      <definition>to accuse, to blame</definition>
+      <page>69</page>
     </entry_item>
   </entries>
 </entry>

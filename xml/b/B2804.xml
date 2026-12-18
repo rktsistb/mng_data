@@ -5,7 +5,8 @@
     <transcript>buqur</transcript>
     <transcript2>bogor</transcript2>
     <cyrillic>бухуур</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B2642</ref>
   </see_also>
   <entries>
@@ -24,6 +25,12 @@
       <cyrillic>бухуур</cyrillic>
       <definition>〔名〕臀部，尾部.</definition>
       <page>220</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бухуур</cyrillic>
+      <definition>behind, backside (anat.)</definition>
+      <page>71</page>
     </entry_item>
   </entries>
 </entry>

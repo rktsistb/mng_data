@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2574">
   <head>
     <unicode>ᠪᠣᠣᠺᠢᠶᠠᠯᠠᠬᠣ</unicode>
@@ -27,6 +27,13 @@
       <cyrillic>буухиалах</cyrillic>
       <definition>өртөөлөх, буухиалж зөөх.</definition>
       <page>112</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буухиалах</cyrillic>
+      <definition>1. to go by stages &#13;
+2. to go urgently</definition>
+      <page>71</page>
     </entry_item>
   </entries>
 </entry>

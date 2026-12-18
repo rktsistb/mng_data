@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4965">
   <head>
     <unicode>ᠪᠥᠷᠢᠯᠺᠠᠺᠥ</unicode>
@@ -82,6 +82,14 @@
       <cyrillic>бүрэлгэх</cyrillic>
       <definition>юмыг хайрлах хэмнэхгүй сүйтгэх, үрэгдүүлэх, эд хөрөнгийг бүрэлгэн олиггүй авир гаргажээ.</definition>
       <page>118</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэлгэх</cyrillic>
+      <definition>to ruin, to waste, to squander, &#13;
+хүний амь бүрэлгэх to kill someone, to cause someone's death,&#13;
+бүрэлгэн сүйтгэх	to destroy, to ravage, to ruin</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B5083">
   <head>
     <unicode>ᠪᠥᠷᠺᠥᠺᠥ</unicode>
@@ -114,6 +114,12 @@
       <cyrillic>бүрхэх</cyrillic>
       <definition>юмаар битүүлэн нөмөргөн хучих, хөшөөг нээхийн өмнө цагаан даавуугаар бүрхэж байв, тэнгэр бүрхэв, нүд бүрхэх.</definition>
       <page>118</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрхэх</cyrillic>
+      <definition>to cover</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

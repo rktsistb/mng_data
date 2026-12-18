@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4051">
   <head>
     <unicode>ᠪᠣᠷᠳᠺᠢᠺᠥ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бурдхийх</cyrillic>
       <definition>түргэн буцлах, оргих.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бурдхийх</cyrillic>
+      <definition>to flare up, to boil up</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

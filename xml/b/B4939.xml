@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4939">
   <head>
     <unicode>ᠪᠥᠷᠢᠳᠥᠺᠥᠯᠺᠥ</unicode>
@@ -41,6 +41,13 @@
       <cyrillic>бүрдүүлэх</cyrillic>
       <definition>бүрдэхийн үйлдүүлэх хэв.</definition>
       <page>117</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрдүүлэх</cyrillic>
+      <definition>1. to provide, to furnish &#13;
+2. to complete</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

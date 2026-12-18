@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4923">
   <head>
     <unicode>ᠪᠥᠺᠺᠥᠺᠥ</unicode>
@@ -92,6 +92,13 @@
       <cyrillic>бүгэх</cyrillic>
       <definition>1. нуугдах, далдлан хоргодох; ууланд бүгэх; айлд бүгэх;2. чичрэх, дагжих;чичирч бүгэх&lt;хорш&gt;;дагжиж бүгэх&lt;хорш&gt;.</definition>
       <page>114</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүгэх</cyrillic>
+      <definition>to lurk, to lie hidden, to be holed up,&#13;
+бүгэн орогнох	to live clandestinely, to go underground</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

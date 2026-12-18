@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2595">
   <head>
     <unicode>ᠪᠣᠨᠳᠣᠣ</unicode>
@@ -36,6 +36,13 @@
       <cyrillic>бундуу</cyrillic>
       <definition>юманд гарсан ур, бундгар юм; тэр хүний шилэн хүзүүн дээр бундуу ургасан байна; бундуут хээр морь.</definition>
       <page>108</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бундуу</cyrillic>
+      <definition>1. bud &#13;
+2. adenoma (med.)</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

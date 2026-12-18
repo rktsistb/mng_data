@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4132">
   <head>
     <unicode>ᠪᠥᠢᠯᠠᠰᠥ</unicode>
@@ -43,6 +43,15 @@
       <cyrillic>бүйлс</cyrillic>
       <definition>буйлс.</definition>
       <page>115</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүйлс</cyrillic>
+      <definition>1. Almond, Amygdalus, &#13;
+Бариулт бүйлс A. pedunculata, &#13;
+Монгол бүйлс A. mongolico &#13;
+2. бүйлсэн булчирхай	(see булчирхай)</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

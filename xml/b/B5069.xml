@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B5069">
   <head>
     <unicode>ᠪᠥᠷᠺᠥᠪᠴᠢ</unicode>
@@ -59,6 +59,17 @@
       <cyrillic>бүрхэвч</cyrillic>
       <definition>бүрхэн бүтээсэн юм.</definition>
       <page>118</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрхэвч</cyrillic>
+      <definition>cover, covering, &#13;
+дэлхийн царццас бүрхэвч the crust of the earth, &#13;
+нүүрний бүрхэвч face-pack, &#13;
+солонголог бүрхэвч iris (of the eye) , &#13;
+ургамлын бүрхэвч plant-cover, &#13;
+уурагт бүрхэвч sclera, white of the eye</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

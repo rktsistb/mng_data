@@ -2,9 +2,9 @@
 <entry ref="ZB230">
   <head>
     <cyrillic>бүрдмэл</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>ZB229</ref>
-  
     <ref>ZB231</ref>
   </see_also>
   <entries>
@@ -15,12 +15,17 @@
       <definition>〔形〕构成约，形成的，具备й ：~ фото ялтас 感光板.</definition>
       <page>229</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бүрдмэл</cyrillic>
-    <definition>zusammengesetzt; ~ өгүүлбэр Gramm zusammengesetzter Satz; ~ чанар Komplexität f</definition>
-    <page>66</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бүрдмэл</cyrillic>
+      <definition>zusammengesetzt; ~ өгүүлбэр Gramm zusammengesetzter Satz; ~ чанар Komplexität f</definition>
+      <page>66</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрдмэл</cyrillic>
+      <definition>complex, composite</definition>
+      <page>74</page>
+    </entry_item>
   </entries>
 </entry>

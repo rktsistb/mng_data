@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3768">
   <head>
     <unicode>ᠪᠣᠺᠢᠮᠳᠠᠬᠣ</unicode>
@@ -46,6 +46,14 @@
       <cyrillic>бухимдах</cyrillic>
       <definition>бухимдуу байдал гаргах, уйдаж тэсэхгүй болох, бачуурах, уур хүрч бачимдах, тачаадах, дотор бухимдах.</definition>
       <page>113</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бухимдах</cyrillic>
+      <definition>to be upset, to be agitated, to be worried,&#13;
+бухимдан сандрах	to be worried,&#13;
+бухимдан тэвдэх	to be upset, to be annoyed</definition>
+      <page>71</page>
     </entry_item>
   </entries>
 </entry>

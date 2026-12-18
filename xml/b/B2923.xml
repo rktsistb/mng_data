@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2923">
   <head>
     <unicode>ᠪᠣᠰᠢᠭᠣᠯᠠᠬᠣ</unicode>
@@ -49,6 +49,12 @@
       <cyrillic>бушуулах</cyrillic>
       <definition>түргэлэх, хурдлах, бушуулаарай! бушуулаарай, би яарч явна.</definition>
       <page>113</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бушуулах</cyrillic>
+      <definition>to hurry up, to make haste</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2640">
   <head>
     <unicode>ᠪᠣᠬᠠᠬᠣ</unicode>
@@ -48,6 +48,14 @@
       <cyrillic>бухах</cyrillic>
       <definition>1. тонгорон булгих, эмнэг морь эмээлээ бухав;2. бөхийн мэх, ташаалдан тонгорох;3. &lt;шилжсэн&gt;өөрийн хийвэл зохих зүйл буюу гэм зэмлэлийг бусад руу түлхэж орхих, буруугаа бусдад бухах, алдаагаа над руу бухах санаатай байв.</definition>
       <page>113</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бухах</cyrillic>
+      <definition>1. to buck (horse) &#13;
+2. to make a throw (wrestling) &#13;
+3. to shift the blame (on to someone else)</definition>
+      <page>71</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3799">
   <head>
     <unicode>ᠪᠣᠶᠠᠨᠲᠠᠨ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>буянтан</cyrillic>
       <definition>&lt;хуучирсан&gt;дээдэс, сайн сэтгэлтэн, энэрэнгүй, өглөгч хүн.</definition>
       <page>113</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буянтан</cyrillic>
+      <definition>virtuous person, righteous person, benefactor</definition>
+      <page>72</page>
     </entry_item>
   </entries>
   <related_to>

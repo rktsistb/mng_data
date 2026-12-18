@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4072">
   <head>
     <unicode>ᠪᠣᠷᠵᠢᠢᠯᠭᠠᠬᠣ</unicode>
@@ -44,6 +44,12 @@
       <cyrillic>буржийлгах</cyrillic>
       <definition>буржийхын үйлдүүлэх хэв; үсээ буржийлгах.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буржийлгах</cyrillic>
+      <definition>to curl (trans.)</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

@@ -28,12 +28,17 @@
       <definition>заблуждение.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>буруутах</cyrillic>
-    <definition>= буруудах</definition>
-    <page>63</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>буруутах</cyrillic>
+      <definition>= буруудах</definition>
+      <page>63</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буруутах</cyrillic>
+      <definition>(see буруудах)</definition>
+      <page>69</page>
+    </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4188">
   <head>
     <unicode>ᠪᠥᠩᠨᠠᠺᠥ</unicode>
@@ -75,6 +75,12 @@
       <cyrillic>бүгнэх</cyrillic>
       <definition>1. битүү дарж, халуун дулаан байлгах;2. жигнэх, халаах;бүгнэх жигнэх&lt;хорш&gt;,дарах бүгнэх&lt;хорш&gt;.</definition>
       <page>114</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүгнэх</cyrillic>
+      <definition>to warm up, to make warm and stuffy</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

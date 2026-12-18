@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4953">
   <head>
     <unicode>ᠪᠥᠷᠢᠯᠳᠥᠺᠥᠨ</unicode>
@@ -36,6 +36,13 @@
       <cyrillic>бүрэлдүүн</cyrillic>
       <definition>бүрэлдэхүүн.</definition>
       <page>118</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэлдүүн</cyrillic>
+      <definition>composition,&#13;
+бүрэлдүүн хэсэг	component, constituent part</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

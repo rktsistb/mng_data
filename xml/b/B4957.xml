@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4957">
   <head>
     <unicode>ᠪᠥᠷᠢᠯᠳᠥᠺᠥᠯᠺᠥ</unicode>
@@ -73,6 +73,18 @@
       <cyrillic>бүрэлдүүлэх</cyrillic>
       <definition>бүрэлдэхийн үйлдүүлэх хэв.</definition>
       <page>118</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэлдүүлэх /1</cyrillic>
+      <definition>to make up, to form, to produce, to provide</definition>
+      <page>75</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэлдүүлэх /2</cyrillic>
+      <definition>to cause to thicken, to cause to clot (тараг, etc.)</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

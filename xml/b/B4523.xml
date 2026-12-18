@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4523">
   <head>
     <unicode>ᠪᠥᠯᠺᠥᠮ</unicode>
@@ -78,6 +78,14 @@
       <cyrillic>бүлгэм</cyrillic>
       <definition>ямар нэг үйл явдлыг хамтран хийхээр хэсэг бүлэг болсон нь; утга зохиолын бүлгэм; намын нууц бүлгэм; бүлгэмийн удирдагч.</definition>
       <page>115</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлгэм</cyrillic>
+      <definition>group,&#13;
+бүлгэм дугуйлан	groups, circles, &#13;
+парламентийн бүлгэм parliamentary group</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,7 +5,8 @@
     <transcript>bürüg</transcript>
     <transcript2>börög</transcript2>
     <cyrillic>бүрэг</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B5003</ref>
   </see_also>
   <entries>
@@ -81,14 +82,20 @@
       <definition>1. 1) неясный, неотчётливый, тёмный; мутный, тусклый, едва видимый; бүрэг бараг хорш. неясный, мутный, тусклый, едва видный; бүрэг бараг болох становиться неясным, смеркаться; бүрэг цай слегка забелённый чай, мало забеленный молоком чай; 2) шилж. стеснительный, застенчивый; замкнутый, необщительный; бүрэг залуу застенчивый юноша; 2. неясно, неотчётливо.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бүрэг,</cyrillic>
-    <definition>auch ~ бараг
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бүрэг,</cyrillic>
+      <definition>auch ~ бараг
 1. trüb, unklar; ~ цай Tee mit wenig Milch
 2. schüchtern, scheu</definition>
-    <page>66</page>
-  </entry_item>
+      <page>66</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэг</cyrillic>
+      <definition>1. (бүрэг бараг) dim, obscure &#13;
+2. (бүрэг ичимхий) shy, unassuming, reserved, modest</definition>
+      <page>75</page>
+    </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3631">
   <head>
     <unicode>ᠪᠣᠮᠪᠠᠭᠠᠨᠠᠬᠣ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>бумбаганах</cyrillic>
       <definition>бумбагар юмны үргэлжлэн хөдлөх байдал.</definition>
       <page>107</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бумбаганах</cyrillic>
+      <definition>(see бумбалзах)</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

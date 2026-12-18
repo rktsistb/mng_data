@@ -5,7 +5,8 @@
     <transcript>bürker</transcript>
     <transcript2>börger</transcript2>
     <cyrillic>бүрхээр</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B5053</ref>
   </see_also>
   <entries>
@@ -41,6 +42,12 @@
       <cyrillic>БҮРХЭЭР</cyrillic>
       <definition>1) колпак; 2) конусообразная бочка для гонки вина, верхушка самодельного аппарата для гонки вина, верх самогонного аппарата; 3) решёта для печения хлеба на пару; бүрхээр чиг цыновка в решётах (для печения хлеба на пару).</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрхээр</cyrillic>
+      <definition>a bottomless cask placed on top of the cauldron (тогоо) when distilling kumis to make spirits, and containing a pail (хувин) to catch the spirits</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

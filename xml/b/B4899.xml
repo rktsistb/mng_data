@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4899">
   <head>
     <unicode>ᠪᠥᠺᠴᠢᠮᠳᠠᠺᠥ</unicode>
@@ -53,6 +53,12 @@
       <cyrillic>бүгчимдэх</cyrillic>
       <definition>бүгчимд тэсч ядах; дотор бүгчимдээд байна.</definition>
       <page>114</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүгчимдэх</cyrillic>
+      <definition>to suffer from the heat, to feel suffocated</definition>
+      <page>72</page>
     </entry_item>
   </entries>
 </entry>

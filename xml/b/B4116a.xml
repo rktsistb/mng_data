@@ -5,7 +5,8 @@
     <transcript>burgiy-a</transcript>
     <transcript2>borgiy-a</transcript2>
     <cyrillic>бургиа</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B4116</ref>
   </see_also>
   <entries>
@@ -15,6 +16,12 @@
       <cyrillic>бургиа</cyrillic>
       <definition>〔名〕见 боргио /1.</definition>
       <page>209</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бургиа</cyrillic>
+      <definition>flurry (snow)</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

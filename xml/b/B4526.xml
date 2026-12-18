@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4526">
   <head>
     <unicode>ᠪᠥᠯᠺᠥᠮᠳᠠᠺᠥ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бүлгэмдэх</cyrillic>
       <definition>бүлгэм болон нэгдэх.</definition>
       <page>115</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүлгэмдэх</cyrillic>
+      <definition>to form a group, to be grouped</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

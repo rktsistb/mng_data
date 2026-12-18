@@ -5,7 +5,8 @@
     <transcript>bürülǰekü</transcript>
     <transcript2>börölcegö</transcript2>
     <cyrillic>бүрэлзэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B5001</ref>
   </derivatives>
   <entries>
@@ -50,6 +51,12 @@
       <cyrillic>БҮРЭЛЗЭХҮЙ</cyrillic>
       <definition>смеркание; мерцание, мелькание.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэлзэх</cyrillic>
+      <definition>to grow dark, to grow dim, to be clouded</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

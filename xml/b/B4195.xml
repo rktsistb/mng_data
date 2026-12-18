@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4195">
   <head>
     <unicode>ᠪᠥᠩᠰᠢᠺᠥ</unicode>
@@ -39,6 +39,12 @@
       <cyrillic>бүнших</cyrillic>
       <definition>1. тачаадан уйлах, бүншин уйлах;2. гэншигнэн улих, чоно бүншин ульж байв. гэншин бүншин&lt;хорш&gt;,гэнших бүнших&lt;хорш&gt;.</definition>
       <page>117</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүнших</cyrillic>
+      <definition>to wail, to howl</definition>
+      <page>74</page>
     </entry_item>
   </entries>
 </entry>

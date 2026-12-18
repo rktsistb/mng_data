@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2957">
   <head>
     <unicode>ᠪᠣᠰᠬᠠᠬᠣ</unicode>
@@ -41,6 +41,13 @@
       <cyrillic>бусгах</cyrillic>
       <definition>1. давхийн хажуу тийш бултах; морь бусгав;2. &lt;шилжсэн&gt;бие зайлсхийхийг хичээх; гэм зэмээс бусгах.</definition>
       <page>110</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бусгах</cyrillic>
+      <definition>1. to shy (horse, etc.) , to swerve &#13;
+2. to get out of (something)</definition>
+      <page>69</page>
     </entry_item>
   </entries>
 </entry>

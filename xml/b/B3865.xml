@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3865">
   <head>
     <unicode>ᠪᠣᠷᠠᠨᠲᠠᠬᠯᠠᠬᠣ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>бурантаглах</cyrillic>
       <definition>тэмээний буйланд бурантаг уях; тэмээгээ бурантаглаж байв.</definition>
       <page>108</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бурантаглах</cyrillic>
+      <definition>to attach the leading-rein to the nose-peg of a camel</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4099">
   <head>
     <unicode>ᠪᠣᠷᠺᠢᠬᠣ</unicode>
@@ -98,6 +98,12 @@
       <cyrillic>бургих</cyrillic>
       <definition>оргилон бужигнах; яндангаар утаа бургиж байна; хивс гүвэхэд тоос бургив.</definition>
       <page>108</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бургих</cyrillic>
+      <definition>to swirl, to fly about</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4131">
   <head>
     <unicode>ᠪᠥᠢᠯᠠ</unicode>
@@ -49,6 +49,12 @@
       <cyrillic>бүйл</cyrillic>
       <definition>шүдний уурхайг халхлан ургасан мах; бүйл хавдах.</definition>
       <page>115</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүйл</cyrillic>
+      <definition>gums</definition>
+      <page>73</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4942">
   <head>
     <unicode> ᠪᠥᠷᠢᠳᠬᠡᠭᠥ</unicode>
@@ -110,6 +110,14 @@
       <cyrillic>бүртгэх</cyrillic>
       <definition>1. байвал зохих юм бүхэн уг тоондоо буй эсэхийг шалгах тэмдэглэх, жагсаалд ирэгчдийг бүртгэх, иргэний гэр бүлийн байдлыг бүртгэх товчоо;2. бүрэн болгох, бүрдүүлэх, бүртгэн авах, бүртгэж гүйцээх.</definition>
       <page>117</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүртгэх</cyrillic>
+      <definition>to register, to record,&#13;
+бүртгэх газар	registry,&#13;
+бүртгэн тооцоолох	to account for, to keep records of</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>

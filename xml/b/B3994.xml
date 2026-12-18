@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B3994">
   <head>
     <unicode>ᠪᠣᠷᠭᠠᠬᠣ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>бургах</cyrillic>
       <definition>цас бороо нарийн ширхгээр бяцхан орох; тэнгэр бургах.</definition>
       <page>108</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бургах</cyrillic>
+      <definition>to snow lightly</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4024">
   <head>
     <unicode>ᠪᠣᠷᠲᠠᠬ</unicode>
@@ -117,6 +117,12 @@
       <cyrillic>буртаг</cyrillic>
       <definition>1. бузар зүйл, бохир юм;хир буртаг&lt;хорш&gt;;хог буртаг&lt;хорш&gt;;бузар буртаг&lt;хорш&gt;; буртаг болох; амьтны нярайлсны дараа умайгаас цувран гарах салиа; буртаг шавхрах.</definition>
       <page>109</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буртаг</cyrillic>
+      <definition>dirt</definition>
+      <page>68</page>
     </entry_item>
   </entries>
 </entry>

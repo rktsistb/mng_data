@@ -30,12 +30,17 @@
       <definition>копия, воспроизведение; калька.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>буулгавар</cyrillic>
-    <definition>Kopie f</definition>
-    <page>64</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>буулгавар</cyrillic>
+      <definition>Kopie f</definition>
+      <page>64</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>буулгавар</cyrillic>
+      <definition>copy, print</definition>
+      <page>70</page>
+    </entry_item>
   </entries>
 </entry>

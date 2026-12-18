@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4954">
   <head>
     <unicode>ᠪᠥᠷᠢᠯᠳᠥᠺᠥ</unicode>
@@ -135,6 +135,22 @@
       <cyrillic>бүрэлдэх /2</cyrillic>
       <definition>шингэн юмны өтгөрөх, тараг бүрэлдэх, цус бүрэлдэх.</definition>
       <page>118</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэлдэх /1</cyrillic>
+      <definition>to be formed (of) , to be made up (of) , to consist (of) , &#13;
+§ доорхи эд ангиас бүрэлдэн тогтоно it consists of the following parts&#13;
+бүрэлдэн боловсрох	to be formed, to be elaborated,&#13;
+бүрэлдэн тогтнох	to be created, to come into existence,&#13;
+бүрэлдэн тогтох	to exist, to obtain; to be formed, to be perfected; to consist of,</definition>
+      <page>75</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэлдэх /2</cyrillic>
+      <definition>to thicken, to clot (тараг, eto.)</definition>
+      <page>75</page>
     </entry_item>
   </entries>
 </entry>
