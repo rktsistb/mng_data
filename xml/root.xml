@@ -280,7 +280,7 @@
 <item><ref>A0260</ref><unicode>ᠠᠨᠵᠣᠰᠣ</unicode><transcript>anǰusu</transcript><transcript2>anǰoso</transcript2><cyrillic></cyrillic></item>
 <item><ref>A0261</ref><unicode>ᠠᠨᠵᠤᠯᠠᠬᠤ</unicode><transcript>anǰulaqu</transcript><transcript2>ancolago</transcript2><cyrillic>анзлах</cyrillic></item>
 <item><ref>A0262</ref><unicode>ᠠᠨᠵᠤᠯᠠᠭᠤᠯᠬᠤ</unicode><transcript>anǰulaγulqu</transcript><transcript2>ancolagolgo</transcript2><cyrillic>анзлуулах</cyrillic></item>
-<item><ref>A0263</ref><unicode>ᠠᠩ</unicode><transcript>ang</transcript><transcript2>ang</transcript2><cyrillic>ан</cyrillic></item>
+<item><ref>A0263</ref><unicode>ᠠᠩ</unicode><transcript>ang</transcript><transcript2>ang</transcript2><cyrillic>ан</cyrillic><variants><v t="cyrillic">анг</v></variants></item>
 <item><ref>A0263a</ref><unicode>ᠠᠨ᠋ᠺᠧᠲ</unicode><transcript>anket</transcript><exact_transcript>ankêt</exact_transcript><transcript2>anged</transcript2><cyrillic>анкет</cyrillic></item>
 <item><ref>A0263b</ref><unicode>ᠠᠨ᠋ᠺᠧᠲ᠋ᠯᠠᠬᠤ</unicode><transcript>anketlaqu</transcript><exact_transcript>ankêtlaqu</exact_transcript><transcript2>angedlago</transcript2><cyrillic>анкетлах</cyrillic></item>
 <item><ref>A0264</ref><unicode>ᠠᠩᠢ</unicode><transcript>angi</transcript><transcript2>angi</transcript2><cyrillic></cyrillic></item>
