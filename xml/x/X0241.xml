@@ -1,8 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="X0241">
   <head>
     <unicode>ᠠᠷᠢᠹᠮᠣᠮᠧᠲ᠋ᠷ</unicode>
     <transcript>arifmometr</transcript>
+    <exact_transcript>arifmomêtr</exact_transcript>
     <transcript2>arifmomedr</transcript2>
     <cyrillic>арифмометр</cyrillic>
   </head>

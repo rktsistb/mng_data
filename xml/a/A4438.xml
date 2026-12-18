@@ -5,7 +5,8 @@
     <transcript>arǰiγar</transcript>
     <transcript2>arcigar</transcript2>
     <cyrillic>аржгар</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>A4437</ref>
   </see_also>
   <entries>
@@ -23,12 +24,25 @@
       <definition>II ург. ежеголовник.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>аржгар</cyrillic>
-    <definition>= арзгар</definition>
-    <page>34</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>аржгар</cyrillic>
+      <definition>= арзгар</definition>
+      <page>34</page>
+    </entry_item>
+    <entry_item>
+      <dico>Chinese</dico>
+      <unicode>ᠠᠷᠵᠢᠭᠠᠷ</unicode>
+      <cyrillic>аржгар /1</cyrillic>
+      <definition>〔形〕①蓬乱的；不光滑的，不平顺的：аржгар үстэй арьс 粗糙的毛皮；аржгар буржгар 蓬乱的，毛茸茸的；②弯曲的，卷曲的，波状的（头发等）.</definition>
+      <page>76</page>
+    </entry_item>
+    <entry_item>
+      <dico>Chinese</dico>
+      <unicode>ᠠᠷᠵᠢᠭᠠᠷ</unicode>
+      <cyrillic>аржгар /2</cyrillic>
+      <definition>〔名〕〈植〉黑三棱属.</definition>
+      <page>76</page>
+    </entry_item>
   </entries>
 </entry>

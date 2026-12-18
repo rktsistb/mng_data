@@ -1876,7 +1876,7 @@
 <item><ref>A1733</ref><unicode>ᠠᠰᠠᠭᠣᠮ᠎ᠠ</unicode><transcript>asaγum-a</transcript><transcript2>asagom-a</transcript2><cyrillic>асуум</cyrillic></item>
 <item><ref>A1734</ref><unicode>ᠠᠰᠠᠭᠣᠮᠠᠲᠠᠭᠠᠢ</unicode><transcript>asaγumataγai</transcript><transcript2>asagomadagai</transcript2><cyrillic>асуумтгай</cyrillic></item>
 <item><ref>A1735</ref><unicode>ᠠᠰᠠᠭᠣᠮᠠᠷ</unicode><transcript>asaγumar</transcript><transcript2>asagomar</transcript2><cyrillic>асуумаар</cyrillic></item>
-<item><ref>A1736</ref><unicode>ᠠᠰᠠᠭᠣᠴᠠᠭᠠᠬᠣ</unicode><transcript>asaγučaγaqu</transcript><transcript2>asagocagago</transcript2><cyrillic>асууцгах</cyrillic></item>
+<item><ref>A1736</ref><unicode>ᠠᠰᠠᠭᠣᠴᠠᠭᠠᠬᠣ</unicode><transcript>asaγučaγaqu</transcript><transcript2>asagocagago</transcript2><cyrillic>асууцгах</cyrillic><variants><v t="cyrillic">асууцгаах</v></variants></item>
 <item><ref>A1737</ref><unicode>ᠠᠰᠠᠭᠣᠴᠢ</unicode><transcript>asaγuči</transcript><transcript2>asagoci</transcript2><cyrillic>асуугч</cyrillic></item>
 <item><ref>A1738</ref><unicode>ᠠᠰᠠᠭᠣᠴᠢᠬᠠᠬᠣ</unicode><transcript>asaγučiqaqu</transcript><transcript2>asagocigago</transcript2><cyrillic>асуучихах</cyrillic></item>
 <item><ref>A1739</ref><unicode>ᠠᠰᠠᠬᠬᠣ</unicode><transcript>asaqqu</transcript><transcript2>asaggo</transcript2><cyrillic></cyrillic></item>
@@ -1894,7 +1894,7 @@
 <item><ref>A1750</ref><unicode>ᠠᠰᠠᠮᠠᠭᠠᠢ</unicode><transcript>asamaγai</transcript><transcript2>asamagai</transcript2><cyrillic>асамгай</cyrillic></item>
 <item><ref>A1750a</ref><unicode>ᠠᠰᠠᠮᠠᠬᠲᠣᠬᠣ</unicode><transcript>asamaγtuqu</transcript><transcript2>asamagdogo</transcript2><cyrillic>асмагтах</cyrillic></item>
 <item><ref>A1751</ref><unicode>ᠠᠰᠠᠮᠠᠲᠠᠭᠠᠢ</unicode><transcript>asamataγai</transcript><transcript2>asamadagai</transcript2><cyrillic>асамтгай</cyrillic></item>
-<item><ref>A1752</ref><unicode>ᠠᠰᠠᠮᠠᠳᠠᠬᠣ</unicode><transcript>asamadaqu</transcript><transcript2>asamadago</transcript2><cyrillic>асамдах</cyrillic></item>
+<item><ref>A1752</ref><unicode>ᠠᠰᠠᠮᠠᠳᠠᠬᠣ</unicode><transcript>asamadaqu</transcript><transcript2>asamadago</transcript2><cyrillic>асамдах</cyrillic><variants><v t="cyrillic">асмадах</v></variants></item>
 <item><ref>A1752a</ref><unicode>ᠠᠰᠠᠮᠠᠯᠠᠬᠣ</unicode><transcript>asamalaqu</transcript><transcript2>asamalago</transcript2><cyrillic>асмалах</cyrillic></item>
 <item><ref>A1753</ref><unicode>ᠠᠰᠠᠮᠠᠯᠵᠢᠨ</unicode><transcript>asamalǰin</transcript><transcript2>asamalcin</transcript2><cyrillic>асмалжин</cyrillic></item>
 <item><ref>A1753a</ref><unicode>ᠠᠰᠠᠮᠠᠺᠠᠷᠪᠾᠢ</unicode><transcript>asamakarbhi</transcript><transcript2>asamagarbhi</transcript2><cyrillic></cyrillic></item>
@@ -1909,7 +1909,7 @@
 <item><ref>A1762</ref><unicode>ᠠᠰᠠᠷᠠᠩᠭᠣᠢ</unicode><transcript>asarangγui</transcript><transcript2>asaranggoi</transcript2><cyrillic>асрангуй</cyrillic></item>
 <item><ref>A1763</ref><unicode>ᠠᠰᠠᠷᠠᠭ᠎ᠠ</unicode><transcript>asaraγ-a</transcript><transcript2>asaraga</transcript2><cyrillic>асаргаа</cyrillic></item>
 <item><ref>A1764</ref><unicode>ᠠᠰᠠᠷᠠᠬᠣ</unicode><transcript>asaraqu</transcript><transcript2>asarago</transcript2><cyrillic>асрах</cyrillic></item>
-<item><ref>A1765</ref><unicode>ᠠᠰᠠᠷᠠᠬᠣᠢ</unicode><transcript>asaraqui</transcript><transcript2>asaragoi</transcript2><cyrillic>асархуй</cyrillic></item>
+<item><ref>A1765</ref><unicode>ᠠᠰᠠᠷᠠᠬᠣᠢ</unicode><transcript>asaraqui</transcript><transcript2>asaragoi</transcript2><cyrillic>асархуй</cyrillic><variants><v t="cyrillic">асрахуй</v></variants></item>
 <item><ref>A1766</ref><unicode>ᠠᠰᠠᠷᠠᠭᠣᠯᠣᠬᠴᠢ</unicode><transcript>asaraγuluγči</transcript><transcript2>asaragologci</transcript2><cyrillic>асруулагч</cyrillic></item>
 <item><ref>A1767</ref><unicode>ᠠᠰᠠᠷᠠᠭᠣᠯᠬᠣ</unicode><transcript>asaraγulqu</transcript><transcript2>asaragolgo</transcript2><cyrillic>асруулах</cyrillic></item>
 <item><ref>A1768</ref><unicode>ᠠᠰᠠᠷᠠᠬᠣᠶᠢᠲᠣ</unicode><transcript>asaraquyitu</transcript><transcript2>asaragoyido</transcript2><cyrillic>аcрахуйт</cyrillic></item>
@@ -2012,7 +2012,7 @@
 <item><ref>A1858</ref><unicode>ᠠᠰᠬᠠᠵᠠᠭᠠᠬᠣ</unicode><transcript>asqaǰaγaqu</transcript><transcript2>asgacagago</transcript2><cyrillic>аcгацгаах</cyrillic></item>
 <item><ref>A1859</ref><unicode>ᠠᠰᠬᠠᠴᠢ</unicode><transcript>asqači</transcript><transcript2>asgaci</transcript2><cyrillic>асгач</cyrillic></item>
 <item><ref>A1860</ref><unicode>ᠠᠰᠬᠠᠴᠢᠬᠠᠬᠣ</unicode><transcript>asqačiqaqu</transcript><transcript2>asgacigago</transcript2><cyrillic>асгачихах</cyrillic></item>
-<item><ref>A1861</ref><unicode>ᠠᠰᠬᠠᠷ</unicode><transcript>asqar</transcript><transcript2>asgar</transcript2><cyrillic>асхар</cyrillic></item>
+<item><ref>A1861</ref><unicode>ᠠᠰᠬᠠᠷ</unicode><transcript>asqar</transcript><transcript2>asgar</transcript2><cyrillic>асхар</cyrillic><variants><v t="cyrillic">асгар</v></variants></item>
 <item><ref>A1862</ref><unicode>ᠠᠰᠬᠠᠷᠠᠬᠣ</unicode><transcript>asqaraqu</transcript><transcript2>asgarago</transcript2><cyrillic>асгарах</cyrillic></item>
 <item><ref>A1863</ref><unicode>ᠠᠰᠬᠠᠷᠠᠭᠣᠯᠠᠬᠳᠠᠬᠣ</unicode><transcript>asqaraγulaγdaqu</transcript><transcript2>asgaragolagdago</transcript2><cyrillic></cyrillic></item>
 <item><ref>A186a3</ref><unicode>ᠠᠰᠬᠠᠷᠠᠭᠣᠯᠣᠬᠳᠠᠬᠣ</unicode><transcript>asqaraγuluγdaqu</transcript><transcript2>asgaragologdago</transcript2><cyrillic></cyrillic></item>
@@ -2080,7 +2080,7 @@
 <item><ref>A1921</ref><unicode>ᠠᠲᠠᠭᠠᠷᠬᠠᠬᠣ</unicode><transcript>ataγarqaqu</transcript><transcript2>adagargago</transcript2><cyrillic>атаархах</cyrillic></item>
 <item><ref>A1922</ref><unicode>ᠠᠲᠠᠭᠠᠷᠬᠠᠭᠣ</unicode><transcript>ataγarqaγu</transcript><transcript2>adagargago</transcript2><cyrillic>атаархуу</cyrillic></item>
 <item><ref>A1923</ref><unicode>ᠠᠲᠠᠭᠠᠷᠬᠠᠭᠣᠯᠬᠣ</unicode><transcript>ataγarqaγulqu</transcript><transcript2>adagargagolgo</transcript2><cyrillic>атаархуулах</cyrillic></item>
-<item><ref>A1924</ref><unicode>ᠠᠲᠠᠭᠠᠷᠬᠠᠬᠴᠢ</unicode><transcript>ataγarqaγči</transcript><transcript2>adagargagci</transcript2><cyrillic>атаархаач</cyrillic></item>
+<item><ref>A1924</ref><unicode>ᠠᠲᠠᠭᠠᠷᠬᠠᠬᠴᠢ</unicode><transcript>ataγarqaγči</transcript><transcript2>adagargagci</transcript2><cyrillic>атаархаач</cyrillic><variants><v t="cyrillic">атаархагч</v></variants></item>
 <item><ref>A1925</ref><unicode>ᠠᠲᠠᠭᠠᠷᠬᠠᠯ</unicode><transcript>ataγarqal</transcript><transcript2>adagargal</transcript2><cyrillic>атаархал</cyrillic></item>
 <item><ref>A1926</ref><unicode>ᠠᠲᠠᠭᠠᠷᠬᠠᠯᠲᠠ</unicode><transcript>ataγarqalta</transcript><transcript2>adagargalda</transcript2><cyrillic>атаархалт</cyrillic></item>
 <item><ref>A1927</ref><unicode>ᠠᠲᠠᠭᠠᠷᠬᠠᠯᠲᠠᠢ</unicode><transcript>ataγarqaltai</transcript><transcript2>adagargaldai</transcript2><cyrillic>атаархалтай</cyrillic></item>
@@ -2315,12 +2315,12 @@
 <item><ref>A2141</ref><unicode>ᠠᠳᠣᠭᠣᠵᠢᠬᠣ</unicode><transcript>aduγuǰiqu</transcript><transcript2>adogocigo</transcript2><cyrillic>адуужих</cyrillic></item>
 <item><ref>A2142</ref><unicode>ᠠᠳᠣᠭᠣᠵᠢᠭᠣᠯᠬᠣ</unicode><transcript>aduγuǰiγulqu</transcript><transcript2>adogocigolgo</transcript2><cyrillic>адуужуулах</cyrillic></item>
 <item><ref>A2143</ref><unicode>ᠠᠲᠣᠪ</unicode><transcript>atub</transcript><transcript2>adob</transcript2><cyrillic>атав</cyrillic></item>
-<item><ref>A2144</ref><unicode>ᠠᠲᠣᠰ</unicode><transcript>atus</transcript><transcript2>ados</transcript2><cyrillic>атас</cyrillic></item>
+<item><ref>A2144</ref><unicode>ᠠᠲᠣᠰ</unicode><transcript>atus</transcript><transcript2>ados</transcript2><cyrillic>атас</cyrillic><variants><v t="cyrillic">атис</v></variants></item>
 <item><ref>A2145</ref><unicode>ᠠᠲᠣᠯᠳᠠᠬᠣ</unicode><transcript>atuldaqu</transcript><transcript2>adoldago</transcript2><cyrillic>аталдах</cyrillic></item>
 <item><ref>A2146</ref><unicode>ᠠᠲᠣᠯᠳᠣᠬᠣ</unicode><transcript>atulduqu</transcript><transcript2>adoldogo</transcript2><cyrillic>аталдах</cyrillic></item>
 <item><ref>A2147</ref><unicode>ᠠᠲᠣᠯᠳᠣᠭᠣᠯᠬᠣ</unicode><transcript>atulduγulqu</transcript><transcript2>adoldogolgo</transcript2><cyrillic>аталдуулах</cyrillic></item>
 <item><ref>A2148</ref><unicode>ᠠᠲᠣᠯᠴᠠᠬᠣ</unicode><transcript>atulčaqu</transcript><transcript2>adolcago</transcript2><cyrillic>аталцах</cyrillic></item>
-<item><ref>A2149</ref><unicode>ᠠᠲᠣᠯᠵᠠᠬᠣ</unicode><transcript>atulǰaqu</transcript><transcript2>adolcago</transcript2><cyrillic>аталзах</cyrillic></item>
+<item><ref>A2149</ref><unicode>ᠠᠲᠣᠯᠵᠠᠬᠣ</unicode><transcript>atulǰaqu</transcript><transcript2>adolcago</transcript2><cyrillic>аталзах</cyrillic><variants><v t="cyrillic">атилзах</v></variants></item>
 <item><ref>A2150</ref><unicode>ᠠᠲᠣᠯᠵᠠᠭᠣᠯᠬᠣ</unicode><transcript>atulǰaγulqu</transcript><transcript2>adolcagolgo</transcript2><cyrillic>аталзуулах</cyrillic></item>
 <item><ref>A2151</ref><unicode>ᠠᠲᠣᠯᠵᠠᠭᠣᠷ</unicode><transcript>atulǰaγur</transcript><transcript2>adolcagor</transcript2><cyrillic>атилзуур</cyrillic></item>
 <item><ref>A2152</ref><unicode>ᠠᠲ᠋ᠣᠮ</unicode><transcript>atom</transcript><transcript2>adom</transcript2><cyrillic>атом</cyrillic></item>
@@ -2418,7 +2418,7 @@
 <item><ref>A2235c</ref><unicode>ᠠᠲ᠋ᠲ᠋ᠧᠰᠲ᠋ᠠᠲ᠋ᠴᠢᠯᠠᠬᠣ</unicode><transcript>attestatčilaqu</transcript><transcript2>addesdadcilago</transcript2><cyrillic>аттестатчлах</cyrillic></item>
 <item><ref>A2235d</ref><unicode>ᠠᠲ᠋ᠲ᠋ᠧᠰᠲ᠋ᠠᠲ᠋ᠴᠢᠯᠠᠯ</unicode><transcript>attestatčilal</transcript><transcript2>addesdadcilal</transcript2><cyrillic>аттестатчлал</cyrillic></item>
 <item><ref>A2236</ref><unicode>ᠠᠲ᠋ᠯᠠᠰ</unicode><transcript>atlas</transcript><transcript2>adlas</transcript2><cyrillic>атлас</cyrillic></item>
-<item><ref>A2236a</ref><unicode>ᠠᠲ᠋ᠯᠧᠲ᠋ᠢᠺ </unicode><transcript>atletik</transcript><transcript2>adledig</transcript2><cyrillic>атлетик</cyrillic></item>
+<item><ref>A2236a</ref><unicode>ᠠᠲ᠋ᠯᠧᠲ᠋ᠢᠺ</unicode><transcript>atletik</transcript><exact_transcript>atlêtik</exact_transcript><transcript2>adledig</transcript2><cyrillic>атлетик</cyrillic></item>
 <item><ref>A2237</ref><unicode>ᠠᠲᠮᠢᠷᠠᠯ</unicode><transcript>admiral</transcript><transcript2>admiral</transcript2><cyrillic>адмирал</cyrillic></item>
 <item><ref>A2238</ref><unicode>ᠠᠳᠺᠥᠥ</unicode><transcript>adgüü</transcript><transcript2>adgöö</transcript2><cyrillic>адгүү</cyrillic></item>
 <item><ref>A2239</ref><unicode>ᠠᠳᠺᠥᠥᠷᠯᠠᠺᠥ</unicode><transcript>adgüürlekü</transcript><transcript2>adgöörlegö</transcript2><cyrillic>адгүүрлэх</cyrillic></item>
@@ -4186,7 +4186,7 @@
 <item><ref>A3923</ref><unicode>ᠠᠷᠠᠴᠠᠭᠣᠯᠬᠣ</unicode><transcript>aračaγulqu</transcript><transcript2>aracagolgo</transcript2><cyrillic>арцуулах</cyrillic></item>
 <item><ref>A3924</ref><unicode>ᠠᠷᠠᠴᠠᠰᠢ</unicode><transcript>aračasi</transcript><transcript2>aracasi</transcript2><cyrillic>арцаш</cyrillic></item>
 <item><ref>A3925</ref><unicode>ᠠᠷᠠᠵᠠᠯᠠᠬᠣ</unicode><transcript>araǰalaqu</transcript><transcript2>aracalago</transcript2><cyrillic>арзлах</cyrillic></item>
-<item><ref>A3926</ref><unicode>ᠠᠷᠠᠴᠠᠯᠳᠣᠭ᠎ᠠ</unicode><transcript>aračalduγ-a</transcript><transcript2>aracaldoga</transcript2><cyrillic>арцалдаа</cyrillic></item>
+<item><ref>A3926</ref><unicode>ᠠᠷᠠᠴᠠᠯᠳᠣᠭ᠎ᠠ</unicode><transcript>aračalduγ-a</transcript><transcript2>aracaldoga</transcript2><cyrillic>арцалдаа</cyrillic><variants><v t="unicode">ᠠᠷᠠᠴᠠᠯᠳᠣᠭᠠ</v><v t="unicode">ᠠᠷᠠᠴᠠᠯᠳᠣᠭᠠᠨ</v><v t="unicode">арцалдаан</v></variants></item>
 <item><ref>A3927</ref><unicode>ᠠᠷᠠᠴᠠᠯᠳᠣᠬᠣ</unicode><transcript>aračalduqu</transcript><transcript2>aracaldogo</transcript2><cyrillic>арцалдах</cyrillic></item>
 <item><ref>A3928</ref><unicode>ᠠᠷᠠᠴᠠᠯᠳᠣᠭᠣᠯᠬᠣ</unicode><transcript>aračalduγulqu</transcript><transcript2>aracaldogolgo</transcript2><cyrillic>арцалдуулах</cyrillic></item>
 <item><ref>A3928a</ref><unicode>ᠠᠷᠠᠴᠠᠯᠳᠣᠬᠴᠢ</unicode><transcript>aračalduγči</transcript><transcript2>aracaldogci</transcript2><cyrillic>арцалдагч</cyrillic></item>
@@ -4274,7 +4274,7 @@
 <item><ref>A4005</ref><unicode>ᠠᠷᠢᠬᠯᠠᠴᠢᠬᠠᠬᠣ</unicode><transcript>ariγlačiqaqu</transcript><transcript2>ariglacigago</transcript2><cyrillic>ариглачихах</cyrillic></item>
 <item><ref>A4006</ref><unicode>ᠠᠷᠢᠬᠴᠢ</unicode><transcript>ariγči</transcript><transcript2>arigci</transcript2><cyrillic>аригч</cyrillic></item>
 <item><ref>A4007</ref><unicode>ᠠᠷᠢᠬᠵᠢᠬᠣ</unicode><transcript>ariqǰiqu</transcript><transcript2>arigcigo</transcript2><cyrillic>аригжих</cyrillic></item>
-<item><ref>A4008</ref><unicode>ᠠᠷᠢᠫᠮᠧᠲ᠋ᠢᠺ</unicode><transcript>aripmetik</transcript><transcript2>aripmedig</transcript2><cyrillic>арифметик</cyrillic></item>
+<item><ref>A4008</ref><unicode>ᠠᠷᠢᠹᠮᠧᠲ᠋ᠢᠺ</unicode><transcript>arifmetik</transcript><exact_transcript>arifmêtik</exact_transcript><transcript2>aripmedig</transcript2><cyrillic>арифметик</cyrillic></item>
 <item><ref>A4009</ref><unicode>ᠠᠷᠢᠰᠣ</unicode><transcript>arisu</transcript><transcript2>ariso</transcript2><cyrillic>арьсуу</cyrillic><variants><v t="unicode">ᠠᠷᠢᠰᠣᠨ</v></variants></item>
 <item><ref>A4010</ref><unicode>ᠠᠷᠢᠰᠣᠣ</unicode><transcript>arisou</transcript><transcript2>arisoo</transcript2><cyrillic>арьсуу</cyrillic></item>
 <item><ref>A4011</ref><unicode>ᠠᠷᠢᠰᠣᠴᠢ</unicode><transcript>arisuči</transcript><transcript2>arisoci</transcript2><cyrillic></cyrillic></item>
@@ -4327,13 +4327,13 @@
 <item><ref>A4053</ref><unicode>ᠠᠷᠢᠺᠢᠺᠥᠢ</unicode><transcript>arikigüi</transcript><transcript2>arigigöi</transcript2><cyrillic>архигүй</cyrillic></item>
 <item><ref>A4054</ref><unicode>ᠠᠷᠢᠺᠢᠺᠥᠶᠢᠳᠠᠺᠥ</unicode><transcript>arikigüyidekü</transcript><transcript2>arigigöyidegö</transcript2><cyrillic>архигүйдэх</cyrillic></item>
 <item><ref>A4055</ref><unicode>ᠠᠷᠢᠶᠠ</unicode><transcript>ariy-a</transcript><transcript2>ariy-a</transcript2><cyrillic>аръяа</cyrillic></item>
-<item><ref>A4056</ref><unicode>ᠠᠷᠢᠶᠠᠨ</unicode><transcript>ariyan</transcript><transcript2>ariyan</transcript2><cyrillic>арьяан</cyrillic></item>
+<item><ref>A4056</ref><unicode>ᠠᠷᠢᠶᠠᠨ</unicode><transcript>ariyan</transcript><transcript2>ariyan</transcript2><cyrillic>ариан</cyrillic></item>
 <item><ref>A4058</ref><unicode>ᠠᠷᠢᠶᠠᠬᠠᠢ</unicode><transcript>ariyaqai</transcript><transcript2>ariyagai</transcript2><cyrillic>араахай</cyrillic></item>
 <item><ref>A4057</ref><unicode>ᠠᠷᠢᠶᠠᠬᠣ</unicode><transcript>ariyaqu</transcript><transcript2>ariyago</transcript2><cyrillic>арьяах</cyrillic></item>
 <item><ref>A4058a</ref><unicode>ᠠᠷᠢᠶᠠᠬᠣ</unicode><transcript>ariyaqu</transcript><transcript2>ariyago</transcript2><cyrillic>ариах</cyrillic></item>
-<item><ref>A4059</ref><unicode>ᠠᠷᠢᠶᠠᠪᠠᠯᠣ</unicode><transcript>ariyabalu</transcript><transcript2>ariyabalo</transcript2><cyrillic>аръяабал</cyrillic></item>
+<item><ref>A4059</ref><unicode>ᠠᠷᠢᠶᠠᠪᠠᠯᠣ</unicode><transcript>ariyabalu</transcript><transcript2>ariyabalo</transcript2><cyrillic>аръяабал</cyrillic><variants><v t="cyrillic">арявал</v></variants></item>
 <item><ref>A4060</ref><unicode>ᠠᠷᠢᠶᠠᠲᠠᠨ</unicode><transcript>ariyatan</transcript><transcript2>ariyadan</transcript2><cyrillic>араатан</cyrillic></item>
-<item><ref>A4061</ref><unicode>ᠠᠷᠢᠶᠠᠲᠣ</unicode><transcript>ariyatu</transcript><transcript2>ariyado</transcript2><cyrillic>араат</cyrillic></item>
+<item><ref>A4061</ref><unicode>ᠠᠷᠢᠶᠠᠲᠣ</unicode><transcript>ariyatu</transcript><transcript2>ariyado</transcript2><cyrillic>араат</cyrillic><variants><v t="cyrillic">арьяат</v><v t="unicode">ᠠᠷᠢᠶᠠ ᠎ᠲᠤ</v></variants></item>
 <item><ref>A4062</ref><unicode>ᠠᠷᠢᠶᠠᠲᠣ</unicode><transcript>ariyadu</transcript><transcript2>ariyado</transcript2><cyrillic>ариадуу</cyrillic></item>
 <item><ref>A4063</ref><unicode>ᠠᠷᠢᠶᠠᠯ</unicode><transcript>ariyal</transcript><transcript2>ariyal</transcript2><cyrillic>арьяал</cyrillic></item>
 <item><ref>A4064</ref><unicode>ᠠᠷᠢᠶᠠᠸᠠᠷᠲᠠᠨ</unicode><transcript>ariyavartan</transcript><transcript2>ariyavardan</transcript2><cyrillic></cyrillic></item>
@@ -4645,7 +4645,7 @@
 <item><ref>A4352</ref><unicode>ᠠᠷᠳᠠᠩ</unicode><transcript>ardang</transcript><transcript2>ardang</transcript2><cyrillic>ардан</cyrillic></item>
 <item><ref>A4353</ref><unicode>ᠠᠷᠳᠠᠬ</unicode><transcript>ardaγ</transcript><transcript2>ardag</transcript2><cyrillic>ардаг</cyrillic></item>
 <item><ref>A4354</ref><unicode>ᠠᠷᠳᠠᠭ᠎ᠠ</unicode><transcript>ardaγ-a</transcript><transcript2>ardaga</transcript2><cyrillic>артаа</cyrillic></item>
-<item><ref>A4355</ref><unicode>ᠠᠷᠳᠠᠬᠬᠠᠨ</unicode><transcript>ardaqqan</transcript><transcript2>ardaggan</transcript2><cyrillic>ардагхан</cyrillic></item>
+<item><ref>A4355</ref><unicode>ᠠᠷᠳᠠᠬᠬᠠᠨ</unicode><transcript>ardaγqan</transcript><transcript2>ardaggan</transcript2><cyrillic>ардагхан</cyrillic></item>
 <item><ref>A4356</ref><unicode>ᠠᠷᠳᠠᠬᠰᠢᠬᠣ</unicode><transcript>ardaγsiqu</transcript><transcript2>ardagsigo</transcript2><cyrillic>ардагших</cyrillic></item>
 <item><ref>A4357</ref><unicode>ᠠᠷᠳᠠᠬᠰᠢᠭᠣᠯᠬᠣ</unicode><transcript>ardaγsiγulqu</transcript><transcript2>ardagsigolgo</transcript2><cyrillic>ардагшуулах</cyrillic></item>
 <item><ref>A4358</ref><unicode>ᠠᠷᠳᠠᠬᠰᠢᠴᠢᠬᠠᠬᠣ</unicode><transcript>ardaγsičiqaqu</transcript><transcript2>ardagsicigago</transcript2><cyrillic>ардагшчихах</cyrillic></item>
@@ -4657,7 +4657,7 @@
 <item><ref>A4363</ref><unicode>ᠠᠷᠲ᠋ᠧᠯᠢ</unicode><transcript>arteli</transcript><exact_transcript>artêli</exact_transcript><transcript2>ardeli</transcript2><cyrillic>артель</cyrillic></item>
 <item><ref>A4364</ref><unicode>ᠠᠷᠳᠡᠷ</unicode><transcript>arter</transcript><transcript2>arder</transcript2><cyrillic>артер</cyrillic></item>
 <item><ref>A4364a</ref><unicode>ᠠᠷᠳᠠᠷ</unicode><transcript>arder</transcript><transcript2>arder</transcript2><cyrillic>ардир</cyrillic></item>
-<item><ref>A4364b</ref><unicode>ᠠᠷᠳᠧᠷᠢ</unicode><transcript>arteri</transcript><transcript2>arderi</transcript2><cyrillic>артери</cyrillic></item>
+<item><ref>A4364b</ref><unicode>ᠠᠷᠳᠧᠷᠢ</unicode><transcript>arteri</transcript><exact_transcript>artêri</exact_transcript><transcript2>arderi</transcript2><cyrillic>артери</cyrillic></item>
 <item><ref>A4365</ref><unicode>ᠠᠷᠳᠢᠷ</unicode><transcript>ardir</transcript><transcript2>ardir</transcript2><cyrillic>ардир</cyrillic></item>
 <item><ref>A4366</ref><unicode>ᠠᠷᠲᠣ</unicode><transcript>artu</transcript><transcript2>ardo</transcript2><cyrillic>арт</cyrillic><variants><v t="unicode">ᠠᠷ ᠎ᠲᠤ</v></variants></item>
 <item><ref>A4367</ref><unicode>ᠠᠷᠲᠣᠬᠣ</unicode><transcript>artuqu</transcript><transcript2>ardogo</transcript2><cyrillic>артах</cyrillic></item>
@@ -4674,18 +4674,18 @@
 <item><ref>A4377</ref><unicode>ᠠᠷᠮᠠᠲ᠋ᠦᠷᠳᠠᠢ</unicode><transcript>armaturtai</transcript><transcript2>armadordai</transcript2><cyrillic>арматуртай</cyrillic></item>
 <item><ref>A4378</ref><unicode>ᠠᠷᠮᠠᠵᠠ</unicode><transcript>armaǰa</transcript><transcript2>armaca</transcript2><cyrillic>армаз</cyrillic></item>
 <item><ref>A4380</ref><unicode>ᠠᠷᠮᠠᠵᠣ</unicode><transcript>armaǰu</transcript><transcript2>armaco</transcript2><cyrillic>армаж</cyrillic></item>
-<item><ref>A4379</ref><unicode>ᠠᠷᠮᠧᠨᠢ</unicode><transcript>armeni</transcript><transcript2>armeni</transcript2><cyrillic>армян</cyrillic></item>
+<item><ref>A4379</ref><unicode>ᠠᠷᠮᠧᠨᠢ</unicode><transcript>armeni</transcript><exact_transcript>armêni</exact_transcript><transcript2>armeni</transcript2><cyrillic>армян</cyrillic><variants><v t="cyrillic">армяни</v></variants></item>
 <item><ref>A4381</ref><unicode>ᠠᠷᠮᠢ</unicode><transcript>armi</transcript><transcript2>armi</transcript2><cyrillic>арми</cyrillic></item>
 <item><ref>A4382</ref><unicode>ᠠᠷᠮᠢᠶᠠᠨ</unicode><transcript>armiyan</transcript><transcript2>armiyan</transcript2><cyrillic>армян</cyrillic></item>
-<item><ref>A4383</ref><unicode>ᠠᠷᠴᠠ</unicode><transcript>arča</transcript><transcript2>arca</transcript2><cyrillic>арц</cyrillic></item>
+<item><ref>A4383</ref><unicode>ᠠᠷᠴᠠ</unicode><transcript>arča</transcript><transcript2>arca</transcript2><cyrillic>арц</cyrillic><variants><v t="unicode">ᠠᠷᠴᠠᠨ</v><v t="cyrillic">арцан</v></variants></item>
 <item><ref>A4384</ref><unicode>ᠠᠷᠵᠠᠨ</unicode><transcript>arǰan</transcript><transcript2>arcan</transcript2><cyrillic>арзан</cyrillic></item>
 <item><ref>A4385</ref><unicode>ᠠᠷᠴᠠᠬ</unicode><transcript>arčaγ</transcript><transcript2>arcag</transcript2><cyrillic>арцаг</cyrillic></item>
 <item><ref>A4386</ref><unicode>ᠠᠷᠵᠠᠬ</unicode><transcript>arǰaγ</transcript><transcript2>arcag</transcript2><cyrillic>арзаг</cyrillic></item>
 <item><ref>A4387</ref><unicode>ᠠᠷᠴᠠᠭ᠎ᠠ</unicode><transcript>arčaγ-a</transcript><transcript2>arcaga</transcript2><cyrillic>арцаа</cyrillic></item>
-<item><ref>A4388</ref><unicode>ᠠᠷᠵᠠᠭ᠎ᠠ</unicode><transcript>arǰaγ-a</transcript><transcript2>arcaga</transcript2><cyrillic>арзга</cyrillic></item>
+<item><ref>A4388</ref><unicode>ᠠᠷᠵᠠᠭ᠎ᠠ</unicode><transcript>arǰaγ-a</transcript><transcript2>arcaga</transcript2><cyrillic>арзга</cyrillic><variants><v t="cyrillic">арзага</v></variants></item>
 <item><ref>A4389</ref><unicode>ᠠᠷᠴᠠᠺᠠ</unicode><transcript>arčaka</transcript><transcript2>arcaga</transcript2><cyrillic></cyrillic></item>
 <item><ref>A4390</ref><unicode>ᠠᠷᠵᠠᠭᠠᠢ</unicode><transcript>arǰaγai</transcript><transcript2>arcagai</transcript2><cyrillic>арзгай</cyrillic></item>
-<item><ref>A4391</ref><unicode>ᠠᠷᠵᠠᠭᠠᠨᠠ</unicode><transcript>arǰaγana</transcript><transcript2>arcagana</transcript2><cyrillic>арзгана</cyrillic></item>
+<item><ref>A4391</ref><unicode>ᠠᠷᠵᠠᠭᠠᠨ ᠠ</unicode><transcript>arǰaγan-a</transcript><transcript2>arcagana</transcript2><cyrillic>арзгана</cyrillic><variants><v t="unicode">ᠠᠷᠵᠠᠭᠠᠨᠠ</v></variants></item>
 <item><ref>A4392</ref><unicode>ᠠᠷᠵᠠᠭᠠᠨᠠᠬᠣ</unicode><transcript>arǰaγanaqu</transcript><transcript2>arcaganago</transcript2><cyrillic>арзганах</cyrillic></item>
 <item><ref>A4393</ref><unicode>ᠠᠷᠵᠠᠭᠠᠨᠠᠭᠣᠯᠬᠣ</unicode><transcript>arǰaγanaγulqu</transcript><transcript2>arcaganagolgo</transcript2><cyrillic>арзгануулах</cyrillic></item>
 <item><ref>A4394</ref><unicode>ᠠᠷᠵᠠᠭᠠᠨᠠᠲᠠᠯᠠ</unicode><transcript>arǰaγanatala</transcript><transcript2>arcaganadala</transcript2><cyrillic></cyrillic></item>
@@ -4736,7 +4736,7 @@
 <item><ref>A4436a</ref><unicode>ᠠᠷᠴᠢᠭ ᠠ</unicode><transcript>arčiγ-a</transcript><transcript2>arciga</transcript2><cyrillic>арчаа</cyrillic><variants><v t="unicode">ᠠᠷᠴᠢᠭᠠ</v></variants></item>
 <item><ref>A4437</ref><unicode>ᠠᠷᠴᠢᠭᠠᠷ</unicode><transcript>arčiγar</transcript><transcript2>arcigar</transcript2><cyrillic>арчгар</cyrillic></item>
 <item><ref>A4438</ref><unicode>ᠠᠷᠵᠢᠭᠠᠷ</unicode><transcript>arǰiγar</transcript><transcript2>arcigar</transcript2><cyrillic>аржгар</cyrillic></item>
-<item><ref>A4439</ref><unicode>ᠠᠷᠵᠢᠭᠠᠷᠬᠠᠨ</unicode><transcript>arǰiγarqan</transcript><transcript2>arcigargan</transcript2><cyrillic>аржгарqан</cyrillic></item>
+<item><ref>A4439</ref><unicode>ᠠᠷᠵᠢᠭᠠᠷᠬᠠᠨ</unicode><transcript>arǰiγarqan</transcript><transcript2>arcigargan</transcript2><cyrillic>аржгархан</cyrillic></item>
 <item><ref>A4440</ref><unicode>ᠠᠷᠵᠢᠭᠠᠷᠳᠠᠬᠣ</unicode><transcript>arǰiγardaqu</transcript><transcript2>arcigardago</transcript2><cyrillic>аржгардах</cyrillic></item>
 <item><ref>A4440a</ref><unicode>ᠠᠷᠴᠢᠭᠠᠷᠳᠠᠬᠣ</unicode><transcript>arčiγardaqu</transcript><transcript2>arcigardago</transcript2><cyrillic>арчгардах</cyrillic></item>
 <item><ref>A4441</ref><unicode>ᠠᠷᠵᠢᠭᠠᠷᠳᠠᠭᠣ</unicode><transcript>arǰiγardaγu</transcript><transcript2>arcigardago</transcript2><cyrillic>аржгардуу</cyrillic></item>
@@ -4769,8 +4769,8 @@
 <item><ref>A4467</ref><unicode>ᠠᠷᠴᠢᠵᠠᠭᠠᠬᠣ</unicode><transcript>arčiǰaγaqu</transcript><transcript2>arcicagago</transcript2><cyrillic>арчицгаах</cyrillic></item>
 <item><ref>A4468</ref><unicode>ᠠᠷᠴᠢᠴᠢᠬᠠᠬᠣ</unicode><transcript>arčičiqaqu</transcript><transcript2>arcicigago</transcript2><cyrillic>арччихах</cyrillic></item>
 <item><ref>A4469</ref><unicode>ᠠᠷᠴᠣᠯ</unicode><transcript>arčul</transcript><transcript2>arcol</transcript2><cyrillic></cyrillic></item>
-<item><ref>A4470</ref><unicode>ᠠᠷᠻᠧᠣᠯᠣᠺᠢ</unicode><transcript>arkeologi</transcript><transcript2>argeologi</transcript2><cyrillic>археологи</cyrillic></item>
-<item><ref>A4471</ref><unicode>ᠠᠷᠻᠧᠣᠯᠣᠺᠢᠴᠢ</unicode><transcript>arkeologiči</transcript><transcript2>argeologici</transcript2><cyrillic>археологич</cyrillic></item>
+<item><ref>A4470</ref><unicode>ᠠᠷᠻᠧᠣᠯᠣᠺᠢ</unicode><transcript>arkeologi</transcript><exact_transcript>arkêologi</exact_transcript><transcript2>argeologi</transcript2><cyrillic>археологи</cyrillic></item>
+<item><ref>A4471</ref><unicode>ᠠᠷᠻᠧᠣᠯᠣᠺᠢᠴᠢ</unicode><transcript>arkeologiči</transcript><exact_transcript>arkêologiči</exact_transcript><transcript2>argeologici</transcript2><cyrillic>археологич</cyrillic></item>
 <item><ref>A4472</ref><unicode>ᠠᠷᠻᠧᠨᠲ᠋ᠢᠠ</unicode><transcript>argentin</transcript><transcript2>argendin</transcript2><cyrillic>аргентин</cyrillic></item>
 <item><ref>A4473</ref><unicode>ᠠᠷᠺᠢ</unicode><transcript>argi</transcript><transcript2>argi</transcript2><cyrillic>арги</cyrillic></item>
 <item><ref>A4474</ref><unicode>ᠠᠷᠺᠢᠨᠢᠨ</unicode><transcript>arginin</transcript><transcript2>arginin</transcript2><cyrillic>аргинин</cyrillic></item>
@@ -4778,8 +4778,8 @@
 <item><ref>A4476</ref><unicode>ᠠᠷᠺᠢᠨᠳᠣᠬᠣ</unicode><transcript>arginduqu</transcript><transcript2>argindogo</transcript2><cyrillic></cyrillic></item>
 <item><ref>A4477</ref><unicode>ᠠᠷᠺᠢᠬᠣ</unicode><transcript>argiqu</transcript><transcript2>argigo</transcript2><cyrillic>аргих</cyrillic></item>
 <item><ref>A4478</ref><unicode>ᠠᠷᠺᠢᠪ</unicode><transcript>arkib</transcript><transcript2>argib</transcript2><cyrillic></cyrillic></item>
-<item><ref>A4478a</ref><unicode>ᠠᠷᠺᠢᠳᠧᠺᠳᠥᠷ</unicode><transcript>arkit@ektur</transcript><transcript2>argidegdor</transcript2><cyrillic>архитектур</cyrillic></item>
-<item><ref>A4478b</ref><unicode>ᠠᠷᠺᠢᠳᠧᠺᠳᠥᠷᠴᠢ</unicode><transcript>arkit@ekturči</transcript><transcript2>argidegdorci</transcript2><cyrillic>архитектурч</cyrillic></item>
+<item><ref>A4478a</ref><unicode>ᠠᠷᠺᠢᠳᠧᠺᠳᠥᠷ</unicode><transcript>arkitektur</transcript><exact_transcript>arkitêktur</exact_transcript><transcript2>argidegdor</transcript2><cyrillic>архитектур</cyrillic></item>
+<item><ref>A4478b</ref><unicode>ᠠᠷᠺᠢᠳᠧᠺᠳᠥᠷᠴᠢ</unicode><transcript>arkitekturči</transcript><exact_transcript>arkitêkturči</exact_transcript><transcript2>argidegdorci</transcript2><cyrillic>архитектурч</cyrillic></item>
 <item><ref>A4479</ref><unicode>ᠠᠷᠺᠢᠯ</unicode><transcript>argil</transcript><transcript2>argil</transcript2><cyrillic>аргил</cyrillic></item>
 <item><ref>A4480</ref><unicode>ᠠᠷᠺᠢᠯᠠᠩ</unicode><transcript>arkilang</transcript><transcript2>argilang</transcript2><cyrillic>архилан</cyrillic></item>
 <item><ref>A4481</ref><unicode>ᠠᠷᠺᠢᠯᠠᠬᠣ</unicode><transcript>arkilaqu</transcript><transcript2>argilago</transcript2><cyrillic>архилах</cyrillic></item>
@@ -71583,14 +71583,14 @@
 <item><ref>A9002</ref><unicode>ᠠᠲ᠋ᠠᠺᠯᠠᠭᠤᠯᠬᠤ</unicode><transcript>ataklagulqu</transcript><transcript2>adaglagolgo</transcript2><cyrillic>атаклуулах</cyrillic></item>
 <item><ref>A9003</ref><unicode>ᠠᠲᠤᠩ</unicode><transcript>atung</transcript><transcript2>adong</transcript2><cyrillic>атан</cyrillic></item>
 <item><ref>A9004</ref><unicode>ᠠᠲᠠᠷᠯᠠᠭᠤᠯᠬᠤ</unicode><transcript>atarlagulqu</transcript><transcript2>adarlagolgo</transcript2><cyrillic>атарлуулах</cyrillic></item>
-<item><ref>A9005</ref><unicode>ᠠᠲ᠋ᠧᠢ᠍ᠰᠮ</unicode><transcript>ateyism</transcript><transcript2>adeyism</transcript2><cyrillic>атеизм</cyrillic></item>
-<item><ref>A9006</ref><unicode>ᠠᠲ᠋ᠧᠢ᠍ᠰᠲ᠋</unicode><transcript>ateyist</transcript><transcript2>adeyisd</transcript2><cyrillic>атеист</cyrillic></item>
-<item><ref>A9007</ref><unicode>ᠠᠲ᠋ᠧᠷᠣᠮ</unicode><transcript>aterom</transcript><transcript2>aderom</transcript2><cyrillic>атером</cyrillic></item>
+<item><ref>A9005</ref><unicode>ᠠᠲ᠋ᠧᠢ᠍ᠰᠮ</unicode><transcript>ateism</transcript><exact_transcript>atêism</exact_transcript><transcript2>adeyism</transcript2><cyrillic>атеизм</cyrillic></item>
+<item><ref>A9006</ref><unicode>ᠠᠲ᠋ᠧᠢ᠍ᠰᠲ᠋</unicode><transcript>ateist</transcript><exact_transcript>atêist</exact_transcript><transcript2>adeyisd</transcript2><cyrillic>атеист</cyrillic></item>
+<item><ref>A9007</ref><unicode>ᠠᠲ᠋ᠧᠷᠣᠮ</unicode><transcript>aterom</transcript><exact_transcript>atêrom</exact_transcript><transcript2>aderom</transcript2><cyrillic>атером</cyrillic></item>
 <item><ref>A9008</ref><unicode>ᠠᠲ᠋ᠯᠠᠨ᠋ᠲ᠋</unicode><transcript>atlant</transcript><transcript2>adland</transcript2><cyrillic>атлант</cyrillic></item>
 <item><ref>A9009</ref><unicode>ᠠᠲ᠋ᠯᠠᠨ᠋ᠲ᠋ᠣᠽᠠᠸᠷ</unicode><transcript>atlantočavr</transcript><transcript2>adlandocavr</transcript2><cyrillic>атлантозавр</cyrillic></item>
-<item><ref>A9010</ref><unicode>ᠠᠲ᠋ᠯᠧᠲ᠋ᠢᠺᠴᠢ</unicode><transcript>atletikči</transcript><transcript2>adledigci</transcript2><cyrillic>атлетикч</cyrillic></item>
+<item><ref>A9010</ref><unicode>ᠠᠲ᠋ᠯᠧᠲ᠋ᠢᠺᠴᠢ</unicode><transcript>atletikči</transcript><exact_transcript>atlêtikči</exact_transcript><transcript2>adledigci</transcript2><cyrillic>атлетикч</cyrillic></item>
 <item><ref>A9011</ref><unicode>ᠠᠲᠠᠯᠠᠭᠤᠯᠬᠤ</unicode><transcript>atalagulqu</transcript><transcript2>adalagolgo</transcript2><cyrillic>атлуулах</cyrillic></item>
-<item><ref>A9012</ref><unicode>ᠠᠲ᠋ᠮᠣᠰᠹᠧᠷ</unicode><transcript>atmosper</transcript><transcript2>admosper</transcript2><cyrillic>атмосфер</cyrillic></item>
+<item><ref>A9012</ref><unicode>ᠠᠲ᠋ᠮᠣᠰᠹᠧᠷ</unicode><transcript>atmosfer</transcript><exact_transcript>atmosfêr</exact_transcript><transcript2>admosper</transcript2><cyrillic>атмосфер</cyrillic></item>
 <item><ref>A9013</ref><unicode>ᠠᠲ᠋ᠣᠮᠢᠰᠮ</unicode><transcript>atomism</transcript><transcript2>adomism</transcript2><cyrillic>атомизм</cyrillic></item>
 <item><ref>A9014</ref><unicode>ᠠᠲ᠋ᠣᠮᠨᠢᠺᠴᠢ</unicode><transcript>atomikči</transcript><transcript2>adomigci</transcript2><cyrillic>атомникч</cyrillic></item>
 <item><ref>A9015</ref><unicode>ᠠᠲ᠋ᠣᠹᠠᠨ</unicode><transcript>atopan</transcript><transcript2>adopan</transcript2><cyrillic>атофан</cyrillic></item>
@@ -71873,38 +71873,38 @@
 <item><ref>X0237</ref><unicode>ᠠᠷᠪᠦ᠋ᠰ</unicode><transcript>arbüs</transcript><transcript2>arbös</transcript2><cyrillic>арбус</cyrillic></item>
 <item><ref>X0238</ref><unicode>ᠠᠷᠪᠢᠯᠠᠵᠠᠭᠠᠬᠤ</unicode><transcript>arbilaǰaγaqu</transcript><transcript2>arbilacagago</transcript2><cyrillic>арвилцгаах</cyrillic></item>
 <item><ref>X0239</ref><unicode>ᠠᠷᠭᠢᠨᠠᠽ</unicode><transcript>arginač</transcript><transcript2>arginac</transcript2><cyrillic>аргиназ</cyrillic></item>
-<item><ref>X0240</ref><unicode>ᠠᠷᠧᠣᠮᠧᠲ᠋ᠷ</unicode><transcript>areometr</transcript><transcript2>areomedr</transcript2><cyrillic>ареометр</cyrillic></item>
-<item><ref>X0241</ref><unicode>ᠠᠷᠢᠹᠮᠣᠮᠧᠲ᠋ᠷ</unicode><transcript>arifmometr</transcript><transcript2>arifmomedr</transcript2><cyrillic>арифмометр</cyrillic></item>
+<item><ref>X0240</ref><unicode>ᠠᠷᠧᠣᠮᠧᠲ᠋ᠷ</unicode><transcript>areometr</transcript><exact_transcript>arêomêtr</exact_transcript><transcript2>areomedr</transcript2><cyrillic>ареометр</cyrillic></item>
+<item><ref>X0241</ref><unicode>ᠠᠷᠢᠹᠮᠣᠮᠧᠲ᠋ᠷ</unicode><transcript>arifmometr</transcript><exact_transcript>arifmomêtr</exact_transcript><transcript2>arifmomedr</transcript2><cyrillic>арифмометр</cyrillic></item>
 <item><ref>X0242</ref><unicode>ᠠᠷᠣᠮᠠᠲ᠋ᠢᠺ</unicode><transcript>aromatik</transcript><transcript2>aromadig</transcript2><cyrillic>ароматик</cyrillic></item>
-<item><ref>X0243</ref><unicode>ᠠᠷᠰᠧᠨᠠᠲ᠋</unicode><transcript>arsenat</transcript><transcript2>arsenad</transcript2><cyrillic>арсенат</cyrillic></item>
-<item><ref>X0244</ref><unicode>ᠠᠷᠰᠧᠨᠣᠫᠢᠷᠢᠲ᠋</unicode><transcript>arsenopirit</transcript><transcript2>arsenopirid</transcript2><cyrillic>арсенопирит</cyrillic></item>
+<item><ref>X0243</ref><unicode>ᠠᠷᠰᠧᠨᠠᠲ᠋</unicode><transcript>arsenat</transcript><exact_transcript>arsênat</exact_transcript><transcript2>arsenad</transcript2><cyrillic>арсенат</cyrillic></item>
+<item><ref>X0244</ref><unicode>ᠠᠷᠰᠧᠨᠣᠫᠢᠷᠢᠲ᠋</unicode><transcript>arsenopirit</transcript><exact_transcript>arsênopirit</exact_transcript><transcript2>arsenopirid</transcript2><cyrillic>арсенопирит</cyrillic></item>
 <item><ref>X0245</ref><unicode>ᠠᠷᠰᠢᠨ</unicode><transcript>arsin</transcript><transcript2>arsin</transcript2><cyrillic>арсин</cyrillic></item>
-<item><ref>X0246</ref><unicode>ᠠᠷᠲ᠋ᠧᠼ</unicode><transcript>arteč</transcript><transcript2>ardec</transcript2><cyrillic>артез</cyrillic></item>
+<item><ref>X0246</ref><unicode>ᠠᠷᠲ᠋ᠧᠼ</unicode><transcript>arteč</transcript><exact_transcript>artêç</exact_transcript><transcript2>ardec</transcript2><cyrillic>артез</cyrillic></item>
 <item><ref>X0247</ref><unicode>ᠠᠷᠲ᠋ᠢᠯᠯᠧᠷᠢ</unicode><transcript>artilleri</transcript><exact_transcript>artillêri</exact_transcript><transcript2>ardilleri</transcript2><cyrillic>артиллери</cyrillic></item>
-<item><ref>X0248</ref><unicode>ᠠᠷᠲ᠋ᠢᠯᠯᠧᠷᠢᠴᠢ</unicode><transcript>artilleriči</transcript><transcript2>ardillerici</transcript2><cyrillic>артиллерич(ин)</cyrillic></item>
+<item><ref>X0248</ref><unicode>ᠠᠷᠲ᠋ᠢᠯᠯᠧᠷᠢᠴᠢ</unicode><transcript>artilleriči</transcript><exact_transcript>artillêriči</exact_transcript><transcript2>ardillerici</transcript2><cyrillic>артиллерич</cyrillic><variants><v t="unicode">ᠠᠷᠲ᠋ᠢᠯᠯᠧᠷᠢᠴᠢᠨ</v><v t="cyrillic">артиллеричин</v></variants></item>
 <item><ref>X0249</ref><unicode>ᠠᠷᠲ᠋ᠷᠢᠲ᠋</unicode><transcript>artrit</transcript><transcript2>ardrid</transcript2><cyrillic>артрит</cyrillic></item>
-<item><ref>X0250</ref><unicode>ᠠᠷᠬᠧᠢ</unicode><transcript>arkei</transcript><transcript2>argei</transcript2><cyrillic>архей</cyrillic></item>
+<item><ref>X0250</ref><unicode>ᠠᠷᠬᠧᠢ</unicode><transcript>arkei</transcript><exact_transcript>arkêi</exact_transcript><transcript2>argei</transcript2><cyrillic>архей</cyrillic></item>
 <item><ref>X0251</ref><unicode>ᠠᠷᠬᠢᠸᠯᠠᠯᠴᠠᠬᠤ</unicode><transcript>arkivlalčaqu</transcript><transcript2>argivlalcago</transcript2><cyrillic>архивлалцах</cyrillic></item>
 <item><ref>X0252</ref><unicode>ᠠᠷᠬᠢᠸᠯᠠᠵᠠᠭᠠᠬᠤ</unicode><transcript>arkivlačaγaqu</transcript><transcript2>argivlacagago</transcript2><cyrillic>архивлацгаах</cyrillic></item>
 <item><ref>X0253</ref><unicode>ᠠᠷᠬᠢᠸᠴᠢ</unicode><transcript>arkivči</transcript><transcript2>argivci</transcript2><cyrillic>архивч</cyrillic></item>
 <item><ref>X0254</ref><unicode>ᠠᠷᠬᠢᠲ᠋ᠧᠺᠲ᠋ᠣᠷ</unicode><transcript>arkitektor</transcript><exact_transcript>arkitêktor</exact_transcript><transcript2>argidegdor</transcript2><cyrillic>архитектор</cyrillic></item>
-<item><ref>X0255</ref><unicode>ᠠᠷᠬᠢᠲ᠋ᠧᠺᠲ᠋ᠣᠷᠴᠢ</unicode><transcript>arkitektorči</transcript><transcript2>argidegdorci</transcript2><cyrillic>архитекторч</cyrillic></item>
+<item><ref>X0255</ref><unicode>ᠠᠷᠬᠢᠲ᠋ᠧᠺᠲ᠋ᠣᠷᠴᠢ</unicode><transcript>arkitektorči</transcript><exact_transcript>arkitêktorči</exact_transcript><transcript2>argidegdorci</transcript2><cyrillic>архитекторч</cyrillic></item>
 <item><ref>X0256</ref><unicode>ᠠᠷᠴᠢᠭᠤᠯᠴᠢ</unicode><transcript>arčiγulči</transcript><transcript2>arcigolci</transcript2><cyrillic>арчуулч</cyrillic></item>
-<item><ref>X0257</ref><unicode>ᠠᠰᠪᠧᠰᠲ᠋</unicode><transcript>asbest</transcript><transcript2>asbesd</transcript2><cyrillic>асбест</cyrillic></item>
+<item><ref>X0257</ref><unicode>ᠠᠰᠪᠧᠰᠲ᠋</unicode><transcript>asbest</transcript><exact_transcript>asbêst</exact_transcript><transcript2>asbesd</transcript2><cyrillic>асбест</cyrillic></item>
 <item><ref>X0258</ref><unicode>ᠠᠰᠺᠠᠨᠢᠳ᠋</unicode><transcript>askanid</transcript><transcript2>asganid</transcript2><cyrillic>асканид</cyrillic></item>
 <item><ref>X0259</ref><unicode>ᠠᠰᠺᠠᠷᠢᠳ᠋</unicode><transcript>askarid</transcript><transcript2>asgarid</transcript2><cyrillic>аскарид</cyrillic></item>
 <item><ref>X0260</ref><unicode>ᠠᠰᠺᠣᠷᠪᠢᠨ</unicode><transcript>askorbin</transcript><transcript2>asgorbin</transcript2><cyrillic>аскорбин</cyrillic></item>
 <item><ref>X0261</ref><unicode>ᠠᠰᠫᠢᠷᠢᠨ</unicode><transcript>aspirin</transcript><transcript2>aspirin</transcript2><cyrillic>аспирин</cyrillic></item>
-<item><ref>X0262</ref><unicode>ᠠᠰᠰᠠᠮᠪᠯᠧᠢ</unicode><transcript>assemblei</transcript><transcript2>assemblei</transcript2><cyrillic>ассамблей</cyrillic></item>
+<item><ref>X0262</ref><unicode>ᠠᠰᠰᠠᠮᠪᠯᠧᠢ</unicode><transcript>assemblei</transcript><exact_transcript>assemblêi</exact_transcript><transcript2>assemblei</transcript2><cyrillic>ассамблей</cyrillic></item>
 <item><ref>X0263</ref><unicode>ᠠᠰᠰᠢᠭᠨᠣᠸ</unicode><transcript>assignov</transcript><transcript2>assignov</transcript2><cyrillic>ассигнов</cyrillic></item>
 <item><ref>X0264</ref><unicode>ᠠᠰᠰᠢᠮᠢᠯᠶᠠᠼ</unicode><transcript>assimilyač</transcript><transcript2>assimilyac</transcript2><cyrillic>ассимиляц</cyrillic></item>
-<item><ref>X0265</ref><unicode>ᠠᠰᠰᠢᠰᠲ᠋ᠧᠨ᠋ᠲ᠋</unicode><transcript>assistent</transcript><transcript2>assisdend</transcript2><cyrillic>ассистент</cyrillic></item>
+<item><ref>X0265</ref><unicode>ᠠᠰᠰᠢᠰᠲ᠋ᠧᠨ᠋ᠲ᠋</unicode><transcript>assistent</transcript><exact_transcript>assistênt</exact_transcript><transcript2>assisdend</transcript2><cyrillic>ассистент</cyrillic></item>
 <item><ref>X0266</ref><unicode>ᠠᠰᠲ᠋ᠷᠣᠨᠣᠮᠢᠴᠢ</unicode><transcript>astronomič</transcript><transcript2>asdronomic</transcript2><cyrillic>астрономич</cyrillic><variants><v t="cyrillic">астрономч</v></variants></item>
 <item><ref>X0267</ref><unicode>ᠠᠰᠲ᠋ᠷᠣᠰᠺᠣᠫ</unicode><transcript>astroskop</transcript><transcript2>asdrosgop</transcript2><cyrillic>астроскоп</cyrillic></item>
 <item><ref>X0268</ref><unicode>ᠠᠰᠲ᠋ᠷᠣᠹᠢᠽᠢᠺ</unicode><transcript>astrofičik</transcript><transcript2>asdroficig</transcript2><cyrillic>астрофизик</cyrillic></item>
 <item><ref>X0269</ref><unicode>ᠠᠰᠹᠠᠯᠢᠲ᠋ᠯᠠᠬᠤ</unicode><transcript>asfalitlaqu</transcript><transcript2>asfalidlago</transcript2><cyrillic>асфальтлах</cyrillic></item>
 <item><ref>X0270</ref><unicode>ᠠᠰᠹᠠᠯᠢᠲ᠋ᠯᠠᠭᠤᠯᠬᠤ</unicode><transcript>asfalitlaγulqu</transcript><transcript2>asfalidlagolgo</transcript2><cyrillic>асфальтлуулах</cyrillic></item>
-<item><ref>X0271</ref><unicode>ᠠᠰᠹᠠᠯᠢᠲ᠋ᠣᠪᠧᠲ᠋ᠣᠨ</unicode><transcript>asfalitobeton</transcript><transcript2>asfalidobedon</transcript2><cyrillic>асфальтобетон</cyrillic></item>
+<item><ref>X0271</ref><unicode>ᠠᠰᠹᠠᠯᠢᠲ᠋ᠣᠪᠧᠲ᠋ᠣᠨ</unicode><transcript>asfalitobeton</transcript><exact_transcript>asfalitobêton</exact_transcript><transcript2>asfalidobedon</transcript2><cyrillic>асфальтобетон</cyrillic></item>
 <item><ref>X0272</ref><unicode>ᠠᠲ᠋ᠠᠺ</unicode><transcript>atak</transcript><transcript2>adag</transcript2><cyrillic>атак</cyrillic></item>
 <item><ref>X0273</ref><unicode>ᠠᠲ᠋ᠣᠹᠠᠨ</unicode><transcript>atofan</transcript><transcript2>adofan</transcript2><cyrillic>атофан</cyrillic></item>
 <item><ref>X0274</ref><unicode>ᠠᠼᠧᠲ᠋ᠠᠯᠢ</unicode><transcript>ačetali</transcript><transcript2>acedali</transcript2><cyrillic>ацеталь</cyrillic></item>

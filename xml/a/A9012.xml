@@ -1,8 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A9012">
   <head>
     <unicode>ᠠᠲ᠋ᠮᠣᠰᠹᠧᠷ</unicode>
-    <transcript>atmosper</transcript>
+    <transcript>atmosfer</transcript>
+    <exact_transcript>atmosfêr</exact_transcript>
     <transcript2>admosper</transcript2>
     <cyrillic>атмосфер</cyrillic>
   </head>

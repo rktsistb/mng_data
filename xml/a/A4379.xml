@@ -3,9 +3,11 @@
   <head>
     <unicode>ᠠᠷᠮᠧᠨᠢ</unicode>
     <transcript>armeni</transcript>
+    <exact_transcript>armêni</exact_transcript>
     <transcript2>armeni</transcript2>
     <cyrillic>армян</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>A4382</ref>
   </see_also>
   <entries>
@@ -31,6 +33,13 @@
       <cyrillic>АРМЯНЫ</cyrillic>
       <definition>армян–ы харьяал., армянский; армяны хөөрөгт цуур хөгжим. парказбук.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Chinese</dico>
+      <unicode>ᠠᠷᠮᠧᠨᠢᠶ᠎ᠠ</unicode>
+      <cyrillic>Армяни</cyrillic>
+      <definition>〔名〕①亚美尼亚；②亚美尼亚人.</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>
