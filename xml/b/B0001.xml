@@ -9,9 +9,6 @@
   <derivatives>
     <ref>B0322</ref>
   </derivatives>
-  <variants>
-    <variant type="cyrillic">баа</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,27 +22,27 @@
         <example>
           <unicode>ᠠᠯᠢ ᠪᠠ</unicode>
           <transcript>ali --</transcript>
-          <definition> same as aliba.</definition>
+          <definition>same as aliba.</definition>
         </example>
         <example>
           <unicode>ᠶᠠᠭᠤ ᠪᠠ ᠺᠡᠯᠡᠭᠰᠡᠨ ᠦᠭᠡᠢ ᠠᠮᠤᠢ</unicode>
           <transcript>jaγu -- kelegsen ygei amui</transcript>
-          <definition> [He] has not said anything.</definition>
+          <definition>[He] has not said anything.</definition>
         </example>
         <example>
           <unicode>ᠶᠠᠮᠪᠠᠷ ᠪᠠ ᠠᠮᠢᠲᠠᠨ</unicode>
           <transcript>jambar -- amitan</transcript>
-          <definition> No matter what living being, any being.</definition>
+          <definition>No matter what living being, any being.</definition>
         </example>
         <example>
           <unicode>ᠶᠠᠮᠪᠠᠷ ᠪᠠ ᠦᠭᠡ</unicode>
           <transcript>jambar -- yge</transcript>
-          <definition> Any word(s].</definition>
+          <definition>Any word(s].</definition>
         </example>
         <example>
           <unicode>ᠺᠡᠨ ᠪᠠ</unicode>
           <transcript>ken --</transcript>
-          <definition> Whoever.</definition>
+          <definition>Whoever.</definition>
         </example>
       </examples>
     </entry_item>
@@ -61,17 +58,17 @@
         <example>
           <unicode>ᠠᠳᠠᠯᠢ ᠪᠠ ᠠᠳᠠᠯᠢ ᠦᠭᠡᠢ</unicode>
           <transcript>adali -- adali ygei</transcript>
-          <definition> Similarities and dissimilarities.</definition>
+          <definition>Similarities and dissimilarities.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠠ ᠪᠠ ᠪᠢᠴᠢᠭ ᠢᠶᠡᠷ</unicode>
           <transcript>ama -- bicig ijer</transcript>
-          <definition> Orally and in writing.</definition>
+          <definition>Orally and in writing.</definition>
         </example>
         <example>
           <unicode>ᠡᠳᠦᠷ ᠪᠠ ᠰᠥᠨᠢ</unicode>
           <transcript>edyr -- söni</transcript>
-          <definition> Day and night.</definition>
+          <definition>Day and night.</definition>
         </example>
       </examples>
     </entry_item>
@@ -87,7 +84,7 @@
         <example>
           <unicode>ᠪᠠ ᠪᠦᠷᠢᠨ</unicode>
           <transcript>-- byrin</transcript>
-          <definition> We all, all of us.</definition>
+          <definition>We all, all of us.</definition>
         </example>
       </examples>
     </entry_item>
@@ -254,7 +251,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>ба</cyrillic>
-      <definition>1. lit und
+      <definition>1. lit und&#13;
 2. alt exklusiver Pl: ~ бүрэн wir alle</definition>
       <page>39</page>
     </entry_item>

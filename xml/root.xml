@@ -26605,7 +26605,7 @@
 <item><ref>ZQ0067</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гуугар</cyrillic></item>
 <item><ref>ZQ0068</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гуухайх</cyrillic></item>
 <item><ref>ZQ0069</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гухрах</cyrillic></item>
-<item><ref>B0001</ref><unicode>ᠪᠠ</unicode><transcript>ba</transcript><transcript2>ba</transcript2><cyrillic>ба</cyrillic></item>
+<item><ref>B0001</ref><unicode>ᠪᠠ</unicode><transcript>ba</transcript><transcript2>ba</transcript2><cyrillic>ба</cyrillic><variants><v t="cyrillic">баа</v></variants></item>
 <item><ref>B0002</ref><unicode>ᠫᠠ</unicode><transcript>pa</transcript><transcript2>pa</transcript2><cyrillic>паа</cyrillic></item>
 <item><ref>B0003</ref><unicode>ᠪᠠᠢ</unicode><transcript>bai</transcript><transcript2>bai</transcript2><cyrillic>бай</cyrillic></item>
 <item><ref>B0004</ref><unicode>ᠫᠠᠢ</unicode><transcript>pai</transcript><transcript2>pai</transcript2><cyrillic>пай</cyrillic></item>
@@ -26752,8 +26752,8 @@
 <item><ref>B0123</ref><unicode>ᠪᠠᠭᠠᠭᠣᠷ</unicode><transcript>baγaγur</transcript><transcript2>bagagor</transcript2><cyrillic>баагуур</cyrillic></item>
 <item><ref>B0124</ref><unicode>ᠪᠠᠭᠠᠬᠰᠢᠬ</unicode><transcript>baγaγsiγ</transcript><transcript2>bagagsig</transcript2><cyrillic></cyrillic></item>
 <item><ref>B0125</ref><unicode>ᠪᠠᠭᠠᠪᠠᠭᠠᠢ</unicode><transcript>baγabaγai</transcript><transcript2>bagabagai</transcript2><cyrillic>баавгай</cyrillic></item>
-<item><ref>B0126</ref><unicode>ᠪᠠᠭᠠᠪᠠᠭᠠᠶᠢᠴᠢᠯᠠᠬᠣ</unicode><transcript>baγabaγayičilaqu</transcript><transcript2>bagabagayicilago</transcript2><cyrillic>баахвгайчлах</cyrillic></item>
-<item><ref>B0127</ref><unicode>ᠪᠠᠭᠠᠪᠠᠭᠠᠶᠢᠴᠢᠯᠠᠭᠣᠯᠬᠣ</unicode><transcript>baγabaγayičilaγulqu</transcript><transcript2>bagabagayicilagolgo</transcript2><cyrillic>баахвгайчлуулах</cyrillic></item>
+<item><ref>B0126</ref><unicode>ᠪᠠᠭᠠᠪᠠᠭᠠᠶᠢᠴᠢᠯᠠᠬᠣ</unicode><transcript>baγabaγayičilaqu</transcript><transcript2>bagabagayicilago</transcript2><cyrillic>баавгайчлах</cyrillic></item>
+<item><ref>B0127</ref><unicode>ᠪᠠᠭᠠᠪᠠᠭᠠᠶᠢᠴᠢᠯᠠᠭᠣᠯᠬᠣ</unicode><transcript>baγabaγayičilaγulqu</transcript><transcript2>bagabagayicilagolgo</transcript2><cyrillic>баавгайчлуулах</cyrillic></item>
 <item><ref>B0127a</ref><unicode>ᠪᠠᠭᠠᠪᠠᠭᠠᠷᠳᠠᠬᠣ</unicode><transcript>baγabaγardaqu</transcript><transcript2>bagabagardago</transcript2><cyrillic>багвагардах</cyrillic></item>
 <item><ref>B0128</ref><unicode>ᠪᠠᠭᠠᠪᠣᠷ</unicode><transcript>baγabur</transcript><transcript2>bagabor</transcript2><cyrillic>баавар</cyrillic></item>
 <item><ref>B0129</ref><unicode>ᠪᠠᠭᠠᠪᠲᠣᠷ</unicode><transcript>baγabtur</transcript><transcript2>bagabdor</transcript2><cyrillic>багавтар</cyrillic></item>
@@ -26788,7 +26788,7 @@
 <item><ref>B0158</ref><unicode>ᠪᠠᠭᠠᠰᠴᠢᠬᠣ</unicode><transcript>baγasčiqu</transcript><transcript2>bagascigo</transcript2><cyrillic>багасчих</cyrillic></item>
 <item><ref>B0159</ref><unicode>ᠪᠠᠬᠠᠲᠠᠢ</unicode><transcript>baqatai</transcript><transcript2>bagadai</transcript2><cyrillic>бахтай</cyrillic></item>
 <item><ref>B0160</ref><unicode>ᠪᠠᠭᠠᠳᠠᠢ</unicode><transcript>baγadai</transcript><transcript2>bagadai</transcript2><cyrillic>баадай</cyrillic></item>
-<item><ref>B0161</ref><unicode>ᠪᠠᠭᠠᠲᠠᠢ</unicode><transcript>baγatai</transcript><transcript2>bagadai</transcript2><cyrillic>багатай</cyrillic></item>
+<item><ref>B0161</ref><unicode>ᠪᠠᠭᠠᠲᠠᠢ</unicode><transcript>baγatai</transcript><transcript2>bagadai</transcript2><cyrillic>багатай</cyrillic><variants><v t="cyrillic">баатай</v></variants></item>
 <item><ref>B0162</ref><unicode>ᠫᠠᠭᠠᠳᠠᠭ᠎ᠠ</unicode><transcript>paγadaγ-a</transcript><transcript2>pagadaga</transcript2><cyrillic>паадга</cyrillic></item>
 <item><ref>B0163</ref><unicode>ᠫᠠᠭᠠᠳᠠᠭᠠᠨᠠᠬᠣ</unicode><transcript>paγadaγanaqu</transcript><transcript2>pagadaganago</transcript2><cyrillic>паадганах</cyrillic></item>
 <item><ref>B0164</ref><unicode>ᠫᠠᠭᠠᠳᠠᠭᠠᠨᠠᠭᠣᠯᠬᠣ</unicode><transcript>paγadaγanaγulqu</transcript><transcript2>pagadaganagolgo</transcript2><cyrillic>паадгануулах</cyrillic></item>
@@ -26891,9 +26891,9 @@
 <item><ref>B0252a</ref><unicode>ᠪᠠᠭᠠᠺᠢᠮᠠ</unicode><transcript>baγagim-a</transcript><transcript2>bagagim-a</transcript2><cyrillic>баагим</cyrillic></item>
 <item><ref>B0253</ref><unicode>ᠪᠠᠭᠠᠺᠢᠴᠢᠬᠠᠬᠣ</unicode><transcript>baγagičiqaqu</transcript><transcript2>bagagicigago</transcript2><cyrillic>баагичихах</cyrillic></item>
 <item><ref>B0254</ref><unicode>ᠪᠠᠬᠠᠷ</unicode><transcript>baqar</transcript><transcript2>bagar</transcript2><cyrillic>бахар</cyrillic></item>
-<item><ref>B0255</ref><unicode>ᠪᠠᠭᠠᠷ</unicode><transcript>baγar</transcript><transcript2>bagar</transcript2><cyrillic>багар</cyrillic></item>
+<item><ref>B0255</ref><unicode>ᠪᠠᠭᠠᠷ</unicode><transcript>baγar</transcript><transcript2>bagar</transcript2><cyrillic>багар</cyrillic><variants><v t="cyrillic">баар</v><v t="cyrillic">баарн</v></variants></item>
 <item><ref>B0256</ref><unicode>ᠪᠠᠭᠠᠷᠠᠣ</unicode><transcript>baγarau</transcript><transcript2>bagarao</transcript2><cyrillic>бааруу</cyrillic></item>
-<item><ref>B0257</ref><unicode>ᠪᠠᠭᠠᠷᠠᠩ</unicode><transcript>baγarang</transcript><transcript2>bagarang</transcript2><cyrillic>бааран</cyrillic></item>
+<item><ref>B0257</ref><unicode>ᠪᠠᠭᠠᠷᠠᠩ</unicode><transcript>baγarang</transcript><transcript2>bagarang</transcript2><cyrillic>бааран</cyrillic><variants><v t="cyrillic">бааранг</v></variants></item>
 <item><ref>B0258</ref><unicode>ᠪᠠᠭᠠᠷᠠᠬ</unicode><transcript>baγaraγ</transcript><transcript2>bagarag</transcript2><cyrillic>баараг</cyrillic></item>
 <item><ref>B0259</ref><unicode>ᠪᠠᠭᠠᠷᠠᠭ᠎ᠠ</unicode><transcript>baγaraγ-a</transcript><transcript2>bagaraga</transcript2><cyrillic>баараа</cyrillic></item>
 <item><ref>B0259a</ref><unicode>ᠪᠠᠭᠠᠷᠠᠭᠠᠨᠠᠬᠣ</unicode><transcript>baγaraγanaqu</transcript><transcript2>bagaraganago</transcript2><cyrillic>баарганах</cyrillic></item>
@@ -27174,7 +27174,7 @@
 <item><ref>B0491a</ref><unicode>ᠪᠠᠬᠴᠠᠯᠠᠯ</unicode><transcript>baγčalal</transcript><transcript2>bagcalal</transcript2><cyrillic>багцлал</cyrillic></item>
 <item><ref>B0491b</ref><unicode>ᠪᠠᠬᠵᠠᠮ</unicode><transcript>baγǰam</transcript><transcript2>bagcam</transcript2><cyrillic>багзам</cyrillic></item>
 <item><ref>B0492</ref><unicode>ᠪᠠᠬᠵᠠᠶᠢᠬᠣ</unicode><transcript>baγǰayiqu</transcript><transcript2>bagcayigo</transcript2><cyrillic>багзайх</cyrillic></item>
-<item><ref>B0493</ref><unicode>ᠪᠠᠪᠠ</unicode><transcript>baba</transcript><transcript2>baba</transcript2><cyrillic>бааваа</cyrillic></item>
+<item><ref>B0493</ref><unicode>ᠪᠠᠪᠠ</unicode><transcript>baba</transcript><transcript2>baba</transcript2><cyrillic>бааваа</cyrillic><variants><v t="cyrillic">баабаа</v></variants></item>
 <item><ref>B0494</ref><unicode>ᠪᠠᠪᠠᠢ</unicode><transcript>babai</transcript><transcript2>babai</transcript2><cyrillic>баавай</cyrillic></item>
 <item><ref>B0495</ref><unicode>ᠪᠠᠪᠠᠨᠠᠬ</unicode><transcript>babanaγ</transcript><transcript2>babanag</transcript2><cyrillic>бавнаг</cyrillic></item>
 <item><ref>B0496</ref><unicode>ᠪᠠᠪᠠᠨᠠᠭ᠎ᠠ</unicode><transcript>babanaγ-a</transcript><transcript2>babanaga</transcript2><cyrillic>бавнаа</cyrillic></item>
@@ -27182,11 +27182,11 @@
 <item><ref>B0498</ref><unicode>ᠪᠠᠪᠠᠨᠠᠭᠣᠯᠬᠣ</unicode><transcript>babanaγulqu</transcript><transcript2>babanagolgo</transcript2><cyrillic>бавнуулах</cyrillic></item>
 <item><ref>B0498a</ref><unicode>ᠪᠠᠪᠠᠨᠠᠭᠣᠷ</unicode><transcript>babanaγur</transcript><transcript2>babanagor</transcript2><cyrillic>бавнуур</cyrillic></item>
 <item><ref>B0499</ref><unicode>ᠪᠠᠪᠠᠨᠠᠯᠳᠣᠬᠣ</unicode><transcript>babanalduqu</transcript><transcript2>babanaldogo</transcript2><cyrillic>бавналдах</cyrillic></item>
-<item><ref>B0500</ref><unicode>ᠪᠠᠪᠠᠩ</unicode><transcript>babang</transcript><transcript2>babang</transcript2><cyrillic>баван</cyrillic></item>
-<item><ref>B0501</ref><unicode>ᠪᠠᠪᠠᠬ</unicode><transcript>babaγ</transcript><transcript2>babag</transcript2><cyrillic>бавга</cyrillic></item>
+<item><ref>B0500</ref><unicode>ᠪᠠᠪᠠᠩ</unicode><transcript>babang</transcript><transcript2>babang</transcript2><cyrillic>баван</cyrillic><variants><v t="cyrillic">баванг</v></variants></item>
+<item><ref>B0501</ref><unicode>ᠪᠠᠪᠠᠬ</unicode><transcript>babaγ</transcript><transcript2>babag</transcript2><cyrillic>бавга</cyrillic><variants><v t="cyrillic">баваг</v></variants></item>
 <item><ref>B0502</ref><unicode>ᠪᠠᠪᠠᠭᠠᠢ</unicode><transcript>babaγai</transcript><transcript2>babagai</transcript2><cyrillic>баавгай</cyrillic></item>
 <item><ref>B0503</ref><unicode>ᠪᠠᠪᠠᠭᠠᠨᠠᠬᠣ</unicode><transcript>babaγanaqu</transcript><transcript2>babaganago</transcript2><cyrillic>бавганах</cyrillic></item>
-<item><ref>B0504</ref><unicode>ᠪᠠᠪᠠᠭᠠᠨᠠᠭᠣᠯᠬᠣ</unicode><transcript>babaγanaγulqu</transcript><transcript2>babaganagolgo</transcript2><cyrillic>бавгануулах</cyrillic></item>
+<item><ref>B0504</ref><unicode>ᠪᠠᠪᠠᠭᠠᠨᠠᠭᠣᠯᠬᠣ</unicode><transcript>babaγanaγulqu</transcript><transcript2>babaganagolgo</transcript2><cyrillic>бавгануулах</cyrillic><variants><v t="cyrillic">бавагнуулах</v></variants></item>
 <item><ref>B0505</ref><unicode>ᠪᠠᠪᠠᠭᠠᠷ</unicode><transcript>babaγar</transcript><transcript2>babagar</transcript2><cyrillic>бавгар</cyrillic></item>
 <item><ref>B0506</ref><unicode>ᠪᠠᠪᠠᠭᠠᠷᠬᠠᠨ</unicode><transcript>babaγarqan</transcript><transcript2>babagargan</transcript2><cyrillic>бавгархан</cyrillic></item>
 <item><ref>B0507</ref><unicode>ᠪᠠᠪᠠᠭᠠᠷᠳᠠᠭᠣ</unicode><transcript>babaγardaγu</transcript><transcript2>babagardago</transcript2><cyrillic>бавгардуу</cyrillic></item>
@@ -28080,7 +28080,7 @@
 <item><ref>B1300</ref><unicode>ᠪᠠᠶᠢᠷᠢᠯᠳᠣᠬᠣ</unicode><transcript>bayirilduqu</transcript><transcript2>bayirildogo</transcript2><cyrillic></cyrillic></item>
 <item><ref>B1301</ref><unicode>ᠪᠠᠶᠢᠷᠢᠺᠥᠢ</unicode><transcript>bayirigüi</transcript><transcript2>bayirigöi</transcript2><cyrillic>байргүй</cyrillic></item>
 <item><ref>B1302</ref><unicode>ᠪᠠᠶᠢᠷᠢᠺᠥᠶᠢᠳᠠᠺᠥ</unicode><transcript>bayirigüyidekü</transcript><transcript2>bayirigöyidegö</transcript2><cyrillic>байргүйдэх</cyrillic></item>
-<item><ref>B1303</ref><unicode>ᠪᠠᠶᠣᠣ</unicode><transcript>bayou</transcript><transcript2>bayoo</transcript2><cyrillic>бааюу</cyrillic></item>
+<item><ref>B1303</ref><unicode>ᠪᠠᠶᠣᠣ</unicode><transcript>bayou</transcript><transcript2>bayoo</transcript2><cyrillic>бааюу</cyrillic><variants><v t="cyrillic">бааюун</v></variants></item>
 <item><ref>B1303a</ref><unicode>ᠪᠠᠶᠣᠬᠠᠢ</unicode><transcript>bayuqai</transcript><transcript2>bayogai</transcript2><cyrillic>баюухай</cyrillic></item>
 <item><ref>B1303b</ref><unicode>ᠪᠠᠶᠣᠮᠠᠷᠠᠬ</unicode><transcript>bayumaraγ</transcript><transcript2>bayomarag</transcript2><cyrillic>баюумараг</cyrillic></item>
 <item><ref>B1304</ref><unicode>ᠪᠠᠷ</unicode><transcript>bar</transcript><transcript2>bar</transcript2><cyrillic>бар</cyrillic></item>

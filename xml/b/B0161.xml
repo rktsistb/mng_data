@@ -6,17 +6,14 @@
     <transcript2>bagadai</transcript2>
     <cyrillic>багатай</cyrillic>
   </head>
-  <derivatives>
-    <ref>B0332</ref>
-  </derivatives>
   <see_also>
     <ref>B0160</ref>
     <ref>X0496</ref>
     <ref>B0159</ref>
   </see_also>
-  <variants>
-    <variant type="cyrillic">баатай</variant>
-  </variants>
+  <derivatives>
+    <ref>B0332</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -30,17 +27,17 @@
         <example>
           <unicode>ᠠᠰᠢᠬ ᠪᠠᠭᠠᠲᠠᠢ</unicode>
           <transcript>asiγ --</transcript>
-          <definition> Yielding or having little profit or gain.</definition>
+          <definition>Yielding or having little profit or gain.</definition>
         </example>
         <example>
           <unicode>ᠪᠦᠲᠦᠭᠡᠮᠵᠢ ᠪᠠᠭᠠᠲᠠᠢ</unicode>
           <transcript>bytygemzi --</transcript>
-          <definition> Yielding poor results'; unsuccessful.</definition>
+          <definition>Yielding poor results'; unsuccessful.</definition>
         </example>
         <example>
           <unicode>ᠴᠢᠳᠠᠯ ᠪᠠᠭᠠᠲᠠᠢ</unicode>
           <transcript>cidal - -</transcript>
-          <definition> Of little power or ability.</definition>
+          <definition>Of little power or ability.</definition>
         </example>
       </examples>
     </entry_item>
