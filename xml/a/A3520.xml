@@ -10,9 +10,6 @@
     <ref>A3521</ref>
     <ref>A3524</ref>
   </derivatives>
-  <variants>
-    <variant type="cyrillic">аяадах</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -26,7 +23,7 @@
         <example>
           <unicode>ᠠᠶᠠᠳᠠᠨ ᠳᠠᠷᠠᠯᠳᠤᠭᠴᠢ</unicode>
           <transcript>--n daγalduγci</transcript>
-          <definition> Fellow traveler, fellow passenger; conciliator (polit.).</definition>
+          <definition>Fellow traveler, fellow passenger; conciliator (polit.).</definition>
         </example>
       </examples>
     </entry_item>
@@ -109,7 +106,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>аядах</cyrillic>
-      <definition>1. ruhig werden, sich beruhigen
+      <definition>1. ruhig werden, sich beruhigen&#13;
 2. sich anpassen (an -д); аядан дагалдагч Gefolgsmann m, Vasall m; Versöhnler m; аядан дагалдах Gefolgschaft leisten (jmdm. -д)</definition>
       <page>39</page>
     </entry_item>

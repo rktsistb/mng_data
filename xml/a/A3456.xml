@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A3456">
   <head>
     <unicode>ᠠᠭᠢᠶ᠎ᠠ</unicode>
@@ -9,9 +9,6 @@
   <see_also>
     <ref>A3457</ref>
   </see_also>
-  <variants>
-    <variant type="cyrillic">ахиа</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Kowalewski</dico>

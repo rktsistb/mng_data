@@ -5,9 +5,25 @@
     <transcript>ayumasiq</transcript>
     <transcript2>ayomasig</transcript2>
     <cyrillic>аймшиг</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>A3755</ref>
-  
     <ref>A3805</ref>
   </see_also>
+  <entries>
+    <entry_item>
+      <dico>Chinese</dico>
+      <unicode>ᠠᠶᠤᠮᠰᠢᠭ</unicode>
+      <cyrillic>аюумшиг</cyrillic>
+      <definition>〔名〕恐惧，害怕，惊慌.</definition>
+      <page>98</page>
+    </entry_item>
+    <entry_item>
+      <dico>Chinese</dico>
+      <unicode>ᠠᠶᠤᠮᠰᠢᠭ᠎ᠦᠭᠡᠢ</unicode>
+      <cyrillic>аюумшиггүй</cyrillic>
+      <definition>〔形〕无畏的，大胆的，勇敢的.</definition>
+      <page>98</page>
+    </entry_item>
+  </entries>
 </entry>

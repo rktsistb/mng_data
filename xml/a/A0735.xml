@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="A0735">
   <head>
     <unicode>ᠠᠬᠣ</unicode>
@@ -6,17 +6,13 @@
     <transcript2>ago</transcript2>
     <cyrillic>аах</cyrillic>
   </head>
+  <see_also>
+    <ref>A0736</ref>
+  </see_also>
   <derivatives>
     <ref>A0869</ref>
     <ref>A1163</ref>
   </derivatives>
-  <see_also>
-    <ref>A0736</ref>
-  </see_also>
-  <variants>
-    <variant type="cyrillic">аху</variant>
-    <variant type="cyrillic">ахуу</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -29,47 +25,47 @@
         <example>
           <unicode>ᠠᠵᠢ</unicode>
           <transcript>--zi</transcript>
-          <definition> Past tense used instead of azuγu (q. v. ).</definition>
+          <definition>Past tense used instead of azuγu (q. v. ).</definition>
         </example>
         <example>
           <unicode>ᠪᠢ ᠡᠨᠡ ᠭᠠᠵᠠᠷ ᠠᠰᠤᠭᠠᠢ</unicode>
-          <transcript>bi ene γazar - -suγai </transcript>
+          <transcript>bi ene γazar - -suγai</transcript>
           <definition>Let me stay at this place</definition>
         </example>
         <example>
           <unicode>ᠪᠤᠢ ᠠᠮᠤᠢ</unicode>
           <transcript>bui --mui</transcript>
-          <definition> There is.</definition>
+          <definition>There is.</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠯᠢᠶᠡᠨ ᠠᠭᠰᠠᠭᠠᠷ ᠡᠳᠦᠷ ᠤᠪᠠᠳᠠ</unicode>
           <transcript>kylijen --γsaγar edyr udaba</transcript>
-          <definition> [I] have been waiting for many days.</definition>
+          <definition>[I] have been waiting for many days.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠶᠢᠨ ᠰᠠᠭᠠᠲᠠᠵᠤ ᠠᠮᠤᠢ ᠤᠤ</unicode>
           <transcript>sain saγatazu --mui uu?</transcript>
-          <definition> How are you?. lit,: are you living well ?.)</definition>
+          <definition>How are you?. lit,: are you living well ?.)</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠭᠦᠨ ᠤ ᠠᠭᠰᠠᠨ ᠭᠠᠵᠠᠷ</unicode>
           <transcript>tegyn y --γsan γazar</transcript>
-          <definition> The place where he had been.</definition>
+          <definition>The place where he had been.</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠶᠢᠨ ᠠᠬᠤᠯ᠎ᠠ</unicode>
           <transcript>tein --xul-a</transcript>
-          <definition> If it is or were so.</definition>
+          <definition>If it is or were so.</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠨᠳᠡ ᠠᠲᠤᠭᠠᠢ</unicode>
           <transcript>tende --tuγai</transcript>
-          <definition> [Let him] be there !.</definition>
+          <definition>[Let him] be there !.</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠷᠡ ᠣᠷᠤᠵᠤ ᠢᠷᠡᠺᠦᠢ ᠳᠦ ᠪᠢ ᠰᠠᠭᠤᠵᠤ ᠠᠪᠠᠢ</unicode>
           <transcript>tere oruzu irekyi dy bi saγuzu --bai</transcript>
-          <definition> When he came in I was sitting.</definition>
+          <definition>When he came in I was sitting.</definition>
         </example>
       </examples>
     </entry_item>
@@ -77,18 +73,18 @@
       <dico>Lessing</dico>
       <unicode>ᠠᠬᠣ</unicode>
       <transcript>AXU</transcript>
-      <definition> T. gnas pa; S. sthā-, sthiti. To abide in.</definition>
+      <definition>T. gnas pa; S. sthā-, sthiti. To abide in.</definition>
       <page>1162</page>
       <examples>
         <example>
           <unicode>ᠠᠬᠤ ᠶᠣᠰᠤᠨ</unicode>
-          <transcript>-- josun; </transcript>
+          <transcript>-- josun;</transcript>
           <definition>T. gnas lugs. Natural state or condition</definition>
         </example>
         <example>
           <unicode>ᠪᠤᠷᠬᠠᠨ ᠤ ᠨᠣᠮ ᠳ᠋‍‍ᠤ‍ᠷ ᠠᠬᠤ</unicode>
           <transcript>burxan u nom dur --;</transcript>
-          <definition> T. sangs rgyas kyi chos la gnas pa. To stand or abide in teachings of the Bu.</definition>
+          <definition>T. sangs rgyas kyi chos la gnas pa. To stand or abide in teachings of the Bu.</definition>
         </example>
       </examples>
     </entry_item>

@@ -738,7 +738,7 @@
 <item><ref>A0683</ref><unicode>ᠠᠭᠠᠬᠢᠮᠠ</unicode><transcript>aγagim-a</transcript><transcript2>agagim-a</transcript2><cyrillic>аагим</cyrillic></item>
 <item><ref>A0683a</ref><unicode>ᠠᠺᠠᠶᠠᠳ</unicode><transcript>akayad</transcript><transcript2>agayad</transcript2><cyrillic></cyrillic></item>
 <item><ref>A0684</ref><unicode>ᠠᠬᠠᠢᠢᠳᠠᠨ</unicode><transcript>aqayitan</transcript><transcript2>agayidan</transcript2><cyrillic>ахайтан</cyrillic></item>
-<item><ref>A0685</ref><unicode>ᠠᠬᠠᠷ</unicode><transcript>aqar</transcript><transcript2>agar</transcript2><cyrillic>аахар</cyrillic></item>
+<item><ref>A0685</ref><unicode>ᠠᠬᠠᠷ</unicode><transcript>aqar</transcript><transcript2>agar</transcript2><cyrillic>аахар</cyrillic><variants><v t="cyrillic">ахар</v></variants></item>
 <item><ref>A0686</ref><unicode>ᠠᠭᠠᠷ</unicode><transcript>aγar</transcript><transcript2>agar</transcript2><cyrillic>агаар</cyrillic></item>
 <item><ref>A0686a</ref><unicode>ᠠᠭᠠᠷᠠᠤ</unicode><transcript>aγarau</transcript><transcript2>agarao</transcript2><cyrillic>ааруу</cyrillic></item>
 <item><ref>A0686b</ref><unicode>ᠠᠺᠠᠷᠠᠨ</unicode><transcript>akaran</transcript><transcript2>agaran</transcript2><cyrillic></cyrillic></item>
@@ -799,7 +799,7 @@
 <item><ref>A0733</ref><unicode>ᠠᠭᠠᠷᠭᠥᠶᠢ᠍ᠳᠥᠭᠥ</unicode><transcript>aγargüyitükü</transcript><transcript2>agargöyidögö</transcript2><cyrillic>агааргүйтэх</cyrillic></item>
 <item><ref>A0733a</ref><unicode>ᠠᠭᠠᠷᠭᠥᠶᠢ᠍ᠵᠢᠭᠥᠯᠭᠥ</unicode><transcript>aγargüyiǰigülkü</transcript><transcript2>agargöyicigölgö</transcript2><cyrillic>агааргүйжүүлэх</cyrillic></item>
 <item><ref>A0734</ref><unicode>ᠠᠭᠠᠧᠠ</unicode><transcript>aγava</transcript><transcript2>agava</transcript2><cyrillic>агава</cyrillic></item>
-<item><ref>A0735</ref><unicode>ᠠᠬᠣ</unicode><transcript>aqu</transcript><transcript2>ago</transcript2><cyrillic>аах</cyrillic></item>
+<item><ref>A0735</ref><unicode>ᠠᠬᠣ</unicode><transcript>aqu</transcript><transcript2>ago</transcript2><cyrillic>аах</cyrillic><variants><v t="cyrillic">аху</v><v t="cyrillic">ахуу</v></variants></item>
 <item><ref>A0736</ref><unicode>ᠠᠭᠤ</unicode><transcript>aγu</transcript><transcript2>ago</transcript2><cyrillic>аагуу</cyrillic></item>
 <item><ref>A0737</ref><unicode>ᠠᠭᠤᠢ</unicode><transcript>aγui</transcript><transcript2>agoi</transcript2><cyrillic>агуй</cyrillic></item>
 <item><ref>A0738</ref><unicode>ᠠᠬᠤᠢ</unicode><transcript>aqui</transcript><transcript2>agoi</transcript2><cyrillic>ахуй</cyrillic></item>
@@ -2319,7 +2319,7 @@
 <item><ref>A2145</ref><unicode>ᠠᠲᠣᠯᠳᠠᠬᠣ</unicode><transcript>atuldaqu</transcript><transcript2>adoldago</transcript2><cyrillic>аталдах</cyrillic></item>
 <item><ref>A2146</ref><unicode>ᠠᠲᠣᠯᠳᠣᠬᠣ</unicode><transcript>atulduqu</transcript><transcript2>adoldogo</transcript2><cyrillic>аталдах</cyrillic></item>
 <item><ref>A2147</ref><unicode>ᠠᠲᠣᠯᠳᠣᠭᠣᠯᠬᠣ</unicode><transcript>atulduγulqu</transcript><transcript2>adoldogolgo</transcript2><cyrillic>аталдуулах</cyrillic></item>
-<item><ref>A2148</ref><unicode>ᠠᠲᠣᠯᠴᠠᠬᠣ</unicode><transcript>atulčaqu</transcript><transcript2>adolcago</transcript2><cyrillic>аталцах</cyrillic></item>
+<item><ref>A2148</ref><unicode>ᠠᠲᠣᠯᠴᠠᠬᠣ</unicode><transcript>atulčaqu</transcript><transcript2>adolcago</transcript2><cyrillic>аталцах</cyrillic><variants><v t="cyrillic">атуулцах</v></variants></item>
 <item><ref>A2149</ref><unicode>ᠠᠲᠣᠯᠵᠠᠬᠣ</unicode><transcript>atulǰaqu</transcript><transcript2>adolcago</transcript2><cyrillic>аталзах</cyrillic><variants><v t="cyrillic">атилзах</v></variants></item>
 <item><ref>A2150</ref><unicode>ᠠᠲᠣᠯᠵᠠᠭᠣᠯᠬᠣ</unicode><transcript>atulǰaγulqu</transcript><transcript2>adolcagolgo</transcript2><cyrillic>аталзуулах</cyrillic></item>
 <item><ref>A2151</ref><unicode>ᠠᠲᠣᠯᠵᠠᠭᠣᠷ</unicode><transcript>atulǰaγur</transcript><transcript2>adolcagor</transcript2><cyrillic>атилзуур</cyrillic></item>
@@ -2343,12 +2343,12 @@
 <item><ref>A2169</ref><unicode>ᠠᠲᠣᠷᠢᠯᠳᠣᠭᠣᠯᠬᠣ</unicode><transcript>aturilduγulqu</transcript><transcript2>adorildogolgo</transcript2><cyrillic>атиралдуулах</cyrillic></item>
 <item><ref>A2170</ref><unicode>ᠠᠲᠣᠷᠢᠮᠠᠯ</unicode><transcript>aturimal</transcript><transcript2>adorimal</transcript2><cyrillic>атирмал</cyrillic></item>
 <item><ref>A2171</ref><unicode>ᠠᠲᠣᠷᠢᠴᠢᠬᠠᠬᠣ</unicode><transcript>aturičiqaqu</transcript><transcript2>adoricigago</transcript2><cyrillic>атирчихах</cyrillic></item>
-<item><ref>A2172</ref><unicode>ᠠᠳᠣᠷᠢᠶ᠎ᠠ</unicode><transcript>aturiy-a</transcript><transcript2>adoriy-a</transcript2><cyrillic>атираа</cyrillic></item>
+<item><ref>A2172</ref><unicode>ᠠᠳᠣᠷᠢᠶ᠎ᠠ</unicode><transcript>aturiy-a</transcript><transcript2>adoriy-a</transcript2><cyrillic>атираа</cyrillic><variants><v t="cyrillic">атриа</v></variants></item>
 <item><ref>A2172a</ref><unicode>ᠠᠲᠣᠷᠢᠶᠠᠰᠢᠬᠣ</unicode><transcript>aturiyasiqu</transcript><transcript2>adoriyasigo</transcript2><cyrillic>атирааших</cyrillic></item>
 <item><ref>A2173</ref><unicode>ᠠᠲᠣᠷᠢᠶᠠᠰᠢᠯ</unicode><transcript>aturiyasil</transcript><transcript2>adoriyasil</transcript2><cyrillic>атираашил</cyrillic></item>
 <item><ref>A2174</ref><unicode>ᠠᠲᠣᠷᠢᠶᠠᠰᠣ</unicode><transcript>aturiyasu</transcript><transcript2>adoriyaso</transcript2><cyrillic>атираас</cyrillic></item>
 <item><ref>A2175</ref><unicode>ᠠᠲᠣᠷᠢᠶᠠᠲᠠᠢ</unicode><transcript>aturiyatai</transcript><transcript2>adoriyadai</transcript2><cyrillic>атираатай</cyrillic></item>
-<item><ref>A2176</ref><unicode>ᠠᠲᠣᠷᠢᠶᠠᠲᠣ</unicode><transcript>aturiyatu</transcript><transcript2>adoriyado</transcript2><cyrillic>атираат</cyrillic></item>
+<item><ref>A2176</ref><unicode>ᠠᠲᠣᠷᠢᠶᠠᠲᠣ</unicode><transcript>aturiyatu</transcript><transcript2>adoriyado</transcript2><cyrillic>атираат</cyrillic><variants><v t="cyrillic">атриат</v></variants></item>
 <item><ref>A2177</ref><unicode>ᠠᠲᠣᠷᠢᠶᠠᠲᠣᠬᠣ</unicode><transcript>aturiyatuqu</transcript><transcript2>adoriyadogo</transcript2><cyrillic>атираатах</cyrillic></item>
 <item><ref>A2178</ref><unicode>ᠠᠲᠣᠷᠢᠶᠠᠲᠣᠭᠣᠯᠬᠣ</unicode><transcript>aturiyatuγulqu</transcript><transcript2>adoriyadogolgo</transcript2><cyrillic>атираатуулах</cyrillic></item>
 <item><ref>A2179</ref><unicode>ᠠᠲᠣᠷᠢᠶᠠᠲᠣᠯ</unicode><transcript>aturiyatul</transcript><transcript2>adoriyadol</transcript2><cyrillic>атираатал</cyrillic></item>
@@ -3526,7 +3526,7 @@
 <item><ref>A3275</ref><unicode>ᠠᠴᠢᠯᠠᠯᠲᠣ</unicode><transcript>ačilaltu</transcript><transcript2>acilaldo</transcript2><cyrillic>ачлалт</cyrillic></item>
 <item><ref>A3276</ref><unicode>ᠠᠴᠢᠯᠠᠮᠠᠲᠠᠭᠠᠢ</unicode><transcript>ačilamataγai</transcript><transcript2>acilamadagai</transcript2><cyrillic>ачламтгай</cyrillic></item>
 <item><ref>A3277</ref><unicode>ᠠᠴᠢᠯᠠᠮᠵᠢ</unicode><transcript>ačilamǰi</transcript><transcript2>acilamci</transcript2><cyrillic>ачламж</cyrillic></item>
-<item><ref>A3278</ref><unicode>ᠠᠴᠢᠯᠭ᠎ᠠ</unicode><transcript>ačilγ-a</transcript><transcript2>acilga</transcript2><cyrillic>ачилга</cyrillic></item>
+<item><ref>A3278</ref><unicode>ᠠᠴᠢᠯᠭ᠎ᠠ</unicode><transcript>ačilγ-a</transcript><transcript2>acilga</transcript2><cyrillic>ачилга</cyrillic><variants><v t="unicode">ᠠᠴᠢᠯᠭᠠ</v><v t="unicode">ᠠᠴᠢᠯᠭᠠᠨ</v><v t="cyrillic">ачлага</v></variants></item>
 <item><ref>A3279</ref><unicode>ᠠᠵᠢᠯᠪᠣᠷᠢ</unicode><transcript>aǰilburi</transcript><transcript2>acilbori</transcript2><cyrillic>ажилбар</cyrillic></item>
 <item><ref>A3280</ref><unicode>ᠠᠵᠢᠯᠪᠣᠷᠢᠯᠠᠬᠣ</unicode><transcript>aǰilburilaqu</transcript><transcript2>acilborilago</transcript2><cyrillic>ажилбарлах</cyrillic></item>
 <item><ref>A3281</ref><unicode>ᠠᠵᠢᠯᠰᠠᠬ</unicode><transcript>aǰilsaγ</transcript><transcript2>acilsag</transcript2><cyrillic>ажилсаг</cyrillic></item>
@@ -3612,7 +3612,7 @@
 <item><ref>A3359</ref><unicode>ᠠᠴᠢᠶᠠᠯᠠᠵᠠᠭᠠᠬᠣ</unicode><transcript>ačiyalaǰaγaqu</transcript><transcript2>aciyalacagago</transcript2><cyrillic>ачаалцгаах</cyrillic></item>
 <item><ref>A3360</ref><unicode>ᠠᠵᠢᠶᠠᠮ</unicode><transcript>aǰiyam</transcript><transcript2>aciyam</transcript2><cyrillic>ажаам</cyrillic></item>
 <item><ref>A3361</ref><unicode>ᠠᠵᠢᠶᠠᠮᠣ</unicode><transcript>aǰiyamu</transcript><transcript2>aciyamo</transcript2><cyrillic>ажаамуу</cyrillic><variants><v t="cyrillic">ажъяамуу</v></variants></item>
-<item><ref>A3362</ref><unicode>ᠠᠴᠢᠶᠠᠴᠢ</unicode><transcript>ačiyači</transcript><transcript2>aciyaci</transcript2><cyrillic>ацаач</cyrillic></item>
+<item><ref>A3362</ref><unicode>ᠠᠴᠢᠶᠠᠴᠢ</unicode><transcript>ačiyači</transcript><transcript2>aciyaci</transcript2><cyrillic>ачаач</cyrillic><variants><v t="unicode">ᠠᠴᠢᠶᠠᠴᠢᠨ</v><v t="cyrillic">ачаачин</v></variants></item>
 <item><ref>A3363</ref><unicode>ᠠᠵᠢᠶᠠᠷᠠᠭᠠᠴᠢ</unicode><transcript>aǰiyaraγači</transcript><transcript2>aciyaragaci</transcript2><cyrillic>ажаараач</cyrillic></item>
 <item><ref>A3364</ref><unicode>ᠠᠵᠢᠶᠠᠷᠠᠬᠣ</unicode><transcript>aǰiyaraqu</transcript><transcript2>aciyarago</transcript2><cyrillic>ажаарах</cyrillic></item>
 <item><ref>A3365</ref><unicode>ᠠᠵᠢᠶᠠᠷᠠᠭᠣᠯᠬᠣ</unicode><transcript>aǰiyaraγulqu</transcript><transcript2>aciyaragolgo</transcript2><cyrillic>ажааруулах</cyrillic></item>
@@ -3670,10 +3670,10 @@
 <item><ref>A3428a</ref><unicode>ᠠᠺᠢᠨᠴᠠᠷ</unicode><transcript>aginčar</transcript><transcript2>agincar</transcript2><cyrillic>агинцар</cyrillic></item>
 <item><ref>A3429</ref><unicode>ᠠᠺᠢᠬᠣ</unicode><transcript>agiqu</transcript><transcript2>agigo</transcript2><cyrillic>агих</cyrillic></item>
 <item><ref>A3430</ref><unicode>ᠠᠺᠢᠬᠣ</unicode><transcript>akiqu</transcript><transcript2>agigo</transcript2><cyrillic>ахих</cyrillic></item>
-<item><ref>A3431</ref><unicode>ᠠᠺᠢᠭᠣ</unicode><transcript>akiγu</transcript><transcript2>agigo</transcript2><cyrillic>ахиу</cyrillic></item>
+<item><ref>A3431</ref><unicode>ᠠᠺᠢᠭᠣ</unicode><transcript>akiγu</transcript><transcript2>agigo</transcript2><cyrillic>ахиу</cyrillic><variants><v t="cyrillic">ахигуу</v></variants></item>
 <item><ref>A3432</ref><unicode>ᠠᠺᠢᠭᠣᠬᠠᠨ</unicode><transcript>akiγuqan</transcript><transcript2>agigogan</transcript2><cyrillic>ахиухан</cyrillic></item>
 <item><ref>A3433</ref><unicode>ᠠᠺᠢᠭᠣᠯᠬᠣ</unicode><transcript>akiγulqu</transcript><transcript2>agigolgo</transcript2><cyrillic>ахиулах</cyrillic></item>
-<item><ref>A3434</ref><unicode>ᠠᠺᠢᠬᠯᠠᠬᠣ</unicode><transcript>akiγlaqu</transcript><transcript2>agiglago</transcript2><cyrillic>аахиглах</cyrillic></item>
+<item><ref>A3434</ref><unicode>ᠠᠺᠢᠬᠯᠠᠬᠣ</unicode><transcript>akiγlaqu</transcript><transcript2>agiglago</transcript2><cyrillic>аахиглах</cyrillic><variants><v t="cyrillic">ахиглах</v></variants></item>
 <item><ref>A3435</ref><unicode>ᠠᠺᠢᠬᠴᠢ</unicode><transcript>akiγči</transcript><transcript2>agigci</transcript2><cyrillic>ахигч</cyrillic></item>
 <item><ref>A3436</ref><unicode>ᠠᠭᠢᠲ᠋ᠠᠲ᠋ᠥᠷ</unicode><transcript>agitator</transcript><transcript2>agidador</transcript2><cyrillic>агитатор</cyrillic></item>
 <item><ref>A3437</ref><unicode>ᠠᠭᠢᠲ᠋ᠠᠴᠠ</unicode><transcript>agitača</transcript><transcript2>agidaca</transcript2><cyrillic>агитац</cyrillic></item>
@@ -3698,7 +3698,7 @@
 <item><ref>A3453</ref><unicode>ᠠᠺᠢᠴᠠᠺᠥᠢ</unicode><transcript>akičagüi</transcript><transcript2>agicagöi</transcript2><cyrillic>ахицгүй</cyrillic></item>
 <item><ref>A3454</ref><unicode>ᠠᠭᠢᠴᠠᠭᠥᠶᠢ᠍ᠭᠡᠨ</unicode><transcript>akičagüyiken</transcript><transcript2>agicagöyigen</transcript2><cyrillic>ахицгүйхэн</cyrillic></item>
 <item><ref>A3455</ref><unicode>ᠠᠺᠢᠴᠢᠬᠠᠬᠣ</unicode><transcript>akičiqaqu</transcript><transcript2>agicigago</transcript2><cyrillic>ахчихах</cyrillic></item>
-<item><ref>A3456</ref><unicode>ᠠᠭᠢᠶ᠎ᠠ</unicode><transcript>akiy-a</transcript><transcript2>agiy-a</transcript2><cyrillic>аахиа</cyrillic></item>
+<item><ref>A3456</ref><unicode>ᠠᠭᠢᠶ᠎ᠠ</unicode><transcript>akiy-a</transcript><transcript2>agiy-a</transcript2><cyrillic>аахиа</cyrillic><variants><v t="cyrillic">ахиа</v></variants></item>
 <item><ref>A3457</ref><unicode>ᠠᠭᠢᠶ᠎ᠠ</unicode><transcript>agiy-a</transcript><transcript2>agiy-a</transcript2><cyrillic>агиа</cyrillic></item>
 <item><ref>A3458</ref><unicode>ᠠᠺᠢᠶᠠᠳ</unicode><transcript>akiyad</transcript><transcript2>agiyad</transcript2><cyrillic>ахиад</cyrillic></item>
 <item><ref>A3459</ref><unicode>ᠠᠺᠢᠶᠠᠳᠬᠠᠨ</unicode><transcript>akiyadqan</transcript><transcript2>agiyadgan</transcript2><cyrillic>ахиадхан</cyrillic></item>
@@ -3712,7 +3712,7 @@
 <item><ref>A3464c</ref><unicode>ᠠᠺᠢᠷᠠᠭᠣᠳᠠᠬᠣ</unicode><transcript>agiraγudaqu</transcript><transcript2>agiragodago</transcript2><cyrillic>агируудах</cyrillic></item>
 <item><ref>A3465</ref><unicode>ᠠᠺᠢᠷᠠᠭᠣᠯᠬᠣ</unicode><transcript>agiraγulqu</transcript><transcript2>agiragolgo</transcript2><cyrillic>агируулах</cyrillic></item>
 <item><ref>A3466</ref><unicode>ᠠᠭᠢᠷᠠᠮ᠎ᠠ</unicode><transcript>agiram-a</transcript><transcript2>agiram-a</transcript2><cyrillic>агирам</cyrillic></item>
-<item><ref>A3476</ref><unicode>ᠠᠶ᠎ᠠ</unicode><transcript>ay-a</transcript><transcript2>ay-a</transcript2><cyrillic>ая</cyrillic></item>
+<item><ref>A3476</ref><unicode>ᠠᠶ᠎ᠠ</unicode><transcript>ay-a</transcript><transcript2>ay-a</transcript2><cyrillic>ая</cyrillic><variants><v t="cyrillic">аяа</v></variants></item>
 <item><ref>A3477</ref><unicode>ᠠᠶᠠᠨ</unicode><transcript>ayan</transcript><transcript2>ayan</transcript2><cyrillic>аян</cyrillic></item>
 <item><ref>A3478</ref><unicode>ᠠᠶᠠᠨ᠎ᠠ</unicode><transcript>ayan-a</transcript><transcript2>ayana</transcript2><cyrillic></cyrillic><variants><v t="unicode">ᠠᠶᠠᠨᠠ</v></variants></item>
 <item><ref>A3479</ref><unicode>ᠠᠶᠠᠨᠰᠢᠬᠣ</unicode><transcript>ayansiqu</transcript><transcript2>ayansigo</transcript2><cyrillic>аянших</cyrillic></item>
@@ -3731,7 +3731,7 @@
 <item><ref>A3491</ref><unicode>ᠠᠶᠠᠭᠠᠲᠠᠢ</unicode><transcript>ayaγatai</transcript><transcript2>ayagadai</transcript2><cyrillic>аягатай</cyrillic></item>
 <item><ref>A3492</ref><unicode>ᠠᠶᠠᠭᠠᠲᠣ</unicode><transcript>ayaγatu</transcript><transcript2>ayagado</transcript2><cyrillic>аягат</cyrillic></item>
 <item><ref>A3493</ref><unicode>ᠠᠶᠠᠭᠠᠯᠠᠬᠣ</unicode><transcript>ayaγalaqu</transcript><transcript2>ayagalago</transcript2><cyrillic>аягалах</cyrillic></item>
-<item><ref>A3494</ref><unicode>ᠠᠶᠠᠭᠠᠯᠠᠭᠣᠯᠬᠣ</unicode><transcript>ayaγalaγulqu</transcript><transcript2>ayagalagolgo</transcript2><cyrillic>аяглуулах</cyrillic></item>
+<item><ref>A3494</ref><unicode>ᠠᠶᠠᠭᠠᠯᠠᠭᠣᠯᠬᠣ</unicode><transcript>ayaγalaγulqu</transcript><transcript2>ayagalagolgo</transcript2><cyrillic>аягалуулах</cyrillic><variants><v t="cyrillic">аяглуулах</v></variants></item>
 <item><ref>A3495</ref><unicode>ᠠᠶᠠᠭᠠᠯᠠᠬᠳᠠᠬᠣ</unicode><transcript>ayaγalaγdaqu</transcript><transcript2>ayagalagdago</transcript2><cyrillic>аягалагдах</cyrillic></item>
 <item><ref>A3496</ref><unicode>ᠠᠶᠠᠭᠠᠯᠠᠯᠴᠠᠬᠣ</unicode><transcript>ayaγalalčaqu</transcript><transcript2>ayagalalcago</transcript2><cyrillic>аягалалцах</cyrillic></item>
 <item><ref>A3497</ref><unicode>ᠠᠶᠠᠭᠠᠯᠠᠴᠠᠭᠠᠬᠣ</unicode><transcript>ayaγalačaγaqu</transcript><transcript2>ayagalacagago</transcript2><cyrillic>аягалцгаах</cyrillic></item>
@@ -3757,7 +3757,7 @@
 <item><ref>A3517</ref><unicode>ᠠᠶᠠᠰᠯᠢᠬ</unicode><transcript>ayasliγ</transcript><transcript2>ayaslig</transcript2><cyrillic>аяслаг</cyrillic></item>
 <item><ref>A3518</ref><unicode>ᠠᠶᠠᠲᠠᠢ</unicode><transcript>ayatai</transcript><transcript2>ayadai</transcript2><cyrillic>аятай</cyrillic></item>
 <item><ref>A3519</ref><unicode>ᠠᠶᠠᠳᠠᠭᠠᠬᠣ</unicode><transcript>ayadaγaqu</transcript><transcript2>ayadagago</transcript2><cyrillic>аядаах</cyrillic></item>
-<item><ref>A3520</ref><unicode>ᠠᠶᠠᠳᠠᠬᠣ</unicode><transcript>ayadaqu</transcript><transcript2>ayadago</transcript2><cyrillic>аядах</cyrillic></item>
+<item><ref>A3520</ref><unicode>ᠠᠶᠠᠳᠠᠬᠣ</unicode><transcript>ayadaqu</transcript><transcript2>ayadago</transcript2><cyrillic>аядах</cyrillic><variants><v t="cyrillic">аяадах</v></variants></item>
 <item><ref>A3521</ref><unicode>ᠠᠶᠠᠳᠠᠭᠣᠯᠬᠣ</unicode><transcript>ayadaγulqu</transcript><transcript2>ayadagolgo</transcript2><cyrillic>аядуулах</cyrillic></item>
 <item><ref>A3524</ref><unicode>ᠠᠶᠠᠳᠠᠭᠣᠯᠬᠣ</unicode><transcript>ayadaγulqu</transcript><transcript2>ayadagolgo</transcript2><cyrillic>аядуулах</cyrillic></item>
 <item><ref>A3522</ref><unicode>ᠠᠶᠠᠳᠠᠭᠣ</unicode><transcript>ayadaγu</transcript><transcript2>ayadago</transcript2><cyrillic>аядуу</cyrillic></item>
@@ -4000,7 +4000,7 @@
 <item><ref>A3745</ref><unicode>ᠠᠶᠣᠩᠭᠠᠯᠠᠬᠣ</unicode><transcript>ayungγalaqu</transcript><transcript2>ayonggalago</transcript2><cyrillic>аянгалах</cyrillic></item>
 <item><ref>A3746</ref><unicode>ᠠᠶᠣᠩᠭᠠᠯᠠᠬᠣᠢ</unicode><transcript>ayungγalaqui</transcript><transcript2>ayonggalagoi</transcript2><cyrillic></cyrillic></item>
 <item><ref>A3747</ref><unicode>ᠠᠶᠣᠩᠭᠣᠷᠢ</unicode><transcript>ayungγuri</transcript><transcript2>ayonggori</transcript2><cyrillic>айгуур</cyrillic></item>
-<item><ref>A3748</ref><unicode>ᠠᠶᠣᠬᠣ</unicode><transcript>ayuqu</transcript><transcript2>ayogo</transcript2><cyrillic>айх</cyrillic></item>
+<item><ref>A3748</ref><unicode>ᠠᠶᠣᠬᠣ</unicode><transcript>ayuqu</transcript><transcript2>ayogo</transcript2><cyrillic>айх</cyrillic><variants><v t="cyrillic">аюух</v></variants></item>
 <item><ref>A3749</ref><unicode>ᠠᠶᠣᠬᠣᠪᠲᠣᠷ</unicode><transcript>ayuqubtur</transcript><transcript2>ayogobdor</transcript2><cyrillic>айхавтар</cyrillic></item>
 <item><ref>A3750</ref><unicode>ᠠᠶᠣᠬᠣᠲᠣᠷ</unicode><transcript>ayuqutur</transcript><transcript2>ayogodor</transcript2><cyrillic>айхтар</cyrillic></item>
 <item><ref>A3751</ref><unicode>ᠠᠶᠣᠭᠣᠯ</unicode><transcript>ayuγul</transcript><transcript2>ayogol</transcript2><cyrillic></cyrillic></item>
@@ -4025,7 +4025,7 @@
 <item><ref>A3769</ref><unicode>ᠠᠶᠣᠯᠠᠬᠣ</unicode><transcript>ayulaqu</transcript><transcript2>ayolago</transcript2><cyrillic>аюулах</cyrillic></item>
 <item><ref>A3770</ref><unicode>ᠠᠶᠣᠯᠢᠬᠠᠢ</unicode><transcript>ayuliqai</transcript><transcript2>ayoligai</transcript2><cyrillic>аюулхай</cyrillic></item>
 <item><ref>A3771</ref><unicode>ᠠᠶᠣᠯᠭᠠᠭᠠᠴᠢ</unicode><transcript>ayulγaγači</transcript><transcript2>ayolgagaci</transcript2><cyrillic>айлгаач</cyrillic></item>
-<item><ref>A3772</ref><unicode>ᠠᠶᠣᠯᠭᠠᠬᠣ</unicode><transcript>ayulγaqu</transcript><transcript2>ayolgago</transcript2><cyrillic>айлгах</cyrillic></item>
+<item><ref>A3772</ref><unicode>ᠠᠶᠣᠯᠭᠠᠬᠣ</unicode><transcript>ayulγaqu</transcript><transcript2>ayolgago</transcript2><cyrillic>айлгах</cyrillic><variants><v t="cyrillic">аюулгах</v></variants></item>
 <item><ref>A3773</ref><unicode>ᠠᠶᠣᠯᠭᠠᠭᠣᠷ</unicode><transcript>ayulγaγur</transcript><transcript2>ayolgagor</transcript2><cyrillic>айлгуур</cyrillic></item>
 <item><ref>A3774</ref><unicode>ᠠᠶᠣᠯᠭᠠᠭᠣᠷᠲᠠᠢ</unicode><transcript>ayulγaγurtai</transcript><transcript2>ayolgagordai</transcript2><cyrillic>айлгууртай</cyrillic></item>
 <item><ref>A3775</ref><unicode>ᠠᠶᠣᠯᠭᠠᠭᠣᠷᠴᠢ</unicode><transcript>ayulγaγurči</transcript><transcript2>ayolgagorci</transcript2><cyrillic>айлгуурч</cyrillic></item>
@@ -4047,7 +4047,7 @@
 <item><ref>A3789</ref><unicode>ᠠᠶᠣᠮᠠᠬᠠᠶᠢᠰᠢᠬ</unicode><transcript>ayumaqayisiγ</transcript><transcript2>ayomagayisig</transcript2><cyrillic>аймхайшиг</cyrillic></item>
 <item><ref>A3790</ref><unicode>ᠠᠶᠣᠮᠠᠬᠠᠶᠢᠳᠠᠭᠣ</unicode><transcript>ayumaqayidaγu</transcript><transcript2>ayomagayidago</transcript2><cyrillic>аймхайдуу</cyrillic></item>
 <item><ref>A3791</ref><unicode>ᠠᠶᠣᠮᠠᠬᠣ</unicode><transcript>ayumaqu</transcript><transcript2>ayomago</transcript2><cyrillic>аймах</cyrillic></item>
-<item><ref>A3792</ref><unicode>ᠠᠶᠣᠮᠠᠰᠢᠬ</unicode><transcript>ayumasiγ</transcript><transcript2>ayomasig</transcript2><cyrillic>аймшиг</cyrillic></item>
+<item><ref>A3792</ref><unicode>ᠠᠶᠣᠮᠠᠰᠢᠬ</unicode><transcript>ayumasiq</transcript><transcript2>ayomasig</transcript2><cyrillic>аймшиг</cyrillic></item>
 <item><ref>A3793</ref><unicode>ᠠᠶᠣᠮᠠᠰᠢᠬᠲᠠᠢ</unicode><transcript>ayumasiγtai</transcript><transcript2>ayomasigdai</transcript2><cyrillic>аймшигтай</cyrillic></item>
 <item><ref>A3794</ref><unicode>ᠠᠶᠣᠮᠠᠰᠢᠬᠲᠣ</unicode><transcript>ayumasiγtu</transcript><transcript2>ayomasigdo</transcript2><cyrillic>аймшигт</cyrillic></item>
 <item><ref>A3795</ref><unicode>ᠠᠶᠣᠮᠠᠲᠠᠭᠠᠢ</unicode><transcript>ayumataγai</transcript><transcript2>ayomadagai</transcript2><cyrillic>аймтгай</cyrillic></item>
@@ -4062,8 +4062,8 @@
 <item><ref>A3804</ref><unicode>ᠠᠶᠣᠮᠬᠠᠢ</unicode><transcript>ayumqai</transcript><transcript2>ayomgai</transcript2><cyrillic>аймхай</cyrillic></item>
 <item><ref>A3805</ref><unicode>ᠠᠶᠣᠮᠰᠢᠬ</unicode><transcript>ayumsiγ</transcript><transcript2>ayomsig</transcript2><cyrillic>аймшиг</cyrillic></item>
 <item><ref>A3806</ref><unicode>ᠠᠶᠣᠮᠰᠢᠬᠣ</unicode><transcript>ayumsiqu</transcript><transcript2>ayomsigo</transcript2><cyrillic>аймших</cyrillic></item>
-<item><ref>A3807</ref><unicode>ᠠᠶᠣᠮᠰᠢᠬᠲᠠᠢ</unicode><transcript>ayumsiγtai</transcript><transcript2>ayomsigdai</transcript2><cyrillic>аймшигтай</cyrillic><variants><v t="unicode">ᠠᠶᠤᠮᠰᠢᠭ ᠎ᠲᠠᠢ</v></variants></item>
-<item><ref>A3808</ref><unicode>ᠠᠶᠣᠮᠰᠢᠬᠲᠣ</unicode><transcript>ayumsiγtu</transcript><transcript2>ayomsigdo</transcript2><cyrillic>аймшигт</cyrillic><variants><v t="unicode">ᠠᠶᠤᠮᠰᠢᠭ ᠎ᠲᠤ</v></variants></item>
+<item><ref>A3807</ref><unicode>ᠠᠶᠣᠮᠰᠢᠬᠲᠠᠢ</unicode><transcript>ayumsiγtai</transcript><transcript2>ayomsigdai</transcript2><cyrillic>аймшигтай</cyrillic><variants><v t="unicode">ᠠᠶᠤᠮᠰᠢᠭ ᠎ᠲᠠᠢ</v><v t="cyrillic">аюумшигтай</v></variants></item>
+<item><ref>A3808</ref><unicode>ᠠᠶᠣᠮᠰᠢᠬᠲᠣ</unicode><transcript>ayumsiγtu</transcript><transcript2>ayomsigdo</transcript2><cyrillic>аймшигт</cyrillic><variants><v t="unicode">ᠠᠶᠤᠮᠰᠢᠭ ᠎ᠲᠤ</v><v t="cyrillic">аюумшигт</v></variants></item>
 <item><ref>A3809</ref><unicode>ᠠᠶᠣᠮᠲᠠᠭᠠᠢ</unicode><transcript>ayumtaγai</transcript><transcript2>ayomdagai</transcript2><cyrillic>аюумтгай</cyrillic></item>
 <item><ref>A3810</ref><unicode>ᠠᠶᠣᠴᠠᠭᠠᠬᠣ</unicode><transcript>ayučaγaqu</transcript><transcript2>ayocagago</transcript2><cyrillic>айцгаах</cyrillic></item>
 <item><ref>A3811</ref><unicode>ᠠᠶᠣᠴᠢᠬᠬᠠᠣ</unicode><transcript>ayučiqqau</transcript><transcript2>ayociggao</transcript2><cyrillic>айчихах</cyrillic></item>
@@ -4907,8 +4907,8 @@
 <item><ref>ZA089</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>атилдах</cyrillic></item>
 <item><ref>ZA090</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>ахайлах</cyrillic></item>
 <item><ref>ZA091</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>ахарших</cyrillic></item>
-<item><ref>ZA092</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>ацетон</cyrillic></item>
-<item><ref>ZA093</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>ацетондох</cyrillic></item>
+<item><ref>ZA092</ref><unicode></unicode><transcript>ačeton</transcript><exact_transcript>açêton</exact_transcript><transcript2></transcript2><cyrillic>ацетон</cyrillic></item>
+<item><ref>ZA093</ref><unicode></unicode><transcript>ačetondaqu</transcript><exact_transcript>açêtondaqu</exact_transcript><transcript2></transcript2><cyrillic>ацетондох</cyrillic></item>
 <item><ref>ZA094</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>ачинцар</cyrillic></item>
 <item><ref>ZA095</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>аягүйтэх</cyrillic></item>
 <item><ref>ZA096</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>аянширах</cyrillic></item>
@@ -71593,15 +71593,15 @@
 <item><ref>A9012</ref><unicode>ᠠᠲ᠋ᠮᠣᠰᠹᠧᠷ</unicode><transcript>atmosfer</transcript><exact_transcript>atmosfêr</exact_transcript><transcript2>admosper</transcript2><cyrillic>атмосфер</cyrillic></item>
 <item><ref>A9013</ref><unicode>ᠠᠲ᠋ᠣᠮᠢᠰᠮ</unicode><transcript>atomism</transcript><transcript2>adomism</transcript2><cyrillic>атомизм</cyrillic></item>
 <item><ref>A9014</ref><unicode>ᠠᠲ᠋ᠣᠮᠨᠢᠺᠴᠢ</unicode><transcript>atomikči</transcript><transcript2>adomigci</transcript2><cyrillic>атомникч</cyrillic></item>
-<item><ref>A9015</ref><unicode>ᠠᠲ᠋ᠣᠹᠠᠨ</unicode><transcript>atopan</transcript><transcript2>adopan</transcript2><cyrillic>атофан</cyrillic></item>
+<item><ref>A9015</ref><unicode>ᠠᠲ᠋ᠣᠹᠠᠨ</unicode><transcript>atofan</transcript><transcript2>adopan</transcript2><cyrillic>атофан</cyrillic></item>
 <item><ref>A9016</ref><unicode>ᠠᠲ᠋ᠷᠣᠫᠢᠨ</unicode><transcript>atropin</transcript><transcript2>adropin</transcript2><cyrillic>атропин</cyrillic></item>
 <item><ref>A9017</ref><unicode>ᠠᠲ᠋ᠲ᠋ᠠᠺᠣᠯᠢᠲ᠋</unicode><transcript>attakolit</transcript><transcript2>addagolid</transcript2><cyrillic>аттаколит</cyrillic></item>
 <item><ref>A9018</ref><unicode>ᠠᠲ᠋ᠲ᠋ᠧᠰᠲ᠋ᠠᠲ᠋ᠯᠠᠬᠤ</unicode><transcript>attestatlaqu</transcript><transcript2>addesdadlago</transcript2><cyrillic>аттестатлах</cyrillic></item>
 <item><ref>A9019</ref><unicode>ᠠᠲ᠋ᠲ᠋ᠧᠰᠲ᠋ᠠᠲ᠋ᠴᠢᠯᠠᠭᠳᠠᠬᠤ</unicode><transcript>attestatčilaγdaqu</transcript><transcript2>addesdadcilagdago</transcript2><cyrillic>аттестатчлагдах</cyrillic></item>
 <item><ref>A9020</ref><unicode>ᠠᠲ᠋ᠲ᠋ᠧᠰᠲ᠋ᠠᠼ</unicode><transcript>attestač</transcript><transcript2>addesdac</transcript2><cyrillic>аттестац</cyrillic></item>
 <item><ref>A9021</ref><unicode>ᠠᠳᠬᠠᠭ</unicode><transcript>atqaγ</transcript><transcript2>adgag</transcript2><cyrillic>атхаг</cyrillic></item>
-<item><ref>A9022</ref><unicode>ᠠᠦ᠋ᠳᠢᠣ᠋</unicode><transcript>aüdio</transcript><transcript2>aödio</transcript2><cyrillic>аудио</cyrillic></item>
-<item><ref>A9023</ref><unicode>ᠠᠦ᠋ᠳᠢᠣ᠋ᠮᠧᠲ᠋ᠷ</unicode><transcript>aüdiometr</transcript><transcript2>aödiomedr</transcript2><cyrillic>аудиометр</cyrillic></item>
+<item><ref>A9022</ref><unicode>ᠠᠦ᠋ᠳᠢᠣ᠋</unicode><transcript>audio</transcript><transcript2>aodio</transcript2><cyrillic>аудио</cyrillic></item>
+<item><ref>A9023</ref><unicode>ᠠᠦ᠋ᠳᠢᠣ᠋ᠮᠧᠲ᠋ᠷ</unicode><transcript>audiometr</transcript><exact_transcript>audiomêtr</exact_transcript><transcript2>aödiomedr</transcript2><cyrillic>аудиометр</cyrillic></item>
 <item><ref>B9001</ref><unicode>ᠪᠦᠳᠦᠷᠢᠶᠡᠲᠡᠢ</unicode><transcript>büdüriyetei</transcript><transcript2>bödöriyedei</transcript2><cyrillic>бүдрээтэй</cyrillic></item>
 <item><ref>B9002</ref><unicode>ᠪᠦᠳᠦᠷᠢᠭᠡᠬᠦ</unicode><transcript>büdürigekü</transcript><transcript2>bödörigegö</transcript2><cyrillic>бүдрээх</cyrillic></item>
 <item><ref>B9003</ref><unicode>ᠪᠦᠳᠦᠷᠬᠢᠯᠡᠬᠦ</unicode><transcript>büdürkilekü</transcript><transcript2>bödörgilegö</transcript2><cyrillic>бүдэрхлэх</cyrillic></item>
@@ -71616,21 +71616,21 @@
 <item><ref>A9025</ref><unicode>ᠠᠦ᠋ᠷᠢᠬᠠᠯᠢᠼᠢᠲ᠋</unicode><transcript>aüriqaličit</transcript><transcript2>aörigalicid</transcript2><cyrillic>аурихальцит</cyrillic></item>
 <item><ref>A9026</ref><unicode>ᠠᠦ᠋ᠲ᠋ᠣᠸᠠᠺᠼᠢᠨ</unicode><transcript>aütovakčin</transcript><transcript2>aödovagcin</transcript2><cyrillic>аутовакцин</cyrillic></item>
 <item><ref>A9027</ref><unicode>ᠠᠹᠠᠨᠢᠲ᠋</unicode><transcript>afanit</transcript><transcript2>afanid</transcript2><cyrillic>афанит</cyrillic></item>
-<item><ref>A9028</ref><unicode>ᠠᠹᠹᠣᠰᠢᠳᠧᠷᠢᠲ᠋</unicode><transcript>affosiderit</transcript><transcript2>affosiderid</transcript2><cyrillic>аффосидерит</cyrillic></item>
-<item><ref>A9029</ref><unicode>ᠠᠬᠢᠭᠠᠳ</unicode><transcript>akigad</transcript><transcript2>agigad</transcript2><cyrillic>ахиад</cyrillic></item>
+<item><ref>A9028</ref><unicode>ᠠᠹᠹᠣᠰᠢᠳᠧᠷᠢᠲ᠋</unicode><transcript>affosiderit</transcript><exact_transcript>affosidêrit</exact_transcript><transcript2>affosiderid</transcript2><cyrillic>аффосидерит</cyrillic></item>
+<item><ref>A9029</ref><unicode>ᠠᠬᠢᠭᠠᠳ</unicode><transcript>akiγad</transcript><transcript2>agigad</transcript2><cyrillic>ахиад</cyrillic></item>
 <item><ref>A9030</ref><unicode>ᠠᠬᠢᠯᠲᠠ</unicode><transcript>akilta</transcript><transcript2>agilda</transcript2><cyrillic>ахилт</cyrillic></item>
 <item><ref>A9031</ref><unicode>ᠠᠬᠢᠭᠤᠯᠤᠭᠴᠢ</unicode><transcript>akiγuluγči</transcript><transcript2>agigologci</transcript2><cyrillic>ахиулагч</cyrillic></item>
 <item><ref>A9032</ref><unicode>ᠠᠬᠢᠭᠤᠯᠤᠯ</unicode><transcript>akiγulul</transcript><transcript2>agigolol</transcript2><cyrillic>ахиулал</cyrillic></item>
 <item><ref>A9033</ref><unicode>ᠠᠬᠢᠵᠠᠭᠠᠬᠤ</unicode><transcript>akičaγaqu</transcript><transcript2>agicagago</transcript2><cyrillic>ахицгаах</cyrillic></item>
 <item><ref>A9034</ref><unicode>ᠠᠬᠣᠨ᠋ᠳ᠋ᠷᠢᠲ᠋</unicode><transcript>aqondrit</transcript><transcript2>agondrid</transcript2><cyrillic>ахондрит</cyrillic></item>
 <item><ref>A9035</ref><unicode>ᠠᠬᠤᠭᠤᠨ</unicode><transcript>aquγun</transcript><transcript2>agogon</transcript2><cyrillic>ахуун</cyrillic></item>
-<item><ref>A9036</ref><unicode>ᠠᠼᠧᠲ᠋ᠠᠲ᠋</unicode><transcript>ačetat</transcript><transcript2>acedad</transcript2><cyrillic>ацетат</cyrillic></item>
-<item><ref>A9037</ref><unicode>ᠠᠼᠧᠲ᠋ᠢᠯ</unicode><transcript>ačetil</transcript><transcript2>acedil</transcript2><cyrillic>ацетил</cyrillic></item>
-<item><ref>A9038</ref><unicode>ᠠᠼᠧᠲ᠋ᠢᠯᠧᠨ</unicode><transcript>ačetilen</transcript><transcript2>acedilen</transcript2><cyrillic>ацетилен</cyrillic></item>
-<item><ref>A9039</ref><unicode>ᠠᠼᠧᠲ᠋ᠢᠨ</unicode><transcript>ačetin</transcript><transcript2>acedin</transcript2><cyrillic>ацетин</cyrillic></item>
-<item><ref>A9040</ref><unicode>ᠠᠼᠧᠲ᠋ᠣᠹᠧᠨᠣᠨ</unicode><transcript>ačetofenon</transcript><transcript2>acedofenon</transcript2><cyrillic>ацетофенон</cyrillic></item>
-<item><ref>A9041</ref><unicode>ᠠᠼᠢᠳᠣᠹᠢᠯ</unicode><transcript>ačitofil</transcript><transcript2>acidofil</transcript2><cyrillic>ацидофил</cyrillic></item>
-<item><ref>A9042</ref><unicode>ᠠᠼᠢᠯ</unicode><transcript>ačil</transcript><transcript2>acil</transcript2><cyrillic>ацил</cyrillic></item>
+<item><ref>A9036</ref><unicode>ᠠᠼᠧᠲ᠋ᠠᠲ᠋</unicode><transcript>ačetat</transcript><exact_transcript>açêtat</exact_transcript><transcript2>acedad</transcript2><cyrillic>ацетат</cyrillic></item>
+<item><ref>A9037</ref><unicode>ᠠᠼᠧᠲ᠋ᠢᠯ</unicode><transcript>ačetil</transcript><exact_transcript>açêtil</exact_transcript><transcript2>acedil</transcript2><cyrillic>ацетил</cyrillic></item>
+<item><ref>A9038</ref><unicode>ᠠᠼᠧᠲ᠋ᠢᠯᠧᠨ</unicode><transcript>ačetilen</transcript><exact_transcript>açêtilên</exact_transcript><transcript2>acedilen</transcript2><cyrillic>ацетилен</cyrillic></item>
+<item><ref>A9039</ref><unicode>ᠠᠼᠧᠲ᠋ᠢᠨ</unicode><transcript>ačetin</transcript><exact_transcript>açêtin</exact_transcript><transcript2>acedin</transcript2><cyrillic>ацетин</cyrillic></item>
+<item><ref>A9040</ref><unicode>ᠠᠼᠧᠲ᠋ᠣᠹᠧᠨᠣᠨ</unicode><transcript>ačetofenon</transcript><exact_transcript>açêtofênon</exact_transcript><transcript2>acedofenon</transcript2><cyrillic>ацетофенон</cyrillic></item>
+<item><ref>A9041</ref><unicode>ᠠᠼᠢᠳᠣᠹᠢᠯ</unicode><transcript>ačidofil</transcript><exact_transcript>açidofil</exact_transcript><transcript2>acidofil</transcript2><cyrillic>ацидофил</cyrillic></item>
+<item><ref>A9042</ref><unicode>ᠠᠼᠢᠯ</unicode><transcript>ačil</transcript><exact_transcript>açil</exact_transcript><transcript2>acil</transcript2><cyrillic>ацил</cyrillic></item>
 <item><ref>A9043</ref><unicode>ᠠᠱᠠᠷᠢᠲ᠋</unicode><transcript>ašarit</transcript><transcript2>asarid</transcript2><cyrillic>ашарит</cyrillic></item>
 <item><ref>A9044</ref><unicode>ᠠᠰᠢᠷᠢᠲ᠋</unicode><transcript>asirit</transcript><transcript2>asirid</transcript2><cyrillic>аширит</cyrillic></item>
 <item><ref>B9011</ref><unicode>ᠪᠠᠯᠲ᠋ᠢᠺ</unicode><transcript>baltik</transcript><transcript2>baldig</transcript2><cyrillic>Балтик</cyrillic></item>
@@ -71906,7 +71906,6 @@
 <item><ref>X0270</ref><unicode>ᠠᠰᠹᠠᠯᠢᠲ᠋ᠯᠠᠭᠤᠯᠬᠤ</unicode><transcript>asfalitlaγulqu</transcript><transcript2>asfalidlagolgo</transcript2><cyrillic>асфальтлуулах</cyrillic></item>
 <item><ref>X0271</ref><unicode>ᠠᠰᠹᠠᠯᠢᠲ᠋ᠣᠪᠧᠲ᠋ᠣᠨ</unicode><transcript>asfalitobeton</transcript><exact_transcript>asfalitobêton</exact_transcript><transcript2>asfalidobedon</transcript2><cyrillic>асфальтобетон</cyrillic></item>
 <item><ref>X0272</ref><unicode>ᠠᠲ᠋ᠠᠺ</unicode><transcript>atak</transcript><transcript2>adag</transcript2><cyrillic>атак</cyrillic></item>
-<item><ref>X0273</ref><unicode>ᠠᠲ᠋ᠣᠹᠠᠨ</unicode><transcript>atofan</transcript><transcript2>adofan</transcript2><cyrillic>атофан</cyrillic></item>
 <item><ref>X0274</ref><unicode>ᠠᠼᠧᠲ᠋ᠠᠯᠢ</unicode><transcript>ačetali</transcript><transcript2>acedali</transcript2><cyrillic>ацеталь</cyrillic></item>
 <item><ref>X0275</ref><unicode>ᠠᠱᠸᠠᠨᠢ</unicode><transcript>asvani</transcript><transcript2>asvani</transcript2><cyrillic>ашвань</cyrillic></item>
 <item><ref>X0276</ref><unicode>ᠪᠥᠭᠡᠮᠦᠨᠴᠢᠷ</unicode><transcript>bögemünčir</transcript><transcript2>bögemöncir</transcript2><cyrillic>бөөгөнцөр</cyrillic></item>
@@ -72881,4 +72880,5 @@
 <item><ref>B9092</ref><unicode>ᠪᠤᠯᠠᠩᠭᠢᠷᠲᠤ</unicode><transcript>bulanggirtu</transcript><transcript2></transcript2><cyrillic>булингарт</cyrillic></item>
 <item><ref>B9093</ref><unicode>ᠪᠤᠯᠴᠢᠩᠲᠤ</unicode><transcript>bulčingtu</transcript><transcript2></transcript2><cyrillic>булчинт</cyrillic><variants><v t="unicode">ᠪᠤᠯᠴᠢᠩ ᠎ᠲᠤ</v></variants></item>
 <item><ref>B3049A</ref><unicode>ᠪᠤᠲᠠᠷᠭᠠᠨ ᠠ</unicode><transcript>butarγan-a</transcript><transcript2>bodargana</transcript2><cyrillic>бутаргана</cyrillic><variants><v t="unicode">ᠪᠣᠲᠠᠷᠭᠠᠨᠠ</v></variants></item>
+<item><ref>A9089</ref><unicode>ᠠᠱᠠᠷ</unicode><transcript>ašar</transcript><transcript2></transcript2><cyrillic>ашар</cyrillic></item>
 </list>
