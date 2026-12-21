@@ -5,7 +5,8 @@
     <transcript>qurulǰaqu</transcript>
     <transcript2>gorolcago</transcript2>
     <cyrillic>хуралзах</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q7050</ref>
   </see_also>
   <entries>
@@ -21,7 +22,7 @@
         <example>
           <unicode>ᠬᠣᠷᠣᠯᠵᠠᠨ ᠰᠠᠯᠺᠢᠯᠠᠬᠤ</unicode>
           <transcript>--n salkilaxu</transcript>
-          <definition> For the wind to swirl or blow in gusts.</definition>
+          <definition>For the wind to swirl or blow in gusts.</definition>
         </example>
       </examples>
     </entry_item>
@@ -33,7 +34,7 @@
       <page>671</page>
       <examples>
         <example>
-          <uighur>qurulǰan salkilaqu</uighur>
+          <unicode>ᠬᠤᠷᠤᠯᠵᠠᠨ ᠰᠠᠯᠺᠢᠯᠠᠬᠤ</unicode>
           <definition>Blowing of whirlwind.</definition>
         </example>
       </examples>
@@ -49,7 +50,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠷᠣᠯᠵᠠᠬᠣ</unicode>
       <cyrillic>ХУРАЛЗАХ</cyrillic>
-      <definition>хургах-ыг үз. </definition>
+      <definition>хургах-ыг үз.</definition>
       <page>0</page>
     </entry_item>
   </entries>

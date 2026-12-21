@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S3194">
   <head>
     <unicode>ᠰᠢᠩᠺᠠᠨ</unicode>
@@ -19,37 +19,37 @@
         <example>
           <unicode>ᠰᠢᠩᠺᠠᠨ ᠪᠡᠺᠡ</unicode>
           <transcript>-- beke</transcript>
-          <definition> Thin ink.</definition>
+          <definition>Thin ink.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠩᠺᠠᠨ ᠴᠠᠢ</unicode>
           <transcript>-- cai</transcript>
-          <definition> Thin or weak tea.</definition>
+          <definition>Thin or weak tea.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠩᠺᠠᠨ ᠳᠠᠭᠤ</unicode>
-          <transcript>-- daγu </transcript>
+          <transcript>-- daγu</transcript>
           <definition>Thin voice</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠩᠺᠠᠨ ᠮᠥᠷ</unicode>
-          <transcript>-- mør </transcript>
+          <transcript>-- mør</transcript>
           <definition>Urine (polite)</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠩᠺᠠᠨ ᠮᠥᠷ ᠬᠠᠭᠠᠭᠳᠠᠬᠤ</unicode>
-          <transcript>-- mør xaγaγdaxu </transcript>
+          <transcript>-- mør xaγaγdaxu</transcript>
           <definition>Retention of urine</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠩᠺᠠᠨ ᠮᠥᠷ ᠦᠵᠡᠺᠦ</unicode>
           <transcript>-- mør yzeky</transcript>
-          <definition> To urinate.</definition>
+          <definition>To urinate.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠩᠺᠠᠨ ᠦᠰᠦ</unicode>
           <transcript>-- ysy</transcript>
-          <definition> Thin hair.</definition>
+          <definition>Thin hair.</definition>
         </example>
       </examples>
     </entry_item>
@@ -108,11 +108,11 @@
       <page>1418</page>
       <examples>
         <example>
-          <uighur>singken budaγ-a</uighur>
+          <unicode>ᠰᠢᠩᠭᠡᠨ ᠪᠤᠳᠠᠭ ᠠ</unicode>
           <definition>Gruel from rice, millet or flour.</definition>
         </example>
         <example>
-          <uighur>singken mori üǰekü</uighur>
+          <unicode>ᠰᠢᠩᠭᠡᠨ ᠮᠣᠷᠢ ᠦᠵᠡᠺᠦ</unicode>
           <definition>To urinate, to make water.</definition>
         </example>
       </examples>
@@ -128,14 +128,14 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠩᠺᠠᠨ</unicode>
       <cyrillic>ШИНГЭН</cyrillic>
-      <definition>1) жидкий, водянистый; шингэн бодос жидкое тело, жидкость; шингэн саван жидкое мыло; шампунь; шингэн сүү жидкое молоко; шингэн түлш жидкое топливо; шингэн цай жидкий чай; шингэн шатахуун жидкое горючее; шингэн шөл жидкий суп; 2) редкий (о растительности и т.д.); өтгөн шингэн хорш. а) густота (үгчил. густой и жидкий); б) эер. экскременты; шингэн сахал редкая борода; шингэн үс редкие волосы, жидкие волосы; 3) тонкий, высокий (о голосе); слабый; шингэн дуу тонкий, высокий, жиденький голос; “козлиный” голос; † шингэн мөр урина, моча; шингэн мөр харах эер. мочиться; писать; шингэн хаагдах анаг. задержка, запор мочи. </definition>
+      <definition>1) жидкий, водянистый; шингэн бодос жидкое тело, жидкость; шингэн саван жидкое мыло; шампунь; шингэн сүү жидкое молоко; шингэн түлш жидкое топливо; шингэн цай жидкий чай; шингэн шатахуун жидкое горючее; шингэн шөл жидкий суп; 2) редкий (о растительности и т.д.); өтгөн шингэн хорш. а) густота (үгчил. густой и жидкий); б) эер. экскременты; шингэн сахал редкая борода; шингэн үс редкие волосы, жидкие волосы; 3) тонкий, высокий (о голосе); слабый; шингэн дуу тонкий, высокий, жиденький голос; “козлиный” голос; † шингэн мөр урина, моча; шингэн мөр харах эер. мочиться; писать; шингэн хаагдах анаг. задержка, запор мочи.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>шингэн</cyrillic>
-      <definition>1. flüssig; ~ байдал flüssiger Zustand; ~ тулж[ин] flüssiger Brennstoff; ~ шил[эн] flüssiges Glas
-2. Flüssigkeit, Stimme dünn; дүү[н] zarte Stimme; ~ мөр харах od үзэх übertr austreten gehen (wörtl die flüssige Spur betrachten); ~ сүү[н] Magermilch f; wässrige Milch; ~ цай dünner Tee
+      <definition>1. flüssig; ~ байдал flüssiger Zustand; ~ тулж[ин] flüssiger Brennstoff; ~ шил[эн] flüssiges Glas&#13;
+2. Flüssigkeit, Stimme dünn; дүү[н] zarte Stimme; ~ мөр харах od үзэх übertr austreten gehen (wörtl die flüssige Spur betrachten); ~ сүү[н] Magermilch f; wässrige Milch; ~ цай dünner Tee&#13;
 3. Haar, Vegetation dünn, licht, spärlich; ~ ой lichter Wald; ~ сахал spärlicher Bart; ~ үс[эн] lichtes Haar</definition>
       <page>386</page>
     </entry_item>

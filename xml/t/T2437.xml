@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T2437">
   <head>
     <unicode>ᠳᠠᠶᠢᠰᠣᠨ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>dayison</transcript2>
     <cyrillic>дайсан</cyrillic>
   </head>
+  <derivatives>
+    <ref>T2439</ref>
+    <ref>T2438</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,44 +23,44 @@
         <example>
           <unicode>ᠳᠠᠶᠢᠰᠣᠨ ᠳᠠᠷᠤᠬᠤ</unicode>
           <transcript>-- daruxu</transcript>
-          <definition> To conquer, defeat the enemy.</definition>
+          <definition>To conquer, defeat the enemy.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠶᠢᠰᠣᠨ ᠡᠲᠡᠭᠡᠳ</unicode>
           <transcript>-- eteged</transcript>
-          <definition> Hostile elements.</definition>
+          <definition>Hostile elements.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠶᠢᠰᠣᠨ ᠢ ᠠᠷᠢᠯᠭᠠᠬᠤ</unicode>
           <transcript>-- i arilγaxu</transcript>
-          <definition> To annihilate the enemy.</definition>
+          <definition>To annihilate the enemy.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠶᠢᠰᠣᠨ ᠢ ᠳᠣᠪᠲᠤᠯᠬᠤ</unicode>
           <transcript>-- i dobtulxu</transcript>
-          <definition> To attack the enemy.</definition>
+          <definition>To attack the enemy.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠶᠢᠰᠣᠨ ᠲᠣᠳᠬᠤᠷ</unicode>
           <transcript>-- todxur</transcript>
-          <definition> Evil spirit; hindrance.</definition>
+          <definition>Evil spirit; hindrance.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠶᠢᠰᠣᠨ ᠤ ᠡᠮᠦᠨ᠎ᠡ ᠪᠠᠭᠤᠬᠤ</unicode>
           <transcript>-- u emyn-e baγuxu</transcript>
-          <definition> To capitulate.</definition>
+          <definition>To capitulate.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠳᠠᠶᠢᠰᠣᠨ</unicode>
-      <transcript>DAISUN </transcript>
+      <transcript>DAISUN</transcript>
       <page>1167</page>
       <examples>
         <example>
           <unicode>ᠳᠠᠶᠢᠰᠤᠨ ᠢ ᠳᠠᠷᠤᠭᠰᠠᠨ</unicode>
-          <transcript>i daruγsan; </transcript>
+          <transcript>i daruγsan;</transcript>
           <definition>T. dgra bcom pa; S. arhat. Killer of enemies, i.e., the passions; metaph. for arhat, Pali arihan (the latter wrongly etymologized as ari 'enemy' and han 'killer,' the enemies being the nisvanis.</definition>
         </example>
       </examples>
@@ -132,19 +136,19 @@
       <page>1050</page>
       <examples>
         <example>
-          <uighur>dayisun-u umuq</uighur>
+          <unicode>ᠳᠠᠶᠢᠰᠤᠨ ᠤ ᠤᠮᠤᠬ</unicode>
           <definition>n. Pride and bravery of the enemy.</definition>
         </example>
         <example>
-          <uighur>dayisun-dur silgeraqu</uighur>
+          <unicode>ᠳᠠᠶᠢᠰᠤᠨ ᠳ᠋‍‍ᠤ‍ᠷ ᠰᠢᠯᠭᠠᠷᠠᠬᠤ</unicode>
           <definition>Men distinguishing themselves in war.</definition>
         </example>
         <example>
-          <uighur>dayisun-dur sirqadqu</uighur>
+          <unicode>ᠳᠠᠶᠢᠰᠤᠨ ᠳ᠋‍‍ᠤ‍ᠷ ᠰᠢᠷᠬᠠᠳᠬᠤ</unicode>
           <definition>To get wounded in war.</definition>
         </example>
         <example>
-          <uighur>dayisun tübkinekü</uighur>
+          <unicode>ᠳᠠᠶᠢᠰᠤᠨ ᠲᠦᠪᠺᠢᠨᠡᠺᠦ</unicode>
           <definition>The ending of a war or hostilities.</definition>
         </example>
       </examples>
@@ -160,14 +164,14 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠶᠢᠰᠣᠨ</unicode>
       <cyrillic>ДАЙСАН</cyrillic>
-      <definition>1. враг, противник, неприятель; недруг; ворог; ангийн дайсан түүх. классовый враг; ардын дайсан түүх. враг народа; дотоодын дайсан түүх. внутренний враг; заналт дайсан злейший враг; өшөөт дайсан кровный враг; харь дайсан враг; харь дайсанд урвах совершать измену, переходить на сторону врага; хорт дайсан коварный враг; хувьсгалын дайсан антиреволюционные элементы; тэнэг нөхрөөс цэцэн дайсан дээр зүйр. лучше умный враг, чем глупый друг; эзэрхэг дайсан захватчик; дайсныг бут цохих разбить врага; дайсныг довтлох атаковать врага; дайсан этгээдэд орох переходить на сторону врага, противника; 2. враждебный; дайсан этгээд враждебный элемент. </definition>
+      <definition>1. враг, противник, неприятель; недруг; ворог; ангийн дайсан түүх. классовый враг; ардын дайсан түүх. враг народа; дотоодын дайсан түүх. внутренний враг; заналт дайсан злейший враг; өшөөт дайсан кровный враг; харь дайсан враг; харь дайсанд урвах совершать измену, переходить на сторону врага; хорт дайсан коварный враг; хувьсгалын дайсан антиреволюционные элементы; тэнэг нөхрөөс цэцэн дайсан дээр зүйр. лучше умный враг, чем глупый друг; эзэрхэг дайсан захватчик; дайсныг бут цохих разбить врага; дайсныг довтлох атаковать врага; дайсан этгээдэд орох переходить на сторону врага, противника; 2. враждебный; дайсан этгээд враждебный элемент.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠶᠢᠰᠣᠨ</unicode>
       <cyrillic>ДАЙСНЫ</cyrillic>
-      <definition>дайсан-ы харьяал., вражий, вражеский, неприятельский; дайсны гүтгэлэг вражеская интрига; дайсны онгоц а) самолёт врага, неприятеля; б) воздух! (тревога); дайсны өнгөлзлөг вражеская вылазка; поползновение врага; дайсны тагнуул вражеская агентура, разведка; угроза со стороны врага, противника; дайсны үүр а) вражье логово; б) шилж. осиное гнездо; дайсны цэрэг противник, неприятель; неприятельское войско, армия противника. </definition>
+      <definition>дайсан-ы харьяал., вражий, вражеский, неприятельский; дайсны гүтгэлэг вражеская интрига; дайсны онгоц а) самолёт врага, неприятеля; б) воздух! (тревога); дайсны өнгөлзлөг вражеская вылазка; поползновение врага; дайсны тагнуул вражеская агентура, разведка; угроза со стороны врага, противника; дайсны үүр а) вражье логово; б) шилж. осиное гнездо; дайсны цэрэг противник, неприятель; неприятельское войско, армия противника.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -184,8 +188,4 @@
       <page>181</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T2439</ref>
-    <ref>T2438</ref>
-  </derivatives>
 </entry>

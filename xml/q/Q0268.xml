@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0268">
   <head>
     <unicode>ᠭᠠᠩᠭ ᠠ</unicode>
@@ -107,7 +107,7 @@
       <page>748</page>
       <examples>
         <example>
-          <uighur>γangγ-a mören</uighur>
+          <unicode>ᠭᠠᠩᠭ ᠠ ᠮᠥᠷᠡᠨ</unicode>
           <definition>n. The Ganges river.</definition>
         </example>
       </examples>
@@ -143,8 +143,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>ганга[н]</cyrillic>
-      <definition>1. Bot Thymian m
-
+      <definition>1. Bot Thymian m&#13;
+&#13;
 2. Abgrund m, Steilhang m, Schlucht f; Steilufer n</definition>
       <page>73</page>
     </entry_item>

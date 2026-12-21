@@ -1,17 +1,16 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O1911">
   <head>
     <unicode>ᠥᠷᠥ</unicode>
     <transcript>örü</transcript>
     <transcript2>örö</transcript2>
-    <cyrillic>өр</cyrillic>
   </head>
-  <derivatives>
-    <ref>O2030</ref>
-  </derivatives>
   <see_also>
     <ref>O1881</ref>
   </see_also>
+  <derivatives>
+    <ref>O2030</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,16 +24,16 @@
         <example>
           <unicode>ᠥᠷᠥ ᠡᠪᠳᠡᠺᠦ</unicode>
           <transcript>-- ebedky</transcript>
-          <definition> To [have] pity, be compassionate.</definition>
+          <definition>To [have] pity, be compassionate.</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠥ ᠰᠠᠳᠤᠨ</unicode>
           <transcript>-- sadun</transcript>
-          <definition> Kin, relatives</definition>
+          <definition>Kin, relatives</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠥ ᠵᠥᠭᠡᠯᠡᠨ</unicode>
-          <transcript>-- zøgelen </transcript>
+          <transcript>-- zøgelen</transcript>
           <definition>Soft-hearted</definition>
         </example>
       </examples>
@@ -70,7 +69,7 @@
       <page>287</page>
       <examples>
         <example>
-          <uighur>ürü ebedkü</uighur>
+          <unicode>ᠦᠷᠦ ᠡᠪᠡᠳᠺᠦ</unicode>
           <definition>(ö)v.t. To pity. To sympathize with. To have compassion for.</definition>
         </example>
       </examples>
@@ -79,14 +78,14 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠷᠥ</unicode>
       <cyrillic>ӨР(ӨН)</cyrillic>
-      <definition>II бие. зүй. подложечная область; өр зөөлөн шилж. отзывчивый, сострадательный, милосердный; өр зузаан шилж. чёрствый; өр зузаан болох черстветь; өр зузаан хүн чёрствый человек; өр зүрх өвдөх болит, щемит под ложечкой; өр зүрх шимшрэх сердце ноет; өр лүү өшиглөх шилж. перевёртывать душу; өр нимгэн шилж. жалостливый, сердобольный, мягкосердечный; чи харин өр нимгэнтэй эм хүнтэй уулзсандаа сахиусандаа залбиртугай... и скажи спасибо своему гению-хранителю, что встретился с мягкосердечной женщиной...; өр өвдөх душа болит; өр өмрөх сердце болит; сердце рвётся на части; болеть душой; өр харлав сердце заныло; өрий нь цоолох вскрывать брюшную полость в подложечной области (при умерщвлении мелкого скота); өрөн дээр өвдөх чувствовать боль в подложечной области. </definition>
+      <definition>II бие. зүй. подложечная область; өр зөөлөн шилж. отзывчивый, сострадательный, милосердный; өр зузаан шилж. чёрствый; өр зузаан болох черстветь; өр зузаан хүн чёрствый человек; өр зүрх өвдөх болит, щемит под ложечкой; өр зүрх шимшрэх сердце ноет; өр лүү өшиглөх шилж. перевёртывать душу; өр нимгэн шилж. жалостливый, сердобольный, мягкосердечный; чи харин өр нимгэнтэй эм хүнтэй уулзсандаа сахиусандаа залбиртугай... и скажи спасибо своему гению-хранителю, что встретился с мягкосердечной женщиной...; өр өвдөх душа болит; өр өмрөх сердце болит; сердце рвётся на части; болеть душой; өр харлав сердце заныло; өрий нь цоолох вскрывать брюшную полость в подложечной области (при умерщвлении мелкого скота); өрөн дээр өвдөх чувствовать боль в подложечной области.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠥᠷᠥ</unicode>
       <cyrillic>ӨР(ӨН)</cyrillic>
-      <definition>III 1) центр пола в юрте; шалны өр центральная часть пола в юрте; 2) квадратный столик в центре юрты; 3) шилж. центр; сердце; внутренность; галын өр внутреннее устройство очага; далайн өр морская пучина. </definition>
+      <definition>III 1) центр пола в юрте; шалны өр центральная часть пола в юрте; 2) квадратный столик в центре юрты; 3) шилж. центр; сердце; внутренность; галын өр внутреннее устройство очага; далайн өр морская пучина.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2155">
   <head>
-    <unicode>ᠶᠡᠺᠡᠲᠭᠡᠯ</unicode>
+    <unicode>ᠶᠡᠺᠡᠳᠭᠡᠯ</unicode>
     <transcript>yeketgel</transcript>
     <transcript2>yegedgel</transcript2>
     <cyrillic>ихтгэл</cyrillic>
@@ -31,20 +31,20 @@
       <page>2318</page>
       <examples>
         <example>
-          <unicode>ᠶᠡᠺᠡᠲᠭᠡᠯ ᠦᠭᠡᠢ</unicode>
+          <unicode>ᠶᠡᠺᠡᠳᠭᠡᠯ ᠦᠭᠡᠢ</unicode>
           <definition>sans exagération</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
-      <uighur>yekedkel</uighur>
+      <unicode>ᠶᠡᠺᠡᠳᠺᠡᠯ</unicode>
       <definition>die Vergrösserung</definition>
       <page>290</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>yekedgel</uighur>
+      <unicode>ᠶᠡᠺᠡᠳᠭᠡᠯ</unicode>
       <definition>n. Enlargement.</definition>
       <page>1163</page>
     </entry_item>
@@ -57,6 +57,7 @@
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
+      <unicode>ᠶᠡᠬᠡᠳᠬᠡᠯ</unicode>
       <cyrillic>ИХТГЭЛ</cyrillic>
       <definition>увеличение.</definition>
       <page>0</page>

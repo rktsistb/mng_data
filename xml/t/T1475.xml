@@ -6,6 +6,10 @@
     <transcript2>dasorgai</transcript2>
     <cyrillic>тасархай</cyrillic>
   </head>
+  <derivatives>
+    <ref>T1476</ref>
+    <ref>T1478a</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,12 +23,12 @@
         <example>
           <unicode>ᠲᠠᠰᠣᠷᠬᠠᠢ ᠰᠡᠳᠺᠢᠯ</unicode>
           <transcript>-- sedkil</transcript>
-          <definition> Determined mind; determination.</definition>
+          <definition>Determined mind; determination.</definition>
         </example>
         <example>
           <unicode>ᠣᠯᠤᠰᠤᠨ ᠤ ᠲᠠᠰᠣᠷᠬᠠᠢ</unicode>
           <transcript>olusun u --</transcript>
-          <definition> A piece of string.</definition>
+          <definition>A piece of string.</definition>
         </example>
       </examples>
     </entry_item>
@@ -63,7 +67,7 @@
       <page>938</page>
       <examples>
         <example>
-          <uighur>tasurqai sedkil</uighur>
+          <unicode>ᠲᠠᠰᠤᠷᠬᠠᠢ ᠰᠡᠳᠺᠢᠯ</unicode>
           <definition>Enthusiasm.</definition>
         </example>
       </examples>
@@ -79,13 +83,13 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠰᠣᠷᠬᠠᠢ</unicode>
       <cyrillic>ТАСАРХАЙ</cyrillic>
-      <definition>1. 1) оторванный; разорванный, рваный; изношенный (об одежде); амьдралаас тасархай оторванный от жљзни, нереальный; 2) отдельный; обособленный; изолљрованный; раздробленный, мелкий; жижиг тасархай мелкий, раздробленный; тасархай онцгой совершенно особый, отлљчный; тасархай хязгаар медвежий угол, отдалённая погранљчная местность; 3) неполный; тасархай сар неполный месяц (в 28-29 дней); 3) абстрактный, отвлеченный; тасархай үзэл гүн.ух. название небуддљйских философских систем по схоластљческой буддљйской терминологии; 2. 1) обрывок; дээсний тасархай, олсны тасархай обрывок верёвки; 2) лоскуток (материи), лохмотья, изорванное, незаплатанное (в одежде); 3. 1) обособленно, отдельно; тасархай суух жить отдельно, рассеянно; 2) совершенно; тасархай бор совершенно серый (о масти лошади). </definition>
+      <definition>1. 1) оторванный; разорванный, рваный; изношенный (об одежде); амьдралаас тасархай оторванный от жљзни, нереальный; 2) отдельный; обособленный; изолљрованный; раздробленный, мелкий; жижиг тасархай мелкий, раздробленный; тасархай онцгой совершенно особый, отлљчный; тасархай хязгаар медвежий угол, отдалённая погранљчная местность; 3) неполный; тасархай сар неполный месяц (в 28-29 дней); 3) абстрактный, отвлеченный; тасархай үзэл гүн.ух. название небуддљйских философских систем по схоластљческой буддљйской терминологии; 2. 1) обрывок; дээсний тасархай, олсны тасархай обрывок верёвки; 2) лоскуток (материи), лохмотья, изорванное, незаплатанное (в одежде); 3. 1) обособленно, отдельно; тасархай суух жить отдельно, рассеянно; 2) совершенно; тасархай бор совершенно серый (о масти лошади).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тасархай</cyrillic>
-      <definition>1. Stückchen n, Fetzen m; Fragment n; цаасны ~ Papierstückchen n
+      <definition>1. Stückchen n, Fetzen m; Fragment n; цаасны ~ Papierstückchen n&#13;
 2. abgerissen, abgeschnitten (von -аас); abgeschieden, getrennt, separat (von -аас); бусдаасаа ~ ажиллах getrennt von den anderen arbeiten</definition>
       <page>222</page>
     </entry_item>
@@ -97,4 +101,4 @@
       <page>524</page>
     </entry_item>
   </entries>
-<derivatives><ref>T1476</ref><ref>T1478a</ref></derivatives></entry>
+</entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y0722">
   <head>
     <unicode>ᠶᠠᠪᠣᠭᠠᠨ</unicode>
@@ -97,7 +97,7 @@
       <page>1148</page>
       <examples>
         <example>
-          <uighur>yabuγan čirik</uighur>
+          <unicode>ᠶᠠᠪᠤᠭᠠᠨ ᠴᠢᠷᠢᠭ</unicode>
           <definition>n. Infantry.</definition>
         </example>
       </examples>
@@ -119,7 +119,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>явган</cyrillic>
-      <definition>1. zu Fuß gehend; Fuß-; ~ зам Fußweg m, Bürgersteig m; ~ суух kauern; ~ хүн Fußgänger m; ~ цэрэг Mil Infanterie f; Infantrist m; ~ явах zu Fuß gehen 
+      <definition>1. zu Fuß gehend; Fuß-; ~ зам Fußweg m, Bürgersteig m; ~ суух kauern; ~ хүн Fußgänger m; ~ цэрэг Mil Infanterie f; Infantrist m; ~ явах zu Fuß gehen &#13;
+&#13;
 2. niedrig, klein, kurz; geringfügig; ~ дуу[н] Stegreifliedchen n; ~ ор[он] niedriges Bett; ~ улгэр kurze Geschichte; ~ хэрүүл unbedeutende od alltägliche Zänkerei; ~ ширээ[н] niedriger [rechteckiger] Tisch</definition>
       <page>411</page>
     </entry_item>

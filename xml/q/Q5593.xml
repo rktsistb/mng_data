@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5593">
   <head>
     <unicode>ᠬᠤᠯᠤᠭᠠᠨ ᠠ</unicode>
@@ -9,6 +9,10 @@
   <see_also>
     <ref>Q5609</ref>
   </see_also>
+  <derivatives>
+    <ref>Q5594</ref>
+    <ref>Q5595a</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -100,11 +104,11 @@
       <page>659</page>
       <examples>
         <example>
-          <uighur>qulaγan-a ǰar-a</uighur>
+          <unicode>ᠬᠤᠯᠠᠭᠠᠨ ᠠ ᠵᠠᠷ ᠠ</unicode>
           <definition>n. Open wound on the neck,</definition>
         </example>
         <example>
-          <uighur>quluγan-a ǰil</uighur>
+          <unicode>ᠬᠤᠯᠤᠭᠠᠨ ᠠ ᠵᠢᠯ</unicode>
           <definition>n. The first year of the cycle.</definition>
         </example>
       </examples>
@@ -144,8 +148,4 @@
       <page>727</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>Q5594</ref>
-    <ref>Q5595a</ref>
-  </derivatives>
 </entry>

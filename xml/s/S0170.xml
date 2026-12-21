@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S0170">
   <head>
     <unicode>ᠰᠠᠨᠴᠢᠬ</unicode>
@@ -22,12 +22,12 @@
         <example>
           <unicode>ᠰᠠᠨᠴᠢᠬ ᠤᠨ ᠰᠠᠬᠠᠯ</unicode>
           <transcript>-- un saxal</transcript>
-          <definition> Side whiskers, sideburns.</definition>
+          <definition>Side whiskers, sideburns.</definition>
         </example>
         <example>
           <unicode>ᠣᠢ ᠎ᠶᠢᠨ ᠰᠠᠨᠴᠢᠬ</unicode>
-          <transcript>oi jin -- </transcript>
-          <definition> Outskirts of a forest.</definition>
+          <transcript>oi jin --</transcript>
+          <definition>Outskirts of a forest.</definition>
         </example>
       </examples>
     </entry_item>
@@ -52,7 +52,7 @@
       <page>1364</page>
       <examples>
         <example>
-          <uighur>sančiq-un saqal</uighur>
+          <unicode>ᠰᠠᠨᠴᠢᠬ ᠤᠨ ᠰᠠᠬᠠᠯ</unicode>
           <definition>n. Whiskers.</definition>
         </example>
       </examples>
@@ -68,7 +68,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠨᠴᠢᠬ</unicode>
       <cyrillic>САНЧИГ</cyrillic>
-      <definition>1. 1) волосы на висках (у женщин); пейсы; висок; санчиг тавих отращивать волосы на висках; 2) висячие украшения, подвески; лента, тесьма; санжлага-ыг үз.; 2. височный; санчиг яс височная кость; санчгийн сахал бакенбарды; † ойн санчиг опушка леса. </definition>
+      <definition>1. 1) волосы на висках (у женщин); пейсы; висок; санчиг тавих отращивать волосы на висках; 2) висячие украшения, подвески; лента, тесьма; санжлага-ыг үз.; 2. височный; санчиг яс височная кость; санчгийн сахал бакенбарды; † ойн санчиг опушка леса.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

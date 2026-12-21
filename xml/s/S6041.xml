@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S6041">
   <head>
     <unicode>ᠰᠣᠴᠢᠬᠣ</unicode>
@@ -40,7 +40,7 @@
       <page>1489</page>
       <examples>
         <example>
-          <uighur>sučiqu mori</uighur>
+          <unicode>ᠰᠤᠴᠢᠬᠤ ᠮᠣᠷᠢ</unicode>
           <definition>n. A skittish and easily frightened horse.</definition>
         </example>
       </examples>
@@ -56,7 +56,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠴᠢᠬᠣ</unicode>
       <cyrillic>СОЧИХ</cyrillic>
-      <definition>цочих-ыг үз. </definition>
+      <definition>цочих-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

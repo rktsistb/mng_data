@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S6209">
   <head>
     <unicode>ᠰᠣᠷᠣᠯᠭ᠎ᠠ</unicode>
@@ -19,17 +19,17 @@
         <example>
           <unicode>ᠰᠣᠷᠣᠯᠭ᠎ᠠᠺᠢᠴᠢᠯᠡᠯ</unicode>
           <transcript>-- kicijel</transcript>
-          <definition> Studies, learning.</definition>
+          <definition>Studies, learning.</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠷᠣᠯᠭ᠎ᠠ ᠺᠦᠮᠦᠵᠢᠯ ᠤᠨ ᠠᠵᠢᠯ</unicode>
           <transcript>-- kymyzil yn azil</transcript>
-          <definition> Educational work.</definition>
+          <definition>Educational work.</definition>
         </example>
         <example>
           <unicode>ᠣᠨᠴᠠ ᠰᠣᠷᠣᠯᠭ᠎ᠠ</unicode>
-          <transcript>onca -- </transcript>
-          <definition> Special study.</definition>
+          <transcript>onca --</transcript>
+          <definition>Special study.</definition>
         </example>
       </examples>
     </entry_item>
@@ -60,11 +60,11 @@
       <page>1483</page>
       <examples>
         <example>
-          <uighur>surulγ-a asaγulγ-a</uighur>
+          <unicode>ᠰᠤᠷᠤᠯᠭ ᠠ ᠠᠰᠠᠭᠤᠯᠭ ᠠ</unicode>
           <definition>n. Learning.</definition>
         </example>
         <example>
-          <uighur>surulγ-a-yin ügülel</uighur>
+          <unicode>ᠰᠤᠷᠤᠯᠭ ᠠ ᠎ᠶᠢᠨ ᠦᠭᠦᠯᠡᠯ</unicode>
           <definition>n. Thesis.</definition>
         </example>
       </examples>
@@ -80,14 +80,14 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠷᠣᠯᠭ᠎ᠠ</unicode>
       <cyrillic>СУРЛАГА</cyrillic>
-      <definition>1) учёба; выучка; хичээл сурлага хорш. учёба; успеваемость; сурлага боловсрол хорш. просвещение, обучение; учение; успеваемость, знание (учащихся); учёба; сурлага мэргэжил хорш. квалификация; сурлага хүмүүжил хорш. воспитание; сурлага хүмүүжлийн ажил учебно-воспитательная работа; сурлага чадвар хорш. выучка; сурлага чадвар сайтай хорошая выучка; түүнд сурлага хэрэгтэй ему нужна выучка; 2) успеваемость. </definition>
+      <definition>1) учёба; выучка; хичээл сурлага хорш. учёба; успеваемость; сурлага боловсрол хорш. просвещение, обучение; учение; успеваемость, знание (учащихся); учёба; сурлага мэргэжил хорш. квалификация; сурлага хүмүүжил хорш. воспитание; сурлага хүмүүжлийн ажил учебно-воспитательная работа; сурлага чадвар хорш. выучка; сурлага чадвар сайтай хорошая выучка; түүнд сурлага хэрэгтэй ему нужна выучка; 2) успеваемость.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠷᠣᠯᠭ᠎ᠠ</unicode>
       <cyrillic>СУРЛАГЫН</cyrillic>
-      <definition>сурлага-ын харьяал., учебный; сурлагын ажил учебная работа; сурлагын дэвтэр дневник; зачётная книжка. </definition>
+      <definition>сурлага-ын харьяал., учебный; сурлагын ажил учебная работа; сурлагын дэвтэр дневник; зачётная книжка.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

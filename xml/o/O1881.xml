@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O1881">
   <head>
     <unicode>ᠥᠷᠢ</unicode>
@@ -22,42 +22,42 @@
         <example>
           <uighur>ᠥᠷᠢ-dü barigdaqu</uighur>
           <transcript>-- dy bariγdaxu</transcript>
-          <definition> To be in debt.</definition>
+          <definition>To be in debt.</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠢ ᠎ᠳᠦ ᠤᠨᠠᠬᠤ</unicode>
           <transcript>-- dy unaxu</transcript>
-          <definition> To fall into debt.</definition>
+          <definition>To fall into debt.</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠢ ᠺᠢᠺᠦ</unicode>
           <transcript>-- kiky</transcript>
-          <definition> To incur debts.</definition>
+          <definition>To incur debts.</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠢ ᠰᠢᠷᠢ</unicode>
           <transcript>-- siri</transcript>
-          <definition> Debts, indebtedness.</definition>
+          <definition>Debts, indebtedness.</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠢ ᠰᠢᠬᠠᠬᠤ</unicode>
           <transcript>-- sixaxu</transcript>
-          <definition> To press for payment of debts.</definition>
+          <definition>To press for payment of debts.</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠢ ᠲᠥᠯᠦᠭᠡᠰᠦ</unicode>
           <transcript>-- tølygesy</transcript>
-          <definition> Payment of a debt; compensation</definition>
+          <definition>Payment of a debt; compensation</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠢ ᠲᠥᠯᠦᠺᠦ</unicode>
           <transcript>-- tølyky</transcript>
-          <definition> To pay a debt; to compensate.</definition>
+          <definition>To pay a debt; to compensate.</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠢ ᠵᠡᠭᠡᠯᠢ</unicode>
           <transcript>-- zegeli</transcript>
-          <definition> Debt; loan.</definition>
+          <definition>Debt; loan.</definition>
         </example>
       </examples>
     </entry_item>
@@ -116,15 +116,15 @@
       <page>286</page>
       <examples>
         <example>
-          <uighur>üri-yin kirγ-a</uighur>
+          <unicode>ᠦᠷᠢ ᠎ᠶᠢᠨ ᠺᠢᠷᠭ ᠠ</unicode>
           <definition>Early dawn.</definition>
         </example>
         <example>
-          <uighur>üri ǰegülen</uighur>
+          <unicode>ᠦᠷᠢ ᠵᠡᠭᠦᠯᠡᠨ</unicode>
           <definition>n. Pity , compassion. Mercy. Protection.</definition>
         </example>
         <example>
-          <uighur>üri siri</uighur>
+          <unicode>ᠦᠷᠢ ᠰᠢᠷᠢ</unicode>
           <definition>Involved in debt.</definition>
         </example>
       </examples>
@@ -133,14 +133,14 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠷᠢ</unicode>
       <cyrillic>ӨР(ӨН)</cyrillic>
-      <definition>I долг, задолженность; гадаадын өр иностранный долг; өглөгийн өр накладной расход; төлж баршгүй өр неоплатный долг; улсын өр государственный долг; өр авлага хорш. долг; өр буцааж өгөх возвращать долг, вернуть, отдать долг; өр дарах / өр төлөх погашать долг, гасить долги, платить долг; өр зээл хорш. заём; өр зээлгүй не остаться в долгу; дансаар өр нэхэмжлэх взыскивать задолженность по счетам; өр нэхэмжлэх этгээд гражданский истец; өр нэхэх требовать уплаты долгов; взыскивать долги; өр суутгах вычесть задолженность; өр тавих / өр хийх задолжать, делать долги, брать взаймы; өр тасрахгүй байх не выходить из долгов; өр төлбөр / өр торгууль хорш. платёж долгов; дайны өр торгууль контрибуция; өр төлөөс / өр шир хорш. долги, возмездие, расплата; өр төлөөсний цаг ирнэ настанет час расплаты; өр төлөхийг хойш тавих отсрочить уплату долгов; өр төлөхийг шаардах вынуждать уплатить долг; өр төлөхөөс татгалзах отказаться от уплаты долга; өр шир ихтэй имеющий значительные долги; өрнөөс гарах избавиться от долгов; өрөнд авах брать в долг; өрөнд баригдах завязнуть в долгах; өрөнд идүүлэх / өрөнд унах завязнуть в долгах, войти в долги; өрөнд орох залезать в долги; өрөнд орсон хүн влезший в долги человек, должник; өрөн дороосоо босохоо болив по уши влез в долги; өрөө бөглөх покрыть долги; өрөө дарах погашать долги; би одоо хүртэл өрөө дарж чадахгүй явна я до сих пор не могу погасить свои долги; өрөө төлөх чадалгүй хүн несостоятельный должник; хуучин өрөө хүчингүй болгох гасить старые долги; тэр хүний өр үстэй толгойноос нь их болжээ он по уши увяз в долгах; в долгах как в шелках. </definition>
+      <definition>I долг, задолженность; гадаадын өр иностранный долг; өглөгийн өр накладной расход; төлж баршгүй өр неоплатный долг; улсын өр государственный долг; өр авлага хорш. долг; өр буцааж өгөх возвращать долг, вернуть, отдать долг; өр дарах / өр төлөх погашать долг, гасить долги, платить долг; өр зээл хорш. заём; өр зээлгүй не остаться в долгу; дансаар өр нэхэмжлэх взыскивать задолженность по счетам; өр нэхэмжлэх этгээд гражданский истец; өр нэхэх требовать уплаты долгов; взыскивать долги; өр суутгах вычесть задолженность; өр тавих / өр хийх задолжать, делать долги, брать взаймы; өр тасрахгүй байх не выходить из долгов; өр төлбөр / өр торгууль хорш. платёж долгов; дайны өр торгууль контрибуция; өр төлөөс / өр шир хорш. долги, возмездие, расплата; өр төлөөсний цаг ирнэ настанет час расплаты; өр төлөхийг хойш тавих отсрочить уплату долгов; өр төлөхийг шаардах вынуждать уплатить долг; өр төлөхөөс татгалзах отказаться от уплаты долга; өр шир ихтэй имеющий значительные долги; өрнөөс гарах избавиться от долгов; өрөнд авах брать в долг; өрөнд баригдах завязнуть в долгах; өрөнд идүүлэх / өрөнд унах завязнуть в долгах, войти в долги; өрөнд орох залезать в долги; өрөнд орсон хүн влезший в долги человек, должник; өрөн дороосоо босохоо болив по уши влез в долги; өрөө бөглөх покрыть долги; өрөө дарах погашать долги; би одоо хүртэл өрөө дарж чадахгүй явна я до сих пор не могу погасить свои долги; өрөө төлөх чадалгүй хүн несостоятельный должник; хуучин өрөө хүчингүй болгох гасить старые долги; тэр хүний өр үстэй толгойноос нь их болжээ он по уши увяз в долгах; в долгах как в шелках.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠥᠷᠢ</unicode>
       <cyrillic>ӨРГҮЙ</cyrillic>
-      <definition>нет долгов; өргүй бол баян, өвчингүй бол жаргал зүйр. нет долгов – богатство, нет болезни – блаженство (үгчил. кто долгов не имеет тот богат, кто не болеет, тот счастлив). </definition>
+      <definition>нет долгов; өргүй бол баян, өвчингүй бол жаргал зүйр. нет долгов – богатство, нет болезни – блаженство (үгчил. кто долгов не имеет тот богат, кто не болеет, тот счастлив).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

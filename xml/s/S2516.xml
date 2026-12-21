@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S2516">
   <head>
     <unicode>ᠰᠠᠺᠥᠳᠠᠷ</unicode>
@@ -6,6 +6,13 @@
     <transcript2>segöder</transcript2>
     <cyrillic>сүүдэр</cyrillic>
   </head>
+  <derivatives>
+    <ref>S2518</ref>
+    <ref>S2519</ref>
+    <ref>S2521</ref>
+    <ref>S2527</ref>
+    <ref>S2529a</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,27 +26,27 @@
         <example>
           <unicode>ᠰᠠᠺᠥᠳᠠᠷ ᠠᠪᠤᠭᠤᠯᠬᠤ</unicode>
           <transcript>-- abuγulxu</transcript>
-          <definition> To have a picture taken.</definition>
+          <definition>To have a picture taken.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠺᠥᠳᠠᠷ ᠡᠪᠡᠳᠴᠢᠨ</unicode>
           <transcript>-- ebedcin</transcript>
-          <definition> Apoplexy, stroke.</definition>
+          <definition>Apoplexy, stroke.</definition>
         </example>
         <example>
           <unicode>ᠮᠣᠳᠤᠨ ᠤ ᠰᠠᠺᠥᠳᠠᠷ</unicode>
-          <transcript>modun u -- </transcript>
-          <definition> Shade of a tree.</definition>
+          <transcript>modun u --</transcript>
+          <definition>Shade of a tree.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠰᠤᠨ ᠰᠠᠺᠥᠳᠠᠷ</unicode>
-          <transcript>nasun -- </transcript>
-          <definition> Age (hon.).</definition>
+          <transcript>nasun --</transcript>
+          <definition>Age (hon.).</definition>
         </example>
         <example>
           <unicode>ᠲᠠ ᠺᠡᠳᠦᠢ ᠰᠠᠺᠥᠳᠠᠷ ᠎ᠲᠡᠢ</unicode>
           <transcript>ta kedyi -- tei</transcript>
-          <definition> How old are you?. (hon.).</definition>
+          <definition>How old are you?. (hon.).</definition>
         </example>
       </examples>
     </entry_item>
@@ -102,7 +109,7 @@
       <page>1399</page>
       <examples>
         <example>
-          <uighur>següder ebedčin</uighur>
+          <unicode>ᠰᠡᠭᠦᠳᠡᠷ ᠡᠪᠡᠳᠴᠢᠨ</unicode>
           <definition>n. Paralysis, palsy</definition>
         </example>
       </examples>
@@ -111,21 +118,21 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠺᠥᠳᠠᠷ</unicode>
       <cyrillic>СҮҮДЭР</cyrillic>
-      <definition>I 1. 1) тень; бараг сүүдэр полутень; модны сүүдэр тень от дерева; модны сүүдэрт суух сидеть в тени деревьев; сүүдэр барих устроить защиту от солнца; сооружать что-либо, заслоняющее от солнечных лучей; сүүдэр тусгах покрывать тенью; бросать тень; сүүдэрт орох заходить в тень; сүүдрээр дарагч кошмар; сүүдрээсээ айх бояться своей тени (о трусливом человеке); сүүдрээсээ өөр нөхөргүй, сүүлнээсээ өөр ташуургүй зүйр. нет (у него) друга кроме тени, нет украшения (үгчил. кнута) кроме хвоста; 2) хар. спутник; нөхөр сүүдэр хорш. товарищи, спутники; 3) призрак; коммунизмын сүүдэр призрак коммунизма; 2. теневой; тенистый; сүүдэр газар тенистое место; сүүдэр газар ургадаг ургамал тенелюбивые растения; сүүдэр зураг / сүүдэр ший а) хуучир. кино, фильм; б) силуЇт; в) мультфильм; сүүдэр наадам теневой театр, кинотеатр; сүүдэр тал теневая сторона; хэргийн сүүдэр тал теневая сторона дела; сүүдэр хөрөг силуЇтный портрет, силуЇт; сүүдрэн цаг хуучир. время, которое можно определить по направлению тени; † сүүдэр өвчин анаг. паралич; апоплексический удар; сүүдэр өвчин тусах удар хватил. </definition>
+      <definition>I 1. 1) тень; бараг сүүдэр полутень; модны сүүдэр тень от дерева; модны сүүдэрт суух сидеть в тени деревьев; сүүдэр барих устроить защиту от солнца; сооружать что-либо, заслоняющее от солнечных лучей; сүүдэр тусгах покрывать тенью; бросать тень; сүүдэрт орох заходить в тень; сүүдрээр дарагч кошмар; сүүдрээсээ айх бояться своей тени (о трусливом человеке); сүүдрээсээ өөр нөхөргүй, сүүлнээсээ өөр ташуургүй зүйр. нет (у него) друга кроме тени, нет украшения (үгчил. кнута) кроме хвоста; 2) хар. спутник; нөхөр сүүдэр хорш. товарищи, спутники; 3) призрак; коммунизмын сүүдэр призрак коммунизма; 2. теневой; тенистый; сүүдэр газар тенистое место; сүүдэр газар ургадаг ургамал тенелюбивые растения; сүүдэр зураг / сүүдэр ший а) хуучир. кино, фильм; б) силуЇт; в) мультфильм; сүүдэр наадам теневой театр, кинотеатр; сүүдэр тал теневая сторона; хэргийн сүүдэр тал теневая сторона дела; сүүдэр хөрөг силуЇтный портрет, силуЇт; сүүдрэн цаг хуучир. время, которое можно определить по направлению тени; † сүүдэр өвчин анаг. паралич; апоплексический удар; сүүдэр өвчин тусах удар хватил.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠺᠥᠳᠠᠷ</unicode>
       <cyrillic>СҮҮДЭР</cyrillic>
-      <definition>II эрхэм. возраст, лета; нас сүүдэр хорш. возраст (вежливое выражение); насны сүүдэр зооглох эрхэм. исполниться (о летах); сүүдэр халих скончаться, умереть. </definition>
+      <definition>II эрхэм. возраст, лета; нас сүүдэр хорш. возраст (вежливое выражение); насны сүүдэр зооглох эрхэм. исполниться (о летах); сүүдэр халих скончаться, умереть.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠺᠥᠳᠠᠷ</unicode>
       <cyrillic>СҮҮДРИЙН</cyrillic>
-      <definition>сүүдэр-ийн харьяал., теневой; нар шингэх зүгийн сүүдрийн сэрүүн салхи прохладный западный (теневой) ветер; † сүүдрийн оймын овог ург.суд. ужовниковые; сүүдрийн ойн цагаан ург. мерингия теневая. </definition>
+      <definition>сүүдэр-ийн харьяал., теневой; нар шингэх зүгийн сүүдрийн сэрүүн салхи прохладный западный (теневой) ветер; † сүүдрийн оймын овог ург.суд. ужовниковые; сүүдрийн ойн цагаан ург. мерингия теневая.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -149,11 +156,4 @@
       <page>497</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>S2518</ref>
-    <ref>S2519</ref>
-    <ref>S2521</ref>
-    <ref>S2527</ref>
-    <ref>S2529a</ref>
-  </derivatives>
 </entry>

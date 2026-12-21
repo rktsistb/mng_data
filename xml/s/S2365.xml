@@ -42,7 +42,7 @@
       <page>1403</page>
       <examples>
         <example>
-          <uighur>semsiyen idekü</uighur>
+          <unicode>ᠰᠡᠮᠰᠢᠶᠡᠨ ᠢᠳᠡᠺᠦ</unicode>
           <definition>v.i. To nibble, to eat secretly.</definition>
         </example>
       </examples>
@@ -51,7 +51,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠮᠰᠢᠶᠠᠺᠥ</unicode>
       <cyrillic>СЭМШЭЭХ</cyrillic>
-      <definition>утаивать, скрывать. </definition>
+      <definition>утаивать, скрывать.</definition>
       <page>0</page>
     </entry_item>
   </entries>

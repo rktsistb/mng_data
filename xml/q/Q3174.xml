@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3174">
   <head>
     <unicode>ᠬᠠᠷᠠᠩᠭᠣᠳᠬᠣ</unicode>
@@ -6,12 +6,12 @@
     <transcript2>garanggodgo</transcript2>
     <cyrillic>харангадах</cyrillic>
   </head>
-  <derivatives>
-    <ref>Q3175</ref>
-  </derivatives>
   <see_also>
     <ref>Q3162</ref>
   </see_also>
+  <derivatives>
+    <ref>Q3175</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,7 +25,7 @@
         <example>
           <unicode>ᠬᠠᠷᠠᠩᠭᠣᠳᠬᠣ ᠡᠪᠡᠳᠴᠢᠨ</unicode>
           <transcript>--xu ebedcin</transcript>
-          <definition> Fainting.</definition>
+          <definition>Fainting.</definition>
         </example>
       </examples>
     </entry_item>
@@ -60,7 +60,7 @@
       <page>547</page>
       <examples>
         <example>
-          <uighur>qarangγudǰu unaqu</uighur>
+          <unicode>ᠬᠠᠷᠠᠩᠭᠤᠳᠵᠤ ᠤᠨᠠᠬᠤ</unicode>
           <definition>To fall into unconsciousness.</definition>
         </example>
       </examples>
@@ -76,7 +76,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠷᠠᠩᠭᠣᠳᠬᠣ</unicode>
       <cyrillic>ХАРАНГАДАХ</cyrillic>
-      <definition>1) изнемогать, ослабевать от голода; лишаться чувств, падать в обморок; зам зуур харангадах изголодаться в пути; харангадан ойчих упасть в обморок от голода; 2) очень сильно проголодаться. </definition>
+      <definition>1) изнемогать, ослабевать от голода; лишаться чувств, падать в обморок; зам зуур харангадах изголодаться в пути; харангадан ойчих упасть в обморок от голода; 2) очень сильно проголодаться.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

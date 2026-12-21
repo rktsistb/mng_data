@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S7071">
   <head>
     <unicode>ᠱᠥᠷᠺᠠᠢ</unicode>
@@ -27,7 +27,7 @@
       <page>1512</page>
       <examples>
         <example>
-          <uighur>šürkei qaγalγ-a</uighur>
+          <unicode>ᠱᠦᠷᠺᠡᠢ ᠬᠠᠭᠠᠯᠭ ᠠ</unicode>
           <definition>One of the five gates or passes, through which the Mongols were permitted to pass the great wall into China proper. This gate or pass was located between Tatung and Fengchen.</definition>
         </example>
       </examples>
@@ -36,7 +36,7 @@
       <dico>lamrd</dico>
       <unicode>ᠱᠥᠷᠺᠠᠢ</unicode>
       <cyrillic>ШҮРХИЙ</cyrillic>
-      <definition>шувуу. чирок (утка). </definition>
+      <definition>шувуу. чирок (утка).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

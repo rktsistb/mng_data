@@ -5,7 +5,8 @@
     <transcript>yere</transcript>
     <transcript2>yere</transcript2>
     <cyrillic>ир</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>I1075</ref>
   </see_also>
   <entries>
@@ -39,7 +40,7 @@
       <page>1164</page>
       <examples>
         <example>
-          <uighur>yeren dörbe</uighur>
+          <unicode>ᠶᠡᠷᠡᠨ ᠳᠥᠷᠪᠡ</unicode>
           <definition>A quadrant.</definition>
         </example>
       </examples>
@@ -48,21 +49,21 @@
       <dico>lamrd</dico>
       <unicode>ᠶᠡᠷᠡ</unicode>
       <cyrillic>ЕР(ЭН)</cyrillic>
-      <definition>II девяносто; ер шахам почти девяносто; под девяносто; ерэн ес девяносто девять; ерэн есөн тэнгэр бөө. девяносто девять небожителей; эр үхэр ерэн төгрөг хүрэхэд, ихээр зант есөн мөнгө ч хүрэхгүй цэцэн. вол стоит девяносто тугриков, спесивый человек и девяти мунгу не стоит; ер хүрч сурдаг, ерэн нэг хүрч үхдэг цэцэн. и в старости ума-разума набираются; учиться никогда не поздно. </definition>
+      <definition>II девяносто; ер шахам почти девяносто; под девяносто; ерэн ес девяносто девять; ерэн есөн тэнгэр бөө. девяносто девять небожителей; эр үхэр ерэн төгрөг хүрэхэд, ихээр зант есөн мөнгө ч хүрэхгүй цэцэн. вол стоит девяносто тугриков, спесивый человек и девяти мунгу не стоит; ер хүрч сурдаг, ерэн нэг хүрч үхдэг цэцэн. и в старости ума-разума набираются; учиться никогда не поздно.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠶᠡᠷᠡ</unicode>
       <cyrillic>ЕРДЭХИ</cyrillic>
-      <definition>девяностый. </definition>
+      <definition>девяностый.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠶᠡᠷᠡ</unicode>
       <cyrillic>ЕРИЙН</cyrillic>
-      <definition>II ер II-ийн харьяал., ерийн талыг наслах жить до сорокапятилетнего возраста; прожить более сорока лет. </definition>
+      <definition>II ер II-ийн харьяал., ерийн талыг наслах жить до сорокапятилетнего возраста; прожить более сорока лет.</definition>
       <page>0</page>
     </entry_item>
   </entries>

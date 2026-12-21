@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O1575">
   <head>
     <unicode>ᠥᠺᠥᠳᠠᠯ</unicode>
@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠥᠺᠥᠳᠠᠯ ᠤᠨ ᠬᠠᠭᠤᠷᠴᠠᠬ</unicode>
           <transcript>-- yn xaγurcaγ</transcript>
-          <definition> Coffin.</definition>
+          <definition>Coffin.</definition>
         </example>
         <example>
           <unicode>ᠥᠺᠥᠳᠠᠯ ᠤᠨ ᠦᠨᠡᠰᠦ</unicode>
           <transcript>-- yn ynesy</transcript>
-          <definition> The mortal remains, ashes (after cremation).</definition>
+          <definition>The mortal remains, ashes (after cremation).</definition>
         </example>
       </examples>
     </entry_item>
@@ -63,7 +63,7 @@
       <page>271</page>
       <examples>
         <example>
-          <uighur>ügüdel-ün qaγurčaq</uighur>
+          <unicode>ᠦᠭᠦᠳᠡᠯ ᠤᠨ ᠬᠠᠭᠤᠷᠴᠠᠬ</unicode>
           <definition>n. A coffin.</definition>
         </example>
       </examples>
@@ -79,14 +79,14 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠺᠥᠳᠠᠯ</unicode>
       <cyrillic>ҮХДЭЛ</cyrillic>
-      <definition>мертвец; труп; падаль. </definition>
+      <definition>мертвец; труп; падаль.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠥᠺᠥᠳᠠᠯ</unicode>
       <cyrillic>ҮХДЭЛИЙН</cyrillic>
-      <definition>үхдэл-ийн харьяал., трупный; † үхдэлийн идээ ург. циноктонум. </definition>
+      <definition>үхдэл-ийн харьяал., трупный; † үхдэлийн идээ ург. циноктонум.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4990">
   <head>
     <unicode>ᠪᠥᠷᠥᠩᠺᠥᠢ</unicode>
@@ -68,6 +68,15 @@
       <cyrillic>бүрэнхий</cyrillic>
       <definition>үдшийн гэгээ тасарч, юм бүрэг бараг үзэгдэх үе;харанхуй бүрэнхий&lt;хорш&gt;; бүрэнхийд хэдэн морьтой хүн явж байв.</definition>
       <page>118</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэнхий</cyrillic>
+      <definition>1. twilight, dusk, &#13;
+үдшийн бүрэнхий evening twilight &#13;
+2. dim, darkish, &#13;
+§ бүрэнхий танхимын дотор in the dimly-lit hall</definition>
+      <page>76</page>
     </entry_item>
   </entries>
 </entry>

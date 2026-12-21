@@ -10,7 +10,8 @@
     <ref>S1648</ref>
   </see_also>
   <derivatives>
-    <ref>S1661</ref>
+    <ref>S1676</ref>
+    <ref>S1677</ref>
   </derivatives>
   <entries>
     <entry_item>
@@ -419,43 +420,43 @@
       <page>1383</page>
       <examples>
         <example>
-          <uighur>saran</uighur>
+          <unicode>ᠰᠠᠷᠠᠨ</unicode>
           <definition>n. The moon. A month.</definition>
         </example>
         <example>
-          <uighur>saran-a</uighur>
+          <unicode>ᠰᠠᠷᠠᠨ ᠠ</unicode>
           <definition>n. The white garlic. A white lily</definition>
         </example>
         <example>
-          <uighur>saranai čečeg</uighur>
+          <unicode>ᠰᠠᠷᠠᠨᠠᠢ ᠴᠡᠴᠡᠭ</unicode>
           <definition>n. The monthly rose.</definition>
         </example>
         <example>
-          <uighur>saranaq</uighur>
+          <unicode>ᠰᠠᠷᠠᠨᠠᠬ</unicode>
           <definition>n. The lily.</definition>
         </example>
         <example>
-          <uighur>saran-u qaγučid</uighur>
+          <unicode>ᠰᠠᠷᠠᠨ ᠤ ᠬᠠᠭᠤᠴᠢᠳ</unicode>
           <definition>The waning of the moon. The days following the full moon.</definition>
         </example>
         <example>
-          <uighur>saran-u degetü qaγas</uighur>
+          <unicode>ᠰᠠᠷᠠᠨ ᠤ ᠳᠡᠭᠡᠲᠦ ᠬᠠᠭᠠᠰ</unicode>
           <definition>The first quarter of the moon.</definition>
         </example>
         <example>
-          <uighur>saran-u duradu qaγas</uighur>
+          <unicode>ᠰᠠᠷᠠᠨ ᠤ ᠳᠤᠷᠠᠳᠤ ᠬᠠᠭᠠᠰ</unicode>
           <definition>The last quarter of the moon</definition>
         </example>
         <example>
-          <uighur>saran-u duyuγ-a</uighur>
+          <unicode>ᠰᠠᠷᠠᠨ ᠤ ᠳᠤᠶᠤᠭ ᠠ</unicode>
           <definition>The rays of the moon</definition>
         </example>
         <example>
-          <uighur>saran-u sinad</uighur>
+          <unicode>ᠰᠠᠷᠠᠨ ᠤ ᠰᠢᠨᠠᠳ</unicode>
           <definition>The beginning of a lunar month. The new moon. The days following the new moon.</definition>
         </example>
         <example>
-          <uighur>saran bariqu</uighur>
+          <unicode>ᠰᠠᠷᠠᠨ ᠪᠠᠷᠢᠬᠤ</unicode>
           <definition>The eclipse of the moon.</definition>
         </example>
         <example>
@@ -463,77 +464,50 @@
           <definition>The moons shape of a sickle or "rib" on the third day after the new moon.</definition>
         </example>
         <example>
-          <uighur>saran qaγučiraqu</uighur>
+          <unicode>ᠰᠠᠷᠠᠨ ᠬᠠᠭᠤᠴᠢᠷᠠᠬᠤ</unicode>
           <definition>The moon being on the wane.</definition>
         </example>
         <example>
-          <uighur>saran γarqu</uighur>
+          <unicode>ᠰᠠᠷᠠᠨ ᠭᠠᠷᠬᠤ</unicode>
           <definition>The rising of the moon.</definition>
         </example>
+        <example>
+          <unicode>ᠰᠠᠷᠠᠨ ᠺᠡᠺᠢᠷᠳᠡᠺᠦ</unicode>
+          <definition>Eclipse of the moon. The moon being hidden from sight by mist or thin clouds.</definition>
+        </example>
+        <example>
+          <unicode>ᠰᠠᠷᠠᠨ ᠺᠦᠷᠢᠶᠡᠯᠡᠺᠦ</unicode>
+          <definition>The appearing of a halo around the moon.</definition>
+        </example>
+        <example>
+          <unicode>ᠰᠠᠷᠠᠨ ᠳᠦᠭᠦᠷᠢᠺ ᠪᠣᠯᠬᠤ</unicode>
+          <definition>The moon being full.</definition>
+        </example>
+        <example>
+          <unicode>ᠰᠠᠷᠠᠨ ᠴᠠᠶᠢᠪᠠᠭᠠᠷ</unicode>
+          <definition>The moon being pale-coloured.</definition>
+        </example>
+        <example>
+          <unicode>ᠰᠠᠷᠠᠨ ᠰᠠᠭᠤᠬᠤ</unicode>
+          <definition>To be confined, the month following a woman's confinement</definition>
+        </example>
+        <example>
+          <unicode>ᠰᠠᠷᠠᠨ ᠰᠢᠨᠡᠳᠺᠦ</unicode>
+          <definition>The beginning of a month. A new moon</definition>
+        </example>
+        <example>
+          <unicode>ᠰᠠᠷ ᠠ ᠪᠠᠭ ᠠ</unicode>
+          <definition>A month with twenty-nine days in the lunar calendar.</definition>
+        </example>
+        <example>
+          <unicode>ᠰᠠᠷ ᠠ ᠪᠡᠷ</unicode>
+          <definition>Monthly. According to months.</definition>
+        </example>
+        <example>
+          <unicode>ᠰᠠᠷ ᠠ ᠶᠡᠺᠡ</unicode>
+          <definition>A month which has thirty days in the lunar calendar</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠷᠠ</unicode>
-      <uighur>saran kekirdekü</uighur>
-      <definition>Eclipse of the moon. The moon being hidden from sight by mist or thin clouds.</definition>
-      <page>1384</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠷᠠ</unicode>
-      <uighur>saran küriyelekü</uighur>
-      <definition>The appearing of a halo around the moon.</definition>
-      <page>1384</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠷᠠ</unicode>
-      <uighur>saran dügürik bolqu</uighur>
-      <definition>The moon being full.</definition>
-      <page>1384</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠷᠠ</unicode>
-      <uighur>saran čayibaγar</uighur>
-      <definition>The moon being pale-coloured.</definition>
-      <page>1384</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠷᠠ</unicode>
-      <uighur>saran saγuqu</uighur>
-      <definition>To be confined, the month following a woman's confinement</definition>
-      <page>1384</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠷᠠ</unicode>
-      <uighur>saran sinedkü</uighur>
-      <definition>The beginning of a month. A new moon</definition>
-      <page>1384</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠷᠠ</unicode>
-      <uighur>sar-a baγ-a</uighur>
-      <definition>A month with twenty-nine days in the lunar calendar.</definition>
-      <page>1384</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠷᠠ</unicode>
-      <uighur>sar-a ber</uighur>
-      <definition>Monthly. According to months.</definition>
-      <page>1384</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠷᠠ</unicode>
-      <uighur>sar-a yeke</uighur>
-      <definition>A month which has thirty days in the lunar calendar</definition>
-      <page>1383</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>

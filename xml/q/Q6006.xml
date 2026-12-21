@@ -5,13 +5,14 @@
     <transcript>qomuγalǰaqu</transcript>
     <transcript2>gomogalcago</transcript2>
     <cyrillic>хомголзох</cyrillic>
-  </head><derivatives>
-    <ref>Q6007</ref>
-  </derivatives><see_also>
+  </head>
+  <see_also>
     <ref>Q6023</ref>
-  
     <ref>Q6005</ref>
   </see_also>
+  <derivatives>
+    <ref>Q6007</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,12 +26,12 @@
         <example>
           <unicode>ᠪᠤᠰᠤᠳ ᠤᠨ ᠺᠥᠷᠦᠩᠭᠡ ᠎ᠳᠦ ᠬᠣᠮᠣᠭᠠᠯᠵᠠᠬᠣ</unicode>
           <transcript>busud un køryngge dy --xu</transcript>
-          <definition> To covet other people's property.</definition>
+          <definition>To covet other people's property.</definition>
         </example>
         <example>
           <unicode>ᠣᠯᠵᠠ ᠠᠰᠢᠭ ᠤᠨ ᠲᠥᠯᠦᠭᠡ ᠬᠣᠮᠣᠭᠠᠯᠵᠠᠬᠣ</unicode>
           <transcript>olza asiγ un tølyge --xu</transcript>
-          <definition> To be greedy for profit or gain.</definition>
+          <definition>To be greedy for profit or gain.</definition>
         </example>
       </examples>
     </entry_item>
@@ -61,7 +62,7 @@
       <page>653</page>
       <examples>
         <example>
-          <uighur>qumuγalǰaqui sedkil</uighur>
+          <unicode>ᠬᠤᠮᠤᠭᠠᠯᠵᠠᠬᠤᠢ ᠰᠡᠳᠺᠢᠯ</unicode>
           <definition>An insatiable heart. A covetable mind.</definition>
         </example>
       </examples>
@@ -70,14 +71,14 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠮᠣᠭᠠᠯᠵᠠᠬᠣ</unicode>
       <cyrillic>ХОМГОЛЗОХ</cyrillic>
-      <definition>1. быть жадным, корыстолюбивым; проявлять жадность; домогаться; өнгөлзөн хомголзох зариться на что-л.; 2. хомголзохуй-г үз., хомголзох сэтгэл жадность, корыстолюбие; хомголзох сэтгэлээр из жадности, из корыстолюбия; хомголзох шунал жадность; хомголзон шунахайрах жадничать, проявлять жадность. </definition>
+      <definition>1. быть жадным, корыстолюбивым; проявлять жадность; домогаться; өнгөлзөн хомголзох зариться на что-л.; 2. хомголзохуй-г үз., хомголзох сэтгэл жадность, корыстолюбие; хомголзох сэтгэлээр из жадности, из корыстолюбия; хомголзох шунал жадность; хомголзон шунахайрах жадничать, проявлять жадность.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠮᠣᠭᠠᠯᠵᠠᠬᠣ</unicode>
       <cyrillic>ХОМГОЛЗОХУЙ</cyrillic>
-      <definition>жадность, корыстолюбие; </definition>
+      <definition>жадность, корыстолюбие;</definition>
       <page>0</page>
     </entry_item>
   </entries>

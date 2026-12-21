@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3102">
   <head>
     <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠬᠣ</unicode>
@@ -24,62 +24,62 @@
         <example>
           <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠭᠰᠠᠨ ᠵᠠᠺᠢᠳᠠᠯ</unicode>
           <transcript>--γsan zakidal</transcript>
-          <definition> [Your] kind letter (epist. style)</definition>
+          <definition>[Your] kind letter (epist. style)</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠨ ᠡᠩᠺᠦᠷᠡᠶᠢᠯᠡᠭᠰᠡᠨ</unicode>
           <transcript>--n engkyreilegsen</transcript>
-          <definition> Beloved.</definition>
+          <definition>Beloved.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠨ ᠢᠨᠠᠭᠯᠠᠬᠤ</unicode>
           <transcript>-- inaγlaxu</transcript>
-          <definition> To show affection</definition>
+          <definition>To show affection</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠨ ᠥᠷᠦᠰᠢᠶᠡᠺᠦ</unicode>
           <transcript>--n ørysijeky</transcript>
-          <definition> To show grace or pity.</definition>
+          <definition>To show grace or pity.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠨ ᠲᠠᠭᠠᠯᠠᠬᠤ</unicode>
-          <transcript>--n taγalaxu </transcript>
+          <transcript>--n taγalaxu</transcript>
           <definition>To love; to favor</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠨ ᠬᠠᠮᠠᠭᠠᠯᠠᠬᠤ</unicode>
           <transcript>--n xamaγalaxu</transcript>
-          <definition> To protect, spare, save</definition>
+          <definition>To protect, spare, save</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠨ ᠦᠵᠡᠺᠦ</unicode>
           <transcript>--n yzeky</transcript>
-          <definition> To look upon with benevolence.</definition>
+          <definition>To look upon with benevolence.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠬᠣ ᠦᠭᠡᠢ ᠪᠡᠷ</unicode>
           <transcript>--xu ygei ber</transcript>
-          <definition> Pitilessly, mercilessly</definition>
+          <definition>Pitilessly, mercilessly</definition>
         </example>
         <example>
           <unicode>ᠠᠴᠢᠯᠠᠨ ᠬᠠᠶᠢᠷᠠᠯᠠᠬᠣ</unicode>
-          <transcript>acilan –xu </transcript>
+          <transcript>acilan –xu</transcript>
           <definition>To love with filial piety</definition>
         </example>
         <example>
           <unicode>ᠮᠥᠩᠭᠦ ᠵᠣᠭᠤᠰ ᠢ ᠬᠠᠶᠢᠷᠠᠯᠠᠬᠣ</unicode>
-          <transcript>mønggy zoγus i –xu </transcript>
-          <definition> To be thrifty</definition>
+          <transcript>mønggy zoγus i –xu</transcript>
+          <definition>To be thrifty</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠷᠢᠭᠤ ᠰᠤᠷᠭᠠᠯ ᠬᠠᠶᠢᠷᠠᠯᠠᠬᠣ ᠠᠵᠢᠶᠠᠮᠤ</unicode>
-          <transcript>xariγu surγal –xu azijamu </transcript>
+          <transcript>xariγu surγal –xu azijamu</transcript>
           <definition>Kindly favor me with your reply (epist style).</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠺᠢᠶ᠎ᠠ ᠬᠠᠶᠢᠷᠠᠯᠠᠬᠣ</unicode>
           <transcript>zakij -a --xu</transcript>
-          <definition> To favor with a letter.</definition>
+          <definition>To favor with a letter.</definition>
         </example>
       </examples>
     </entry_item>
@@ -142,7 +142,7 @@
       <page>498</page>
       <examples>
         <example>
-          <uighur>qayiralaqu ügei</uighur>
+          <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠬᠤ ᠦᠭᠡᠢ</unicode>
           <definition>Not keeping back. Not sparing.</definition>
         </example>
       </examples>
@@ -158,14 +158,14 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠬᠣ</unicode>
       <cyrillic>ХАЙРЛАХ</cyrillic>
-      <definition>1) любить; бие биеэ хайрлах любить друг друга; хүүхдүүдээ хайрлах любить детей; эх орноо хайрлах любить родину; хайрлаж санах думать с любовью; хайрлан өсгөх с любовью взращивать; 2) жалеть, сожалеть; хайрлах сэтгэл сожаление; 3) беречь, жалеть; тэр мөнгө хайрладаггүй байсан он не жалел денег; нүдний цэцгий мэт хайрлах беречь, как зеницу ока; хүчээ хайрлахгүй ажиллах работать не жалея сил; цагаа хайрлах жалеть время; юмаа хайрлах беречь, жалеть вещи; хайрлан хадгалах беречь, сохранять, хранить; хайрлан хамгаалах / хайрлан гамнах оберегать, беречь; 4) относиться с любовью; жалеть; амьтдыг хайрлах жалеть животных; 5) хуучир. жаловать, оказывать милость; помиловать, соблаговолить, даровать; соизволить; адис хайрлах жаловать благословением; айлдаж хайрла соизвольте говорить; амь нас хайрлах помиловать, милостиво сохранить жизнь; асран хайрлах оказывать милость; орж хайрлагтун! милости просим войти; хишиг хайрлах оказывать милость, жаловать милостью; байгалийн хишиг хайрлахыг горилох ждать милостей от природы; хэлж хайрлам уу? скажите пожалуйста; энэрэн хайрлах относиться с милосердием; юм хайрлах пожаловать что-л., одарить; хайрлаж өгөх жаловать, милостиво давать; хайрлан соёрхох соизволить, жаловать. </definition>
+      <definition>1) любить; бие биеэ хайрлах любить друг друга; хүүхдүүдээ хайрлах любить детей; эх орноо хайрлах любить родину; хайрлаж санах думать с любовью; хайрлан өсгөх с любовью взращивать; 2) жалеть, сожалеть; хайрлах сэтгэл сожаление; 3) беречь, жалеть; тэр мөнгө хайрладаггүй байсан он не жалел денег; нүдний цэцгий мэт хайрлах беречь, как зеницу ока; хүчээ хайрлахгүй ажиллах работать не жалея сил; цагаа хайрлах жалеть время; юмаа хайрлах беречь, жалеть вещи; хайрлан хадгалах беречь, сохранять, хранить; хайрлан хамгаалах / хайрлан гамнах оберегать, беречь; 4) относиться с любовью; жалеть; амьтдыг хайрлах жалеть животных; 5) хуучир. жаловать, оказывать милость; помиловать, соблаговолить, даровать; соизволить; адис хайрлах жаловать благословением; айлдаж хайрла соизвольте говорить; амь нас хайрлах помиловать, милостиво сохранить жизнь; асран хайрлах оказывать милость; орж хайрлагтун! милости просим войти; хишиг хайрлах оказывать милость, жаловать милостью; байгалийн хишиг хайрлахыг горилох ждать милостей от природы; хэлж хайрлам уу? скажите пожалуйста; энэрэн хайрлах относиться с милосердием; юм хайрлах пожаловать что-л., одарить; хайрлаж өгөх жаловать, милостиво давать; хайрлан соёрхох соизволить, жаловать.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хайрлах</cyrillic>
-      <definition>1. lieben, gern haben (jmdm. -ыг); liebevoll od sorgsam behandeln; ~ үг[эн] Kosewort n; тэр хүний бүгд хүндлэн хайрладаг байв er war bei allen beliebt
-2. schonen; achtgeben (auf -ыг); хайрлан хамгаалах bewahren, verschonen (vor -аас); хүч хөрөнгөо ч ~ гүй weder Geld noch Mühe sparen; хүчэзэ ~ seine Kräfte schonen; нудний цэнцүй мэт ~ übertr wie seinen Augapfel hüten
+      <definition>1. lieben, gern haben (jmdm. -ыг); liebevoll od sorgsam behandeln; ~ үг[эн] Kosewort n; тэр хүний бүгд хүндлэн хайрладаг байв er war bei allen beliebt&#13;
+2. schonen; achtgeben (auf -ыг); хайрлан хамгаалах bewahren, verschonen (vor -аас); хүч хөрөнгөо ч ~ гүй weder Geld noch Mühe sparen; хүчэзэ ~ seine Kräfte schonen; нудний цэнцүй мэт ~ übertr wie seinen Augapfel hüten&#13;
 3. alt ehrерb die Güte haben, geruhen (zu =ж); та айлдаж ~сан болов уу? würden Sie die Güte haben zu sprechen?</definition>
       <page>285</page>
     </entry_item>

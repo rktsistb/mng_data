@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S3227">
   <head>
     <unicode>ᠰᠢᠩᠺᠠᠺᠥ</unicode>
@@ -22,18 +22,18 @@
       <examples>
         <example>
           <unicode>ᠴᠠᠢ ᠳ᠋‍‍ᠤ‍ᠷ ᠺᠢᠭᠰᠡᠨ ᠰᠢᠺᠡᠷ ᠰᠢᠩᠺᠠᠭᠰᠡᠨ ᠦᠭᠡᠢ ᠪᠠᠶᠢᠨ᠎ᠠ</unicode>
-          <transcript>cai dur kigsen siker –gsen ygei bain-a </transcript>
+          <transcript>cai dur kigsen siker –gsen ygei bain-a</transcript>
           <definition>The sugar put in the tea has not yet dissolved</definition>
         </example>
         <example>
           <unicode>ᠢᠳᠡᠭᠰᠡᠨ ᠶᠠᠭᠤᠮ᠎ᠠ ᠰᠢᠩᠺᠠᠺᠦ ᠦᠭᠡᠢ ᠪᠠᠶᠢᠨ᠎ᠠ</unicode>
           <transcript>idegsen jaγum-a --ky ygei bain-a</transcript>
-          <definition> The things eaten are not digested</definition>
+          <definition>The things eaten are not digested</definition>
         </example>
         <example>
           <unicode>ᠺᠥᠯᠦᠰᠦ ᠰᠢᠩᠺᠠᠭᠰᠡᠨ ᠳᠡᠪᠡᠯ</unicode>
           <transcript>kølysy --gsen debel</transcript>
-          <definition> Garment or clothes saturated with perspiration</definition>
+          <definition>Garment or clothes saturated with perspiration</definition>
         </example>
       </examples>
     </entry_item>
@@ -104,11 +104,11 @@
       <page>1418</page>
       <examples>
         <example>
-          <uighur>singkekü em</uighur>
+          <unicode>ᠰᠢᠩᠺᠡᠺᠦ ᠡᠮ</unicode>
           <definition>(one) dose of medicine.</definition>
         </example>
         <example>
-          <uighur>singkeküi ǰüg</uighur>
+          <unicode>ᠰᠢᠩᠺᠡᠺᠦᠢ ᠵᠦᠭ</unicode>
           <definition>West, westward.</definition>
         </example>
       </examples>
@@ -124,21 +124,21 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠩᠺᠠᠺᠥ</unicode>
       <cyrillic>ШИНГЭХ</cyrillic>
-      <definition>1. 1) впитываться, всасываться, вбираться; пропитываться; нэвтрэн шингэх втираться; ус газарт шингэв вода впиталась в почву; газрын хөрсөнд шингэж орох впитывать в почву; 2) растворяться; нэг шингэх эм одна доза лекарства, один приём лекарства; эм усанд шингэв лекарство растворилось в воде; давс усанд шингэдэг соль растворяется в воде; 3) перевариваться (о пище); въедаться; шингэхэд бэрх неудобоваримый; шингэхэд хялбар хоол удобоваримая пища; 4) погружаться во что-л.; тонуть; усанд шингэх а) погружаться в воду; тонуть; б) растворяться в воде; усанд тавьсан мод шингэдэггүй спущенное в воду бревно не тонет; далайд орсон хүн дотогш шингэхгүй хөвж явна купающийся в море человек плывёт, не погружаясь (в воду); 5) заходить, закатываться (о солнце); нар шингэж байна солнце заходит; нар шингэхийн өмнө до заката солнца; нар шингэв солнце зашло; нар шингэх зүг запад; нар шингэх зүгээс сэрүүн салхи дэгдэв с запада подул холодный ветер; 6) шилж. присваиваться; тэдний гэрт орсон юм бүхэн шингэдэг всё, что попадает в их дом, присваивается; 7) шилж. становиться родным в чужой семье; айлд шингэх становиться родным в чужой семье; 8) закрепляться в памяти, запечатляться; ой ухаанд шингэх закрепляться в памяти; тархинд шингэх шилж. постоянно помнить, думать; 9) предаваться чему-л.; авъяаст шингэх предаться страстям и склонностям; 2. шингэхүй-г үз. </definition>
+      <definition>1. 1) впитываться, всасываться, вбираться; пропитываться; нэвтрэн шингэх втираться; ус газарт шингэв вода впиталась в почву; газрын хөрсөнд шингэж орох впитывать в почву; 2) растворяться; нэг шингэх эм одна доза лекарства, один приём лекарства; эм усанд шингэв лекарство растворилось в воде; давс усанд шингэдэг соль растворяется в воде; 3) перевариваться (о пище); въедаться; шингэхэд бэрх неудобоваримый; шингэхэд хялбар хоол удобоваримая пища; 4) погружаться во что-л.; тонуть; усанд шингэх а) погружаться в воду; тонуть; б) растворяться в воде; усанд тавьсан мод шингэдэггүй спущенное в воду бревно не тонет; далайд орсон хүн дотогш шингэхгүй хөвж явна купающийся в море человек плывёт, не погружаясь (в воду); 5) заходить, закатываться (о солнце); нар шингэж байна солнце заходит; нар шингэхийн өмнө до заката солнца; нар шингэв солнце зашло; нар шингэх зүг запад; нар шингэх зүгээс сэрүүн салхи дэгдэв с запада подул холодный ветер; 6) шилж. присваиваться; тэдний гэрт орсон юм бүхэн шингэдэг всё, что попадает в их дом, присваивается; 7) шилж. становиться родным в чужой семье; айлд шингэх становиться родным в чужой семье; 8) закрепляться в памяти, запечатляться; ой ухаанд шингэх закрепляться в памяти; тархинд шингэх шилж. постоянно помнить, думать; 9) предаваться чему-л.; авъяаст шингэх предаться страстям и склонностям; 2. шингэхүй-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠩᠺᠠᠺᠥ</unicode>
       <cyrillic>ШИНГЭХҮЙ</cyrillic>
-      <definition>1) впитывание, растворение, переваривание (о пище); 2) заход, закат (солнца). </definition>
+      <definition>1) впитывание, растворение, переваривание (о пище); 2) заход, закат (солнца).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>шингэх</cyrillic>
-      <definition>1. einsickern (in etw. -д); aufgesaugt od absorbiert werden (von -д); sich auflösen, versinken (in etw. -д); давс усанд шингэзэ das Salz löste sich im Wasser [auf]; нар шингэж байна die Sonne versinkt od geht unter; ус газарт шингэнэ Wasser versickert im Boden; тархинд ~ übertr sich einprägen, nicht aus dem Kopf gehen; eingängig sein
-2. verdaut werden; ногоо нь амархан шингэдэг Gemüse ist leicht übertreiben verdaulich; тэдний гэрт орсон юм бүхэн шингэдэг alles, was in ihre Jurte kommt, wird einbehalten
+      <definition>1. einsickern (in etw. -д); aufgesaugt od absorbiert werden (von -д); sich auflösen, versinken (in etw. -д); давс усанд шингэзэ das Salz löste sich im Wasser [auf]; нар шингэж байна die Sonne versinkt od geht unter; ус газарт шингэнэ Wasser versickert im Boden; тархинд ~ übertr sich einprägen, nicht aus dem Kopf gehen; eingängig sein&#13;
+2. verdaut werden; ногоо нь амархан шингэдэг Gemüse ist leicht übertreiben verdaulich; тэдний гэрт орсон юм бүхэн шингэдэг alles, was in ihre Jurte kommt, wird einbehalten&#13;
 4. übertr ansässig werden, sich niederlassen (in -д); харь улсад ~ sich in der Fremde niederlassen</definition>
       <page>386</page>
     </entry_item>

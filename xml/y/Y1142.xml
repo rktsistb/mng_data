@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y1142">
   <head>
     <unicode>ᠵᠠᠯᠠᠷᠠᠬᠣ</unicode>
@@ -41,8 +41,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠵᠠᠯᠠᠷᠠᠬᠤ</unicode>
-      <definition>1 être redressé. devenir droit: 
-
+      <definition>1 être redressé. devenir droit: &#13;
+&#13;
 2 faire son entrée dans.</definition>
       <page>2282</page>
       <examples>
@@ -71,7 +71,7 @@
       <page>1190</page>
       <examples>
         <example>
-          <uighur>ǰalaraqu kiskigür</uighur>
+          <unicode>ᠵᠠᠯᠠᠷᠠᠬᠤ ᠺᠢᠰᠺᠢᠭᠦᠷ</unicode>
           <definition>n. A staircase leading up to a throne.</definition>
         </example>
       </examples>
@@ -93,7 +93,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>залрах</cyrillic>
-      <definition>1. ehrerb schreiten; sich begeben (zu -д)
+      <definition>1. ehrerb schreiten; sich begeben (zu -д)&#13;
 2. gerade werden</definition>
       <page>116</page>
     </entry_item>

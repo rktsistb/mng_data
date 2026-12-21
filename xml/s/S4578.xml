@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S4578">
   <head>
     <unicode>ᠰᠢᠷᠥᠺᠥᠨ</unicode>
@@ -19,32 +19,32 @@
         <example>
           <unicode>ᠰᠢᠷᠥᠺᠥᠨ ᠠᠪᠤᠷᠢ</unicode>
           <transcript>-- aburi</transcript>
-          <definition> Rudeness, crudity, quick-tempered character.</definition>
+          <definition>Rudeness, crudity, quick-tempered character.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠷᠥᠺᠥᠨ ᠪᠡᠷᠺᠡ</unicode>
           <transcript>-- berke</transcript>
-          <definition> Difficult, hard, trying.</definition>
+          <definition>Difficult, hard, trying.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠷᠥᠺᠥᠨ ᠪᠣᠷᠤᠭᠠᠨ</unicode>
           <transcript>-- boruγan</transcript>
-          <definition> Downpour, cloudburst.</definition>
+          <definition>Downpour, cloudburst.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠷᠥᠺᠥᠨ ᠰᠢᠷᠺᠡᠭᠲᠡᠢ</unicode>
-          <transcript>-- sirkegtei </transcript>
-          <definition> Having rough texture.</definition>
+          <transcript>-- sirkegtei</transcript>
+          <definition>Having rough texture.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠷᠥᠺᠥᠨ ᠲᠤᠯᠤᠯᠳᠤᠭ᠎ᠠ</unicode>
           <transcript>-- tululduγ-a</transcript>
-          <definition> Bitter struggle, severe battle.</definition>
+          <definition>Bitter struggle, severe battle.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠷᠥᠺᠥᠨ ᠦᠭᠡ</unicode>
           <transcript>-- yge</transcript>
-          <definition> Harsh words or language.</definition>
+          <definition>Harsh words or language.</definition>
         </example>
       </examples>
     </entry_item>
@@ -99,7 +99,7 @@
       <page>1454</page>
       <examples>
         <example>
-          <uighur>sirügün buruγu</uighur>
+          <unicode>ᠰᠢᠷᠦᠭᠦᠨ ᠪᠤᠷᠤᠭᠤ</unicode>
           <definition>Heavy shower of rain.</definition>
         </example>
       </examples>
@@ -115,13 +115,13 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠷᠥᠺᠥᠨ</unicode>
       <cyrillic>ШИРҮҮН</cyrillic>
-      <definition>1. 1) шершавый, шероховатый; жёсткий, негладкий; необделанный; ширүүн арьс шершавая кожа; ширүүн болох шершаветь; ширүүн цаас шероховатая бумага; 2) грубый; жёсткий; щетинистый; ширүүн билүү крупнозернистый, точильный брусок; ширүүн гар грубые руки; ширүүн дээл грубая, грубошёрстная шуба, жёсткий халат; грубый дэли; ширүүн талх крупномолотая мука; ширүүн үс жёсткие волосы, щетинистые волосы; ширүүн хялгас щетина; гахайн ширүүн хялгас свиная щетина; 3) шилж. грубый; жестокий, ожесточённый; суровый; строгий; грозный; дерзкий; сильный; неласковый; догшин ширүүн грубый, жёсткий, суровый, свирепый; дүр дүрс ширүүн суровый, свирепый по виду и наружности; ширүүн авир суровый нрав; ширүүн бороо гроза; ширүүн гал шквальный огонь; ширүүн дайн суровая война; ширүүн дуу грубый голос; ширүүн зан жестокий характер; грубый, жёсткий характер; эв найрамдалгүй догшин ширүүн авир зан неуживчивый, сварливый характер; ширүүн зан гаргах грубо обращаться; ширүүн салхи холодный, пронзительный ветер, шквалистый ветер; ширүүн тулалдаан ожесточённый бой; ширүүн урсгал бурное течение; ширүүн үг грубое слово, выражение; дерзкое слово; ширүүн үг хэлэх говорить грубости; ахмад хүнд битгий ширүүн үг хэл не груби старшим; ширүүн хүн грозный человек; ширүүн эсэргүүцэл ожесточённое сопротивление; 2. грубо. </definition>
+      <definition>1. 1) шершавый, шероховатый; жёсткий, негладкий; необделанный; ширүүн арьс шершавая кожа; ширүүн болох шершаветь; ширүүн цаас шероховатая бумага; 2) грубый; жёсткий; щетинистый; ширүүн билүү крупнозернистый, точильный брусок; ширүүн гар грубые руки; ширүүн дээл грубая, грубошёрстная шуба, жёсткий халат; грубый дэли; ширүүн талх крупномолотая мука; ширүүн үс жёсткие волосы, щетинистые волосы; ширүүн хялгас щетина; гахайн ширүүн хялгас свиная щетина; 3) шилж. грубый; жестокий, ожесточённый; суровый; строгий; грозный; дерзкий; сильный; неласковый; догшин ширүүн грубый, жёсткий, суровый, свирепый; дүр дүрс ширүүн суровый, свирепый по виду и наружности; ширүүн авир суровый нрав; ширүүн бороо гроза; ширүүн гал шквальный огонь; ширүүн дайн суровая война; ширүүн дуу грубый голос; ширүүн зан жестокий характер; грубый, жёсткий характер; эв найрамдалгүй догшин ширүүн авир зан неуживчивый, сварливый характер; ширүүн зан гаргах грубо обращаться; ширүүн салхи холодный, пронзительный ветер, шквалистый ветер; ширүүн тулалдаан ожесточённый бой; ширүүн урсгал бурное течение; ширүүн үг грубое слово, выражение; дерзкое слово; ширүүн үг хэлэх говорить грубости; ахмад хүнд битгий ширүүн үг хэл не груби старшим; ширүүн хүн грозный человек; ширүүн эсэргүүцэл ожесточённое сопротивление; 2. грубо.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>ширүүн</cyrillic>
-      <definition>1. Material rauh, derb, grob; ~ арьс[ан] rauhe Haut; ~ даавуу[н] derber Stoff; ~ ноос[он] rauhe Wolle; ~ үс[эн] borstige Haare
+      <definition>1. Material rauh, derb, grob; ~ арьс[ан] rauhe Haut; ~ даавуу[н] derber Stoff; ~ ноос[он] rauhe Wolle; ~ үс[эн] borstige Haare&#13;
 2. übertr schroff, scharf, streng; heftig, erbittert; ~ арга хэмжзэ[н] strenge Maßnahme; ~ борoo[н] heftiger Regen; ~ догшин wutschnaubend, wutentbrannt; ~ нохцол harte Bedingung; ~ салхи[н] scharfer Wind; ~ тулалдаан erbittertes Gefecht; ~ урсгал reißende Strömung; ~ үг[эн] schroffe Worte; ~ хандах barsch od streng sein (zu jmdm. -д)</definition>
       <page>387</page>
     </entry_item>

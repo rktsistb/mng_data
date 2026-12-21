@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S1670">
   <head>
     <unicode>ᠰᠠᠷᠠᠪᠴᠢᠯᠠᠬᠣ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>sarabcilago</transcript2>
     <cyrillic>саравчлах</cyrillic>
   </head>
+  <related_to>
+    <ref>S1666</ref>
+  </related_to>
   <derivatives>
     <ref>S1671</ref>
     <ref>S1673</ref>
@@ -24,7 +27,7 @@
         <example>
           <unicode>ᠰᠠᠷᠠᠪᠴᠢᠯᠠᠨ ᠦᠵᠡᠺᠦ</unicode>
           <transcript>--n yzeky</transcript>
-          <definition> To look shielding the eyes with the hand.</definition>
+          <definition>To look shielding the eyes with the hand.</definition>
         </example>
       </examples>
     </entry_item>
@@ -50,13 +53,12 @@
     <entry_item>
       <dico>Boberg</dico>
       <unicode>ᠰᠠᠷᠠᠪᠴᠢᠯᠠᠬᠣ</unicode>
-      <uighur>sarabčilen üǰekü</uighur>
-      <definition>To look thru an eyeguard, to look thru one's fingers. To shade with the hand over the eyes and look.</definition>
+      <definition>To wear glasses. To wear a guard for the eyes</definition>
       <page>1385</page>
       <examples>
         <example>
-          <uighur>sarabčilaqu</uighur>
-          <definition>To wear glasses. To wear a guard for the eyes</definition>
+          <unicode>ᠰᠠᠷᠠᠪᠴᠢᠯᠡᠨ ᠦᠵᠡᠺᠦ</unicode>
+          <definition>To look thru an eyeguard, to look thru one's fingers. To shade with the hand over the eyes and look.</definition>
         </example>
       </examples>
     </entry_item>
@@ -71,7 +73,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠷᠠᠪᠴᠢᠯᠠᠬᠣ</unicode>
       <cyrillic>САРАВЧЛАХ</cyrillic>
-      <definition>ставить руку козырьком; встать под навес; прикрывать глаза рукой как козырьком; носить козырёк (для защиты глаз от света); саравчлан үзэх смотреть из-под руки; саравчлан харах смотреть, приложив руку к глазам козырьком (напр. для защиты от солнечных лучей); тэртээ уулыг нар өөд саравчлан харав приложив к глазам руку козырьком, смотрел в сторону дальней горы. </definition>
+      <definition>ставить руку козырьком; встать под навес; прикрывать глаза рукой как козырьком; носить козырёк (для защиты глаз от света); саравчлан үзэх смотреть из-под руки; саравчлан харах смотреть, приложив руку к глазам козырьком (напр. для защиты от солнечных лучей); тэртээ уулыг нар өөд саравчлан харав приложив к глазам руку козырьком, смотрел в сторону дальней горы.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -88,7 +90,4 @@
       <page>470</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>S1666</ref>
-  </related_to>
 </entry>

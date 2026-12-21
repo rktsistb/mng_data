@@ -51,11 +51,11 @@
       <page>1469</page>
       <examples>
         <example>
-          <uighur>sunǰil törökü</uighur>
+          <unicode>ᠰᠤᠨᠵᠢᠯ ᠲᠥᠷᠥᠺᠦ</unicode>
           <definition>To take offence. To get suspicious about.</definition>
         </example>
         <example>
-          <uighur>sunǰil törögülkü</uighur>
+          <unicode>ᠰᠤᠨᠵᠢᠯ ᠲᠥᠷᠥᠭᠦᠯᠺᠦ</unicode>
           <definition>To cause or stir up suspicion or mistrust.</definition>
         </example>
       </examples>
@@ -71,7 +71,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠨᠵᠢᠯ</unicode>
       <cyrillic>СОНЖИЛ</cyrillic>
-      <definition>осмеяние, посрамление, срам, позор. </definition>
+      <definition>осмеяние, посрамление, срам, позор.</definition>
       <page>0</page>
     </entry_item>
   </entries>

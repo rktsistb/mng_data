@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O1409">
   <head>
     <unicode>ᠥᠺᠠᠰᠢ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>ögesi</transcript2>
     <cyrillic>өөш</cyrillic>
   </head>
+  <derivatives>
+    <ref>O1410</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -51,7 +54,7 @@
       <page>268</page>
       <examples>
         <example>
-          <uighur>ügesin talbiqutalbiqu</uighur>
+          <unicode>ᠦᠭᠡᠰᠢᠨ ᠲᠠᠯᠪᠢᠬᠤᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <definition>To set a snare for a bird</definition>
         </example>
       </examples>
@@ -67,7 +70,7 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠺᠠᠰᠢ</unicode>
       <cyrillic>ӨӨШ</cyrillic>
-      <definition>1) рыболовная сеть, невод; ханцуй өөш рукав рыболовной сети; карман, крылья сети; өөшөөр загас барих ловить рыбу неводом, сетью; 2) приманка. </definition>
+      <definition>1) рыболовная сеть, невод; ханцуй өөш рукав рыболовной сети; карман, крылья сети; өөшөөр загас барих ловить рыбу неводом, сетью; 2) приманка.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -78,7 +81,4 @@
       <page>443</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>O1410</ref>
-  </derivatives>
 </entry>

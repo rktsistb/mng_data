@@ -5,7 +5,8 @@
     <transcript>ögsegüü</transcript>
     <transcript2>ögsegöö</transcript2>
     <cyrillic>өгсүү</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>O1690</ref>
   </see_also>
   <entries>
@@ -40,7 +41,7 @@
       <page>273</page>
       <examples>
         <example>
-          <uighur>ügsegüü γaǰar</uighur>
+          <unicode>ᠦᠭᠰᠡᠭᠦᠦ ᠭᠠᠵᠠᠷ</unicode>
           <definition>Rising or elevated land in general. Uphill.</definition>
         </example>
       </examples>

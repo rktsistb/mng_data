@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4217">
   <head>
     <unicode>ᠪᠥᠪᠠᠢ</unicode>
@@ -72,6 +72,13 @@
       <cyrillic>бүүвээ</cyrillic>
       <definition>бүүвэй.</definition>
       <page>120</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүүвэй</cyrillic>
+      <definition>lullaby baby,&#13;
+бүүвэйн дуу	lullaby</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

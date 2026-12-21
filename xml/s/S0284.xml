@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S0284">
   <head>
     <unicode>ᠰᠠᠨᠸᠠᠷ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>sanvar</transcript2>
     <cyrillic>санваар</cyrillic>
   </head>
+  <derivatives>
+    <ref>S0285</ref>
+    <ref>S0286</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,40 +23,40 @@
         <example>
           <unicode>ᠰᠠᠨᠸᠠᠷ ᠠᠪᠬᠤ</unicode>
           <transcript>-- abxu</transcript>
-          <definition> To take a monastic vow or pledge.</definition>
+          <definition>To take a monastic vow or pledge.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠨᠸᠠᠷ ᠡᠪᠳᠡᠺᠦ</unicode>
           <transcript>-- ebdeky</transcript>
-          <definition> To break a monastic vow.</definition>
+          <definition>To break a monastic vow.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠨᠸᠠᠷ ᠥᠭᠺᠦ</unicode>
           <transcript>-- øgky</transcript>
-          <definition> To ordain.</definition>
+          <definition>To ordain.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠨᠸᠠᠷ ᠰᠠᠺᠢᠬᠤ</unicode>
           <transcript>sakixu</transcript>
-          <definition> To keep one's monastic vow.</definition>
+          <definition>To keep one's monastic vow.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠴᠠᠭ ᠪᠠᠷᠢᠬᠤ ᠎ᠶᠢᠨ ᠰᠠᠨᠸᠠᠷ</unicode>
-          <transcript>bacaγ barixu jin -- </transcript>
-          <definition> Vow of fasting.</definition>
+          <transcript>bacaγ barixu jin --</transcript>
+          <definition>Vow of fasting.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠰᠠᠨᠸᠠᠷ</unicode>
-      <transcript>SANVAR </transcript>
-      <definition>T. sdom pa; S. samvara. Vow. ED 539b-40. </definition>
+      <transcript>SANVAR</transcript>
+      <definition>T. sdom pa; S. samvara. Vow. ED 539b-40.</definition>
       <page>1183</page>
       <examples>
         <example>
           <unicode>ᠰᠠᠨᠸᠠᠸᠷ ᠥᠭᠺᠦ</unicode>
-          <transcript>+++ -- øgky . </transcript>
+          <transcript>+++ -- øgky .</transcript>
           <definition>To ordain.</definition>
         </example>
       </examples>
@@ -108,11 +112,11 @@
       <page>1364</page>
       <examples>
         <example>
-          <uighur>sanvar abqu</uighur>
+          <unicode>ᠰᠠᠨᠸᠠᠷ ᠠᠪᠬᠤ</unicode>
           <definition>To take priestly vows.</definition>
         </example>
         <example>
-          <uighur>sanvar sakiqu</uighur>
+          <unicode>ᠰᠠᠨᠸᠠᠷ ᠰᠠᠺᠢᠬᠤ</unicode>
           <definition>To keep the obligations of one's rank, honour or priestly vow.</definition>
         </example>
       </examples>
@@ -121,7 +125,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠨᠸᠠᠷ</unicode>
       <cyrillic>САНВААР</cyrillic>
-      <definition>шашин. обет, обязательство; гэлэнгийн санваар обет монаха-гелюнга; санваар авах шашин. взять обязательство, дать обет; санваар алдах шашин. нарушать монашеский обет; санваар өгөх шашин. посвящать в духовное звание; санваар өргөх принять обет; санваар сахих шашин. хранить обеты; санваар сэргээх / санваараа сэргээх шашин. блюсти обет; санваар хүртэх шашин. принимать посвящение в духовное звание; санваар цалгайрах шашин. относиться небрежно к обетам, нарушать обеты; санваар эвдэх шашин. нарушать обеты, обязательства; санваараа эргүүлэх принять обет; сахил-ыг үз. </definition>
+      <definition>шашин. обет, обязательство; гэлэнгийн санваар обет монаха-гелюнга; санваар авах шашин. взять обязательство, дать обет; санваар алдах шашин. нарушать монашеский обет; санваар өгөх шашин. посвящать в духовное звание; санваар өргөх принять обет; санваар сахих шашин. хранить обеты; санваар сэргээх / санваараа сэргээх шашин. блюсти обет; санваар хүртэх шашин. принимать посвящение в духовное звание; санваар цалгайрах шашин. относиться небрежно к обетам, нарушать обеты; санваар эвдэх шашин. нарушать обеты, обязательства; санваараа эргүүлэх принять обет; сахил-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -138,8 +142,4 @@
       <page>468</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>S0285</ref>
-    <ref>S0286</ref>
-  </derivatives>
 </entry>

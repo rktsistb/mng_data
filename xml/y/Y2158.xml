@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2158">
   <head>
-    <unicode>ᠶᠡᠺᠡᠲᠭᠡᠭᠳᠡᠺᠦ</unicode>
+    <unicode>ᠶᠡᠺᠡᠳᠭᠡᠭᠳᠡᠺᠦ</unicode>
     <transcript>yeketgegdekü</transcript>
     <transcript2>yegedgegdegö</transcript2>
     <cyrillic>ихтгээгдэх</cyrillic>
@@ -27,6 +27,7 @@
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
+      <unicode>ᠶᠡᠺᠡᠳᠺᠡᠺᠳᠡᠺᠦ</unicode>
       <uighur>yekedkekdekü</uighur>
       <definition>vergrössert werden</definition>
       <page>290</page>

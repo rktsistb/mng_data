@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1775">
   <head>
     <unicode>ᠪᠠᠯᠲᠠᠷᠺᠠᠯᠠᠺᠥ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бэлтрэглэх</cyrillic>
       <definition>чонын зулзагалах.</definition>
       <page>121</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэлтрэглэх</cyrillic>
+      <definition>to cub, to produce cubs</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

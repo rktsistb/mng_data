@@ -21,12 +21,17 @@
       <definition>бэргэн-ий олон., старшие невестки.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бэргэд</cyrillic>
-    <definition>Brautjungfer f</definition>
-    <page>69</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бэргэд</cyrillic>
+      <definition>Brautjungfer f</definition>
+      <page>69</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэргэд</cyrillic>
+      <definition>bridsesmaid</definition>
+      <page>79</page>
+    </entry_item>
   </entries>
 </entry>

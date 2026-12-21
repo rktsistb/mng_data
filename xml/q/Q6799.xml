@@ -6,6 +6,9 @@
     <transcript2>goral</transcript2>
     <cyrillic>хурал</cyrillic>
   </head>
+  <related_to>
+    <ref>Q6788</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,52 +22,52 @@
         <example>
           <unicode>ᠬᠣᠷᠠᠯ ᠤᠨ ᠳᠦᠷᠢᠮ</unicode>
           <transcript>-- un dyrim</transcript>
-          <definition> Rules and regulations of a meeting.</definition>
+          <definition>Rules and regulations of a meeting.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠷᠠᠯ ᠤᠨ ᠭᠡᠷ</unicode>
           <transcript>-- un ger</transcript>
-          <definition> Meeting hall.</definition>
+          <definition>Meeting hall.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠷᠠᠯ ᠤᠨ ᠺᠦᠷᠢᠶ᠎ᠡ</unicode>
           <transcript>-- un kyrij-e</transcript>
-          <definition> Meeting place; court of a temple or a monastery, large prayer hall of a temple compound.</definition>
+          <definition>Meeting place; court of a temple or a monastery, large prayer hall of a temple compound.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠷᠠᠯ ᠤᠨ ᠰᠢᠭᠦᠮᠵᠢᠯᠡᠯ</unicode>
           <transcript>-- un sigymzilel</transcript>
-          <definition> Public debate.</definition>
+          <definition>Public debate.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠷᠠᠯ ᠬᠤᠷᠠᠯᠳᠤᠬᠤ</unicode>
           <transcript>-- xuralduxu</transcript>
-          <definition> To hold a meeting, gathering, or a religious service.</definition>
+          <definition>To hold a meeting, gathering, or a religious service.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠭ᠎ᠠ ᠬᠣᠷᠠᠯ</unicode>
-          <transcript>baγ-a -- </transcript>
-          <definition> Conference; </definition>
+          <transcript>baγ-a --</transcript>
+          <definition>Conference;</definition>
         </example>
         <example>
           <unicode>ᠪᠦᠭᠦᠳᠡ ᠬᠣᠷᠠᠯ</unicode>
-          <transcript>bygyde -- </transcript>
-          <definition> Plenum.</definition>
+          <transcript>bygyde --</transcript>
+          <definition>Plenum.</definition>
         </example>
         <example>
           <unicode>ᠶᠡᠺᠡ ᠬᠣᠷᠠᠯ</unicode>
-          <transcript>jeke -- </transcript>
-          <definition> Conference; Great Assembly; </definition>
+          <transcript>jeke --</transcript>
+          <definition>Conference; Great Assembly;</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠭᠡᠨ ᠪᠦᠭᠦᠳᠡ ᠬᠣᠷᠠᠯ</unicode>
-          <transcript>ørgen bygyde -- </transcript>
-          <definition> Enlarged plenum.</definition>
+          <transcript>ørgen bygyde --</transcript>
+          <definition>Enlarged plenum.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠲᠤᠷᠠᠭᠰᠠᠨ ᠪᠦᠭᠦᠳᠡ ᠬᠣᠷᠠᠯ</unicode>
-          <transcript>xamturaγsan bygyde -- </transcript>
-          <definition> United plenum.</definition>
+          <transcript>xamturaγsan bygyde --</transcript>
+          <definition>United plenum.</definition>
         </example>
       </examples>
     </entry_item>
@@ -72,7 +75,7 @@
       <dico>Lessing</dico>
       <unicode>ᠬᠣᠷᠠᠯ</unicode>
       <transcript>XURAL</transcript>
-      <definition> T. htshogs, tshogs. Assembly, group, set (of necessary) things.</definition>
+      <definition>T. htshogs, tshogs. Assembly, group, set (of necessary) things.</definition>
       <page>1190</page>
     </entry_item>
     <entry_item>
@@ -114,11 +117,11 @@
       <page>663</page>
       <examples>
         <example>
-          <uighur>qural-un küriy-e</uighur>
+          <unicode>ᠬᠤᠷᠠᠯ ᠤᠨ ᠺᠦᠷᠢᠶ ᠡ</unicode>
           <definition>n. A yard for religious ceremonies.</definition>
         </example>
         <example>
-          <uighur>qural ǰöblegen</uighur>
+          <unicode>ᠬᠤᠷᠠᠯ ᠵᠥᠪᠯᠡᠭᠡᠨ</unicode>
           <definition>n. A conference.</definition>
         </example>
       </examples>
@@ -127,13 +130,13 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠷᠠᠯ</unicode>
       <cyrillic>ХУРАЛ</cyrillic>
-      <definition>1) собрание, заседание; съезд; сессия; Бага Хурал а) түүх. Малый Хурал; б) конференция; намын бага хурал партийная конференция; онц бага хурал чрезвычайная конференция; багийн хурал собрание бага, десятка (самой мелкой административной единицы); баярын хурал торжественное заседание; бүгд хурал пленум; пленарное заседание; бүх нийтийн хурал общее собрание; гашуудлын хурал траурное заседание; индрийн хурал митинг; Их Хурал а) Великий Хурал, Великий Хуралдан; б) съезд; конгресс; Улсын Их Хурал түүх. Великий Народный Хурал; Улсын Их Хурлын тэргүүлэгчид түүх. президиум Великого Народного Хурала; намын их хурал партийный съезд; олон түмний хурал массовое, общественное собрание; олон түмний хурал ший жүжиг массовые спектакли; тайлан сонгуулын хурал отчётно-выборное собрание; улсын хурал парламент; хууль тогтоох хурал законодательное собрание; эрдэм шинжилгээний хурал научное заседание; хурал гадаалах / хурал завсарлах устраивать, делать перерыв (на собрании, в заседании); хурал зөвлөлгөөн совещание; хурал нээх открывать заседание; хурал тарах кончаться, закрываться (о заседании); расходиться с собрания; хурал хаах закрывать заседание; хурал хуй хорш., үл.тоомс. собрание; хурал хуралдах заседать, устраивать собрание; хурал хуралдуулах созывать съезд, собрание, заседание; хурал чуулган собрание; хурлаар хэлэлцүүлэх ставить на обсуждение собрания, съезда; хурлын дарга председатель собрания, заседания; хурлын дүрэм регламент собрания; хурлын танхим а) зал заседания; б) конференц-зал; хурлын тогтоол постановление собрания; хурлын төлөөлөгч делегат съезда; хурлын тэргүүлэгчид президиум собрания; хурлын хэлэлцэх асуудал повестка дня (собрания); хурлын шүүмжлэл прения; 2) шашин. религиозное собрание, богослужение; молебствие; хурал ном хорш. молебен, богослужение; хурал ном үйлдэх устраивать богослужение; хурал ном хийлгэх заказывать молебствие, богослужение; хурал хурах а) отправлять богослужение; б) собираться на собрание; 3) небольшой монастырь. </definition>
+      <definition>1) собрание, заседание; съезд; сессия; Бага Хурал а) түүх. Малый Хурал; б) конференция; намын бага хурал партийная конференция; онц бага хурал чрезвычайная конференция; багийн хурал собрание бага, десятка (самой мелкой административной единицы); баярын хурал торжественное заседание; бүгд хурал пленум; пленарное заседание; бүх нийтийн хурал общее собрание; гашуудлын хурал траурное заседание; индрийн хурал митинг; Их Хурал а) Великий Хурал, Великий Хуралдан; б) съезд; конгресс; Улсын Их Хурал түүх. Великий Народный Хурал; Улсын Их Хурлын тэргүүлэгчид түүх. президиум Великого Народного Хурала; намын их хурал партийный съезд; олон түмний хурал массовое, общественное собрание; олон түмний хурал ший жүжиг массовые спектакли; тайлан сонгуулын хурал отчётно-выборное собрание; улсын хурал парламент; хууль тогтоох хурал законодательное собрание; эрдэм шинжилгээний хурал научное заседание; хурал гадаалах / хурал завсарлах устраивать, делать перерыв (на собрании, в заседании); хурал зөвлөлгөөн совещание; хурал нээх открывать заседание; хурал тарах кончаться, закрываться (о заседании); расходиться с собрания; хурал хаах закрывать заседание; хурал хуй хорш., үл.тоомс. собрание; хурал хуралдах заседать, устраивать собрание; хурал хуралдуулах созывать съезд, собрание, заседание; хурал чуулган собрание; хурлаар хэлэлцүүлэх ставить на обсуждение собрания, съезда; хурлын дарга председатель собрания, заседания; хурлын дүрэм регламент собрания; хурлын танхим а) зал заседания; б) конференц-зал; хурлын тогтоол постановление собрания; хурлын төлөөлөгч делегат съезда; хурлын тэргүүлэгчид президиум собрания; хурлын хэлэлцэх асуудал повестка дня (собрания); хурлын шүүмжлэл прения; 2) шашин. религиозное собрание, богослужение; молебствие; хурал ном хорш. молебен, богослужение; хурал ном үйлдэх устраивать богослужение; хурал ном хийлгэх заказывать молебствие, богослужение; хурал хурах а) отправлять богослужение; б) собираться на собрание; 3) небольшой монастырь.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хурал</cyrillic>
-      <definition>1. Versammlung f, Sitzung f, Tagung f; ~ дээр үг хэлэх auf der Versammlung sprechen; ~ хаах die Versammlung schließen; ~ хийх eine Versammlung abhalten; Ардын Их + Parlament der MVR Großer Volkschural; бага ~ Konferenz f; баярын ~ Festsitzung f, Festveranstaltung f; бүгд ~ Plenarsitzung f, Vollversammlung f; их ~ Kongreß m; намын их ~ Parteitag m; өчигдөр ~ болов gestern fand eine Versammlung statt; шүүхийн ~ Gerichtsverhandlung f
+      <definition>1. Versammlung f, Sitzung f, Tagung f; ~ дээр үг хэлэх auf der Versammlung sprechen; ~ хаах die Versammlung schließen; ~ хийх eine Versammlung abhalten; Ардын Их + Parlament der MVR Großer Volkschural; бага ~ Konferenz f; баярын ~ Festsitzung f, Festveranstaltung f; бүгд ~ Plenarsitzung f, Vollversammlung f; их ~ Kongreß m; намын их ~ Parteitag m; өчигдөр ~ болов gestern fand eine Versammlung statt; шүүхийн ~ Gerichtsverhandlung f&#13;
 2. Rel Gottesdienst m, Messe f; ~ хурах einen Gottesdienst abhalten, eine Messe lesen</definition>
       <page>329</page>
     </entry_item>
@@ -152,4 +155,4 @@
       <page>731</page>
     </entry_item>
   </entries>
-<related_to><ref>Q6788</ref></related_to></entry>
+</entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O1864">
   <head>
     <unicode>ᠥᠷᠠᠵᠢᠺᠥᠯᠺᠥ</unicode>
@@ -22,21 +22,21 @@
         <example>
           <unicode>ᠰᠢᠯ ᠥᠷᠠᠵᠢᠺᠥᠯᠺᠥ</unicode>
           <transcript>--sil</transcript>
-          <definition> Magnifying glass.</definition>
+          <definition>Magnifying glass.</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠠᠵᠢᠺᠥᠯᠺᠥ ᠦᠭᠴᠢ</unicode>
-          <transcript>--ky ygci </transcript>
+          <transcript>--ky ygci</transcript>
           <definition>Multiplier, factor (math)</definition>
         </example>
         <example>
           <unicode>ᠶᠡᠷᠦᠩᠺᠡᠢ ᠥᠷᠠᠵᠢᠺᠥᠯᠦᠭᠴᠢ</unicode>
           <transcript>jeryngkei --ygci</transcript>
-          <definition> Common multiplier (math).</definition>
+          <definition>Common multiplier (math).</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠶᠠᠷ ᠢ ᠳᠥᠷᠪᠡᠨ ᠢᠶᠡᠷ ᠥᠷᠠᠵᠢᠺᠥᠯᠺᠥ</unicode>
-          <transcript>xojar i dørben ijer –ky </transcript>
+          <transcript>xojar i dørben ijer –ky</transcript>
           <definition>To multiply two by four</definition>
         </example>
       </examples>
@@ -62,7 +62,7 @@
       <page>285</page>
       <examples>
         <example>
-          <uighur>üreǰigülkü γaǰar</uighur>
+          <unicode>ᠦᠷᠡᠵᠢᠭᠦᠯᠺᠦ ᠭᠠᠵᠠᠷ</unicode>
           <definition>n. A colony.</definition>
         </example>
       </examples>
@@ -78,21 +78,21 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠷᠠᠵᠢᠺᠥᠯᠺᠥ</unicode>
       <cyrillic>ҮРЖҮҮЛЭХ</cyrillic>
-      <definition>үржих-ийн үйлдүүл., 1. 1) множить; увелљчивать; газар тариаланг үржүүлэх увелљчивать посевную площадь; давхцуулан үржүүлэх увелљчивать вдвое; тавыг гурваар үржүүлэх множить пять на три; тавыг дөрвөөр үржүүлбэл хорь болно пять умножить на четыре будет двадцать; 2) размножать, плодљть, разводљть (скот); гахай үржүүлэх ферм свиноводческая ферма; загас үржүүлэх размножать рыбу; рыбоводство; мал үржүүлэх разводљть скот; нохой үржүүлэх собаководство; өсгөн үржүүлэх размножать; сонгон үржүүлэх ажил селекционная работа; хонь үржүүлэх разводљть овец; 2. үржүүлэхүй-г үз., үржүүлэх хүрд таблљца умножения; үржүүлэх хүрдийг энд тэндээс нь асуух спрашивать вразбљвку таблљцу умножения; 3. разводящий; үржүүлэх тэмээ түүх. разводящее верблюжье стадо; † үржүүлэх дэвшил кратная прогрессия. </definition>
+      <definition>үржих-ийн үйлдүүл., 1. 1) множить; увелљчивать; газар тариаланг үржүүлэх увелљчивать посевную площадь; давхцуулан үржүүлэх увелљчивать вдвое; тавыг гурваар үржүүлэх множить пять на три; тавыг дөрвөөр үржүүлбэл хорь болно пять умножить на четыре будет двадцать; 2) размножать, плодљть, разводљть (скот); гахай үржүүлэх ферм свиноводческая ферма; загас үржүүлэх размножать рыбу; рыбоводство; мал үржүүлэх разводљть скот; нохой үржүүлэх собаководство; өсгөн үржүүлэх размножать; сонгон үржүүлэх ажил селекционная работа; хонь үржүүлэх разводљть овец; 2. үржүүлэхүй-г үз., үржүүлэх хүрд таблљца умножения; үржүүлэх хүрдийг энд тэндээс нь асуух спрашивать вразбљвку таблљцу умножения; 3. разводящий; үржүүлэх тэмээ түүх. разводящее верблюжье стадо; † үржүүлэх дэвшил кратная прогрессия.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠥᠷᠠᠵᠢᠺᠥᠯᠺᠥ</unicode>
       <cyrillic>ҮРЖҮҮЛЭХҮЙ</cyrillic>
-      <definition>1) умножение; 2) разведение. </definition>
+      <definition>1) умножение; 2) разведение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>үржүүлэх</cyrillic>
-      <definition>1. Kaus von үржих
-2. Vieh aufziehen, züchten
+      <definition>1. Kaus von үржих&#13;
+2. Vieh aufziehen, züchten&#13;
 3. Math multiplizieren (mit -аар); хоёрыг хоёрооp ~ zwei mit zwei multiplizieren</definition>
       <page>274</page>
     </entry_item>

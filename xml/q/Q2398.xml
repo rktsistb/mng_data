@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2398">
   <head>
     <unicode>ᠬᠠᠮᠣᠬ</unicode>
@@ -19,47 +19,47 @@
         <example>
           <unicode>ᠬᠠᠮᠣᠬ ᠪᠦᠭᠦᠳᠡᠭᠡᠷ</unicode>
           <transcript>-- bygydeger</transcript>
-          <definition> All, all in general or together, everybody.</definition>
+          <definition>All, all in general or together, everybody.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠣᠬ ᠢ ᠴᠢᠳᠠᠭᠴᠢ</unicode>
-          <transcript>-- i cidaγci </transcript>
+          <transcript>-- i cidaγci</transcript>
           <definition>Omnipotent</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠣᠬ ᠤᠨ</unicode>
           <transcript>-- un</transcript>
-          <definition> Of all, of everything; gives a superlative meaning to a following adjective or adverb.</definition>
+          <definition>Of all, of everything; gives a superlative meaning to a following adjective or adverb.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠣᠬ ᠤᠨ ᠪᠠᠭ᠎ᠠ</unicode>
           <transcript>-- un baγ-a</transcript>
-          <definition> Smallest.</definition>
+          <definition>Smallest.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠣᠬ ᠤᠨ ᠴᠢᠬᠤᠯᠠ</unicode>
           <transcript>-- un cixula</transcript>
-          <definition> Most important.</definition>
+          <definition>Most important.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠣᠬ ᠤᠨ ᠡᠴᠦᠰ ᠎ᠲᠤᠷ</unicode>
           <transcript>-- un ecys tyr</transcript>
-          <definition> At the very end, at the very last.</definition>
+          <definition>At the very end, at the very last.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠣᠬ ᠤᠨ ᠰᠠᠶᠢᠨ</unicode>
           <transcript>-- un sain</transcript>
-          <definition> Best.</definition>
+          <definition>Best.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠣᠬ ᠤᠨ ᠲᠡᠷᠢᠭᠦᠨ᠎ᠡ</unicode>
           <transcript>-- un terigyn-e</transcript>
-          <definition> Above all, first of all.</definition>
+          <definition>Above all, first of all.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠣᠬ ᠤᠨ ᠬᠤᠷᠳᠤᠨ</unicode>
           <transcript>-- un xurdun</transcript>
-          <definition> Quickest.</definition>
+          <definition>Quickest.</definition>
         </example>
       </examples>
     </entry_item>
@@ -67,62 +67,62 @@
       <dico>Lessing</dico>
       <unicode>ᠬᠠᠮᠣᠬ</unicode>
       <transcript>XAMUΓ</transcript>
-      <definition> T. thams cad, kun; S. sarva. All.      </definition>
+      <definition>T. thams cad, kun; S. sarva. All.</definition>
       <page>1188</page>
       <examples>
         <example>
           <unicode>ᠬᠠᠮᠤᠭ᠎ᠠ</unicode>
-          <transcript>+++ -- a. </transcript>
+          <transcript>+++ -- a.</transcript>
           <definition>Translates the T. kun tu which renders the S. pref. pari- , 'completely.' Cf. oγuγata, xotala.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠤᠭ᠎ᠠ ᠪᠡᠯᠭᠡᠳᠡᠭᠰᠡᠨ</unicode>
-          <transcript> +++ -- a belgedegsen; </transcript>
-          <definition>T. ktm tu brtags pa; S. parikalpita. Imaginary, figmental. </definition>
+          <transcript>+++ -- a belgedegsen;</transcript>
+          <definition>T. ktm tu brtags pa; S. parikalpita. Imaginary, figmental.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠤᠭ᠎ᠠ ᠪᠢᠲᠦᠭᠴᠢ</unicode>
           <transcript>+++ -- a bitygci;</transcript>
-          <definition> T. kun tu rgyu ba; S. parivrajaka. Wandering monk.</definition>
+          <definition>T. kun tu rgyu ba; S. parivrajaka. Wandering monk.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠤᠭ ᠪᠦᠲᠦᠭᠡᠭᠴᠢ</unicode>
           <transcript>+++ -- bytygegci;</transcript>
-          <definition> T. thams cad sgrub, kun byed; S. sarvasiddha. All-realizing, all-creating; also a name. </definition>
+          <definition>T. thams cad sgrub, kun byed; S. sarvasiddha. All-realizing, all-creating; also a name.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠤᠭ ᠡᠴᠡ ᠲᠡᠭᠦᠭᠰᠡᠨ</unicode>
-          <transcript> +++ -- ece tegygsen; </transcript>
+          <transcript>+++ -- ece tegygsen;</transcript>
           <definition>T. kun las btus pa; S. camuccaya. Collection, compilation.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠤᠭ ᠢ ᠠᠶᠢᠯᠠᠳᠤᠭᠴᠢ</unicode>
           <transcript>+++ -- i ailaduγci;</transcript>
-          <definition> T. thams cad mkhyen pa, kun çes; S. sarvajna. All-knowing, omniscient, ep. of Bus. and other saintly persons.</definition>
+          <definition>T. thams cad mkhyen pa, kun çes; S. sarvajna. All-knowing, omniscient, ep. of Bus. and other saintly persons.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠤᠭ ᠢ ᠮᠡᠳᠡᠭᠴᠢ</unicode>
-          <transcript>+++ -- i medegci; </transcript>
-          <definition>T. kun mkhyen, kun çes; S. sarvajna. All-knowing, omniscient. </definition>
+          <transcript>+++ -- i medegci;</transcript>
+          <definition>T. kun mkhyen, kun çes; S. sarvajna. All-knowing, omniscient.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠤᠭ ᠰᠠᠶᠢᠨ = ᠮᠠᠰᠢ ᠰᠠᠶᠢᠨ</unicode>
-          <transcript>+++ -- sain = Masi sain; </transcript>
+          <transcript>+++ -- sain = Masi sain;</transcript>
           <definition>T. Kun tu bzang po; S. Samantabhadra. Name of one of the Eight Great Bos.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠤᠭ ᠰᠢᠲᠦᠭᠡᠨ ᠢ ᠪᠤᠢ ᠺᠡᠮᠡᠨ ᠦᠭᠦᠯᠡᠺᠦᠢ ᠎ᠶᠢᠨ ᠠᠶᠢᠮᠠᠭ</unicode>
-          <transcript>+++ -- sitygen i bui kemen ygylekyi (jin aimaγ); </transcript>
+          <transcript>+++ -- sitygen i bui kemen ygylekyi (jin aimaγ);</transcript>
           <definition>T. gzhi thams cad yod par smra ba(hi sde ); S. mūlasarvāsti-vāda. 'Holding that all exists'; name of a Buddh. school which claims to represent the original teachings of the Bu.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠤᠭ ᠲᠤᠰᠠ ᠎ᠶᠢ ᠪᠦᠲᠦᠭᠡᠭᠴᠢ</unicode>
-          <transcript>+++ -- tusa (i) bytygegci; </transcript>
+          <transcript>+++ -- tusa (i) bytygegci;</transcript>
           <definition>T. Thams cad grub pa; S. Sarvartha-siddha. 'Completer of all benefits?. name given to Sagjamuni in later times . ED 586 a.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠮᠤᠭ ᠲᠦᠢᠳᠺᠡᠷ ᠢ ᠮᠠᠭᠠᠳ ᠠᠷᠢᠯᠭᠠᠭᠴᠢ</unicode>
-          <transcript>+++ -- tyidker i maγad arilyayci; </transcript>
+          <transcript>+++ -- tyidker i maγad arilyayci;</transcript>
           <definition>T. Sgrib pa thams cad rnam par sel ba; 3. Sarva-nīvarana-vishkambhin. 'Remover of all hindrances' , one of the Eight Great Bodhisattvas. ED 548-9.</definition>
         </example>
       </examples>
@@ -234,11 +234,11 @@
       <page>531</page>
       <examples>
         <example>
-          <uighur>qamuq baγ-a</uighur>
+          <unicode>ᠬᠠᠮᠤᠬ ᠪᠠᠭ ᠠ</unicode>
           <definition>The smallest. The least.</definition>
         </example>
         <example>
-          <uighur>qamuq bügüdeger</uighur>
+          <unicode>ᠬᠠᠮᠤᠬ ᠪᠦᠭᠦᠳᠡᠭᠡᠷ</unicode>
           <definition>All together.</definition>
         </example>
       </examples>
@@ -254,21 +254,21 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠮᠣᠬ</unicode>
       <cyrillic>ХАМАГ</cyrillic>
-      <definition>весь; всё; хотол хамаг хорш. все; хамаг амьтан все существа, все люди; хамаг байдаг все, какие только существуют; хамаг бүх аргаар всеми способами, всемерно; хамаг бүхэн / хамаг олон все; хамаг мал весь скот; хамаг монгол вся Монголия; хамаг чадлаараа всей силой; хамаг юм все вещи; хамаг ялгуугсад все победители, победившие; хамгийг мэдэгч всезнающий. </definition>
+      <definition>весь; всё; хотол хамаг хорш. все; хамаг амьтан все существа, все люди; хамаг байдаг все, какие только существуют; хамаг бүх аргаар всеми способами, всемерно; хамаг бүхэн / хамаг олон все; хамаг мал весь скот; хамаг монгол вся Монголия; хамаг чадлаараа всей силой; хамаг юм все вещи; хамаг ялгуугсад все победители, победившие; хамгийг мэдэгч всезнающий.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠮᠣᠬ</unicode>
       <cyrillic>ХАМГААР</cyrillic>
-      <definition>хамаг-ийн үйлдэх., все в совокупности, все вместе; полностью, совсем; хамгаар халах полностью заменять. </definition>
+      <definition>хамаг-ийн үйлдэх., все в совокупности, все вместе; полностью, совсем; хамгаар халах полностью заменять.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠮᠣᠬ</unicode>
       <cyrillic>ХАМГИЙН</cyrillic>
-      <definition>хамаг-ийн харьяал., 1. прежде; хамгийн түрүү прежде всего; прежде всех, самый первый; в первую очередь; 2. самый (служит для выражения превосходной степени и переводится самый); хамгийн амархан самый лёгкий; хамгийн бага самый маленький; хамгийн бага хараа цэрэг. наименьший прицел; хамгийн бага хуваагдах тоо тоо. наименьшее кратное; хамгийн их самый большой; хамгийн муу самый плохой, худший, наихудший; хамгийн нэгдүгээрт самый первый, первейший; хамгийн олон все; хамгийн сайн самый хороший, лучший, наилучший; хамгийн сонин самый интересный; хамгийн сүүлд / хамгийн эцэст в самом конце; хамгийн урт самый длинный; хамгийн үнэтэй самый дорогой; хамгийн хэцүү самый трудный; хамгийн хямд самый дешёвый; хамгийн чухал самый важный. </definition>
+      <definition>хамаг-ийн харьяал., 1. прежде; хамгийн түрүү прежде всего; прежде всех, самый первый; в первую очередь; 2. самый (служит для выражения превосходной степени и переводится самый); хамгийн амархан самый лёгкий; хамгийн бага самый маленький; хамгийн бага хараа цэрэг. наименьший прицел; хамгийн бага хуваагдах тоо тоо. наименьшее кратное; хамгийн их самый большой; хамгийн муу самый плохой, худший, наихудший; хамгийн нэгдүгээрт самый первый, первейший; хамгийн олон все; хамгийн сайн самый хороший, лучший, наилучший; хамгийн сонин самый интересный; хамгийн сүүлд / хамгийн эцэст в самом конце; хамгийн урт самый длинный; хамгийн үнэтэй самый дорогой; хамгийн хэцүү самый трудный; хамгийн хямд самый дешёвый; хамгийн чухал самый важный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

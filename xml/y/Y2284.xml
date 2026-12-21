@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2284">
   <head>
-    <unicode>ᠶᠡᠭᠦᠲᠭᠡᠺᠦ</unicode>
+    <unicode>ᠶᠡᠭᠦᠳᠭᠡᠺᠦ</unicode>
     <transcript>yegütgekü</transcript>
     <transcript2>yegödgegö</transcript2>
     <cyrillic>юүтгэх</cyrillic>
@@ -23,36 +23,39 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠵᠡᠭᠦᠳᠺᠡᠺᠦ</unicode>
-      <definition>1 changer de place, de demeure, etc, passer, émigrer ; 
+      <definition>1 changer de place, de demeure, etc, passer, émigrer ; &#13;
+&#13;
 2 finir (sa vie), s'évanouir, mourir.</definition>
       <page>2322</page>
       <examples>
         <example>
-          <unicode>ᠤᠳᠠᠭᠠᠨ ᠢᠨᠤ ᠦᠯᠦ ᠶᠡᠭᠦᠲᠭᠡᠨ ᠠᠮᠤᠢ</unicode>
+          <unicode>ᠤᠳᠠᠭᠠᠨ ᠢᠨᠤ ᠦᠯᠦ ᠶᠡᠭᠦᠳᠭᠡᠨ ᠠᠮᠤᠢ</unicode>
           <definition>la fumée ne passe pas</definition>
         </example>
         <example>
-          <unicode>ᠦᠨᠡᠨ ᠢ ᠦᠺᠦᠯᠡᠵᠦ ᠦᠭᠡᠪᠡᠷ ᠶᠡᠭᠦᠲᠭᠡᠺᠦ ᠦᠭᠡᠢ</unicode>
+          <unicode>ᠦᠨᠡᠨ ᠢ ᠦᠺᠦᠯᠡᠵᠦ ᠦᠭᠡᠪᠡᠷ ᠶᠡᠭᠦᠳᠭᠡᠺᠦ ᠦᠭᠡᠢ</unicode>
           <definition>dire la vérité et ne pas démentir sa parole</definition>
         </example>
         <example>
-          <unicode>ᠨᠢᠳᠤᠬ ᠶᠡᠭᠦᠲᠭᠡᠺᠦ</unicode>
+          <unicode>ᠨᠢᠳᠤᠬ ᠶᠡᠭᠦᠳᠭᠡᠺᠦ</unicode>
           <definition>changer de domicile, passer d'un endroit à l'autre</definition>
         </example>
         <example>
-          <unicode>ᠲᠥᠷᠥᠯ ᠶᠡᠭᠦᠲᠭᠡᠺᠦ</unicode>
+          <unicode>ᠲᠥᠷᠥᠯ ᠶᠡᠭᠦᠳᠭᠡᠺᠦ</unicode>
           <definition>renaître, naître prendre naissance</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
+      <unicode>ᠶᠡᠭᠦᠳᠺᠡᠺᠦ</unicode>
       <uighur>yegüdkekü</uighur>
       <definition>beendigen. sterben. der Vergänglichkeit anheim fallen</definition>
       <page>290</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
+      <unicode>ᠶᠡᠭᠦᠳᠭᠡᠺᠦ</unicode>
       <uighur>yegüdgekü</uighur>
       <definition>v.t. To bring to an end. To cause to die.</definition>
       <page>1164</page>
@@ -72,6 +75,7 @@
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
+      <unicode>ᠶᠡᠭᠦᠳᠺᠡᠺᠦ</unicode>
       <cyrillic>ЕГҮҮТГЭХ</cyrillic>
       <definition>егүүтэх-ийн үйлдүүл., 1) переходить, переселяться, переменять место; нутаг егүүтгэх переменить кочевье, переселиться в другое место; үнэнийг үзүүлж үгээр егүүтгэхгүй говорить правду и своего слова не переменять; 2) скончаться, умереть; төрөл егүүтгэх переродиться, возродиться; 3) истреблять; репрессировать; уничтожать.</definition>
       <page>0</page>

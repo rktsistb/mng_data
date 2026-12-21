@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1726">
   <head>
     <unicode>ᠪᠠᠯᠠᠩᠴᠢᠯᠠᠺᠥ</unicode>
@@ -49,6 +49,12 @@
       <cyrillic>бэлэнчлэх /2</cyrillic>
       <definition>Бэлэн байгаагаас нь хэрэглэх.</definition>
       <page>122</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэлэнчлэх</cyrillic>
+      <definition>to scrounge, to cadge, to rely on handouts</definition>
+      <page>79</page>
     </entry_item>
   </entries>
 </entry>

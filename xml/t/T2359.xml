@@ -1,10 +1,10 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T2359">
   <head>
-    <unicode>ᠲᠠᠶᠢᠭᠠᠨ</unicode>
-    <transcript>tayiγan</transcript>
+    <unicode>ᠲᠠᠶᠢᠭ ᠠ</unicode>
+    <transcript>tayiγ-a</transcript>
     <transcript2>dayigan</transcript2>
-    <cyrillic>тайган</cyrillic>
+    <cyrillic>тайга</cyrillic>
   </head>
   <entries>
     <entry_item>
@@ -54,7 +54,7 @@
       <page>891</page>
       <examples>
         <example>
-          <uighur>tayiγ-a noqai</uighur>
+          <unicode>ᠲᠠᠶᠢᠭ ᠠ ᠨᠣᠬᠠᠢ</unicode>
           <definition>n. A poodle, a shock dog.</definition>
         </example>
       </examples>
@@ -70,20 +70,20 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠶᠢᠭᠠᠨ</unicode>
       <cyrillic>ТАЙГА(Н)</cyrillic>
-      <definition>II борзой кобель; тайга нохой борзая собака; тайга туулайнаас хурдан, ташуур мориноос хурдан зүйр., үгчил. легавая быстрее зайца, плеть быстрее коня. </definition>
+      <definition>II борзой кобель; тайга нохой борзая собака; тайга туулайнаас хурдан, ташуур мориноос хурдан зүйр., үгчил. легавая быстрее зайца, плеть быстрее коня.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠶᠢᠭᠠᠨ</unicode>
       <cyrillic>ТАЙГАН</cyrillic>
-      <definition>1. евнух; скопец, кастрат; 2. кастрљрованный. </definition>
+      <definition>1. евнух; скопец, кастрат; 2. кастрљрованный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тайган</cyrillic>
-      <definition>1. Eunuch m, Kastrat m
+      <definition>1. Eunuch m, Kastrat m&#13;
 2. kastriert, verschnitten</definition>
       <page>216</page>
     </entry_item>

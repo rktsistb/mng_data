@@ -5,11 +5,13 @@
     <transcript>daγaγulqu</transcript>
     <transcript2>dagagolgo</transcript2>
     <cyrillic>дагуулах</cyrillic>
-  </head><related_to>
-    <ref>T0399</ref>
-  </related_to><see_also>
+  </head>
+  <see_also>
     <ref>T0405</ref>
   </see_also>
+  <related_to>
+    <ref>T0399</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -23,17 +25,17 @@
         <example>
           <unicode>ᠳᠠᠭᠠᠭᠣᠯᠬᠤ ᠬᠠᠭᠤᠳᠠᠰᠤ</unicode>
           <transcript>--xu xaγudasu</transcript>
-          <definition> An attached note or list.</definition>
+          <definition>An attached note or list.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭᠠᠭᠣᠯᠵᠤ ᠢᠷᠡ</unicode>
           <transcript>--zu ire</transcript>
-          <definition> To bring, lead in.</definition>
+          <definition>To bring, lead in.</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠮᠦᠨ ᠤ ᠠᠮᠠ ᠳᠠᠭᠠᠭᠣᠯᠵᠤ ᠺᠡᠯᠡᠺᠦ</unicode>
           <transcript>kymyn y ama --zu keleky</transcript>
-          <definition> To go along with what another says.</definition>
+          <definition>To go along with what another says.</definition>
         </example>
       </examples>
     </entry_item>
@@ -58,21 +60,14 @@
       <page>1059</page>
       <examples>
         <example>
-          <uighur>daγaγulqu üge</uighur>
+          <unicode>ᠳᠠᠭᠠᠭᠤᠯᠬᠤ ᠦᠭᠡ</unicode>
           <definition>A written certificate of the character etc. of the pupils at end of school course. Preface to a book.</definition>
         </example>
         <example>
-          <uighur>daγaγulqu HennodesO</uighur>
+          <unicode>ᠳᠠᠭᠠᠭᠤᠯᠬᠤ ᠬᠠᠭᠤᠳᠠᠰᠤ</unicode>
           <definition>A copy of specification etc. attatched to a letter</definition>
         </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠳᠠᠭᠠᠭᠣᠯᠬᠣ</unicode>
-      <uighur>daγaqdaqu</uighur>
-      <definition>v.p. To be managed (to carry, pull etc.). To be entrusted to.</definition>
-      <page>1059</page>
     </entry_item>
     <entry_item>
       <dico>Chinese</dico>
@@ -85,17 +80,16 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠭᠠᠭᠣᠯᠬᠣ</unicode>
       <cyrillic>ДАГУУЛАХ</cyrillic>
-      <definition>дагах-ын үйлдүүл., 1) вести за собою; привлекать на свою сторону; биедээ татаж дагуулах привлекать на свою сторону; үй олныг дагуулах вести за собою массы; дагуулж явах вести за собою; 2) вести, руководить; 3) шилж. приспосабливать, делать в соответствии с чем-л.; дагуулж гүйцэтгэх выполнять в соответствии с чем-л.; 4) покорять, подчинять, приводить к повиновению; нэгтгэн дагуулах объединять под своей властью; хураан дагуулах собирать под своей властью; дагуулан авах покорять; 5) б.т. отражать подножку (в борьбе). </definition>
+      <definition>дагах-ын үйлдүүл., 1) вести за собою; привлекать на свою сторону; биедээ татаж дагуулах привлекать на свою сторону; үй олныг дагуулах вести за собою массы; дагуулж явах вести за собою; 2) вести, руководить; 3) шилж. приспосабливать, делать в соответствии с чем-л.; дагуулж гүйцэтгэх выполнять в соответствии с чем-л.; 4) покорять, подчинять, приводить к повиновению; нэгтгэн дагуулах объединять под своей властью; хураан дагуулах собирать под своей властью; дагуулан авах покорять; 5) б.т. отражать подножку (в борьбе).</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>дагуулах</cyrillic>
-    <definition>1. Kaus von дагах
-2. mitnehmen; дагуулан аваачих Jur abführen
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>дагуулах</cyrillic>
+      <definition>1. Kaus von дагах&#13;
+2. mitnehmen; дагуулан аваачих Jur abführen&#13;
 3. Gramm Rektion f</definition>
-    <page>88</page>
-  </entry_item>
+      <page>88</page>
+    </entry_item>
   </entries>
 </entry>

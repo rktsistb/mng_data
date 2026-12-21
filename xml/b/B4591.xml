@@ -5,7 +5,8 @@
     <transcript>büče</transcript>
     <transcript2>böce</transcript2>
     <cyrillic>бүч</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B4598</ref>
   </see_also>
   <entries>
@@ -43,6 +44,12 @@
       <cyrillic>БҮЧ</cyrillic>
       <definition>шнурок, лента, тесьма; повязка; галстук; оосор бүч хорш. завязки; гэрийн оосор бүч завязки, тесьмы, которыми привязываются войлоки к остову юрты; † улаан бүч красный галстук.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүч</cyrillic>
+      <definition>ribbon, tie</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4339">
   <head>
     <unicode>ᠪᠥᠲᠥᠺᠥ</unicode>
@@ -173,6 +173,21 @@
       <cyrillic>бүтэх /1</cyrillic>
       <definition>төрөх, үүдэх, болох, гүйцэх, биелэх ,боловсрох; захисан зүйл бүтэх болов уу?</definition>
       <page>119</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүтэх /1</cyrillic>
+      <definition>1.(амьсгал to choke, to suffocate &#13;
+2. asphyxia</definition>
+      <page>76</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүтэх /2</cyrillic>
+      <definition>1. to be made up of, to consist of, &#13;
+§ японы арал бол хад уулсаар бүтсэн юм байна the islands of Japan consist of cliffs and mountains &#13;
+2. to be accomplished, to be brought about, to be effected, to succeed</definition>
+      <page>76</page>
     </entry_item>
   </entries>
 </entry>

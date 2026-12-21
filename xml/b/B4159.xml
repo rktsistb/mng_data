@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4159">
   <head>
     <unicode>ᠪᠥᠥᠷᠯᠠᠺᠥ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>бүүрлэх</cyrillic>
       <definition>сүрэглэн бүлэглэх; чоно бүүрлэсэн газар байжээ.</definition>
       <page>120</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүүрлэх</cyrillic>
+      <definition>to come together in a group, to mass, to assemble</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

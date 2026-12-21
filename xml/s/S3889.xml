@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S3889">
   <head>
     <unicode>ᠰᠢᠯᠣᠭᠣᠨ</unicode>
@@ -19,27 +19,27 @@
         <example>
           <unicode>ᠰᠢᠯᠣᠭᠣᠨ ᠴᠠᠭᠠᠨ ᠬᠣᠰᠢᠭᠤᠨ</unicode>
           <transcript>-- caγan xosiγun</transcript>
-          <definition> 'Plain white banner', one of the eight banners of the Chahar league (Manchu military system, Ch. cheng-pai-ch'i)</definition>
+          <definition>'Plain white banner', one of the eight banners of the Chahar league (Manchu military system, Ch. cheng-pai-ch'i)</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠯᠣᠭᠣᠨ ᠺᠦᠮᠦᠨ</unicode>
           <transcript>-- kymyn</transcript>
-          <definition> Straightforward person.</definition>
+          <definition>Straightforward person.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠯᠣᠭᠣᠨ ᠰᠡᠳᠺᠢᠯ</unicode>
           <transcript>-- sedkil</transcript>
-          <definition> Frankness, candor, honesty.</definition>
+          <definition>Frankness, candor, honesty.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠯᠣᠭᠣᠨ ᠦᠭᠡᠰ</unicode>
           <transcript>-- yges</transcript>
-          <definition> Frank words.</definition>
+          <definition>Frank words.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠯᠣᠭᠣᠨ ᠵᠠᠮ</unicode>
           <transcript>-- zam</transcript>
-          <definition> Straight road (fig.).</definition>
+          <definition>Straight road (fig.).</definition>
         </example>
       </examples>
     </entry_item>
@@ -86,19 +86,19 @@
       <page>1441</page>
       <examples>
         <example>
-          <uighur>siluγun ulaγan qusiγu</uighur>
+          <unicode>ᠰᠢᠯᠤᠭᠤᠨ ᠤᠯᠠᠭᠠᠨ ᠬᠤᠰᠢᠭᠤ</unicode>
           <definition>Mongolian banner (tribe) in Chakhar.</definition>
         </example>
         <example>
-          <uighur>siluγun köke qusiγu</uighur>
+          <unicode>ᠰᠢᠯᠤᠭᠤᠨ ᠺᠥᠺᠡ ᠬᠤᠰᠢᠭᠤ</unicode>
           <definition>Mongolian banner (tribe) in Chakhar.</definition>
         </example>
         <example>
-          <uighur>siluγun čaγan qusiγu</uighur>
+          <unicode>ᠰᠢᠯᠤᠭᠤᠨ ᠴᠠᠭᠠᠨ ᠬᠤᠰᠢᠭᠤ</unicode>
           <definition>Mongolian banner (tribe) in Chakhar.</definition>
         </example>
         <example>
-          <uighur>siluγun sir-a qusiγu</uighur>
+          <unicode>ᠰᠢᠯᠤᠭᠤᠨ ᠰᠢᠷ ᠠ ᠬᠤᠰᠢᠭᠤ</unicode>
           <definition>Mongolian banner (tribe) in Chakhar.</definition>
         </example>
       </examples>
@@ -114,13 +114,13 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠣᠭᠣᠨ</unicode>
       <cyrillic>ШУЛУУН</cyrillic>
-      <definition>1. 1) прямой; прямолинейный; ровный; шулуун болох разгибаться, распрямляться, выпрямляться; сунгал шулуун болов проволока распрямилась; шулуун гэдэс прямая кишка; шулуун далавчтан прямокрылые; шулуун долгион прямая волна; шулуун зам прямая дорога; шулуун өнцөгт прямоугольник; шулуун чиглэл прямолинейное направление; шулуун шугам прямая линия; шулуун шугамын гурвалжны зүй прямолинейная тригонометрия; 2) честный, правдивый; чистосердечный, откровенный, искренний; непосредственный; шулуун сэтгэл честность, прямота, прямодушие; шулуун хүн честный человек; шулуун цэх непосредственный; шулуун шударга / шударга шулуун хорш. честный; прямой, преданный; шулуун шударга зантай прямодушный; нялуунаас шулуун нь дээр зүйр. лучше говорить правду, чем лицемерить; ~ лучше правда, чем лицемерие; 3) простой, гладкий; одноцветный (о материи); шулуун ёс простые обычаи, нравы; шулуун ногоон чисто зелёный; шулуун шар чисто жёлтый; шулуун торго гладкий шёлк (без узоров); шулуун үгс простые, открытые слова; 2. прямо; биеэ шулуун байлгах держаться прямо; шулуун зогсох стоять прямо; шулуун хэлэх сказать прямо, напрямик. </definition>
+      <definition>1. 1) прямой; прямолинейный; ровный; шулуун болох разгибаться, распрямляться, выпрямляться; сунгал шулуун болов проволока распрямилась; шулуун гэдэс прямая кишка; шулуун далавчтан прямокрылые; шулуун долгион прямая волна; шулуун зам прямая дорога; шулуун өнцөгт прямоугольник; шулуун чиглэл прямолинейное направление; шулуун шугам прямая линия; шулуун шугамын гурвалжны зүй прямолинейная тригонометрия; 2) честный, правдивый; чистосердечный, откровенный, искренний; непосредственный; шулуун сэтгэл честность, прямота, прямодушие; шулуун хүн честный человек; шулуун цэх непосредственный; шулуун шударга / шударга шулуун хорш. честный; прямой, преданный; шулуун шударга зантай прямодушный; нялуунаас шулуун нь дээр зүйр. лучше говорить правду, чем лицемерить; ~ лучше правда, чем лицемерие; 3) простой, гладкий; одноцветный (о материи); шулуун ёс простые обычаи, нравы; шулуун ногоон чисто зелёный; шулуун шар чисто жёлтый; шулуун торго гладкий шёлк (без узоров); шулуун үгс простые, открытые слова; 2. прямо; биеэ шулуун байлгах держаться прямо; шулуун зогсох стоять прямо; шулуун хэлэх сказать прямо, напрямик.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>шулуун</cyrillic>
-      <definition>1. gerade; ~ зам gerader Weg; ~ гэдэс[эн] Anat Mastdarm m; ~ өнцөг Math rechter Winkel; ~ шугам Math Gerade f
+      <definition>1. gerade; ~ зам gerader Weg; ~ гэдэс[эн] Anat Mastdarm m; ~ өнцөг Math rechter Winkel; ~ шугам Math Gerade f&#13;
 2. übertr aufrichtig; geradlinig</definition>
       <page>391</page>
     </entry_item>

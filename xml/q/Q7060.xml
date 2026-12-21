@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q7060">
   <head>
     <unicode>ᠬᠣᠷᠣᠮᠵᠢ</unicode>
@@ -70,4 +70,4 @@
       <page>696</page>
     </entry_item>
   </entries>
-</entry>
+<derivatives><ref>Q7061</ref><ref>Q7062</ref></derivatives></entry>

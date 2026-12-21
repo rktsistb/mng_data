@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1788">
   <head>
     <unicode>ᠪᠠᠯᠴᠠᠶᠢᠺᠥ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бэлцийх</cyrillic>
       <definition>бэлцгэр болох, бэлцийж харагдах.</definition>
       <page>122</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэлцийх</cyrillic>
+      <definition>to be fleshy, to be plump</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

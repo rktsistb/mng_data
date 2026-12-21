@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y3079">
   <head>
     <unicode>ᠵᠢᠯᠲᠡᠢ</unicode>
@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠲᠠ ᠶᠠᠮᠪᠠᠷ ᠵᠢᠯᠲᠡᠢ</unicode>
           <transcript>ta jambar -- ?</transcript>
-          <definition> What is your birth year?.</definition>
+          <definition>What is your birth year?.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠨᠢᠨ ᠵᠢᠯᠲᠡᠢ</unicode>
-          <transcript>xonin -- </transcript>
-          <definition> Born in the 'sheep' year</definition>
+          <transcript>xonin --</transcript>
+          <definition>Born in the 'sheep' year</definition>
         </example>
       </examples>
     </entry_item>
@@ -49,7 +49,7 @@
       <page>1222</page>
       <examples>
         <example>
-          <uighur>ta ali ǰildei</uighur>
+          <unicode>ᠲᠠ ᠠᠯᠢ ᠵᠢᠯᠳᠡᠢ</unicode>
           <definition>Which year (animal) do you belong to, which year were you born?</definition>
         </example>
       </examples>
@@ -65,7 +65,7 @@
       <dico>lamrd</dico>
       <unicode>ᠵᠢᠯᠲᠡᠢ</unicode>
       <cyrillic>ЖИЛТЭЙ</cyrillic>
-      <definition>жил-ийн хамтрах., родившийся в каком-то году; гахай жилтэй родившийся в год свиньи; родился в год свиньи; ээл жилтэй родился в год благополучия, счастья; родился в счастливом году. </definition>
+      <definition>жил-ийн хамтрах., родившийся в каком-то году; гахай жилтэй родившийся в год свиньи; родился в год свиньи; ээл жилтэй родился в год благополучия, счастья; родился в счастливом году.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

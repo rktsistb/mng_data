@@ -6,4 +6,15 @@
     <transcript2>bödömcigöyidegö</transcript2>
     <cyrillic>бүтэмжгүйдэх</cyrillic>
   </head>
-<related_to><ref>B4318a</ref></related_to></entry>
+  <related_to>
+    <ref>B4318a</ref>
+  </related_to>
+  <entries>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүтэмжгүйдэх</cyrillic>
+      <definition>to fail, to be unsuccessful</definition>
+      <page>76</page>
+    </entry_item>
+  </entries>
+</entry>

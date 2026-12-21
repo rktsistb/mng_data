@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T2274">
   <head>
     <unicode>ᠲᠠᠺᠢᠯ</unicode>
@@ -19,30 +19,30 @@
         <example>
           <unicode>ᠲᠠᠺᠢᠯ ᠲᠠᠪᠢᠬ</unicode>
           <transcript>-- tabiγ</transcript>
-          <definition> Offering, sacrifice.</definition>
+          <definition>Offering, sacrifice.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠢᠯ ᠤᠨ ᠰᠢᠷᠡᠭᠡ</unicode>
           <transcript>-- un sirege</transcript>
-          <definition> Altar table.</definition>
+          <definition>Altar table.</definition>
         </example>
         <example>
           <unicode>ᠢᠳᠡᠭᠡᠨ ᠢ ᠲᠠᠺᠢᠯ</unicode>
-          <transcript>idegen y -- </transcript>
-          <definition> Food offering.</definition>
+          <transcript>idegen y --</transcript>
+          <definition>Food offering.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠲᠠᠺᠢᠯ</unicode>
-      <transcript>TAKIL </transcript>
-      <definition>T. mchod (pa); s. puja. Offerings, Iiturgical oblation, worship.    </definition>
+      <transcript>TAKIL</transcript>
+      <definition>T. mchod (pa); s. puja. Offerings, Iiturgical oblation, worship.</definition>
       <page>1184</page>
       <examples>
         <example>
           <unicode>ᠨᠠᠶᠢᠮᠠᠨ ᠲᠠᠺᠢᠯ</unicode>
-          <transcript>+++ -- naiman; </transcript>
+          <transcript>+++ -- naiman;</transcript>
           <definition>T. mchod bryad. The eight Offerings made to the. deity invoked. They are: tabiγ (un) usun,T. mchod yon; S. argha, water for washing the face; køl seregylky usun; T. zhabs bsil; S. pādya. Water for cooling the feet;. ceceg; T. me tog; S. pushpa, flowers; kyzi; T. spos; S. dhūpa, incense; zula; T. snang gsal; S. āloka,lamp , ynyr; T. dri; S. gandha, perfume; aman u idegen; T. zhal zas; S. naivedya, food; køgzim; T. rol mo;S. çabda, music.</definition>
         </example>
         <example>
@@ -52,12 +52,12 @@
         </example>
         <example>
           <unicode>ᠲᠠᠺᠢᠯ ᠤᠨ ᠡᠭᠦᠯᠡᠨ</unicode>
-          <transcript>+++ -- un egylen; </transcript>
+          <transcript>+++ -- un egylen;</transcript>
           <definition>T. mchod pahi sprin; S. pūjā-megha. Clouds of offerings ( freq. fig of seepch).</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠢᠯ ᠤᠨ ᠣᠷᠤᠨ</unicode>
-          <transcript>+++ -- un orun; </transcript>
+          <transcript>+++ -- un orun;</transcript>
           <definition>T. mchod gnas. Place of offering;object(s) offered.</definition>
         </example>
       </examples>
@@ -153,15 +153,15 @@
       <page>904</page>
       <examples>
         <example>
-          <uighur>dakil ergükü</uighur>
+          <unicode>ᠳᠠᠺᠢᠯ ᠡᠷᠭᠦᠺᠦ</unicode>
           <definition>To bring or present an offering.</definition>
         </example>
         <example>
-          <uighur>dakil-un ed</uighur>
+          <unicode>ᠳᠠᠺᠢᠯ ᠤᠨ ᠡᠳ</unicode>
           <definition>Objects for sacrifice.</definition>
         </example>
         <example>
-          <uighur>dakil-un sirege</uighur>
+          <unicode>ᠳᠠᠺᠢᠯ ᠤᠨ ᠰᠢᠷᠡᠭᠡ</unicode>
           <definition>n. An altar for sacrificing</definition>
         </example>
       </examples>
@@ -177,14 +177,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠢᠯ</unicode>
       <cyrillic>ТАХИЛ</cyrillic>
-      <definition>шашин. 1) жертва; 2) жертвоприношение; обряд жертвоприношения; алба тахил принудљтельные поборы и жертвоприношения (в пользу ламства); архин тахил жертвоприношение вином; мөргөл тахил хорш. культ; найман тахил восемь жертв ритуальных сљмволов, расставляемых перед бурханами (белый зонтик, рыбы, белая раковина, белый лотос, бумба – род вазы, нить счастья, джалцан – символ победы, молитвенное колесо); сан тахил жертвенное курение; усан тахил приношение в жертву воды; цагийн тахил периодљческое жертвоприношение; цайны тахил жертвоприношение чаем; тахил засах совершать обряд жертвоприношения; тахил өргөх совершать приношение; тахил тавиг хорш. жертвоприношение, принесение даров; тахил тавиг өргөх приносљть жертвы, устраивать жертвоприношение; тахил тавих приносљть жертву, подносљть дары; тахил хураах убирать жертвенные дары; тахил хүндлэл хорш. почитание, жертвоприношение; 3) предметы подношения. </definition>
+      <definition>шашин. 1) жертва; 2) жертвоприношение; обряд жертвоприношения; алба тахил принудљтельные поборы и жертвоприношения (в пользу ламства); архин тахил жертвоприношение вином; мөргөл тахил хорш. культ; найман тахил восемь жертв ритуальных сљмволов, расставляемых перед бурханами (белый зонтик, рыбы, белая раковина, белый лотос, бумба – род вазы, нить счастья, джалцан – символ победы, молитвенное колесо); сан тахил жертвенное курение; усан тахил приношение в жертву воды; цагийн тахил периодљческое жертвоприношение; цайны тахил жертвоприношение чаем; тахил засах совершать обряд жертвоприношения; тахил өргөх совершать приношение; тахил тавиг хорш. жертвоприношение, принесение даров; тахил тавиг өргөх приносљть жертвы, устраивать жертвоприношение; тахил тавих приносљть жертву, подносљть дары; тахил хураах убирать жертвенные дары; тахил хүндлэл хорш. почитание, жертвоприношение; 3) предметы подношения.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠢᠯ</unicode>
       <cyrillic>ТАХИЛЫН</cyrillic>
-      <definition>тахил-ын харьяал., жертвенный; тахилын гэр юрта, комната для жертвоприношения; тахилын идээ жертвенная снедь; тахилын өглөг жертвенные дары; тахилын цөгц чашка для жертвоприношения; тахилын ширээ алтарь, жертвенник. </definition>
+      <definition>тахил-ын харьяал., жертвенный; тахилын гэр юрта, комната для жертвоприношения; тахилын идээ жертвенная снедь; тахилын өглөг жертвенные дары; тахилын цөгц чашка для жертвоприношения; тахилын ширээ алтарь, жертвенник.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

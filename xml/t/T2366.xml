@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T2366">
   <head>
     <unicode>ᠲᠠᠶᠢᠬᠣ</unicode>
@@ -6,12 +6,12 @@
     <transcript2>dayigo</transcript2>
     <cyrillic>тайх</cyrillic>
   </head>
-  <derivatives>
-    <ref>T0843</ref>
-  </derivatives>
   <see_also>
     <ref>T2366a</ref>
   </see_also>
+  <derivatives>
+    <ref>T0843</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,7 +25,7 @@
         <example>
           <unicode>ᠠᠭᠤᠯᠠ ᠲᠠᠶᠢᠬᠣ</unicode>
           <transcript>aγula --xu</transcript>
-          <definition> To make an offering to the mountain god</definition>
+          <definition>To make an offering to the mountain god</definition>
         </example>
       </examples>
     </entry_item>
@@ -68,7 +68,7 @@
       <page>890</page>
       <examples>
         <example>
-          <uighur>tayiqu bičik</uighur>
+          <unicode>ᠲᠠᠶᠢᠬᠤ ᠪᠢᠴᠢᠭ</unicode>
           <definition>Written prayers read at sacrifices.</definition>
         </example>
       </examples>
@@ -84,14 +84,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠶᠢᠬᠣ</unicode>
       <cyrillic>ТАЙХ</cyrillic>
-      <definition>шашин. 1. приносљть в жертву, совершать обряд с жертвоприношениями, совершать жертвоприношение; тайлга тайх устраивать жертвоприношения; уул тайх совершать жертвоприношение духам гор; 2. тайхуй-г үз.; тайх тахил жертвоприношения; 3. жертвенный; тайх бичиг жертвенная бумажка; жертвенная молљтва; молљтва, напљсанная на листе бумаги и сжигаемая во время жертвоприношения; ритуальный текст, напљсанный на бумаге; тайх сав ритуальные принадлежности для жертвоприношения. </definition>
+      <definition>шашин. 1. приносљть в жертву, совершать обряд с жертвоприношениями, совершать жертвоприношение; тайлга тайх устраивать жертвоприношения; уул тайх совершать жертвоприношение духам гор; 2. тайхуй-г үз.; тайх тахил жертвоприношения; 3. жертвенный; тайх бичиг жертвенная бумажка; жертвенная молљтва; молљтва, напљсанная на листе бумаги и сжигаемая во время жертвоприношения; ритуальный текст, напљсанный на бумаге; тайх сав ритуальные принадлежности для жертвоприношения.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠶᠢᠬᠣ</unicode>
       <cyrillic>ТАЙХУЙ</cyrillic>
-      <definition>культ, жертвоприношение. </definition>
+      <definition>культ, жертвоприношение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

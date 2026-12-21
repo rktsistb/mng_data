@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2539">
   <head>
     <unicode>ᠬᠠᠮᠵᠢᠬᠣ</unicode>
@@ -24,12 +24,12 @@
         <example>
           <unicode>ᠬᠠᠮᠵᠢᠵᠤ ᠺᠢᠺᠦ</unicode>
           <transcript>--zu kiky</transcript>
-          <definition> To do something together; to assist in doing something.</definition>
+          <definition>To do something together; to assist in doing something.</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠴᠦᠨ ᠬᠠᠮᠵᠢᠬᠣ</unicode>
           <transcript>kycyn --xu</transcript>
-          <definition> To give help.</definition>
+          <definition>To give help.</definition>
         </example>
       </examples>
     </entry_item>
@@ -54,7 +54,7 @@
       <page>533</page>
       <examples>
         <example>
-          <uighur>qamǰin negedgekü</uighur>
+          <unicode>ᠬᠠᠮᠵᠢᠨ ᠨᠡᠭᠡᠳᠭᠡᠺᠦ</unicode>
           <definition>To unite together. To gather into one.</definition>
         </example>
       </examples>
@@ -70,7 +70,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠮᠵᠢᠬᠣ</unicode>
       <cyrillic>ХАМЖИХ</cyrillic>
-      <definition>делать что-л. совместно; приходить на помощь, на подмогу кому-л.; алив хамжаач! а ну-ка, помоги! </definition>
+      <definition>делать что-л. совместно; приходить на помощь, на подмогу кому-л.; алив хамжаач! а ну-ка, помоги!</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

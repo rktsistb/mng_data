@@ -1,11 +1,14 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S3977">
   <head>
     <unicode>ᠰᠢᠯᠪᠢ</unicode>
     <transcript>silbi</transcript>
     <transcript2>silbi</transcript2>
-    <cyrillic>шилэв</cyrillic>
+    <cyrillic>шилбэ</cyrillic>
   </head>
+  <derivatives>
+    <ref>S3978</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,12 +22,12 @@
         <example>
           <unicode>ᠰᠢᠯᠪᠢ ᠎ᠶᠢᠨ ᠢᠷᠮᠡᠭ</unicode>
           <transcript>-- jin irmeg</transcript>
-          <definition> Sharp edge of the shin bone.</definition>
+          <definition>Sharp edge of the shin bone.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠷ ᠤᠨ ᠰᠢᠯᠪᠢ</unicode>
-          <transcript>γar un -- </transcript>
-          <definition> Wrist.</definition>
+          <transcript>γar un --</transcript>
+          <definition>Wrist.</definition>
         </example>
       </examples>
     </entry_item>
@@ -87,11 +90,11 @@
       <page>1443</page>
       <examples>
         <example>
-          <uighur>silbi-yin frimeg</uighur>
+          <unicode>ᠰᠢᠯᠪᠢ ᠎ᠶᠢᠨ ᠹᠷᠢᠮᠡᠭ</unicode>
           <definition>n. The shin-bone.</definition>
         </example>
         <example>
-          <uighur>silbi öndür</uighur>
+          <unicode>ᠰᠢᠯᠪᠢ ᠥᠨᠳᠦᠷ</unicode>
           <definition>Long-legged.</definition>
         </example>
       </examples>
@@ -107,42 +110,42 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠪᠢ</unicode>
       <cyrillic>ШИЛБЭ</cyrillic>
-      <definition>I петля для пуговиц у дэли (халата); стержень, шток; товчны шилбэ петля (для пуговицы); шилбэ хадах пришивать петлю для пуговицы. </definition>
+      <definition>I петля для пуговиц у дэли (халата); стержень, шток; товчны шилбэ петля (для пуговицы); шилбэ хадах пришивать петлю для пуговицы.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠪᠢ</unicode>
       <cyrillic>ШИЛБЭ(Н)</cyrillic>
-      <definition>II голень; голенная кость (малая берцовая кость); гарын шилбэ локтевая кость; хөлийн шилбэ голенная кость; шилбэний ирмэг голень; шилбэний ороолт онуча; шилбэний яс хугарах перелом голени. </definition>
+      <definition>II голень; голенная кость (малая берцовая кость); гарын шилбэ локтевая кость; хөлийн шилбэ голенная кость; шилбэний ирмэг голень; шилбэний ороолт онуча; шилбэний яс хугарах перелом голени.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠪᠢ</unicode>
       <cyrillic>ШИЛБЭ</cyrillic>
-      <definition>III стебель (у растений), корень (дерева, растения); цайны шилбэ стебли чайных растений. </definition>
+      <definition>III стебель (у растений), корень (дерева, растения); цайны шилбэ стебли чайных растений.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠪᠢ</unicode>
       <cyrillic>ШИЛБЭ</cyrillic>
-      <definition>IV окурок; тамхины шилбэ окурок. </definition>
+      <definition>IV окурок; тамхины шилбэ окурок.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠪᠢ</unicode>
       <cyrillic>ШИЛБЭ</cyrillic>
-      <definition>V монг.бичг. вертикальная линия монгольских букв. </definition>
+      <definition>V монг.бичг. вертикальная линия монгольских букв.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠪᠢ</unicode>
       <cyrillic>ШИЛБЭ</cyrillic>
-      <definition>VI: шар шилбэ амьт. двухгодовалый верблюд. </definition>
+      <definition>VI: шар шилбэ амьт. двухгодовалый верблюд.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -167,7 +170,4 @@
       <page>846</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>S3978</ref>
-  </derivatives>
 </entry>

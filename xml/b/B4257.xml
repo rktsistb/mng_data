@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4257">
   <head>
     <unicode>ᠪᠥᠰᠠᠯᠠᠺᠥ</unicode>
@@ -112,6 +112,15 @@
       <cyrillic>бүслэх</cyrillic>
       <definition>1. бүсийг биедээ ороон бэхлэх, уях; дээлээ өмсөн, бүсээ бүслэв;2. юмыг тойрон хороолох; дайсны цэргийг бүсэлж байлдах; бүлэг хулгайг бүсэлж барих.</definition>
       <page>119</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүслэх</cyrillic>
+      <definition>1. to surround, to besiege, &#13;
+2. to put round the middle, &#13;
+бүс бүслэх to put on a belt&#13;
+бүслэн бүчих	to surround</definition>
+      <page>76</page>
     </entry_item>
   </entries>
 </entry>

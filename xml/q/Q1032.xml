@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1032">
   <head>
     <unicode>ᠬᠠᠪᠢᠷᠬᠣ</unicode>
@@ -6,12 +6,12 @@
     <transcript2>gabirgo</transcript2>
     <cyrillic>хавирах</cyrillic>
   </head>
-  <derivatives>
-    <ref>Q1035</ref>
-  </derivatives>
   <see_also>
     <ref>Q1021</ref>
   </see_also>
+  <derivatives>
+    <ref>Q1035</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,17 +25,17 @@
         <example>
           <unicode>ᠴᠦᠳᠡᠩᠵᠡ ᠬᠠᠪᠢᠷᠬᠣ</unicode>
           <transcript>cydengze --xu</transcript>
-          <definition> To strike a match.</definition>
+          <definition>To strike a match.</definition>
         </example>
         <example>
           <unicode>ᠺᠢᠲᠤᠭ᠎ᠠ ᠬᠠᠪᠢᠷᠬᠣ</unicode>
           <transcript>kituγ-a --xu</transcript>
-          <definition> To grind a knife.</definition>
+          <definition>To grind a knife.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠳᠦ ᠪᠡᠨ ᠬᠠᠪᠢᠷᠬᠣ</unicode>
           <transcript>sidy ben --xu</transcript>
-          <definition> To gnash one's teeth.</definition>
+          <definition>To gnash one's teeth.</definition>
         </example>
       </examples>
     </entry_item>
@@ -66,7 +66,7 @@
       <page>509</page>
       <examples>
         <example>
-          <uighur>qabirqu kik</uighur>
+          <unicode>ᠬᠠᠪᠢᠷᠬᠤ ᠺᠢᠺᠦ</unicode>
           <definition>n. The sixth of the eight musical notes.</definition>
         </example>
       </examples>
@@ -82,7 +82,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠪᠢᠷᠬᠣ</unicode>
       <cyrillic>ХАВИРАХ</cyrillic>
-      <definition>1) тереть одно о другое, производить трение; скрипеть; растирать; бэх хавирах разводить, растирать тушь; хавиргаа хавирах чесать бока о какой-л. предмет (о скотине); чүдэнз хавирах чиркнуть спичком; шүдээ хавирах скрежетать, скрипеть зубами; 2) тереться друг о друга, прилегать друг к другу; 3) прикасаться, прикладывать, задевать; 4) точить, править; хутга хавирах точить нож. </definition>
+      <definition>1) тереть одно о другое, производить трение; скрипеть; растирать; бэх хавирах разводить, растирать тушь; хавиргаа хавирах чесать бока о какой-л. предмет (о скотине); чүдэнз хавирах чиркнуть спичком; шүдээ хавирах скрежетать, скрипеть зубами; 2) тереться друг о друга, прилегать друг к другу; 3) прикасаться, прикладывать, задевать; 4) точить, править; хутга хавирах точить нож.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

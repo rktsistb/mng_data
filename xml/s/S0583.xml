@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S0583">
   <head>
     <unicode>ᠱᠠᠬᠱᠠᠪᠠᠳ</unicode>
@@ -22,32 +22,32 @@
         <example>
           <unicode>ᠱᠠᠬᠱᠠᠪᠠᠳ ᠡᠪᠡᠳᠺᠦ</unicode>
           <transcript>-- ebdeky</transcript>
-          <definition> To violate precepts or commandments.</definition>
+          <definition>To violate precepts or commandments.</definition>
         </example>
         <example>
           <unicode>ᠱᠠᠬᠱᠠᠪᠠᠳ ᠰᠠᠪᠢᠬᠤ</unicode>
           <transcript>-- sakixu</transcript>
-          <definition> To keep precepts, commandments, or a vow.</definition>
+          <definition>To keep precepts, commandments, or a vow.</definition>
         </example>
         <example>
           <unicode>ᠱᠠᠬᠱᠠᠪᠠᠳ ᠲᠡᠭᠦᠯᠳᠡᠷ</unicode>
           <transcript>-- tegylder</transcript>
-          <definition> One who keeps precepts perfectly, rigidly virtuous, strictly religious.</definition>
+          <definition>One who keeps precepts perfectly, rigidly virtuous, strictly religious.</definition>
         </example>
         <example>
           <unicode>ᠱᠠᠬᠱᠠᠪᠠᠳ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Violating precepts, immoral.</definition>
+          <definition>Violating precepts, immoral.</definition>
         </example>
         <example>
           <unicode>ᠱᠠᠬᠱᠠᠪᠠᠳ ᠦᠨᠡᠺᠡᠷ ᠲᠡᠭᠦᠰᠦᠭᠰᠡᠨ</unicode>
           <transcript>-- yneker tegysygsen</transcript>
-          <definition> Truly perfected virtue.</definition>
+          <definition>Truly perfected virtue.</definition>
         </example>
         <example>
           <unicode>ᠴᠠᠯᠠᠭᠠᠢ ᠱᠠᠬᠱᠠᠪᠠᠳ</unicode>
-          <transcript>calaγai -- </transcript>
-          <definition> Lack or breach of [religious] discipline.</definition>
+          <transcript>calaγai --</transcript>
+          <definition>Lack or breach of [religious] discipline.</definition>
         </example>
       </examples>
     </entry_item>
@@ -55,12 +55,12 @@
       <dico>Lessing</dico>
       <unicode>ᠱᠠᠬᠱᠠᠪᠠᠳ</unicode>
       <transcript>ŠAΓŠABAD</transcript>
-      <definition> (fr. S. çikshā-pada "moral command"); T. tshul khrims; S. çila. Monk's discipline. </definition>
+      <definition>(fr. S. çikshā-pada "moral command"); T. tshul khrims; S. çila. Monk's discipline.</definition>
       <page>1184</page>
       <examples>
         <example>
           <unicode>ᠱᠠᠭᠱᠠᠪᠠᠳ ᠲᠡᠭᠦᠯᠳᠡᠷ</unicode>
-          <transcript>+++ -- tegylder; </transcript>
+          <transcript>+++ -- tegylder;</transcript>
           <definition>T. tshul khrims ldan, tshul khrims can. One who keeps the precepts perfectly; perfectly virtuous</definition>
         </example>
       </examples>
@@ -120,7 +120,7 @@
       <page>1506</page>
       <examples>
         <example>
-          <uighur>šaqšabad sakiqu</uighur>
+          <unicode>ᠱᠠᠬᠱᠠᠪᠠᠳ ᠰᠠᠺᠢᠬᠤ</unicode>
           <definition>To keep one's promise.</definition>
         </example>
       </examples>
@@ -136,14 +136,14 @@
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠬᠱᠠᠪᠠᠳ</unicode>
       <cyrillic>ШАГШААВАД</cyrillic>
-      <definition>шашин. обет; нравственность; соблюдение обета, нравственные обязанности; шагшаавад сахих соблюдать обет; шагшаавад төгөлдөр давший обет; шагшаавад эвдэх нарушать обет; шагшаавадын үе суть обета (т.е. а. не лишать жизни; б. не брать чужого; в. вести чистую, целомудреную жизнь; г. не говорить лжи); шагшаавадын цогц сборник законов нравственности. </definition>
+      <definition>шашин. обет; нравственность; соблюдение обета, нравственные обязанности; шагшаавад сахих соблюдать обет; шагшаавад төгөлдөр давший обет; шагшаавад эвдэх нарушать обет; шагшаавадын үе суть обета (т.е. а. не лишать жизни; б. не брать чужого; в. вести чистую, целомудреную жизнь; г. не говорить лжи); шагшаавадын цогц сборник законов нравственности.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠬᠱᠠᠪᠠᠳ</unicode>
       <cyrillic>ШАГШААВАДГҮЙ</cyrillic>
-      <definition>шашин. безнравственный. </definition>
+      <definition>шашин. безнравственный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -6,6 +6,10 @@
     <transcript2>sorgagoli</transcript2>
     <cyrillic>сургууль</cyrillic>
   </head>
+  <derivatives>
+    <ref>S6237</ref>
+    <ref>S6238</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,82 +23,82 @@
         <example>
           <unicode>ᠰᠣᠷᠭᠠᠭᠣᠯᠢ ᠡᠴᠡ ᠭᠠᠳᠠᠭᠤᠷ</unicode>
           <transcript>-- ece γadaγur</transcript>
-          <definition> Outside of school, extracurricular.</definition>
+          <definition>Outside of school, extracurricular.</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠷᠭᠠᠭᠣᠯᠢ ᠎ᠶᠢᠨ ᠡᠷᠺᠢᠯᠡᠭᠴᠢ</unicode>
           <transcript>-- jin erkilegci</transcript>
-          <definition> Director of a school.</definition>
+          <definition>Director of a school.</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠷᠭᠠᠭᠣᠯᠢ ᠎ᠶᠢᠨ ᠺᠡᠦᠺᠡᠳ</unicode>
           <transcript>-- jin keyked</transcript>
-          <definition> Pupil[s].</definition>
+          <definition>Pupil[s].</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠷᠭᠠᠭᠣᠯᠢ ᠎ᠶᠢᠨ ᠲᠠᠰᠤᠯᠭ᠎ᠠ</unicode>
           <transcript>-- jin tasulγ-a</transcript>
-          <definition> Classroom.</definition>
+          <definition>Classroom.</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠷᠭᠠᠭᠣᠯᠢ ᠎ᠶᠢᠨ ᠦᠨᠡᠮᠯᠡᠺᠦ ᠪᠢᠴᠢᠭ</unicode>
           <transcript>--jin ynemleky bicig</transcript>
-          <definition> Diploma, school certificate. jin zil. School year, academic year.</definition>
+          <definition>Diploma, school certificate. jin zil. School year, academic year.</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠷᠭᠠᠭᠣᠯᠢ ᠎ᠶᠢᠨ ᠵᠢᠯ ᠤᠨ ᠤᠯᠠᠷᠢᠯ</unicode>
           <transcript>--jin zil yn ularil</transcript>
-          <definition> Semester.</definition>
+          <definition>Semester.</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠷᠭᠠᠭᠣᠯᠢ ᠺᠢᠺᠦ</unicode>
           <transcript>-- kiky</transcript>
-          <definition> To go to school, enter school; to study.</definition>
+          <definition>To go to school, enter school; to study.</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠷᠭᠠᠭᠣᠯᠢ ᠲᠡᠭᠦᠰᠺᠦ</unicode>
           <transcript>-- tegysky</transcript>
-          <definition> To finish school; to graduate.</definition>
+          <definition>To finish school; to graduate.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠭ᠎ᠠ ᠰᠣᠷᠭᠠᠭᠣᠯᠢ</unicode>
-          <transcript>baγ-a -- </transcript>
-          <definition> Primary school.</definition>
+          <transcript>baγ-a --</transcript>
+          <definition>Primary school.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠭᠰᠢ ᠨᠠᠷ ᠢ ᠪᠡᠯᠡᠳᠺᠡᠺᠦ ᠰᠣᠷᠭᠠᠭᠣᠯᠢ</unicode>
           <transcript>baγsi nar i beledkeky --</transcript>
-          <definition> Normal school.</definition>
+          <definition>Normal school.</definition>
         </example>
         <example>
           <unicode>ᠴᠡᠷᠢᠭ ᠤᠨ ᠰᠣᠷᠭᠠᠭᠣᠯᠢ</unicode>
           <transcript>cerig yn --</transcript>
-          <definition> Military school; military training; military exercises, maneuvers.</definition>
+          <definition>Military school; military training; military exercises, maneuvers.</definition>
         </example>
         <example>
           <unicode>ᠳᠡᠭᠡᠳᠦ ᠰᠣᠷᠭᠠᠭᠣᠯᠢ</unicode>
-          <transcript>degedy -- </transcript>
-          <definition> College, university, institute for advanced education.</definition>
+          <transcript>degedy --</transcript>
+          <definition>College, university, institute for advanced education.</definition>
         </example>
         <example>
           <unicode>ᠳᠤᠮᠳᠠ ᠰᠣᠷᠭᠠᠭᠣᠯᠢ</unicode>
-          <transcript>dumda -- </transcript>
-          <definition> Middle school.</definition>
+          <transcript>dumda --</transcript>
+          <definition>Middle school.</definition>
         </example>
         <example>
           <unicode>ᠶᠡᠺᠡ ᠰᠣᠷᠭᠠᠭᠣᠯᠢ</unicode>
-          <transcript>jeke -- </transcript>
-          <definition> University.</definition>
+          <transcript>jeke --</transcript>
+          <definition>University.</definition>
         </example>
         <example>
           <unicode>ᠶᠡᠷᠦᠨᠺᠡᠢ ᠎ᠶᠢᠨ ᠡᠷᠳᠡᠮ ᠤᠨ ᠰᠣᠷᠭᠠᠭᠣᠯᠢ</unicode>
           <transcript>jerynkei jin erdem yn --</transcript>
-          <definition> School for general education.</definition>
+          <definition>School for general education.</definition>
         </example>
         <example>
           <unicode>ᠣᠷᠤᠢ ᠎ᠶᠢᠨ ᠰᠣᠷᠭᠠᠭᠣᠯᠢ</unicode>
-          <transcript>orui jin -- </transcript>
-          <definition> Evening school.</definition>
+          <transcript>orui jin --</transcript>
+          <definition>Evening school.</definition>
         </example>
       </examples>
     </entry_item>
@@ -149,11 +153,11 @@
       <page>1485</page>
       <examples>
         <example>
-          <uighur>surγaγuli-yin ker</uighur>
+          <unicode>ᠰᠤᠷᠭᠠᠭᠤᠯᠢ ᠎ᠶᠢᠨ ᠺᠡᠷ</unicode>
           <definition>n. School (house). School-room.</definition>
         </example>
         <example>
-          <uighur>surγaγuli-yin keüked</uighur>
+          <unicode>ᠰᠤᠷᠭᠠᠭᠤᠯᠢ ᠎ᠶᠢᠨ ᠺᠡᠦᠺᠡᠳ</unicode>
           <definition>n. School-children. Young students.</definition>
         </example>
       </examples>
@@ -169,21 +173,21 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠷᠭᠠᠭᠣᠯᠢ</unicode>
       <cyrillic>СУРГУУЛЬ</cyrillic>
-      <definition>1) школа, училище, учебное заведение; бага сургууль начальная школа; багшийн сургууль педагогическое училище; багшийн дээд сургууль педагогический институт; гар урлалын сургууль ремесленное училище; дотуур байртай сургууль школа-интернат; дунд сургууль средняя школа; хуучир. гимназия; тусгай мэргэжлийн дунд сургууль техникум; үлгэр жишээ дунд сургууль хуучир. образцовая школа; дээд сургууль высшее учебное заведение, высшая школа, институт; дуу хөгжмийн дээд сургууль консерватория; ерөнхий боловсролын сургууль общеобразовательная школа; их сургууль университет; нисгэгчийн сургууль школа лётчиков, лётное училище; оройн сургууль вечерняя школа; оюутны сургууль хуучир. студенческое училище; тусгай сургууль специальная школа; лицей; училище; түр сургууль курсы; мэргэжил дээшлүүлэх түр сургууль курсы по повышению квалификации; үндэсний сургууль национальная школа; цэргийн сургууль а) военное училище; б) военное учение; сургууль соёлын газрууд просветительные учреждения; сургууль төгсөх окончить школу; сургууль төгсөгчид выпускники; сургуулиас гадуур вне школы, внешкольный; сургуульд байхын на школьной скамье; со школьной скамьи; сургуульд орох поступать в школу; сургуульд оруулах / сургуульд өгөх отдать в школу; сургуульд сурах учиться; 2) учёба, занятие; обучение; байлдааны сургууль манёвры; тактикийн сургууль тактические занятия; хөл гарын сургууль хуучир. маршировочное учение; хээрийн сургууль полевое учение; сургууль заах преподавать, вести занятия; сургууль хийх учиться, заниматься; 3) шилж. урок; үйлдвэрчний эвлэл бол коммунизмын сургууль мөн хуучир. профессиональные союзы – школа коммунизма. </definition>
+      <definition>1) школа, училище, учебное заведение; бага сургууль начальная школа; багшийн сургууль педагогическое училище; багшийн дээд сургууль педагогический институт; гар урлалын сургууль ремесленное училище; дотуур байртай сургууль школа-интернат; дунд сургууль средняя школа; хуучир. гимназия; тусгай мэргэжлийн дунд сургууль техникум; үлгэр жишээ дунд сургууль хуучир. образцовая школа; дээд сургууль высшее учебное заведение, высшая школа, институт; дуу хөгжмийн дээд сургууль консерватория; ерөнхий боловсролын сургууль общеобразовательная школа; их сургууль университет; нисгэгчийн сургууль школа лётчиков, лётное училище; оройн сургууль вечерняя школа; оюутны сургууль хуучир. студенческое училище; тусгай сургууль специальная школа; лицей; училище; түр сургууль курсы; мэргэжил дээшлүүлэх түр сургууль курсы по повышению квалификации; үндэсний сургууль национальная школа; цэргийн сургууль а) военное училище; б) военное учение; сургууль соёлын газрууд просветительные учреждения; сургууль төгсөх окончить школу; сургууль төгсөгчид выпускники; сургуулиас гадуур вне школы, внешкольный; сургуульд байхын на школьной скамье; со школьной скамьи; сургуульд орох поступать в школу; сургуульд оруулах / сургуульд өгөх отдать в школу; сургуульд сурах учиться; 2) учёба, занятие; обучение; байлдааны сургууль манёвры; тактикийн сургууль тактические занятия; хөл гарын сургууль хуучир. маршировочное учение; хээрийн сургууль полевое учение; сургууль заах преподавать, вести занятия; сургууль хийх учиться, заниматься; 3) шилж. урок; үйлдвэрчний эвлэл бол коммунизмын сургууль мөн хуучир. профессиональные союзы – школа коммунизма.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠷᠭᠠᠭᠣᠯᠢ</unicode>
       <cyrillic>СУРГУУЛИЙН</cyrillic>
-      <definition>сургууль-ийн харьяал., 1) учебный, относящийся к учёбе; школьный; сургуулийн багш школьный учитель; сургуулийн байр учебное помещение; сургуулийн газрууд учебные заведения; сургуулийн жил учебный год, академический год; сургуулийн жилийн улирал учебный семестр; сургуулийн жилүүд школьные годы; сургуулийн насны хүүхэд дети школьного возраста; сургуулийн өмнөх насны хүүхэд дошкольник; сургуулийн сурагч учащийся школы, школьник, ученик; сургуулийн танхим учебное заведение, аудитория; сургуулийн хичээл урок, занятие; 2) цэрэг. учебный; сургуулийн буудлага учебная стрельба; сургуулийн онгоц учебный самолёт; учебное судно; сургуулийн хор учебные отравляющие вещества; сургуулийн цугларалт учебный сбор. </definition>
+      <definition>сургууль-ийн харьяал., 1) учебный, относящийся к учёбе; школьный; сургуулийн багш школьный учитель; сургуулийн байр учебное помещение; сургуулийн газрууд учебные заведения; сургуулийн жил учебный год, академический год; сургуулийн жилийн улирал учебный семестр; сургуулийн жилүүд школьные годы; сургуулийн насны хүүхэд дети школьного возраста; сургуулийн өмнөх насны хүүхэд дошкольник; сургуулийн сурагч учащийся школы, школьник, ученик; сургуулийн танхим учебное заведение, аудитория; сургуулийн хичээл урок, занятие; 2) цэрэг. учебный; сургуулийн буудлага учебная стрельба; сургуулийн онгоц учебный самолёт; учебное судно; сургуулийн хор учебные отравляющие вещества; сургуулийн цугларалт учебный сбор.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠷᠭᠠᠭᠣᠯᠢ</unicode>
       <cyrillic>СУРГУУЛЬГҮЙ</cyrillic>
-      <definition>необразованный, неграмотный, необученный. </definition>
+      <definition>необразованный, неграмотный, необученный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -194,4 +198,4 @@
       <page>491</page>
     </entry_item>
   </entries>
-<derivatives><ref>S6237</ref><ref>S6238</ref></derivatives></entry>
+</entry>

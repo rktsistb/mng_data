@@ -135,32 +135,21 @@
       <uighur>saba</uighur>
       <definition>A basket, bag, jug or any kind of vessel for holding something. Apparatus, instruments.</definition>
       <page>1364</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠪᠠ</unicode>
-      <uighur>saba-yin amasar</uighur>
-      <definition>The mouth or opening of a vessel.</definition>
-      <page>1365</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠪᠠ</unicode>
-      <uighur>saba-yin iruγar</uighur>
-      <definition>The bottom of a vessel.</definition>
-      <page>1365</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠪᠠ</unicode>
-      <page>1366</page>
       <examples>
         <example>
-          <uighur>saba ǰayilaqu</uighur>
+          <unicode>ᠰᠠᠪᠠ ᠎ᠶᠢᠨ ᠠᠮᠠᠰᠠᠷ</unicode>
+          <definition>The mouth or opening of a vessel.</definition>
+        </example>
+        <example>
+          <unicode>ᠰᠠᠪᠠ ᠎ᠶᠢᠨ ᠢᠷᠤᠭᠠᠷ</unicode>
+          <definition>The bottom of a vessel.</definition>
+        </example>
+        <example>
+          <unicode>ᠰᠠᠪᠠ ᠵᠠᠶᠢᠯᠠᠬᠤ</unicode>
           <definition>To wash or rinse a vessel</definition>
         </example>
         <example>
-          <uighur>saba saγalai</uighur>
+          <unicode>ᠰᠠᠪᠠ ᠰᠠᠭᠠᠯᠠᠢ</unicode>
           <definition>n. Tools.</definition>
         </example>
       </examples>

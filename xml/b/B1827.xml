@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1827">
   <head>
     <unicode>ᠪᠠᠯᠺᠠᠮᠵᠢ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бэлхэмж</cyrillic>
       <definition>1. хүний бэлхэнцгээр өмсөх хувцас;2. морины эмээл ба тохмын гадуур даран торгох тусгай олом.</definition>
       <page>122</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэлхэмж</cyrillic>
+      <definition>belly-band, girth</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

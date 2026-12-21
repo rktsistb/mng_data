@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6616">
   <head>
     <unicode>ᠬᠣᠶᠢᠲᠣᠺᠢ</unicode>
@@ -19,7 +19,7 @@
         <example>
           <unicode>ᠬᠣᠶᠢᠲᠣᠺᠢ ᠠᠭᠤᠯᠠ</unicode>
           <transcript>-- aγula</transcript>
-          <definition> Northern mountain.</definition>
+          <definition>Northern mountain.</definition>
         </example>
       </examples>
     </entry_item>
@@ -58,7 +58,7 @@
       <page>627</page>
       <examples>
         <example>
-          <uighur>qoyidoki enü baγuqu</uighur>
+          <unicode>ᠬᠣᠶᠢᠳᠣᠺᠢ ᠡᠨᠦ ᠪᠠᠭᠤᠬᠤ</unicode>
           <definition>The coming forth of the afterbirth.</definition>
         </example>
       </examples>
@@ -74,21 +74,21 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠶᠢᠲᠣᠺᠢ</unicode>
       <cyrillic>ХОЙТХИ</cyrillic>
-      <definition>I 1. 1) кто-что-либо находящееся к северу, севернее; 2) кто-что-либо находящееся позади; чиний хойтхи находящийся за тобою; 2. 1) задний, северный; 2) следующий, будущий. </definition>
+      <definition>I 1. 1) кто-что-либо находящееся к северу, севернее; 2) кто-что-либо находящееся позади; чиний хойтхи находящийся за тобою; 2. 1) задний, северный; 2) следующий, будущий.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠶᠢᠲᠣᠺᠢ</unicode>
       <cyrillic>ХОЙТХИ</cyrillic>
-      <definition>II анаг. послед; хойтхи нь буув вышел послед; послед отходит; хойтхи нь түдэх задержка последа. </definition>
+      <definition>II анаг. послед; хойтхи нь буув вышел послед; послед отходит; хойтхи нь түдэх задержка последа.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠶᠢᠲᠣᠺᠢ</unicode>
       <cyrillic>ХОЙТХИ</cyrillic>
-      <definition>III яриа. мачеха; хойтхи / хойт эх мачеха. </definition>
+      <definition>III яриа. мачеха; хойтхи / хойт эх мачеха.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

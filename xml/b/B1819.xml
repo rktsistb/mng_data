@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1819">
   <head>
     <unicode>ᠪᠠᠯᠺᠠᠳᠠᠺᠥ</unicode>
@@ -64,6 +64,13 @@
       <cyrillic>бэлэгдэх</cyrillic>
       <definition>1. бэлэгшээх;2. төлөгдөх, мэрэглэх.</definition>
       <page>122</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэлэгдэх</cyrillic>
+      <definition>1. to prophesy, to foretell &#13;
+2. to symbolize</definition>
+      <page>79</page>
     </entry_item>
   </entries>
 </entry>

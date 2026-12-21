@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S5683">
   <head>
     <unicode>ᠰᠣᠳᠠᠯ</unicode>
@@ -6,6 +6,12 @@
     <transcript2>sodal</transcript2>
     <cyrillic>судал</cyrillic>
   </head>
+  <derivatives>
+    <ref>S5685</ref>
+    <ref>S5686</ref>
+    <ref>S5687</ref>
+    <ref>S5689a</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -18,32 +24,32 @@
       <examples>
         <example>
           <unicode>ᠰᠤᠳᠠᠯ ᠪᠠᠷᠢᠬᠤ</unicode>
-          <transcript>-- barixu </transcript>
+          <transcript>-- barixu</transcript>
           <definition>To take the pulse</definition>
         </example>
         <example>
           <unicode>ᠰᠤᠳᠠᠯ ᠲᠠᠲᠠᠬᠤ</unicode>
-          <transcript>-- tataxu </transcript>
+          <transcript>-- tataxu</transcript>
           <definition>To leave or make a linear trace or design</definition>
         </example>
         <example>
           <unicode>ᠰᠤᠳᠠᠯ ᠤᠨ ᠵᠠᠩᠭᠢᠶ᠎ᠠ</unicode>
           <transcript>-- un zanggij-a</transcript>
-          <definition> Node of a vein.</definition>
+          <definition>Node of a vein.</definition>
         </example>
         <example>
           <unicode>ᠠᠭᠤᠯᠠ ᠎ᠶᠢᠨ ᠰᠤᠳᠠᠯ</unicode>
-          <transcript>aγula jin -- </transcript>
-          <definition> Mountain ridge.</definition>
+          <transcript>aγula jin --</transcript>
+          <definition>Mountain ridge.</definition>
         </example>
         <example>
           <unicode>ᠮᠣᠳᠤᠨ ᠰᠤᠳᠠᠯ</unicode>
-          <transcript>modun – </transcript>
+          <transcript>modun –</transcript>
           <definition>annual rings of a tree</definition>
         </example>
         <example>
           <unicode>ᠤᠯᠠᠭᠠᠨ ᠰᠤᠳᠠᠯ</unicode>
-          <transcript>ulaγan – </transcript>
+          <transcript>ulaγan –</transcript>
           <definition>Artery</definition>
         </example>
       </examples>
@@ -103,7 +109,7 @@
       <page>1487</page>
       <examples>
         <example>
-          <uighur>sudal luqsiqu</uighur>
+          <unicode>ᠰᠤᠳᠠᠯ ᠯᠤᠬᠰᠢᠬᠤ</unicode>
           <definition>v.i. The unsteady pulse of a sick person.</definition>
         </example>
       </examples>
@@ -119,13 +125,13 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠳᠠᠯ</unicode>
       <cyrillic>СУДАЛ</cyrillic>
-      <definition>1) кровеносная артерия; судас-ыг үз., 2) нерв; бөөрийн судал мочеточник; мэдрэлийн цагаан судал нерв; мэдрэлийн цагаан судал нь төрөхөөс эхлэн гарч, хүний хамаг биеэр тархдаг нервные жилы начинаются в спинном мозге и расходятся по всему человеческому телу; хий судал нерв; хий судлын өвчтөн психически больные; 3) жила, прожилок; алтны судал золотоносная жила; навчны судал жилки листьев; улаан судалтай гантиг мрамор с красными жилками; хүдэрт судал рудоносная жила; чулууны судал жила, прожилок в камне; судал гаргах цүүц тусг. крейцмейсель; 4) полоса, полоска; товгор судал рубчик; судалтай бөс материал в полоску; 5) черта, линия, расселина в земле; 6) борт, боковая стенка судна; 7) слой (напр. у дерева); газрын усан судал водоносный слой земли; † ухнын судал ург. жила козла. </definition>
+      <definition>1) кровеносная артерия; судас-ыг үз., 2) нерв; бөөрийн судал мочеточник; мэдрэлийн цагаан судал нерв; мэдрэлийн цагаан судал нь төрөхөөс эхлэн гарч, хүний хамаг биеэр тархдаг нервные жилы начинаются в спинном мозге и расходятся по всему человеческому телу; хий судал нерв; хий судлын өвчтөн психически больные; 3) жила, прожилок; алтны судал золотоносная жила; навчны судал жилки листьев; улаан судалтай гантиг мрамор с красными жилками; хүдэрт судал рудоносная жила; чулууны судал жила, прожилок в камне; судал гаргах цүүц тусг. крейцмейсель; 4) полоса, полоска; товгор судал рубчик; судалтай бөс материал в полоску; 5) черта, линия, расселина в земле; 6) борт, боковая стенка судна; 7) слой (напр. у дерева); газрын усан судал водоносный слой земли; † ухнын судал ург. жила козла.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>судал</cyrillic>
-      <definition>1. Streifen m
+      <definition>1. Streifen m&#13;
 2. Ader f; мэдрэлийн ~ Anat Nervenbahn f; навчны ~ Bot Blattrippe f; худрийн ~ Erzader f</definition>
       <page>204</page>
     </entry_item>
@@ -144,10 +150,4 @@
       <page>487</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>S5685</ref>
-    <ref>S5686</ref>
-    <ref>S5687</ref>
-    <ref>S5689a</ref>
-  </derivatives>
 </entry>

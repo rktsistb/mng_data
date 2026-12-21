@@ -5,7 +5,8 @@
     <transcript>sirildege</transcript>
     <transcript2>sirildege</transcript2>
     <cyrillic>ширэлдээ</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>S4536</ref>
   </see_also>
   <entries>
@@ -36,7 +37,7 @@
       <page>1453</page>
       <examples>
         <example>
-          <uighur>sirildeken-i samlaqu</uighur>
+          <unicode>ᠰᠢᠷᠢᠯᠳᠡᠺᠡᠨ ᠢ ᠰᠠᠮᠯᠠᠬᠤ</unicode>
           <definition>To comb out dishevelled or tangled hair.</definition>
         </example>
       </examples>
@@ -45,7 +46,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠷᠢᠯᠳᠠᠺᠠ</unicode>
       <cyrillic>ШИРЭЛДЭЭ</cyrillic>
-      <definition>всклокоченное, спутавшееся, перепутавшиеся свалявшиеся (волосы, шерсть, трава). </definition>
+      <definition>всклокоченное, спутавшееся, перепутавшиеся свалявшиеся (волосы, шерсть, трава).</definition>
       <page>0</page>
     </entry_item>
   </entries>

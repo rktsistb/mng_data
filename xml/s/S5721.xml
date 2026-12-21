@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S5721">
   <head>
     <unicode>ᠰᠣᠳᠣᠯᠬᠣ</unicode>
@@ -6,12 +6,12 @@
     <transcript2>sodolgo</transcript2>
     <cyrillic>судлах</cyrillic>
   </head>
-  <derivatives>
-    <ref>S5728</ref>
-  </derivatives>
   <see_also>
     <ref>S5722</ref>
   </see_also>
+  <derivatives>
+    <ref>S5728</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,29 +25,29 @@
         <example>
           <unicode>ᠰᠤᠳᠤᠯᠤᠨ ᠰᠢᠨᠵᠢᠯᠡᠺᠦ</unicode>
           <transcript>--un sinzileky</transcript>
-          <definition> To study, investigate, search into.</definition>
+          <definition>To study, investigate, search into.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠷᠤᠨᠠᠳᠠᠺᠢᠨ ᠢ ᠰᠤᠳᠤᠯᠬᠤ ᠤᠬᠠᠭᠠᠨ</unicode>
           <transcript>dorunadakin i --xu uxaγan</transcript>
-          <definition> Oriental studies.</definition>
+          <definition>Oriental studies.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠵᠠᠷ ᠣᠷᠤᠨ ᠢ ᠰᠤᠳᠤᠯᠬᠤ ᠤᠬᠠᠭᠠᠨ</unicode>
           <transcript>γazar orun i --xu uxaγan</transcript>
-          <definition> Area studies.</definition>
+          <definition>Area studies.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠰᠣᠳᠣᠯᠭᠰᠠᠨ</unicode>
-      <transcript>SUDULUΓSAN </transcript>
+      <transcript>SUDULUΓSAN</transcript>
       <page>1184</page>
       <examples>
         <example>
           <unicode>ᠰᠤᠳᠤᠯᠤᠭᠰᠠᠨ ᠡᠷᠳᠡᠮ</unicode>
-          <transcript>erdem; </transcript>
+          <transcript>erdem;</transcript>
           <definition>T. sbyangs pahi yon tan; s. dhutaguna. 'The 12 or 13 qualities of a purified man ascetic.' According to Asanga: the (12 or 13) practices that purify or shake off the strand ( of bad habit). ED 286 a</definition>
         </example>
       </examples>
@@ -107,11 +107,11 @@
       <page>1487</page>
       <examples>
         <example>
-          <uighur>sudoluqsan oyun</uighur>
+          <unicode>ᠰᠤᠳᠣᠯᠤᠬᠰᠠᠨ ᠣᠶᠤᠨ</unicode>
           <definition>An academically and scientifically trained and educated person.</definition>
         </example>
         <example>
-          <uighur>sudolǰu γarqu</uighur>
+          <unicode>ᠰᠤᠳᠣᠯᠵᠤ ᠭᠠᠷᠬᠤ</unicode>
           <definition>To be released after finished course of instruction.</definition>
         </example>
       </examples>
@@ -127,14 +127,14 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠳᠣᠯᠬᠣ</unicode>
       <cyrillic>СУДЛАХ</cyrillic>
-      <definition>1. 1) изучать, исследовать; асуудал судлах изучать вопрос; номын бүлгийг судлах прорабатывать главу книги; дундад эртний түүх судлах заниматься историей средних веков; хөгжим судлах изучать музыку; шинжлэн судлах изучать, исследовать; ер нь ажлын зохион байгуулалтыг хийхдээ аль талаас нь эхэлж ажиллавал дөхөмтэй болохыг судал принимаясь за работу, обдумайте, с чего лучше начать; энэ хачин хүнийг би сайн судлав я хорошо изучил Їтого странного человека; 2) расспрашивать; 2. судлахуй-г үз., төв азийн соёл боловсролыг шинжлэн судлах эрдэмтэд учёные, занимающиеся изучением культуры Центральной азии; эртний түүхийг судлах изучение древней истории; 3. исследовательский; судлах ажил исследовательская работа; тэгээд бид асуудлыг судлах ажилд орно далее мы приступим к изучению вопроса; судлах зүйл предмет изучения; шинжлэх ухааны судлан шинжлэх газрууд научно-исследовательские учреждения; сайтар судалсан испытанный, опытный. </definition>
+      <definition>1. 1) изучать, исследовать; асуудал судлах изучать вопрос; номын бүлгийг судлах прорабатывать главу книги; дундад эртний түүх судлах заниматься историей средних веков; хөгжим судлах изучать музыку; шинжлэн судлах изучать, исследовать; ер нь ажлын зохион байгуулалтыг хийхдээ аль талаас нь эхэлж ажиллавал дөхөмтэй болохыг судал принимаясь за работу, обдумайте, с чего лучше начать; энэ хачин хүнийг би сайн судлав я хорошо изучил Їтого странного человека; 2) расспрашивать; 2. судлахуй-г үз., төв азийн соёл боловсролыг шинжлэн судлах эрдэмтэд учёные, занимающиеся изучением культуры Центральной азии; эртний түүхийг судлах изучение древней истории; 3. исследовательский; судлах ажил исследовательская работа; тэгээд бид асуудлыг судлах ажилд орно далее мы приступим к изучению вопроса; судлах зүйл предмет изучения; шинжлэх ухааны судлан шинжлэх газрууд научно-исследовательские учреждения; сайтар судалсан испытанный, опытный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠳᠣᠯᠬᠣ</unicode>
       <cyrillic>СУДЛАХУЙ</cyrillic>
-      <definition>исследование, изучение. </definition>
+      <definition>исследование, изучение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

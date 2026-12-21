@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S1416">
   <head>
     <unicode>ᠰᠠᠴᠠᠭᠣ</unicode>
@@ -22,54 +22,54 @@
         <example>
           <unicode>ᠰᠠᠴᠠᠭᠣ ᠨᠠᠰᠤᠲᠠᠢ</unicode>
           <transcript>-- nasutai</transcript>
-          <definition> Of the same age, coeval.</definition>
+          <definition>Of the same age, coeval.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠴᠠᠭᠣ ᠬᠤᠪᠢᠶᠠᠬᠤ</unicode>
           <transcript>-- xubijaxu</transcript>
-          <definition> To divide into even parts.</definition>
+          <definition>To divide into even parts.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠴᠠᠭᠣ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Inequality; not equal, not even.</definition>
+          <definition>Inequality; not equal, not even.</definition>
         </example>
         <example>
           <unicode>ᠡᠭᠦᠨ ᠎ᠯᠦᠭᠡ ᠰᠠᠴᠠᠭᠣ</unicode>
-          <transcript>egyn lyge -- </transcript>
-          <definition> Along with this, simultaneously with this.</definition>
+          <transcript>egyn lyge --</transcript>
+          <definition>Along with this, simultaneously with this.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠷᠬᠤᠢ ᠎ᠯᠤᠭ᠎ᠠ ᠰᠠᠴᠠᠭᠣ</unicode>
-          <transcript>γarxui luγ-a -- </transcript>
-          <definition> As soon as [something] came out, appeared, was seen</definition>
+          <transcript>γarxui luγ-a --</transcript>
+          <definition>As soon as [something] came out, appeared, was seen</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠰᠤ ᠰᠠᠴᠠᠭᠣ</unicode>
-          <transcript>nasu -- </transcript>
-          <definition> Coeval, of the same age, contemporary</definition>
+          <transcript>nasu --</transcript>
+          <definition>Coeval, of the same age, contemporary</definition>
         </example>
         <example>
           <unicode>ᠣᠷᠤᠬᠤ ᠎ᠶᠢᠨ ᠰᠠᠴᠠᠭᠣ</unicode>
-          <transcript>oruxu [jin] -- </transcript>
-          <definition> As soon as [he] entered.</definition>
+          <transcript>oruxu [jin] --</transcript>
+          <definition>As soon as [he] entered.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠰᠠᠴᠠᠭᠣ</unicode>
-      <transcript>SACAΓU </transcript>
+      <transcript>SACAΓU</transcript>
       <page>1182</page>
       <examples>
         <example>
           <unicode>ᠰᠠᠴᠠᠭᠤ ᠴᠢᠨᠠᠷ</unicode>
-          <transcript>cinar; </transcript>
-          <definition>T. mnyam pa nyid; S. samatā; Absolute equality, equilibrium, sameness, identity. </definition>
+          <transcript>cinar;</transcript>
+          <definition>T. mnyam pa nyid; S. samatā; Absolute equality, equilibrium, sameness, identity.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠴᠠᠭᠤ ᠦᠭᠡᠢ ᠪᠠ ᠰᠠᠴᠠᠭᠤ</unicode>
-          <transcript>+++ -- ygei ba -- ; </transcript>
+          <transcript>+++ -- ygei ba -- ;</transcript>
           <definition>T. mi mnyam pa dang mnyam, pa; S. a-sama-sama. Same as adali ba adali ygei.</definition>
         </example>
       </examples>
@@ -133,7 +133,7 @@
       <page>1390</page>
       <examples>
         <example>
-          <uighur>sačaγu ügei</uighur>
+          <unicode>ᠰᠠᠴᠠᠭᠤ ᠦᠭᠡᠢ</unicode>
           <definition>Unequal</definition>
         </example>
       </examples>
@@ -149,14 +149,14 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠴᠠᠭᠣ</unicode>
       <cyrillic>САЦУУ</cyrillic>
-      <definition>1. 1) ровный, равный, одинаковый; хаан лугаа адил сацуу нэгэн баян түшмэл ажгуу был один богатый чиновник равный (по своему богатству) с ханом; нас сацуу одногодок, сверстник; тэгш сацуу равенство; равный, одинаковый; өдөр шөнө хоёр тэн сацуу равноденствие; хэм сацуу тоо. равновеликий; сацуу адил равный, одинаковый; сацуу наст одного возраста, ровесник; сацуу талт бортого тоо. цилиндр; сацуу хавсарсан равный; подобный, совершенно сходный; сацуу хуваах разделить поровну; сацуу чанар тоо. эквивалентность; сацуу чанарт хязгааргүй бага тоо. бесконечные малые; 2) похожий, подобный, сходный; 2. одновременно с чем-л.; тот же час, в то же самое время, лишь только; үзээд сацуу лишь только увидел; чацуу-г үз. </definition>
+      <definition>1. 1) ровный, равный, одинаковый; хаан лугаа адил сацуу нэгэн баян түшмэл ажгуу был один богатый чиновник равный (по своему богатству) с ханом; нас сацуу одногодок, сверстник; тэгш сацуу равенство; равный, одинаковый; өдөр шөнө хоёр тэн сацуу равноденствие; хэм сацуу тоо. равновеликий; сацуу адил равный, одинаковый; сацуу наст одного возраста, ровесник; сацуу талт бортого тоо. цилиндр; сацуу хавсарсан равный; подобный, совершенно сходный; сацуу хуваах разделить поровну; сацуу чанар тоо. эквивалентность; сацуу чанарт хязгааргүй бага тоо. бесконечные малые; 2) похожий, подобный, сходный; 2. одновременно с чем-л.; тот же час, в то же самое время, лишь только; үзээд сацуу лишь только увидел; чацуу-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠴᠠᠭᠣ</unicode>
       <cyrillic>САЦУУГААР</cyrillic>
-      <definition>наряду с чем-л., вместе, совместно с чем, одновременно; эн сацуугаар одновременно; чацуугаар-ыг үз. </definition>
+      <definition>наряду с чем-л., вместе, совместно с чем, одновременно; эн сацуугаар одновременно; чацуугаар-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

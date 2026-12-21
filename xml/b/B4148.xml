@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4148">
   <head>
     <unicode>ᠪᠥᠥᠳᠠᠶᠢᠺᠥ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бүүдийх</cyrillic>
       <definition>бүүдгэр болох; тэнгэр бүүдийжээ.</definition>
       <page>120</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүүдийх</cyrillic>
+      <definition>to become dull, to become overcast, to grow dim, to get dark</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

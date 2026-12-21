@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S4806">
   <head>
     <unicode>ᠱᠣᠣ</unicode>
@@ -32,7 +32,7 @@
         <example>
           <unicode>ᠱᠣᠣ ᠪᠤᠭᠤ</unicode>
           <transcript>-- buγu</transcript>
-          <definition> Spotted deer.</definition>
+          <definition>Spotted deer.</definition>
         </example>
       </examples>
     </entry_item>
@@ -47,7 +47,7 @@
       <examples>
         <example>
           <unicode>ᠱᠣᠣ ᠭᠤᠸᠠ</unicode>
-          <transcript>-- γuva </transcript>
+          <transcript>-- γuva</transcript>
           <definition>Pumpkin</definition>
         </example>
       </examples>
@@ -81,11 +81,11 @@
       <page>1508</page>
       <examples>
         <example>
-          <uighur>šou buγu</uighur>
+          <unicode>ᠱᠣᠤ ᠪᠤᠭᠤ</unicode>
           <definition>Spotted deer.</definition>
         </example>
         <example>
-          <uighur>šou kikü</uighur>
+          <unicode>ᠱᠣᠤ ᠺᠢᠺᠦ</unicode>
           <definition>To make a noise. The noise of a flying arrow</definition>
         </example>
       </examples>
@@ -94,35 +94,35 @@
       <dico>lamrd</dico>
       <unicode>ᠱᠣᠣ</unicode>
       <cyrillic>ШОО</cyrillic>
-      <definition>II насмешка, зубоскальство, издёвка, презрение; шоо үзэх презирать. </definition>
+      <definition>II насмешка, зубоскальство, издёвка, презрение; шоо үзэх презирать.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠣᠣ</unicode>
       <cyrillic>ШОО</cyrillic>
-      <definition>III: шоо буга амьт. карликовый олень, пятнистый олень; сайга; шоо бар амьт. ягуар. </definition>
+      <definition>III: шоо буга амьт. карликовый олень, пятнистый олень; сайга; шоо бар амьт. ягуар.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠣᠣ</unicode>
       <cyrillic>ШОО</cyrillic>
-      <definition>IV: шоо гуа ург. тыква, огуречная дыня, дынный огурец, продолговатая тыква. </definition>
+      <definition>IV: шоо гуа ург. тыква, огуречная дыня, дынный огурец, продолговатая тыква.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠣᠣ</unicode>
       <cyrillic>ШОО</cyrillic>
-      <definition>V: шоо өөш рыболовная сеть. </definition>
+      <definition>V: шоо өөш рыболовная сеть.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠣᠣ</unicode>
       <cyrillic>ШОО</cyrillic>
-      <definition>VI: шоо ооль тесло; пазник. </definition>
+      <definition>VI: шоо ооль тесло; пазник.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

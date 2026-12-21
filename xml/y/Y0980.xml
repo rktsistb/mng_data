@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y0980">
   <head>
     <unicode>ᠶᠠᠳᠠᠭᠣ</unicode>
@@ -73,7 +73,7 @@
       <page>1157</page>
       <examples>
         <example>
-          <uighur>yadaγu ügei</uighur>
+          <unicode>ᠶᠠᠳᠠᠭᠤ ᠦᠭᠡᠢ</unicode>
           <definition>Almost certain. Might do.</definition>
         </example>
       </examples>
@@ -95,7 +95,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>ядуу</cyrillic>
-      <definition>1. arm, elend, mittellos, notleidend; ~ ард armer Arate; ~ байдал Armut f, Elend n; ~ хүн Arme m, Mittellose m
+      <definition>1. arm, elend, mittellos, notleidend; ~ ард armer Arate; ~ байдал Armut f, Elend n; ~ хүн Arme m, Mittellose m&#13;
 2. entkräftet</definition>
       <page>412</page>
     </entry_item>

@@ -5,11 +5,13 @@
     <transcript>tengse</transcript>
     <transcript2>dengse</transcript2>
     <cyrillic>тэнс</cyrillic>
-  </head><derivatives>
-    <ref>T3248</ref>
-  </derivatives><see_also>
+  </head>
+  <see_also>
     <ref>T3220</ref>
   </see_also>
+  <derivatives>
+    <ref>T3248</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Schmidt</dico>
@@ -26,6 +28,7 @@
       <page>943</page>
       <examples>
         <example>
+          <unicode>ᠲᠡᠩᠰᠡ ᠰᠢᠯᠭᠠᠬᠤ ᠡᠷᠺᠡ</unicode>
           <uighur>tengse silγaqu erke</uighur>
           <definition>Civil service. Examinations.</definition>
         </example>
@@ -35,7 +38,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠩᠰᠠ</unicode>
       <cyrillic>ТЭНС</cyrillic>
-      <definition>ург. камыш. </definition>
+      <definition>ург. камыш.</definition>
       <page>0</page>
     </entry_item>
   </entries>

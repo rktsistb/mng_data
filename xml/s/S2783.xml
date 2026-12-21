@@ -5,7 +5,8 @@
     <transcript>serimǰi</transcript>
     <transcript2>serimci</transcript2>
     <cyrillic>сэрэмж</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>S2746</ref>
   </see_also>
   <entries>
@@ -32,7 +33,7 @@
       <page>1408</page>
       <examples>
         <example>
-          <uighur>serimǰi ügei</uighur>
+          <unicode>ᠰᠡᠷᠢᠮᠵᠢ ᠦᠭᠡᠢ</unicode>
           <definition>adj. Inconsiderable. Not cautious.</definition>
         </example>
       </examples>

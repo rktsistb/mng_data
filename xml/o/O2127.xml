@@ -5,7 +5,8 @@
     <transcript>örmüge</transcript>
     <transcript2>örmöge</transcript2>
     <cyrillic>өрмөг</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>O2126</ref>
   </see_also>
   <entries>
@@ -45,15 +46,15 @@
       <page>295</page>
       <examples>
         <example>
-          <uighur>ürmüge udunčou</uighur>
+          <unicode>ᠦᠷᠮᠦᠭᠡ ᠤᠳᠤᠨᠴᠣᠤ</unicode>
           <definition>n. Woolen cloth.</definition>
         </example>
         <example>
-          <uighur>ürmüge negekü</uighur>
+          <unicode>ᠦᠷᠮᠦᠭᠡ ᠨᠡᠭᠡᠺᠦ</unicode>
           <definition>To weave coarse cloth.</definition>
         </example>
         <example>
-          <uighur>ürmüge durγ-a</uighur>
+          <unicode>ᠦᠷᠮᠦᠭᠡ ᠳᠤᠷᠭ ᠠ</unicode>
           <definition>n. Beiges.</definition>
         </example>
       </examples>

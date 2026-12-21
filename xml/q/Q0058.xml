@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0058">
   <head>
     <unicode>ᠬᠠᠨᠠᠭᠣᠷ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>ganagor</transcript2>
     <cyrillic>хануур</cyrillic>
   </head>
+  <derivatives>
+    <ref>Q0059</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,17 +22,17 @@
         <example>
           <unicode>ᠬᠠᠨᠠᠭᠣᠷ ᠢᠶᠠᠷ ᠬᠠᠨᠠᠬᠤ</unicode>
           <transcript>-- ijer xanaxu</transcript>
-          <definition> To open a vein with a lancet, perform phlebotomy.</definition>
+          <definition>To open a vein with a lancet, perform phlebotomy.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠨᠠᠭᠣᠷ ᠶᠢᠳᠠ</unicode>
           <transcript>-- jida</transcript>
-          <definition> Javelin, dart.</definition>
+          <definition>Javelin, dart.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠨᠠᠭᠣᠷ ᠬᠣᠷᠤᠬᠠᠢ</unicode>
           <transcript>-- xoruxai</transcript>
-          <definition> Leech.</definition>
+          <definition>Leech.</definition>
         </example>
       </examples>
     </entry_item>
@@ -64,11 +67,11 @@
       <page>502</page>
       <examples>
         <example>
-          <uighur>qanaγur ǰaba</uighur>
+          <unicode>ᠬᠠᠨᠠᠭᠤᠷ ᠵᠠᠪᠠ</unicode>
           <definition>n. A chisel-shaped arrow-head.</definition>
         </example>
         <example>
-          <uighur>qanaγur ǰida</uighur>
+          <unicode>ᠬᠠᠨᠠᠭᠤᠷ ᠵᠢᠳᠠ</unicode>
           <definition>A small spear or lance.</definition>
         </example>
       </examples>
@@ -84,7 +87,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠨᠠᠭᠣᠷ</unicode>
       <cyrillic>ХАНУУР</cyrillic>
-      <definition>ланцет (для пускания крови); хануур жад дротик, дрот; хануур зэв копьеобразный наконечник стрелы; стрела с коротким наконечником и длинной шейкой; † хануур хорхой амьт. пиявка; эмнэлгийн хануур хорхой медицинская пиявка; хануур хорхой тавих ставить пиявки. </definition>
+      <definition>ланцет (для пускания крови); хануур жад дротик, дрот; хануур зэв копьеобразный наконечник стрелы; стрела с коротким наконечником и длинной шейкой; † хануур хорхой амьт. пиявка; эмнэлгийн хануур хорхой медицинская пиявка; хануур хорхой тавих ставить пиявки.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -95,7 +98,4 @@
       <page>659</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>Q0059</ref>
-  </derivatives>
 </entry>

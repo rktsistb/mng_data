@@ -9,7 +9,8 @@
   <see_also>
     <ref>Q6930</ref>
     <ref>Q6979</ref>
-  <ref>Q6980</ref></see_also>
+    <ref>Q6980</ref>
+  </see_also>
   <derivatives>
     <ref>Q7018</ref>
   </derivatives>
@@ -44,7 +45,7 @@
       <page>669</page>
       <examples>
         <example>
-          <uighur>quruγan-ubüger-e</uighur>
+          <unicode>ᠬᠤᠷᠤᠭᠠᠨ ᠤᠪᠦᠭᠡᠷ ᠡ</unicode>
           <definition>n. A species of yew.</definition>
         </example>
       </examples>

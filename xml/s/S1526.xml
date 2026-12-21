@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S1526">
   <head>
     <unicode>ᠰᠠᠺᠢᠯ</unicode>
@@ -22,22 +22,22 @@
         <example>
           <unicode>ᠰᠠᠺᠢᠯ ᠠᠪᠬᠤ</unicode>
           <transcript>-- abxu</transcript>
-          <definition> To take a vow (eccles. ); to be ordained ( eccles. ).</definition>
+          <definition>To take a vow (eccles. ); to be ordained ( eccles. ).</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠺᠢᠯ ᠡᠪᠳᠡᠺᠦ</unicode>
           <transcript>-- ebdeky</transcript>
-          <definition> To violate or break a vow.</definition>
+          <definition>To violate or break a vow.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠺᠢᠯ ᠰᠠᠺᠢᠬᠤ</unicode>
           <transcript>-- sakixu</transcript>
-          <definition> To fulfill a vow</definition>
+          <definition>To fulfill a vow</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠺᠢᠯ ᠰᠠᠨᠸᠠᠷ</unicode>
           <transcript>-- sanvar</transcript>
-          <definition> Vow.</definition>
+          <definition>Vow.</definition>
         </example>
       </examples>
     </entry_item>
@@ -72,7 +72,7 @@
       <page>1369</page>
       <examples>
         <example>
-          <uighur>sakil abqu</uighur>
+          <unicode>ᠰᠠᠺᠢᠯ ᠠᠪᠬᠤ</unicode>
           <definition>To take priestly vows. (Buddh.).</definition>
         </example>
       </examples>
@@ -88,7 +88,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠺᠢᠯ</unicode>
       <cyrillic>САХИЛ</cyrillic>
-      <definition>1) дисциплина; сахилга-ыг үз.; сахил алдах нарушать дисциплину; 2) обет; обещание, обязательство; духовные обеты; сахил авах / сахил хүртэх принять обет; сахил авч сайн боллоо получив благословение, состояние улучшилось; сахил санваар хорш. обет, духовные обеты; сахил сахих соблюдать обет; сахил хайрлах посвящать (в одну из степеней духовного звания); сахил эвдэх а) нарушить обет; б) снять священство с кого; дургүй ламыг дарж байж сахил хүртээв гэдэг шиг хууч. насильно мил не будешь. </definition>
+      <definition>1) дисциплина; сахилга-ыг үз.; сахил алдах нарушать дисциплину; 2) обет; обещание, обязательство; духовные обеты; сахил авах / сахил хүртэх принять обет; сахил авч сайн боллоо получив благословение, состояние улучшилось; сахил санваар хорш. обет, духовные обеты; сахил сахих соблюдать обет; сахил хайрлах посвящать (в одну из степеней духовного звания); сахил эвдэх а) нарушить обет; б) снять священство с кого; дургүй ламыг дарж байж сахил хүртээв гэдэг шиг хууч. насильно мил не будешь.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

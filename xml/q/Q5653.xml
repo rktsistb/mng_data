@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5653">
   <head>
     <unicode>ᠭᠣᠯᠣᠮᠲᠠ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>golomda</transcript2>
     <cyrillic>голомт</cyrillic>
   </head>
+  <derivatives>
+    <ref>Q5656</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,42 +22,42 @@
         <example>
           <unicode>ᠭᠣᠯᠣᠮᠲᠠ ᠪᠡᠷ ᠪᠠᠯᠠᠯᠠᠬᠤ</unicode>
           <transcript>-- ber balalaxu</transcript>
-          <definition> To uproot, wipe out, exterminate a whole family.</definition>
+          <definition>To uproot, wipe out, exterminate a whole family.</definition>
         </example>
         <example>
           <unicode>ᠭᠣᠯᠣᠮᠲᠠ ᠰᠠᠺᠢᠭᠴᠢ</unicode>
           <transcript>-- sakiγci</transcript>
-          <definition> Continuer of the family line.</definition>
+          <definition>Continuer of the family line.</definition>
         </example>
         <example>
           <unicode>ᠭᠣᠯᠣᠮᠲᠠ ᠰᠠᠺᠢᠬᠤ</unicode>
           <transcript>-- sakixu</transcript>
-          <definition> To continue one's family, line.</definition>
+          <definition>To continue one's family, line.</definition>
         </example>
         <example>
           <unicode>ᠭᠣᠯᠣᠮᠲᠠ ᠲᠠᠰᠤᠷᠠᠬᠤ</unicode>
           <transcript>-- tasuraxu</transcript>
-          <definition> To remain without posterity, become extinct (as a family or clan).</definition>
+          <definition>To remain without posterity, become extinct (as a family or clan).</definition>
         </example>
         <example>
           <unicode>ᠭᠣᠯᠣᠮᠲᠠ ᠬᠠᠳᠠᠭᠠᠯᠠᠬᠤ</unicode>
           <transcript>-- xadaγalaxu</transcript>
-          <definition> To continue one's family or clan.</definition>
+          <definition>To continue one's family or clan.</definition>
         </example>
         <example>
           <unicode>ᠭᠣᠯᠣᠮᠲᠠ ᠵᠠᠯᠭᠠᠮᠵᠢᠯᠠᠭᠴᠢ</unicode>
           <transcript>-- zalγamzilaγci</transcript>
-          <definition> Heir.</definition>
+          <definition>Heir.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠯ ᠭᠣᠯᠣᠮᠲᠠ</unicode>
           <transcript>γal --</transcript>
-          <definition> Fireplace, hearth.</definition>
+          <definition>Fireplace, hearth.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠳᠠᠯᠪᠤᠷᠢ ᠎ᠶᠢᠨ ᠭᠣᠯᠣᠮᠲᠠ</unicode>
           <transcript>xaldaburi jin --</transcript>
-          <definition> Hot bed or breeding ground of infection.</definition>
+          <definition>Hot bed or breeding ground of infection.</definition>
         </example>
       </examples>
     </entry_item>
@@ -93,7 +96,7 @@
       <page>802</page>
       <examples>
         <example>
-          <uighur>γulumda-yin kürelǰigen-e</uighur>
+          <unicode>ᠭᠤᠯᠤᠮᠳᠠ ᠎ᠶᠢᠨ ᠺᠦᠷᠡᠯᠵᠢᠭᠡᠨ ᠡ</unicode>
           <definition>n. The house-cricket.</definition>
         </example>
       </examples>
@@ -109,21 +112,21 @@
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠯᠣᠮᠲᠠ</unicode>
       <cyrillic>ГОЛОМТ</cyrillic>
-      <definition>I 1) очаг; гал голомт хорш. домашний, родной, семейный очаг, очаг предков, отчий дом; пенаты, пепелище; гал нутаг голомт родной очаг, семья; голомт залгамжлагч а) наследник; продолжатель рода; б) хэлц. дядюшка из америки, американский дядюшка; голомт сахигч продолжатель рода; гал голомт сахиулах оставлять у родного очага; голомт сахих / голомт залгах хранить отцовский очаг, наследовать отцовские владения (о младшем сыне); продолжать род; голомт тулах хэлц. женить; жениться; голомт эх бөө. божество очага; голомты нь баллах / голомты нь самрах / голомты нь хийсгэх хэлц. сровнять с землёй; стереть с лица земли; не оставлять камня на камне, уничтожать с корнем, вырвать с корнем, превращать в пепелище; обратить, развеять в прах, разбить в пух и прах; сжигать дотла, предавать огнј, испепелять; голомт нь хийсэх прахом пойти (рассыпаться); 2) средоточие, центр, сердце, очаг; надир; дайны голомт очаг войны; соёлын голомт культурный очаг; газар дорхи усны голомт очаг питания подземных вод; халдварын голомт очаг инфекции; голомт цэг точка надира; голомтыг эргүүлэх а) анаг. оздоровление очага болезни; б) голомты нь баллах-ыг үз. </definition>
+      <definition>I 1) очаг; гал голомт хорш. домашний, родной, семейный очаг, очаг предков, отчий дом; пенаты, пепелище; гал нутаг голомт родной очаг, семья; голомт залгамжлагч а) наследник; продолжатель рода; б) хэлц. дядюшка из америки, американский дядюшка; голомт сахигч продолжатель рода; гал голомт сахиулах оставлять у родного очага; голомт сахих / голомт залгах хранить отцовский очаг, наследовать отцовские владения (о младшем сыне); продолжать род; голомт тулах хэлц. женить; жениться; голомт эх бөө. божество очага; голомты нь баллах / голомты нь самрах / голомты нь хийсгэх хэлц. сровнять с землёй; стереть с лица земли; не оставлять камня на камне, уничтожать с корнем, вырвать с корнем, превращать в пепелище; обратить, развеять в прах, разбить в пух и прах; сжигать дотла, предавать огнј, испепелять; голомт нь хийсэх прахом пойти (рассыпаться); 2) средоточие, центр, сердце, очаг; надир; дайны голомт очаг войны; соёлын голомт культурный очаг; газар дорхи усны голомт очаг питания подземных вод; халдварын голомт очаг инфекции; голомт цэг точка надира; голомтыг эргүүлэх а) анаг. оздоровление очага болезни; б) голомты нь баллах-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠯᠣᠮᠲᠠ</unicode>
       <cyrillic>ГОЛОМТ</cyrillic>
-      <definition>II 1) бодос. фокус; 2) газар.суд. эпицентр. </definition>
+      <definition>II 1) бодос. фокус; 2) газар.суд. эпицентр.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠯᠣᠮᠲᠠ</unicode>
       <cyrillic>ГОЛОМТЫН</cyrillic>
-      <definition>голомт-ын харьяал., очаговый; домашний; голомтын ханз часть кана возле очага; † голомтын хүрэлзгэнэ шавж. домашний, запечный сверчок. </definition>
+      <definition>голомт-ын харьяал., очаговый; домашний; голомтын ханз часть кана возле очага; † голомтын хүрэлзгэнэ шавж. домашний, запечный сверчок.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -140,7 +143,4 @@
       <page>149</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>Q5656</ref>
-  </derivatives>
 </entry>

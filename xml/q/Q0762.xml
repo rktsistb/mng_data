@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0762">
   <head>
     <unicode>ᠬᠠᠭᠣᠷᠠᠢ</unicode>
@@ -22,57 +22,57 @@
         <example>
           <unicode>ᠬᠠᠭᠣᠷᠠᠢ ᠪᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>-- bolγaxu</transcript>
-          <definition> To make dry, drain (as marshland).</definition>
+          <definition>To make dry, drain (as marshland).</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠣᠷᠠᠢ ᠪᠤᠳᠠᠭ᠎ᠠ</unicode>
           <transcript>-- budaγ-a</transcript>
-          <definition> Dry precooked millet (Ch. ch'ao-mi</definition>
+          <definition>Dry precooked millet (Ch. ch'ao-mi</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠣᠷᠠᠢ ᠡᠪᠡᠰᠦ</unicode>
           <transcript>-- ebesy</transcript>
-          <definition> Hay, dry grass.</definition>
+          <definition>Hay, dry grass.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠣᠷᠠᠢ ᠡᠴᠢᠺᠡ ~ ᠬᠠᠭᠣᠷᠠᠢ ᠡᠺᠡ</unicode>
-          <transcript>-- ecige / eke </transcript>
-          <definition> 'Dry' father or mother: a person chosen by a child's parents to bring him good fortune (Ch. kan-tieh, kan-niang); the father or mother of a 'sworn brother'</definition>
+          <transcript>-- ecige / eke</transcript>
+          <definition>'Dry' father or mother: a person chosen by a child's parents to bring him good fortune (Ch. kan-tieh, kan-niang); the father or mother of a 'sworn brother'</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠣᠷᠠᠢ ᠭᠠᠵᠠᠷ</unicode>
           <transcript>-- γazar</transcript>
-          <definition> Dry land; continent, mainland.</definition>
+          <definition>Dry land; continent, mainland.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠣᠷᠠᠢ ᠢᠳᠡᠰᠢ</unicode>
           <transcript>-- idesi</transcript>
-          <definition> Dry food.</definition>
+          <definition>Dry food.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠣᠷᠠᠢ ᠺᠦᠪᠡᠭᠦᠨ ~ ᠬᠠᠭᠣᠷᠠᠢ ᠺᠡᠦᠺᠡᠨ</unicode>
           <transcript>-- kybegyn / keyken</transcript>
-          <definition> Chosen child. Cf. xaγurai ecige.</definition>
+          <definition>Chosen child. Cf. xaγurai ecige.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠣᠷᠠᠢ ᠮᠣᠳᠤ</unicode>
           <transcript>-- modu</transcript>
-          <definition> Dry tree, dry wood.</definition>
+          <definition>Dry tree, dry wood.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠣᠷᠠᠢ ᠬᠣᠭᠤᠯᠠᠢ</unicode>
           <transcript>-- xoγulai</transcript>
-          <definition> Windpipe.</definition>
+          <definition>Windpipe.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠣᠷᠠᠢ ᠵᠠᠮ</unicode>
           <transcript>-- zam</transcript>
-          <definition> Overland route.</definition>
+          <definition>Overland route.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠣᠷᠠᠢ ᠵᠠᠮ ᠤᠨ ᠴᠡᠷᠢᠭ</unicode>
           <transcript>-- zamun cerig</transcript>
-          <definition> Land troops, ground forces</definition>
+          <definition>Land troops, ground forces</definition>
         </example>
       </examples>
     </entry_item>
@@ -87,8 +87,8 @@
       <examples>
         <example>
           <unicode>ᠺᠢᠮᠤᠰᠤᠨ ᠤ ᠬᠠᠭᠣᠷᠠᠢ</unicode>
-          <transcript>kimusun u -- </transcript>
-          <definition> Nailfile.</definition>
+          <transcript>kimusun u --</transcript>
+          <definition>Nailfile.</definition>
         </example>
       </examples>
     </entry_item>
@@ -153,17 +153,10 @@
       <uighur>qaγurai</uighur>
       <definition>A file (tool). Dry. Dry land.</definition>
       <page>524</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠬᠠᠭᠣᠷᠠᠢ</unicode>
-      <uighur>qaγurai qaγulai</uighur>
-      <definition>n. The trachea, the wind pipe.</definition>
-      <page>524</page>
       <examples>
         <example>
-          <uighur>qaγurayilaqu</uighur>
-          <definition>v.i. To become dry.</definition>
+          <unicode>ᠬᠠᠭᠤᠷᠠᠢ ᠬᠠᠭᠤᠯᠠᠢ</unicode>
+          <definition>n. The trachea, the wind pipe.</definition>
         </example>
       </examples>
     </entry_item>
@@ -171,7 +164,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠭᠣᠷᠠᠢ</unicode>
       <cyrillic>ХУУРАЙ</cyrillic>
-      <definition>II сухой, засушливый; хув хуурай совершенно сухой; хуурай банз сухая доска; хуурай болтол досуха, насухо; хуурай болтол арчих протереть досуха; хуурай болох а) делаться довольно сухим; б) чувствовать голод, жажду; в) перепугаться; хуурай будаа сухомятка; хуурай газар а) сухая земля; б) суша, континент, материк; хуурай жимс сушёные фрукты, сухофрукты; хуурай замаар сухим путём, по суху; хуурай замын сухопутный, земноводный; хуурай замын мэлхий земноводная лягушка; хуурай замын цэрэг сухопутное войско; хуурай идэш сухомятка; сухая еда; сухая дорожная, провизия, сухие продукты; хуурай мод а) сухое дерево; б) сухие дрова; хуурай мөчир сухая ветка; хуурай өвс сухое сено; хуурай өндөг яичный порошок; хуурай салхи суховей, сухой ветер; хуурай сүү сухое молоко; хуурай түлээ сухие дрова; хуурай уур амьсгал сухой климат; хуурай үлдэгдэл сухие остатки; хуурай ханиад сухой кашель; хуурай хууль сухой закон; † хуурай үе анаг. неподвижный сустав; хуурай хоолой дыхательное горло; ам хуурай суухгүй а) обжора; б) болтун; хуурай инээх криво усмехаться; хуурай хүү неродной сын. </definition>
+      <definition>II сухой, засушливый; хув хуурай совершенно сухой; хуурай банз сухая доска; хуурай болтол досуха, насухо; хуурай болтол арчих протереть досуха; хуурай болох а) делаться довольно сухим; б) чувствовать голод, жажду; в) перепугаться; хуурай будаа сухомятка; хуурай газар а) сухая земля; б) суша, континент, материк; хуурай жимс сушёные фрукты, сухофрукты; хуурай замаар сухим путём, по суху; хуурай замын сухопутный, земноводный; хуурай замын мэлхий земноводная лягушка; хуурай замын цэрэг сухопутное войско; хуурай идэш сухомятка; сухая еда; сухая дорожная, провизия, сухие продукты; хуурай мод а) сухое дерево; б) сухие дрова; хуурай мөчир сухая ветка; хуурай өвс сухое сено; хуурай өндөг яичный порошок; хуурай салхи суховей, сухой ветер; хуурай сүү сухое молоко; хуурай түлээ сухие дрова; хуурай уур амьсгал сухой климат; хуурай үлдэгдэл сухие остатки; хуурай ханиад сухой кашель; хуурай хууль сухой закон; † хуурай үе анаг. неподвижный сустав; хуурай хоолой дыхательное горло; ам хуурай суухгүй а) обжора; б) болтун; хуурай инээх криво усмехаться; хуурай хүү неродной сын.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

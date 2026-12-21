@@ -150,11 +150,12 @@
       <page>663</page>
       <examples>
         <example>
+          <unicode>ᠬᠤᠷ ᠠ ᠠᠶᠢᠯᠬᠤ</unicode>
           <uighur>qur-a ayilqu</uighur>
           <definition>Ceasing of raining.</definition>
         </example>
         <example>
-          <uighur>qur-a oruqu</uighur>
+          <unicode>ᠬᠤᠷ ᠠ ᠣᠷᠤᠬᠤ</unicode>
           <definition>To rain.</definition>
         </example>
       </examples>

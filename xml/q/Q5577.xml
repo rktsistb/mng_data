@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5577">
   <head>
     <unicode>ᠬᠣᠯᠣᠨᠴᠠ</unicode>
@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠬᠣᠯᠣᠨᠴᠠ ᠡᠪᠦᠭᠡ</unicode>
           <transcript>-- ebyge</transcript>
-          <definition> Great-great-grandfather.</definition>
+          <definition>Great-great-grandfather.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠯᠣᠨᠴᠠ ᠡᠮᠡᠭᠡ</unicode>
           <transcript>-- emege</transcript>
-          <definition> Great-great-grandmother.</definition>
+          <definition>Great-great-grandmother.</definition>
         </example>
       </examples>
     </entry_item>
@@ -40,11 +40,11 @@
       <page>659</page>
       <examples>
         <example>
-          <uighur>qulunča ebüge</uighur>
+          <unicode>ᠬᠤᠯᠤᠨᠴᠠ ᠡᠪᠦᠭᠡ</unicode>
           <definition>n. Great-great grandfather</definition>
         </example>
         <example>
-          <uighur>qulunča emeke</uighur>
+          <unicode>ᠬᠤᠯᠤᠨᠴᠠ ᠡᠮᠡᠺᠡ</unicode>
           <definition>n. Great-great grandmother.</definition>
         </example>
       </examples>
@@ -60,7 +60,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠯᠣᠨᠴᠠ</unicode>
       <cyrillic>ХУЛАНЦ</cyrillic>
-      <definition>прапрародитель; элэнц хуланц хорш. прапрародители; хуланц эх прапрабабушка; хуланц эцэг прапрадед. </definition>
+      <definition>прапрародитель; элэнц хуланц хорш. прапрародители; хуланц эх прапрабабушка; хуланц эцэг прапрадед.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

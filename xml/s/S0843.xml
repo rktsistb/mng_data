@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S0843">
   <head>
     <unicode>ᠱᠠᠲᠣ</unicode>
@@ -23,22 +23,22 @@
         <example>
           <unicode>ᠱᠠᠲᠣ ᠎ᠶᠢᠨ ᠭᠢᠰᠺᠢᠭᠦᠷ</unicode>
           <transcript>-- jin giskigyr</transcript>
-          <definition> Step of a staircase or ladder.</definition>
+          <definition>Step of a staircase or ladder.</definition>
         </example>
         <example>
           <unicode>ᠱᠠᠲᠣ ᠎ᠶᠢᠨ ᠬᠠᠴᠠᠷ</unicode>
           <transcript>-- jin xacar</transcript>
-          <definition> Banister, handrail.</definition>
+          <definition>Banister, handrail.</definition>
         </example>
         <example>
           <unicode>ᠥᠨᠳᠦᠷ ᠱᠠᠲᠣ ᠳ᠋‍‍ᠤ‍ᠷ ᠭᠠᠷᠭᠠᠬᠤ</unicode>
           <transcript>øndyr – dur γarγaxu</transcript>
-          <definition> To raise to a high level</definition>
+          <definition>To raise to a high level</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠨ᠎ᠡ ᠱᠠᠲᠣᠨ ᠎ᠳᠤ ᠣᠷᠤᠬᠤ</unicode>
           <transcript>sin-e --n du oruxu</transcript>
-          <definition> Enter into a new stage.</definition>
+          <definition>Enter into a new stage.</definition>
         </example>
       </examples>
     </entry_item>
@@ -97,7 +97,7 @@
       <page>1508</page>
       <examples>
         <example>
-          <uighur>šadu-yin üy-e</uighur>
+          <unicode>ᠱᠠᠳᠤ ᠎ᠶᠢᠨ ᠦᠶ ᠡ</unicode>
           <definition>n. The steps of a ladder.</definition>
         </example>
       </examples>
@@ -106,28 +106,28 @@
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠲᠣ</unicode>
       <cyrillic>ШАТ(АН)</cyrillic>
-      <definition>I 1) лестница; дүүжин шат / олсон шат верёвочная лестница; цахилгаан шат лифт; чулуун шат каменная лестница; эргэмэл шат винтовая лестница; шатаар буух / шатаар уруудах спускаться по лестнице; шатаар өгсөх подниматься по лестнице; шатны гишгүүр ступень лестницы; шатны гуя рама лестницы, продольные брусья; шатны үе / шатны ялуу ступень, ступеньки лестницы; шатны хацар / шатны хашлага перила у лестницы; 2) разряд, ступень; стадия, этап, фаза; веха; боловсролын шат культурный уровень; өнгөрсөн шат пройденный этап; түүхийн гол шатууд основные вехи истории; үе шат этап, фаза; түүхийн үргэлжилж ирсэн үе шат нь ийм бөгөөд таковы этапы исторического развития; хөгжлийн шат этапы развития (общества); хөгжлийн доод шатанд на низшей ступени развития; шат дэвших подниматься на ступень выше; шат өнгөрөх миновать этап; шат шатаар по ступеням, по этапам; анхан шатны элементарный, первоначальный; анхан шатны сургууль школа первой ступени; бүх шатны сургууль школа всех ступеней; шат дэвших подниматься на ступень выше; хямрал нь шинэ шатанд гарав кризис вступил в новую фазу; † шатан сүүлт шувуу. сверчок обыкновенный. </definition>
+      <definition>I 1) лестница; дүүжин шат / олсон шат верёвочная лестница; цахилгаан шат лифт; чулуун шат каменная лестница; эргэмэл шат винтовая лестница; шатаар буух / шатаар уруудах спускаться по лестнице; шатаар өгсөх подниматься по лестнице; шатны гишгүүр ступень лестницы; шатны гуя рама лестницы, продольные брусья; шатны үе / шатны ялуу ступень, ступеньки лестницы; шатны хацар / шатны хашлага перила у лестницы; 2) разряд, ступень; стадия, этап, фаза; веха; боловсролын шат культурный уровень; өнгөрсөн шат пройденный этап; түүхийн гол шатууд основные вехи истории; үе шат этап, фаза; түүхийн үргэлжилж ирсэн үе шат нь ийм бөгөөд таковы этапы исторического развития; хөгжлийн шат этапы развития (общества); хөгжлийн доод шатанд на низшей ступени развития; шат дэвших подниматься на ступень выше; шат өнгөрөх миновать этап; шат шатаар по ступеням, по этапам; анхан шатны элементарный, первоначальный; анхан шатны сургууль школа первой ступени; бүх шатны сургууль школа всех ступеней; шат дэвших подниматься на ступень выше; хямрал нь шинэ шатанд гарав кризис вступил в новую фазу; † шатан сүүлт шувуу. сверчок обыкновенный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠲᠣ</unicode>
       <cyrillic>ШАТ</cyrillic>
-      <definition>II cредства для накладывания на верблюда потника с деревянной рамой; хом шат / шат бамбай хорш. потник с деревянной рамой. </definition>
+      <definition>II cредства для накладывания на верблюда потника с деревянной рамой; хом шат / шат бамбай хорш. потник с деревянной рамой.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠲᠣ</unicode>
       <cyrillic>ШАТ</cyrillic>
-      <definition>III: дээлийн шат пришитый лоскуток халата из материала другого цвета. </definition>
+      <definition>III: дээлийн шат пришитый лоскуток халата из материала другого цвета.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>шат[ан]</cyrillic>
-      <definition>1. Treppe f, Aufgang m; Leiter f, Stiege f; ~аар буух die Treppe hinabsteigen; ~аар гарах od өгсох die Treppe hinaufsteigen; олсон ~ Strickleiter f; онгоцны ~ Gangway f; ходолдог ~ Rolltreppe f; цахилгаан ~ Lift m
-2. Stufe f, Stadium n, Etappe f, Phase f; ~ дэвших sich auf eine höhere Stufe erheben; ~ ~аараа шилжих stufenweise übergehen (zu -д); дзэд ~ höhere Stufe od Etappe
+      <definition>1. Treppe f, Aufgang m; Leiter f, Stiege f; ~аар буух die Treppe hinabsteigen; ~аар гарах od өгсох die Treppe hinaufsteigen; олсон ~ Strickleiter f; онгоцны ~ Gangway f; ходолдог ~ Rolltreppe f; цахилгаан ~ Lift m&#13;
+2. Stufe f, Stadium n, Etappe f, Phase f; ~ дэвших sich auf eine höhere Stufe erheben; ~ ~аараа шилжих stufenweise übergehen (zu -д); дзэд ~ höhere Stufe od Etappe&#13;
 3. Lastensattel m für Kamele</definition>
       <page>382</page>
     </entry_item>

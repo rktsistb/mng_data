@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T2642">
   <head>
     <unicode>ᠳᠠᠷᠢ</unicode>
@@ -22,12 +22,12 @@
         <example>
           <unicode>ᠳᠠᠷᠢ ᠦᠰᠦᠷᠭᠡᠺᠦ</unicode>
           <transcript>-- ysyrgeky</transcript>
-          <definition> To blow up with powder.</definition>
+          <definition>To blow up with powder.</definition>
         </example>
         <example>
           <unicode>ᠴᠠᠭᠠᠨ ᠳᠠᠷᠢ</unicode>
-          <transcript>caγan -- </transcript>
-          <definition> Dynamite.</definition>
+          <transcript>caγan --</transcript>
+          <definition>Dynamite.</definition>
         </example>
       </examples>
     </entry_item>
@@ -62,11 +62,11 @@
       <page>1078</page>
       <examples>
         <example>
-          <uighur>dari-yin balu</uighur>
+          <unicode>ᠳᠠᠷᠢ ᠎ᠶᠢᠨ ᠪᠠᠯᠤ</unicode>
           <definition>The soot left in the gun after shooting.</definition>
         </example>
         <example>
-          <uighur>dari foisürkekü</uighur>
+          <unicode>ᠳᠠᠷᠢ ᠦᠰᠦᠷᠺᠡᠺᠦ</unicode>
           <definition>To lay out a mine of gunpowder. To blow up with gunpowder</definition>
         </example>
       </examples>
@@ -75,21 +75,21 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠷᠢ</unicode>
       <cyrillic>ДАРЬ</cyrillic>
-      <definition>I пе. порох; утаагүй дарь бездымный порох; дарь таглах класть на порох пыж; дарь тугалга хорш. порох и дробь, охотничьи припасы; дарь умшлах превращать пороховую мякоть в зёрна; дарь үнэртсэн хэлц. стреляный воробей; дарь үнэртэж байна пахнет порохом; дарь үсэргэх вызывать взрыв пороха, взрывать порохом. </definition>
+      <definition>I пе. порох; утаагүй дарь бездымный порох; дарь таглах класть на порох пыж; дарь тугалга хорш. порох и дробь, охотничьи припасы; дарь умшлах превращать пороховую мякоть в зёрна; дарь үнэртсэн хэлц. стреляный воробей; дарь үнэртэж байна пахнет порохом; дарь үсэргэх вызывать взрыв пороха, взрывать порохом.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠷᠢ</unicode>
       <cyrillic>ДАРЬ</cyrillic>
-      <definition>II: дар эх-ийг үз. </definition>
+      <definition>II: дар эх-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠷᠢ</unicode>
       <cyrillic>ДАРИНЫ</cyrillic>
-      <definition>дарь(н)-ы харьяал., пороховой; дарины сав пороховница. </definition>
+      <definition>дарь(н)-ы харьяал., пороховой; дарины сав пороховница.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

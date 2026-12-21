@@ -5,9 +5,13 @@
     <transcript>büselegürdekü</transcript>
     <transcript2>böselegördegö</transcript2>
     <cyrillic>бүслүүрдэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>X0445</ref>
-  <ref>X0446</ref><ref>X0447</ref><ref>X0448</ref></derivatives>
+    <ref>X0446</ref>
+    <ref>X0447</ref>
+    <ref>X0448</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Chinese</dico>
@@ -23,5 +27,14 @@
       <definition>бүслүүрлэх-ийг үз.</definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүслүүрдэх</cyrillic>
+      <definition>to tie round, to bind</definition>
+      <page>76</page>
+    </entry_item>
   </entries>
-<related_to><ref>B4259</ref></related_to></entry>
+  <related_to>
+    <ref>B4259</ref>
+  </related_to>
+</entry>

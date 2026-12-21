@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S5838">
   <head>
     <unicode>ᠰᠣᠯᠣᠭᠠᠢ</unicode>
@@ -22,22 +22,22 @@
         <example>
           <unicode>ᠰᠣᠯᠣᠭᠠᠢ ᠠᠶᠠᠯᠭᠤ</unicode>
           <transcript>-- ajalγu</transcript>
-          <definition> Off pitch.</definition>
+          <definition>Off pitch.</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠯᠣᠭᠠᠢ ᠭᠠᠷ</unicode>
-          <transcript>-- γar </transcript>
+          <transcript>-- γar</transcript>
           <definition>Left hand</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠯᠣᠭᠠᠢ ᠶᠠᠪᠤᠳᠠᠯ</unicode>
           <transcript>-- jabudal</transcript>
-          <definition> Wrong action; reprehensible action.</definition>
+          <definition>Wrong action; reprehensible action.</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠯᠣᠭᠠᠢ ᠬᠣᠯᠤᠭᠠᠢ</unicode>
           <transcript>-- xoγulai</transcript>
-          <definition> Off tune, off pitch (of voice).</definition>
+          <definition>Off tune, off pitch (of voice).</definition>
         </example>
       </examples>
     </entry_item>
@@ -72,11 +72,11 @@
       <page>1480</page>
       <examples>
         <example>
-          <uighur>suloγai γar</uighur>
+          <unicode>ᠰᠤᠯᠣᠭᠠᠢ ᠭᠠᠷ</unicode>
           <definition>The left hand.</definition>
         </example>
         <example>
-          <uighur>suloγai ǰosu</uighur>
+          <unicode>ᠰᠤᠯᠣᠭᠠᠢ ᠵᠣᠰᠤ</unicode>
           <definition>n. Heresy. Heretical doctrines.</definition>
         </example>
       </examples>

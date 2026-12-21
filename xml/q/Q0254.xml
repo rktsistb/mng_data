@@ -6,7 +6,6 @@
     <transcript2>gangnago</transcript2>
     <cyrillic>гагнах</cyrillic>
   </head>
-  
   <derivatives>
     <ref>Q0255</ref>
     <ref>Q0258</ref>
@@ -61,7 +60,7 @@
       <page>747</page>
       <examples>
         <example>
-          <uighur>γangnaqu em</uighur>
+          <unicode>ᠭᠠᠩᠨᠠᠬᠤ ᠡᠮ</unicode>
           <definition>n. Corrosive acid.</definition>
         </example>
       </examples>

@@ -9,6 +9,9 @@
   <see_also>
     <ref>S2997</ref>
   </see_also>
+  <derivatives>
+    <ref>S3002</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -87,15 +90,15 @@
       <page>1415</page>
       <examples>
         <example>
-          <uighur>sinaγan iligür</uighur>
+          <unicode>ᠰᠢᠨᠠᠭᠠᠨ ᠢᠯᠢᠭᠦᠷ</unicode>
           <definition>n. A smoothing iron containing hot coal.</definition>
         </example>
         <example>
-          <uighur>sinaγ-a ber samorqu</uighur>
+          <unicode>ᠰᠢᠨᠠᠭ ᠠ ᠪᠡᠷ ᠰᠠᠮᠣᠷᠬᠤ</unicode>
           <definition>To stir with a ladle.</definition>
         </example>
         <example>
-          <uighur>sinaγ-a quruqai</uighur>
+          <unicode>ᠰᠢᠨᠠᠭ ᠠ ᠬᠤᠷᠤᠬᠠᠢ</unicode>
           <definition>Young tadpoles, which have not yet wholly passed thru the transformation</definition>
         </example>
       </examples>
@@ -108,4 +111,4 @@
       <page>0</page>
     </entry_item>
   </entries>
-<derivatives><ref>S3002</ref></derivatives></entry>
+</entry>

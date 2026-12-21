@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1029">
   <head>
     <unicode>ᠬᠠᠪᠢᠷᠭᠠᠯᠠᠬᠣ</unicode>
@@ -23,7 +23,7 @@
         <example>
           <unicode>ᠬᠠᠪᠢᠷᠭᠠᠯᠠᠨ ᠶᠠᠪᠤᠬᠤ</unicode>
           <transcript>--n jabuxu</transcript>
-          <definition> To march along the flank, walk along the side, skirt.</definition>
+          <definition>To march along the flank, walk along the side, skirt.</definition>
         </example>
       </examples>
     </entry_item>
@@ -54,7 +54,7 @@
       <page>510</page>
       <examples>
         <example>
-          <uighur>qabirγalan yabuqu</uighur>
+          <unicode>ᠬᠠᠪᠢᠷᠭᠠᠯᠠᠨ ᠶᠠᠪᠤᠬᠤ</unicode>
           <definition>To travel or walk along the slope or side of a mountain.</definition>
         </example>
       </examples>
@@ -70,14 +70,14 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠪᠢᠷᠭᠠᠯᠠᠬᠣ</unicode>
       <cyrillic>ХАВИРГАЛАХ</cyrillic>
-      <definition>1) проходить через скат; идти, ехать по склону; 2) лежать на боку; 3) шилж. протестовать, сопротивляться, действовать наперекор; тэр дандаа хавиргалж байдаг юм он всегда действует наперекор; 4) появляться на западе (о звёздах на небе). </definition>
+      <definition>1) проходить через скат; идти, ехать по склону; 2) лежать на боку; 3) шилж. протестовать, сопротивляться, действовать наперекор; тэр дандаа хавиргалж байдаг юм он всегда действует наперекор; 4) появляться на западе (о звёздах на небе).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хавиргалах</cyrillic>
-      <definition>1. sich längs des Bergabhanges bewegen
-2. auf der Seite liegen
+      <definition>1. sich längs des Bergabhanges bewegen&#13;
+2. auf der Seite liegen&#13;
 3. übertr sich widersetzen (jmdm. -д)</definition>
       <page>279</page>
     </entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4154">
   <head>
     <unicode>ᠪᠥᠥᠷ</unicode>
@@ -56,6 +56,18 @@
       <cyrillic>бүүр /3</cyrillic>
       <definition>бүүр түүр, нарийн тодорхой биш; бүүр түүр санагдана.</definition>
       <page>120</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүүр</cyrillic>
+      <definition>(see бүр 3.)</definition>
+      <page>77</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүүр түүр</cyrillic>
+      <definition>vague, indistinct, dim</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

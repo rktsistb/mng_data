@@ -21,12 +21,17 @@
       <definition>шувуу. сыч.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бэгбаатар,</cyrillic>
-    <definition>auch бэг баатар Zool Kauz m</definition>
-    <page>68</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бэгбаатар,</cyrillic>
+      <definition>auch бэг баатар Zool Kauz m</definition>
+      <page>68</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэгваатар</cyrillic>
+      <definition>(бэгваатар шувуу) Tawny Owl, Strix aluco</definition>
+      <page>78</page>
+    </entry_item>
   </entries>
 </entry>

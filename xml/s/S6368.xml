@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S6368">
   <head>
     <unicode>ᠰᠣᠷᠮᠠᠭᠠᠢ</unicode>
@@ -40,7 +40,7 @@
       <page>1486</page>
       <examples>
         <example>
-          <uighur>surmaγai daγulang</uighur>
+          <unicode>ᠰᠤᠷᠮᠠᠭᠠᠢ ᠳᠠᠭᠤᠯᠠᠩ</unicode>
           <definition>A disease implying lameness in horses. The horse suddenly gets lame, but the lameness will soon pass away</definition>
         </example>
       </examples>
@@ -56,20 +56,20 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠷᠮᠠᠭᠠᠢ</unicode>
       <cyrillic>СУРАМГАЙ</cyrillic>
-      <definition>1) способный, привычный; привыкший к чему-л.; опытный, умелый, с навыками; горячий; хэлэмгий хүн сурамгай, хиймгий хүн чадамгай зүйр. кто речист, тот к ученью горазд, кто расторопен, тот к делу шустёр; сурамгай доголон прихрамывание; 2) проторённый; сурамгай зам проторённая дорога. </definition>
+      <definition>1) способный, привычный; привыкший к чему-л.; опытный, умелый, с навыками; горячий; хэлэмгий хүн сурамгай, хиймгий хүн чадамгай зүйр. кто речист, тот к ученью горазд, кто расторопен, тот к делу шустёр; сурамгай доголон прихрамывание; 2) проторённый; сурамгай зам проторённая дорога.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠷᠮᠠᠭᠠᠢ</unicode>
       <cyrillic>СУРАМГАЙГААР</cyrillic>
-      <definition>сурамгай-н үйлдэх., по привычке; сул олон үгийг сурамгайгаар найруулах по привычке нанизывать множество ничего незначащих слов. </definition>
+      <definition>сурамгай-н үйлдэх., по привычке; сул олон үгийг сурамгайгаар найруулах по привычке нанизывать множество ничего незначащих слов.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>сурамгай</cyrillic>
-      <definition>1. trainiert, gewöhnt (an -д)
+      <definition>1. trainiert, gewöhnt (an -д)&#13;
 2. gelehrig</definition>
       <page>205</page>
     </entry_item>

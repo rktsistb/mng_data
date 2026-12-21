@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S6811">
   <head>
     <unicode>ᠰᠥᠺᠠ</unicode>
@@ -63,15 +63,15 @@
       <page>1494</page>
       <examples>
         <example>
-          <uighur>süke-yin ir</uighur>
+          <unicode>ᠰᠦᠺᠡ ᠎ᠶᠢᠨ ᠢᠷ</unicode>
           <definition>n. The edge of an axe.</definition>
         </example>
         <example>
-          <uighur>soike-yin unggi</uighur>
+          <unicode>ᠰᠦᠺᠡ ᠎ᠶᠢᠨ ᠤᠩᠭᠢ</unicode>
           <definition>n. The opening in the axe for the handle, the socket (eye) of an axe.</definition>
         </example>
         <example>
-          <uighur>süket-yin üčük</uighur>
+          <unicode>ᠰᠦᠺᠡ ᠎ᠶᠢᠨ ᠦᠴᠦᠭ</unicode>
           <definition>n. The poll of an axe.</definition>
         </example>
       </examples>
@@ -87,14 +87,14 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠥᠺᠠ</unicode>
       <cyrillic>СҮХ</cyrillic>
-      <definition>I топор; секира; алман сүх секира; бердыш; түлээний сүх колун; хангинуур сүх тесак; чулуун сүх каменный топор; сүх бүсэндээ хавчуулах заткнуть топор за пояс; сүх модонд хадаах всадить топор в бревно; сүх эмтийлгэх зазубрить топор; сүхний иш топорище; сүхний өнцөг обух топора; сүхээр цавчих рубить топором; буруу ишилсэн сүх а) топор с неправильно насаженным топорищем; б) шилж. капризный; сүх атгах хуучир. держать топор (один из видов присяги); сүх далайтал үхэр амар цэцэн. пока замахиваются топором, бык спокоен; ~ пока гром не грянет, мужик не перекрестится. </definition>
+      <definition>I топор; секира; алман сүх секира; бердыш; түлээний сүх колун; хангинуур сүх тесак; чулуун сүх каменный топор; сүх бүсэндээ хавчуулах заткнуть топор за пояс; сүх модонд хадаах всадить топор в бревно; сүх эмтийлгэх зазубрить топор; сүхний иш топорище; сүхний өнцөг обух топора; сүхээр цавчих рубить топором; буруу ишилсэн сүх а) топор с неправильно насаженным топорищем; б) шилж. капризный; сүх атгах хуучир. держать топор (один из видов присяги); сүх далайтал үхэр амар цэцэн. пока замахиваются топором, бык спокоен; ~ пока гром не грянет, мужик не перекрестится.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠥᠺᠠ</unicode>
       <cyrillic>СҮХ</cyrillic>
-      <definition>II хуучир. серебряный слиток в 50 ланов (в форме топора). </definition>
+      <definition>II хуучир. серебряный слиток в 50 ланов (в форме топора).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

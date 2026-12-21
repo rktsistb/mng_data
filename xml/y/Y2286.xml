@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2286">
   <head>
-    <unicode>ᠶᠡᠭᠦᠲᠺᠦ</unicode>
+    <unicode>ᠶᠡᠭᠦᠳᠺᠦ</unicode>
     <transcript>yegütkü</transcript>
     <transcript2>yegödgö</transcript2>
     <cyrillic>юүтэх</cyrillic>
@@ -35,24 +35,25 @@
       <page>2322</page>
       <examples>
         <example>
-          <unicode>ᠣᠷᠣᠨ ᠡᠴᠡ ᠶᠡᠭᠦᠲᠺᠦ</unicode>
+          <unicode>ᠣᠷᠣᠨ ᠡᠴᠡ ᠶᠡᠭᠦᠳᠺᠦ</unicode>
           <definition>quitter sa demeure, émigrer</definition>
         </example>
         <example>
-          <unicode>ᠨᠠᠰᠤᠨ ᠶᠡᠭᠦᠲᠺᠦ</unicode>
+          <unicode>ᠨᠠᠰᠤᠨ ᠶᠡᠭᠦᠳᠺᠦ</unicode>
           <definition>passer de la vie à la mort, mourir</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
+      <unicode>ᠶᠡᠭᠦᠳᠺᠦ</unicode>
       <uighur>yegüdkü</uighur>
       <definition>zu Ende gehen, ein Ende nehmen, verschwinden, vergehen</definition>
       <page>290</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>yegüdkü</uighur>
+      <unicode>ᠶᠡᠭᠦᠳᠺᠦ</unicode>
       <definition>v.i. To come to an end. To vanish, to pass away</definition>
       <page>1164</page>
     </entry_item>

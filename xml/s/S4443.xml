@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S4443">
   <head>
     <unicode>ᠰᠢᠷᠠᠬᠣ</unicode>
@@ -25,17 +25,17 @@
         <example>
           <unicode>ᠰᠢᠷᠠᠭᠰᠠᠨ ᠮᠢᠬ᠎ᠠ</unicode>
           <transcript>--γsan mix-a</transcript>
-          <definition> Fried or roasted meat.</definition>
+          <definition>Fried or roasted meat.</definition>
         </example>
         <example>
           <unicode>ᠠᠯᠲᠠ ᠪᠡᠷ ᠰᠢᠷᠠᠬᠣ</unicode>
           <transcript>alta ber --xu</transcript>
-          <definition> To gild, cover with gold.</definition>
+          <definition>To gild, cover with gold.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠷᠠᠨ ᠲᠡᠰᠲᠡᠰᠢ ᠦᠭᠡᠢ ᠰᠢᠷᠠᠪᠠ</unicode>
           <transcript>naran testesi ygei --ba</transcript>
-          <definition> The sun was unbearably hot.</definition>
+          <definition>The sun was unbearably hot.</definition>
         </example>
       </examples>
     </entry_item>
@@ -69,7 +69,7 @@
       <page>1449</page>
       <examples>
         <example>
-          <uighur>sirqui dabaq</uighur>
+          <unicode>ᠰᠢᠷᠬᠤᠢ ᠳᠠᠪᠠᠬ</unicode>
           <definition>n. A frying-pan.</definition>
         </example>
       </examples>
@@ -85,13 +85,13 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠷᠠᠬᠣ</unicode>
       <cyrillic>ШАРАХ</cyrillic>
-      <definition>1) жарить; печь, сушить на огне; болтол шарах / гүйцэд шарах дожаривать; галд шарах жарить на огне; мах шарах жарить мясо; шарсан мах жареное мясо, жаркое; шарсан өндөг яичница; 2) загорать; наранд шарах загорать на солнце; 3) греть; нар шарж байна солнце греет; 4) покрывать чем-л. (напр. цветным металлом); алт шарах покрывать золотом, золотить; 5) шилж. стыдить; позорить; олны өмнө шарах стыдить перед людьми. </definition>
+      <definition>1) жарить; печь, сушить на огне; болтол шарах / гүйцэд шарах дожаривать; галд шарах жарить на огне; мах шарах жарить мясо; шарсан мах жареное мясо, жаркое; шарсан өндөг яичница; 2) загорать; наранд шарах загорать на солнце; 3) греть; нар шарж байна солнце греет; 4) покрывать чем-л. (напр. цветным металлом); алт шарах покрывать золотом, золотить; 5) шилж. стыдить; позорить; олны өмнө шарах стыдить перед людьми.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>шарах</cyrillic>
-      <definition>1. tr braten, rösten; шарсан мах[ан] gebratenes Fleisch
+      <definition>1. tr braten, rösten; шарсан мах[ан] gebratenes Fleisch&#13;
 2. bräunen; биеэ нараnд ~ sich in die Sonne legen, sich sonnen</definition>
       <page>381</page>
     </entry_item>

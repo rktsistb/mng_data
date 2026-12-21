@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4975">
   <head>
     <unicode>ᠪᠥᠷᠢᠺᠥ</unicode>
@@ -152,6 +152,19 @@
       <cyrillic>бүрэх /2</cyrillic>
       <definition>1. буцламгай халуун усанд хуурай юм хийж, уурыг гадагш гаргахгүй бүгнэж, шимийг буулгах; нохойн хушуу бүрэх;2. халуун бүлээн сүүнд хөрөнгө хийж бүгнэгдүүлэх исгэх; тараг бүрэх.</definition>
       <page>118</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэх /1</cyrillic>
+      <definition>to cover, to face, to line</definition>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүрэх /2</cyrillic>
+      <definition>1. to add a ferment to warm milk so as to clot it, &#13;
+тараг бүрэх to prepare тараг &#13;
+2. to steam in a closed pot</definition>
+      <page>76</page>
     </entry_item>
   </entries>
 </entry>

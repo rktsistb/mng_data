@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4831">
   <head>
     <unicode>ᠬᠣᠪᠣᠷ</unicode>
@@ -22,12 +22,12 @@
         <example>
           <unicode>ᠬᠣᠪᠣᠷ ᠳᠤᠲᠠᠮᠠᠭ</unicode>
           <transcript>-- dutamaγ</transcript>
-          <definition> Insufficient, rare.</definition>
+          <definition>Insufficient, rare.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠪᠣᠷ ᠵᠢᠯ</unicode>
           <transcript>-- zil</transcript>
-          <definition> Lean year.</definition>
+          <definition>Lean year.</definition>
         </example>
       </examples>
     </entry_item>
@@ -66,11 +66,11 @@
       <page>642</page>
       <examples>
         <example>
-          <uighur>qubur quluγun-a</uighur>
+          <unicode>ᠬᠤᠪᠤᠷ ᠬᠤᠯᠤᠭᠤᠨ ᠠ</unicode>
           <definition>"Large rats" - oppressive officials of the government. A squirrel.</definition>
         </example>
         <example>
-          <uighur>qubur ǰil</uighur>
+          <unicode>ᠬᠤᠪᠤᠷ ᠵᠢᠯ</unicode>
           <definition>A year of dearth.</definition>
         </example>
       </examples>
@@ -86,20 +86,20 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠪᠣᠷ</unicode>
       <cyrillic>ХОВОР</cyrillic>
-      <definition>I 1. 1) редкий, скудный; недостаточный; ховор жил неурожайный год; скудный, голодный год; ховор ном редкая книга; тачир ховор өвс редкая травянистая растительность; ховор өлсгөлөн хорш. голод; голодовка; ховор хомс хорш. скудный; ховор хэрэглэгдэхүүн дефицитный материал; ховор цаг скудное время; скудная пора; 2) редкостный; ховор тохиолдох явдал редкая случайность; 2. редко; мало, недостаточно; ховроос ховор довольно редко; ховор дутмаг хорш. недостаточный; ховор дутуу хорш. а) мало, недостаточно; б) недостаточный; ховор живэр хорш. редко, мало; ховор цөөхөн хорш. мало; 3. редкость; ховор юм редкость; ховор юмны цуглуулга коллекция редкостей. </definition>
+      <definition>I 1. 1) редкий, скудный; недостаточный; ховор жил неурожайный год; скудный, голодный год; ховор ном редкая книга; тачир ховор өвс редкая травянистая растительность; ховор өлсгөлөн хорш. голод; голодовка; ховор хомс хорш. скудный; ховор хэрэглэгдэхүүн дефицитный материал; ховор цаг скудное время; скудная пора; 2) редкостный; ховор тохиолдох явдал редкая случайность; 2. редко; мало, недостаточно; ховроос ховор довольно редко; ховор дутмаг хорш. недостаточный; ховор дутуу хорш. а) мало, недостаточно; б) недостаточный; ховор живэр хорш. редко, мало; ховор цөөхөн хорш. мало; 3. редкость; ховор юм редкость; ховор юмны цуглуулга коллекция редкостей.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠪᠣᠷ</unicode>
       <cyrillic>ХОВОР</cyrillic>
-      <definition>II: ховор хулгана / говор хулгана амьт. крыса. </definition>
+      <definition>II: ховор хулгана / говор хулгана амьт. крыса.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>ховор</cyrillic>
-      <definition>1. rar, selten; einmalig; ~ бараа[н] Mangelware f; ~ зүйл Rarität f; ~ ном seltenes Buch; ~ төмөрхиолдол einmalige Gelegenheit; ~ төмөрлөг seltenes Metall; ~ уулзах sich selten treffen
+      <definition>1. rar, selten; einmalig; ~ бараа[н] Mangelware f; ~ зүйл Rarität f; ~ ном seltenes Buch; ~ төмөрхиолдол einmalige Gelegenheit; ~ төмөрлөг seltenes Metall; ~ уулзах sich selten treffen&#13;
 2. dürftig, kärglich, spärlich; ~ жил mageres Jahr, Mißjahr n; ~ хоол[он] kärglices Essen od Mahl</definition>
       <page>304</page>
     </entry_item>

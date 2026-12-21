@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S4542">
   <head>
-    <unicode>ᠰᠢᠷᠢᠮᠠ</unicode>
+    <unicode>ᠰᠢᠷᠢᠮ ᠡ</unicode>
     <transcript>sirim-e</transcript>
     <transcript2>sirim-e</transcript2>
     <cyrillic>ширэм</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>S4541</ref>
   </see_also>
   <entries>
@@ -24,13 +25,13 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠰᠢᠷᠢᠮᠠ</unicode>
+      <unicode>ᠰᠢᠷᠢᠮ ᠡ</unicode>
       <uighur>sirim-e</uighur>
       <definition>n. Melted metal.</definition>
       <page>1452</page>
       <examples>
         <example>
-          <uighur>sirim-e qalaγun</uighur>
+          <unicode>ᠰᠢᠷᠢᠮ ᠡ ᠬᠠᠯᠠᠭᠤᠨ</unicode>
           <definition>adj. Burning hot (of weather).</definition>
         </example>
       </examples>

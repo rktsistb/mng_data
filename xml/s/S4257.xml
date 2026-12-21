@@ -5,7 +5,8 @@
     <transcript>siker</transcript>
     <transcript2>siger</transcript2>
     <cyrillic>чихэр</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>S4320</ref>
   </see_also>
   <entries>
@@ -21,21 +22,21 @@
         <example>
           <unicode>ᠰᠢᠺᠠᠷ ᠡᠪᠡᠰᠦ</unicode>
           <transcript>-- ebesy</transcript>
-          <definition> Licorice.</definition>
+          <definition>Licorice.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠺᠠᠷ ᠤᠨ ᠬᠤᠯᠤᠰᠤᠨ</unicode>
           <transcript>-- yn xulusun</transcript>
-          <definition> Sugar cane.</definition>
+          <definition>Sugar cane.</definition>
         </example>
         <example>
           <unicode>ᠴᠠᠭᠠᠨ ᠰᠢᠺᠠᠷ</unicode>
-          <transcript>caγan -- </transcript>
-          <definition> Rock candy</definition>
+          <transcript>caγan --</transcript>
+          <definition>Rock candy</definition>
         </example>
         <example>
           <unicode>ᠡᠯᠡᠰᠦᠨ ᠰᠢᠺᠠᠷ</unicode>
-          <transcript>elesyn -- , </transcript>
+          <transcript>elesyn -- ,</transcript>
           <definition>Powdered sugar</definition>
         </example>
       </examples>
@@ -71,11 +72,11 @@
       <page>1430</page>
       <examples>
         <example>
-          <uighur>siker nör</uighur>
+          <unicode>ᠰᠢᠺᠡᠷ ᠨᠥᠷ</unicode>
           <definition>n. The sweet bilberry or whortleberry.</definition>
         </example>
         <example>
-          <uighur>siker sebdel-e</uighur>
+          <unicode>ᠰᠢᠺᠡᠷ ᠰᠡᠪᠳᠡᠯ ᠡ</unicode>
           <definition>n. Dried persimmons.</definition>
         </example>
       </examples>

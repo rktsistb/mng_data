@@ -9,7 +9,9 @@
   <see_also>
     <ref>T0661</ref>
     <ref>T0659</ref>
-  <ref>T0657</ref><ref>T0658</ref></see_also>
+    <ref>T0657</ref>
+    <ref>T0658</ref>
+  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -352,29 +354,26 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠳᠠᠭᠣ</unicode>
+      <unicode>ᠳᠠᠭᠣ ~ ᠳᠠᠭᠤᠨ</unicode>
       <uighur>daγu</uighur>
-      <definition>Side by side, parallel.</definition>
+      <definition>Side by side, parallel.&#13;
+n. Sound, noise. Voice. Tone. A song, a hymn. Ballads</definition>
       <page>1064</page>
       <examples>
         <example>
-          <uighur>daγu ügei</uighur>
+          <unicode>ᠳᠠᠭᠤ ᠦᠭᠡᠢ</unicode>
           <definition>Silent, quiet</definition>
         </example>
         <example>
-          <uighur>daγun</uighur>
-          <definition>n. Sound, noise. Voice. Tone. A song, a hymn. Ballads</definition>
-        </example>
-        <example>
-          <uighur>daγun-u daγuriyan</uighur>
+          <unicode>ᠳᠠᠭᠤᠨ ᠤ ᠳᠠᠭᠤᠷᠢᠶᠠᠨ</unicode>
           <definition>n. Echo.</definition>
         </example>
         <example>
-          <uighur>daγun kürbegülkü</uighur>
+          <unicode>ᠳᠠᠭᠤᠨ ᠺᠦᠷᠪᠡᠭᠦᠯᠺᠦ</unicode>
           <definition>To change the voice. To use a feigned voice.</definition>
         </example>
         <example>
-          <uighur>daγu γarqu</uighur>
+          <unicode>ᠳᠠᠭᠤ ᠭᠠᠷᠬᠤ</unicode>
           <definition>To give out or emit sound, noise or tone from itself. To cry, to speak, to sound.</definition>
         </example>
       </examples>

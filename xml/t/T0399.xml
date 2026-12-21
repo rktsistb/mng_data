@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T0399">
   <head>
     <unicode>ᠳᠠᠭᠠᠬᠣ</unicode>
@@ -6,15 +6,15 @@
     <transcript2>dagago</transcript2>
     <cyrillic>дагах</cyrillic>
   </head>
+  <see_also>
+    <ref>T0398</ref>
+    <ref>T0400</ref>
+  </see_also>
   <derivatives>
     <ref>T0406</ref>
     <ref>T0749</ref>
     <ref>T0409</ref>
   </derivatives>
-  <see_also>
-    <ref>T0398</ref>
-    <ref>T0400</ref>
-  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -28,105 +28,105 @@
         <example>
           <unicode>ᠳᠠᠭᠠᠨ ᠳᠠᠭᠤᠷᠢᠶᠠᠬᠤ</unicode>
           <transcript>--n daγurijaxu</transcript>
-          <definition> To imitate, mimic.</definition>
+          <definition>To imitate, mimic.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭ᠎ᠠ ᠭᠡᠮᠰᠢᠺᠦ</unicode>
           <transcript>--n gemsiky</transcript>
-          <definition> To repent, regret.</definition>
+          <definition>To repent, regret.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭ᠎ᠠ ᠭᠦᠶᠦᠺᠦ</unicode>
           <transcript>--n gyjyky</transcript>
-          <definition> To run after somebody.</definition>
+          <definition>To run after somebody.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭ᠎ᠠ ᠶᠠᠪᠤᠯᠴᠠᠬᠤ</unicode>
           <transcript>--n jabulcaxu</transcript>
-          <definition> To accompany.</definition>
+          <definition>To accompany.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭ᠎ᠠ ᠣᠷᠤᠬᠤ</unicode>
           <transcript>--n oruxu</transcript>
-          <definition> To submit oneself to, offer one's submission, capitulate.</definition>
+          <definition>To submit oneself to, offer one's submission, capitulate.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭᠠᠬᠤ ᠪᠢᠴᠢᠭ</unicode>
           <transcript>--xu bicig</transcript>
-          <definition> Accompanying letter.</definition>
+          <definition>Accompanying letter.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭᠠᠬᠤ ᠦᠭᠡᠢ</unicode>
           <transcript>--xu ygei</transcript>
-          <definition> To refuse, disobey. A</definition>
+          <definition>To refuse, disobey. A</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭᠠᠵᠤ ᠳᠠᠭᠤᠯᠠᠬᠤ</unicode>
           <transcript>--zu daγulaxu</transcript>
-          <definition> To join somebody in singing.</definition>
+          <definition>To join somebody in singing.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭᠠᠵᠤ ᠶᠠᠪᠤᠬᠤ</unicode>
           <transcript>-- --zu jabuxu</transcript>
-          <definition> To act accordingly; to follow, accompany; to follow instructions.</definition>
+          <definition>To act accordingly; to follow, accompany; to follow instructions.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭᠠᠵᠤ ᠬᠠᠷᠠᠬᠤ</unicode>
           <transcript>--zu xaraxu</transcript>
-          <definition> To follow with the eyes.</definition>
+          <definition>To follow with the eyes.</definition>
         </example>
         <example>
           <unicode>ᠳᠡᠭᠡᠰᠦ ᠳᠠᠭᠠᠵᠤ ᠪᠠᠶᠤᠵᠤ ᠢᠷᠡᠺᠦ</unicode>
           <transcript>degesy --zu bayuzu ireky</transcript>
-          <definition> To slide or climb down a rope.</definition>
+          <definition>To slide or climb down a rope.</definition>
         </example>
         <example>
           <unicode>ᠶᠣᠰᠤᠨ ᠢ ᠳᠠᠭᠠᠬᠤ</unicode>
           <transcript>josun i --Vxu</transcript>
-          <definition> To observe a custom.</definition>
+          <definition>To observe a custom.</definition>
         </example>
         <example>
           <unicode>ᠦᠭᠡ ᠎ᠶᠢ ᠳᠠᠭᠠᠬᠤ</unicode>
           <transcript>yge ji --xu</transcript>
-          <definition> To follow the words, obey orders</definition>
+          <definition>To follow the words, obey orders</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠳᠠᠭᠠᠨ</unicode>
-      <transcript>DAΓAN </transcript>
-      <definition>(mod. conv. of daγaxu, "to follow"; T. rjes su. Corresponds to S. prefix "anu" in the meanings of following, corresponding, conforming. </definition>
+      <transcript>DAΓAN</transcript>
+      <definition>(mod. conv. of daγaxu, "to follow"; T. rjes su. Corresponds to S. prefix "anu" in the meanings of following, corresponding, conforming.</definition>
       <page>1167</page>
       <examples>
         <example>
           <unicode>ᠳᠠᠭᠠᠨ ᠪᠠᠭᠯᠠᠬᠤᠢ</unicode>
-          <transcript>+++ -- baγlaxui; </transcript>
-          <definition>T. rjes su dpag pa; S. anumana. Inference, conclusion. </definition>
+          <transcript>+++ -- baγlaxui;</transcript>
+          <definition>T. rjes su dpag pa; S. anumana. Inference, conclusion.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭᠠᠨ ᠪᠠᠶᠠᠰᠰᠤᠯᠴᠠᠬᠤ</unicode>
-          <transcript>+++ -- bajasulcaxu; </transcript>
-          <definition>T. rjes su yi rang ba; S. anumodana. Joyful approval (of the good deeds done by others). See caγlasi ygei. ED 32b. </definition>
+          <transcript>+++ -- bajasulcaxu;</transcript>
+          <definition>T. rjes su yi rang ba; S. anumodana. Joyful approval (of the good deeds done by others). See caγlasi ygei. ED 32b.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭᠠᠨ ᠳᠤᠷᠠᠳᠬᠤᠢ</unicode>
-          <transcript>+++ -- duradxui; </transcript>
-          <definition>T. rjes su dran pa; S anu-smrti. Mindfulness . ED 36 b. </definition>
+          <transcript>+++ -- duradxui;</transcript>
+          <definition>T. rjes su dran pa; S anu-smrti. Mindfulness . ED 36 b.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭᠠᠨ ᠦᠯᠦ ᠵᠣᠺᠢᠬᠤ</unicode>
-          <transcript>+++ -- yly zokixu; </transcript>
-          <definition>T. lugs su mi hbyung ba; S.prati-loma. Against the hair or grain, in reverse order. </definition>
+          <transcript>+++ -- yly zokixu;</transcript>
+          <definition>T. lugs su mi hbyung ba; S.prati-loma. Against the hair or grain, in reverse order.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭᠠᠨ ᠵᠣᠺᠢᠬᠤ</unicode>
-          <transcript>+++ -- zokixu; </transcript>
-          <definition>T. lugs su hbyung ba; S. anu-loma. With the hair or grain, in direct order. </definition>
+          <transcript>+++ -- zokixu;</transcript>
+          <definition>T. lugs su hbyung ba; S. anu-loma. With the hair or grain, in direct order.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠭᠠᠨ ᠵᠣᠺᠢᠯᠳᠤᠬᠤ</unicode>
-          <transcript>+++ -- zokilduxu; </transcript>
+          <transcript>+++ -- zokilduxu;</transcript>
           <definition>T. rjes su mthun pa; S. anuloma. Corresponding to, commensurate with.</definition>
         </example>
       </examples>
@@ -282,7 +282,7 @@
       <page>1058</page>
       <examples>
         <example>
-          <uighur>daγan bayasolqaqu</uighur>
+          <unicode>ᠳᠠᠭᠠᠨ ᠪᠠᠶᠠᠰᠣᠯᠬᠠᠬᠤ</unicode>
           <definition>To rejoice together. To take part in another person's joy.</definition>
         </example>
       </examples>
@@ -311,28 +311,28 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠭᠠᠬᠣ</unicode>
       <cyrillic>ДАГАХ</cyrillic>
-      <definition>I 1. 1) следовать за кем-чем-л.; сопутствовать кому-л.; сопровождать кого-л.; идти вместе с кем-чем-л., ходить следом за кем-чем-л., эскортировать; преследовать кого-л.; дагалдан дагах следовать, ходить по пятам, не отставать от кого-л.; привязываться к кому-л.; мөрий нь дагах / хойноос нь дагах следовать за кем-л. по пятам; дагаж ирэх а) прийти вместе с кем-л.; б) прийти вслед за кем-л.; дагаж одох отправляться вслед за кем-л.; дагаж явах а) сопровождать; б) не отставать от кого-л.; следовать за кем-л.; в) придерживаться; г) действовать в соответствии с ...; исполнять законы; баруун эргийг дагаж явах держаться правого берега; хүний нохой салахгүй дагав пристала чужая собака; мал дагаж нутаглах перекочёвывать со своим скотом; өвс дагах передвигаться, кочевать туда, где обильные пастбища; яс дагаж мах хууч. живая кость мясом обрастёт; дагах ард хуучир. челядь (феодала); инж дагах ард хуучир. люди, отдаваемые в качестве приданого дочери феодала; 2) шилж. следовать, исполнять, выполнять, соблюдать; придерживаться; ая дагах соблюдать приличие; ёс заншлыг дагах следовать обычаю; зан суртал дагах придерживаться обычаев; усы нь уувал ёсы нь дагадаг зүйр. в каком народе живёшь, того обычая и держись; журамлан дагах соблюдать, точно выполнять; хуулийг журамлан дагах соблюдать закон; зааврыг хатуу дагах строго следовать инструкции; зам дагах идти вдоль дороги; зөвшөөрөн дагах относиться с одобрением, одобрять; нар дагах а) поворачиваться по движению солнца; по солнцу; б) по ходу часовой стрелки; санаа дагах действовать в соответствии с чьим-л. мнением; олны санаа дагаж в соответствии с настроением масс; хичээнгүйлэн дагах ревностно, усердно исполнять что-л.; хууль дагах соблюдать законы, придерживаться законов; дагаваас зохих хуулийн зүйл пункты, (статьи) закона, подлежащие неуклонному исполнению; цагийн байдал дагах подчиняться создавшейся обстановке; действовать в соответствии со сложившимися обстоятельствами; действовать в зависимости от климатических условий; дагаж гүйцэтгэх точно исполнять, выполнять в соответствии с чем-л.; дагаж дуулах подпевать; дагаж дуурайх подражать, имитировать; стремиться быть похожим; галуу дагаж хэрээ хөлөө хөлдөөх зүйр. подражая гусю, ворона отморозила себе ноги; дагаж шийтгүүлэх выполнять в соответствии с чем-л., точно исполнять; дагаж шийтгүүлэх хууль действующий закон; 3) служить руководством в делах; дагаж мөрдөх а) возвести в принцип что-л.; б) идти по стопам чьим-л.; дагаж мөрдөх журам порядок, правила распорядка, дисциплина; дагаж мөрдөх заавар руководство; түр дагаж явах дүрэм временное положение; 4) хуучир. повиноваться, подчиняться, покоряться; алба барьж дагах подчиняться, покоряться с обязательством платить дань; бишрэн дагах уповать, верить; последовать за кем-л. идейно; сайшаан дагах сочувственно относиться; сүслэн дагах покорно следовать; үг дагах подчиняться устному приказанию, словам кого-л., следовать советам; действовать по указу кого-л.; үл дагах непокорный, не выполняющий; нарушитель (законов и т.д.); тогтоол үл дагах этгээд нарушитель постановления; дагаж орох а) входить вслед за кем-л.; б) шилж. сдаваться в плен; в) принимать гражданство, подданство; дагаж орогч перебежчик; дагаар орох-ыг үз.; 2. препроводительный; дагах бичиг препроводительная бумага. </definition>
+      <definition>I 1. 1) следовать за кем-чем-л.; сопутствовать кому-л.; сопровождать кого-л.; идти вместе с кем-чем-л., ходить следом за кем-чем-л., эскортировать; преследовать кого-л.; дагалдан дагах следовать, ходить по пятам, не отставать от кого-л.; привязываться к кому-л.; мөрий нь дагах / хойноос нь дагах следовать за кем-л. по пятам; дагаж ирэх а) прийти вместе с кем-л.; б) прийти вслед за кем-л.; дагаж одох отправляться вслед за кем-л.; дагаж явах а) сопровождать; б) не отставать от кого-л.; следовать за кем-л.; в) придерживаться; г) действовать в соответствии с ...; исполнять законы; баруун эргийг дагаж явах держаться правого берега; хүний нохой салахгүй дагав пристала чужая собака; мал дагаж нутаглах перекочёвывать со своим скотом; өвс дагах передвигаться, кочевать туда, где обильные пастбища; яс дагаж мах хууч. живая кость мясом обрастёт; дагах ард хуучир. челядь (феодала); инж дагах ард хуучир. люди, отдаваемые в качестве приданого дочери феодала; 2) шилж. следовать, исполнять, выполнять, соблюдать; придерживаться; ая дагах соблюдать приличие; ёс заншлыг дагах следовать обычаю; зан суртал дагах придерживаться обычаев; усы нь уувал ёсы нь дагадаг зүйр. в каком народе живёшь, того обычая и держись; журамлан дагах соблюдать, точно выполнять; хуулийг журамлан дагах соблюдать закон; зааврыг хатуу дагах строго следовать инструкции; зам дагах идти вдоль дороги; зөвшөөрөн дагах относиться с одобрением, одобрять; нар дагах а) поворачиваться по движению солнца; по солнцу; б) по ходу часовой стрелки; санаа дагах действовать в соответствии с чьим-л. мнением; олны санаа дагаж в соответствии с настроением масс; хичээнгүйлэн дагах ревностно, усердно исполнять что-л.; хууль дагах соблюдать законы, придерживаться законов; дагаваас зохих хуулийн зүйл пункты, (статьи) закона, подлежащие неуклонному исполнению; цагийн байдал дагах подчиняться создавшейся обстановке; действовать в соответствии со сложившимися обстоятельствами; действовать в зависимости от климатических условий; дагаж гүйцэтгэх точно исполнять, выполнять в соответствии с чем-л.; дагаж дуулах подпевать; дагаж дуурайх подражать, имитировать; стремиться быть похожим; галуу дагаж хэрээ хөлөө хөлдөөх зүйр. подражая гусю, ворона отморозила себе ноги; дагаж шийтгүүлэх выполнять в соответствии с чем-л., точно исполнять; дагаж шийтгүүлэх хууль действующий закон; 3) служить руководством в делах; дагаж мөрдөх а) возвести в принцип что-л.; б) идти по стопам чьим-л.; дагаж мөрдөх журам порядок, правила распорядка, дисциплина; дагаж мөрдөх заавар руководство; түр дагаж явах дүрэм временное положение; 4) хуучир. повиноваться, подчиняться, покоряться; алба барьж дагах подчиняться, покоряться с обязательством платить дань; бишрэн дагах уповать, верить; последовать за кем-л. идейно; сайшаан дагах сочувственно относиться; сүслэн дагах покорно следовать; үг дагах подчиняться устному приказанию, словам кого-л., следовать советам; действовать по указу кого-л.; үл дагах непокорный, не выполняющий; нарушитель (законов и т.д.); тогтоол үл дагах этгээд нарушитель постановления; дагаж орох а) входить вслед за кем-л.; б) шилж. сдаваться в плен; в) принимать гражданство, подданство; дагаж орогч перебежчик; дагаар орох-ыг үз.; 2. препроводительный; дагах бичиг препроводительная бумага.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠭᠠᠬᠣ</unicode>
       <cyrillic>ДАГАХ</cyrillic>
-      <definition>II зарим. рождаться (о животных); окотиться; тугал дагах телиться; унага дагах жеребиться. </definition>
+      <definition>II зарим. рождаться (о животных); окотиться; тугал дагах телиться; унага дагах жеребиться.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠭᠠᠬᠣ</unicode>
       <cyrillic>ДАГАГСАД</cyrillic>
-      <definition>последователи. </definition>
+      <definition>последователи.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>дагах</cyrillic>
-      <definition>1. folgen, nachfolgen (jmdm. -ыг); verfolgen (jmdm. -ын хойноос); зам ~ dem Weg folgen; миний хойноос дагаад яв! folge mir!
-2. befolgen; sich richten (nach -ыг); тушаалыг ~ sich nach dem Befehl richten
+      <definition>1. folgen, nachfolgen (jmdm. -ыг); verfolgen (jmdm. -ын хойноос); зам ~ dem Weg folgen; миний хойноос дагаад яв! folge mir!&#13;
+2. befolgen; sich richten (nach -ыг); тушаалыг ~ sich nach dem Befehl richten&#13;
 3. imitieren; дагаж дууриах imitieren; дагаж хэлэх nachsprechen (jmdm. -ыг)</definition>
       <page>88</page>
     </entry_item>

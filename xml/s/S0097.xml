@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S0097">
   <head>
     <unicode>ᠰᠠᠨᠳᠠᠯᠢ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>sandali</transcript2>
     <cyrillic>сандаль</cyrillic>
   </head>
+  <derivatives>
+    <ref>S0098</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,7 +22,7 @@
         <example>
           <unicode>ᠰᠠᠨᠳᠠᠯᠢ ᠎ᠶᠢᠨ ᠲᠦᠰᠢᠯᠭᠡ</unicode>
           <transcript>-- jin tysilge</transcript>
-          <definition> The back of a chair, back cushion of a chair</definition>
+          <definition>The back of a chair, back cushion of a chair</definition>
         </example>
       </examples>
     </entry_item>
@@ -54,7 +57,7 @@
       <page>1363</page>
       <examples>
         <example>
-          <uighur>sandali-yin bürkügül</uighur>
+          <unicode>ᠰᠠᠨᠳᠠᠯᠢ ᠎ᠶᠢᠨ ᠪᠦᠷᠺᠦᠭᠦᠯ</unicode>
           <definition>A piece of red cloth hung over a chair.</definition>
         </example>
       </examples>
@@ -70,7 +73,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠨᠳᠠᠯᠢ</unicode>
       <cyrillic>САНДАЛ</cyrillic>
-      <definition>I стул; зөөлөн сандал мягкий стул; кресло; мухар сандал табуретка; скамейка; өлгий сандал качалка; тууш сандал / вандан сандал скамейка, скамья; явган сандал пуф; сандал бүрэх обить кресло; сандал доогуур юм хийх сунуть вещи под скамейку; орж ирсэн хүнд сандал дөхүүлэв поставил стул посетителю; сандал дээр суух сидеть на стуле; сандал засах чинить стул; цаад сандлаа аваад аль дай-ка мне тот стул; сандлын бүрхүүл чехол для стула; сандлын тавцан сидение стула; сандлын тушаа перекладина между ножками стула, скамейки и т.д.; сандлын түшиг спинка стула; сандлын хөл ножка стула. </definition>
+      <definition>I стул; зөөлөн сандал мягкий стул; кресло; мухар сандал табуретка; скамейка; өлгий сандал качалка; тууш сандал / вандан сандал скамейка, скамья; явган сандал пуф; сандал бүрэх обить кресло; сандал доогуур юм хийх сунуть вещи под скамейку; орж ирсэн хүнд сандал дөхүүлэв поставил стул посетителю; сандал дээр суух сидеть на стуле; сандал засах чинить стул; цаад сандлаа аваад аль дай-ка мне тот стул; сандлын бүрхүүл чехол для стула; сандлын тавцан сидение стула; сандлын тушаа перекладина между ножками стула, скамейки и т.д.; сандлын түшиг спинка стула; сандлын хөл ножка стула.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -88,7 +91,4 @@
       <page>468</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>S0098</ref>
-  </derivatives>
 </entry>

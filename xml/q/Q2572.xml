@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2572">
   <head>
     <unicode>ᠬᠠᠵᠠᠭᠠᠢ</unicode>
@@ -19,27 +19,27 @@
         <example>
           <unicode>ᠬᠠᠵᠠᠭᠠᠢ ᠪᠤᠵᠠᠭᠠᠢ = ᠬᠠᠵᠠᠭᠠᠢ ᠮᠤᠵᠠᠭᠠᠢ</unicode>
           <transcript>-- buzaγai = -- muzaγai</transcript>
-          <definition> Awry, askew, or crooked; confused.</definition>
+          <definition>Awry, askew, or crooked; confused.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠵᠠᠭᠠᠢ ᠶᠠᠪᠤᠳᠠᠯ</unicode>
           <transcript>-- jabudal</transcript>
-          <definition> Cunning or immoral action[s].</definition>
+          <definition>Cunning or immoral action[s].</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠵᠠᠭᠠᠢ ᠎ᠶᠢ ᠵᠠᠯᠠᠬᠤ</unicode>
           <transcript>-- ji zalaxu</transcript>
-          <definition> To straighten something that is crooked or awry.</definition>
+          <definition>To straighten something that is crooked or awry.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠵᠠᠭᠠᠢ ᠺᠡᠯᠡᠺᠦ</unicode>
           <transcript>-- keleky</transcript>
-          <definition> To speak dishonestly; to mispronounce</definition>
+          <definition>To speak dishonestly; to mispronounce</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠵᠠᠭᠠᠢ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Straightforward, honest.</definition>
+          <definition>Straightforward, honest.</definition>
         </example>
       </examples>
     </entry_item>
@@ -86,7 +86,7 @@
       <page>571</page>
       <examples>
         <example>
-          <uighur>qaǰaγai-yi ǰaluqu</uighur>
+          <unicode>ᠬᠠᠵᠠᠭᠠᠢ ᠎ᠶᠢ ᠵᠠᠯᠤᠬᠤ</unicode>
           <definition>v.t. To adjust and set upright</definition>
         </example>
       </examples>
@@ -102,13 +102,13 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠵᠠᠭᠠᠢ</unicode>
       <cyrillic>ХАЗГАЙ</cyrillic>
-      <definition>1. 1) кривой, искривлённый; кособокий; кривобокий, наклонённый набок; хазгай газар наклонная местность; хазгай музгай / хазгай хузгай хорш. кривой; 2) неправильный; хазгай хэлтэй косноязычный; 3) неискренний, криводушный; 2. 1) криво, косо, боком; хазгай гишгэх ступать криво; стаптывать (обувь); хазгай гишгэхийг андахгүй шилж. знать хорошо чьи-л. проступки, ошибки и воспользоваться ими (үгчил. не допускающий ступать криво); 2) неправильно; хазгай дуудах / хазгай хэлэх произносить неправильно, говорить неправильно, с акцентом; 3. кривизна. </definition>
+      <definition>1. 1) кривой, искривлённый; кособокий; кривобокий, наклонённый набок; хазгай газар наклонная местность; хазгай музгай / хазгай хузгай хорш. кривой; 2) неправильный; хазгай хэлтэй косноязычный; 3) неискренний, криводушный; 2. 1) криво, косо, боком; хазгай гишгэх ступать криво; стаптывать (обувь); хазгай гишгэхийг андахгүй шилж. знать хорошо чьи-л. проступки, ошибки и воспользоваться ими (үгчил. не допускающий ступать криво); 2) неправильно; хазгай дуудах / хазгай хэлэх произносить неправильно, говорить неправильно, с акцентом; 3. кривизна.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хазгай</cyrillic>
-      <definition>1. schief, schräg, krumm; ~ газар Geogr Abhang m; ~ гишгэр Schuh schief treten, ablaufen
+      <definition>1. schief, schräg, krumm; ~ газар Geogr Abhang m; ~ гишгэр Schuh schief treten, ablaufen&#13;
 2. übertr ungenau, falsch; ~ хузгай хэлэх dummes Zeug od Kauderwelsch reden</definition>
       <page>284</page>
     </entry_item>

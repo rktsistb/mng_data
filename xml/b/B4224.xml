@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4224">
   <head>
     <unicode>ᠪᠥᠪᠠᠶᠢᠯᠠᠺᠥ</unicode>
@@ -76,6 +76,13 @@
       <cyrillic>бүүвээлэх</cyrillic>
       <definition>хүүхдийн бүүвэй бүүвэй гэж хөдөлгөж нойрсуулах.</definition>
       <page>120</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүүвэйлэх</cyrillic>
+      <definition>to lull, to soothe (a child) ,&#13;
+бүүвэйлэх дуу	lullaby</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

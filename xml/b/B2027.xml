@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2027">
   <head>
     <unicode>ᠪᠠᠷᠲᠠᠺᠠᠺᠥ</unicode>
@@ -76,6 +76,12 @@
       <cyrillic>бэртээх</cyrillic>
       <definition>1. бэртэхийн үйлдүүлэх хэв;2. бэртэгдэх.</definition>
       <page>123</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэртээх</cyrillic>
+      <definition>to injure</definition>
+      <page>79</page>
     </entry_item>
   </entries>
 </entry>

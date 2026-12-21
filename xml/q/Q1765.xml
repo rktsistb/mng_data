@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1765">
   <head>
     <unicode>ᠬᠠᠳᠣᠷᠭᠠᠨ</unicode>
@@ -43,7 +43,7 @@
       <page>568</page>
       <examples>
         <example>
-          <uighur>qadurγan čidgür</uighur>
+          <unicode>ᠬᠠᠳᠤᠷᠭᠠᠨ ᠴᠢᠳᠭᠦᠷ</unicode>
           <definition>A hungry devil (Buddhism).</definition>
         </example>
       </examples>
@@ -52,21 +52,21 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠳᠣᠷᠭᠠᠨ</unicode>
       <cyrillic>ХАДАРГАН</cyrillic>
-      <definition>I 1) несущий; 2) сильный (о лошади). </definition>
+      <definition>I 1) несущий; 2) сильный (о лошади).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠳᠣᠷᠭᠠᠨ</unicode>
       <cyrillic>ХАДАРГАН</cyrillic>
-      <definition>II 1. 1) рассекающий; 2) шилж. жадный, прожорливый; 3) шилж. вредный, опасный; 2. 1) большие клыки; 2) обжора. </definition>
+      <definition>II 1. 1) рассекающий; 2) шилж. жадный, прожорливый; 3) шилж. вредный, опасный; 2. 1) большие клыки; 2) обжора.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хадарган</cyrillic>
-      <definition>1. Pferd ausdauernd; ~ морь'[ин] guter Traber
-2. wütend, tobend; zerstörend, schädlich
+      <definition>1. Pferd ausdauernd; ~ морь'[ин] guter Traber&#13;
+2. wütend, tobend; zerstörend, schädlich&#13;
 3. gierig, unersättlich</definition>
       <page>282</page>
     </entry_item>

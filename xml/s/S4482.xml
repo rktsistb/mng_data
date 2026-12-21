@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S4482">
   <head>
     <unicode>ᠰᠢᠷᠠᠯᠵᠢ</unicode>
@@ -19,7 +19,7 @@
         <example>
           <unicode>ᠰᠢᠷᠠᠯᠵᠢᠨ ᠡᠮ</unicode>
           <transcript>--n em</transcript>
-          <definition> Sarsaparilla (Smilax)</definition>
+          <definition>Sarsaparilla (Smilax)</definition>
         </example>
       </examples>
     </entry_item>
@@ -50,7 +50,7 @@
       <page>1450</page>
       <examples>
         <example>
-          <uighur>siralǰin em</uighur>
+          <unicode>ᠰᠢᠷᠠᠯᠵᠢᠨ ᠡᠮ</unicode>
           <definition>n. Sarsaparilla.</definition>
         </example>
       </examples>
@@ -66,7 +66,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠷᠠᠯᠵᠢ</unicode>
       <cyrillic>ШАРИЛЖ</cyrillic>
-      <definition>ург. бурьян; полынь; морин шарилж ург. полынь горькая; өмхий шарилж ург. полынь вонючая; улаан шарилж ург. полынь красная; хамба шарилж ург. ромашка лекарственная; хар шарилж ург. полынь рутолистная; хонин шарилж ург. полынь веничная; цагаан шарилж ург. полынь белолистная; ямаан шарилж ург. полынь мелколистная; шарилж ургах покрываться бурьяном. </definition>
+      <definition>ург. бурьян; полынь; морин шарилж ург. полынь горькая; өмхий шарилж ург. полынь вонючая; улаан шарилж ург. полынь красная; хамба шарилж ург. ромашка лекарственная; хар шарилж ург. полынь рутолистная; хонин шарилж ург. полынь веничная; цагаан шарилж ург. полынь белолистная; ямаан шарилж ург. полынь мелколистная; шарилж ургах покрываться бурьяном.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

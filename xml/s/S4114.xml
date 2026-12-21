@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S4114">
   <head>
     <unicode>ᠰᠢᠮ ᠡ</unicode>
@@ -95,19 +95,19 @@
       <page>1438</page>
       <examples>
         <example>
-          <uighur>sim-a-yin ariki</uighur>
+          <unicode>ᠰᠢᠮ ᠠ ᠎ᠶᠢᠨ ᠠᠷᠢᠺᠢ</unicode>
           <definition>n. Wine made from fruit-juice.</definition>
         </example>
         <example>
-          <uighur>sim-a-yi abqu</uighur>
+          <unicode>ᠰᠢᠮ ᠠ ᠎ᠶᠢ ᠠᠪᠬᠤ</unicode>
           <definition>v.t. To press or squeeze out juice.</definition>
         </example>
         <example>
-          <uighur>sim-a dadaraqu</uighur>
+          <unicode>ᠰᠢᠮ ᠠ ᠳᠠᠳᠠᠷᠠᠬᠤ</unicode>
           <definition>To be benumbed from cold.</definition>
         </example>
         <example>
-          <uighur>sim-a šöltü</uighur>
+          <unicode>ᠰᠢᠮ ᠠ ᠱᠥᠯᠲᠦ</unicode>
           <definition>n. Saliva.</definition>
         </example>
       </examples>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y1409">
   <head>
     <unicode>ᠶᠠᠮᠪᠠᠷ</unicode>
@@ -9,6 +9,10 @@
   <see_also>
     <ref>Y1355</ref>
   </see_also>
+  <derivatives>
+    <ref>Y1417</ref>
+    <ref>Y1418</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -132,11 +136,11 @@
       <page>1154</page>
       <examples>
         <example>
-          <uighur>yambar metü</uighur>
+          <unicode>ᠶᠠᠮᠪᠠᠷ ᠮᠡᠲᠦ</unicode>
           <definition>As, just as. Even as.</definition>
         </example>
         <example>
-          <uighur>yambar ǰosu</uighur>
+          <unicode>ᠶᠠᠮᠪᠠᠷ ᠵᠣᠰᠤ</unicode>
           <definition>What does this mean?</definition>
         </example>
       </examples>
@@ -180,8 +184,4 @@
       <page>906</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>Y1417</ref>
-    <ref>Y1418</ref>
-  </derivatives>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T0926">
   <head>
     <unicode>ᠲᠠᠪ</unicode>
@@ -23,7 +23,7 @@
         <example>
           <unicode>ᠲᠠᠪ ᠲᠠᠷᠭᠤᠨ</unicode>
           <transcript>-- tarγun</transcript>
-          <definition> Very fat.</definition>
+          <definition>Very fat.</definition>
         </example>
       </examples>
     </entry_item>
@@ -39,12 +39,12 @@
         <example>
           <unicode>ᠲᠠᠪ ᠰᠠᠭᠤᠯᠭᠠᠬᠤ</unicode>
           <transcript>-- saγulγaxu</transcript>
-          <definition> To drive the nail head flush with the wood,</definition>
+          <definition>To drive the nail head flush with the wood,</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠳᠠᠭᠠᠰᠤᠨ ᠲᠠᠪ</unicode>
-          <transcript>xadaγasun -- </transcript>
-          <definition> Head of a nail.</definition>
+          <transcript>xadaγasun --</transcript>
+          <definition>Head of a nail.</definition>
         </example>
       </examples>
     </entry_item>
@@ -60,12 +60,12 @@
         <example>
           <unicode>ᠲᠠᠪ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Uncomfortable, unpleasant, disagreeable.</definition>
+          <definition>Uncomfortable, unpleasant, disagreeable.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠪ ᠦᠭᠡᠢ ᠪᠣᠯᠪᠠ</unicode>
           <transcript>-- ygei bolba</transcript>
-          <definition> It is a pity, tragedy.</definition>
+          <definition>It is a pity, tragedy.</definition>
         </example>
       </examples>
     </entry_item>
@@ -81,7 +81,7 @@
         <example>
           <unicode>ᠲᠠᠪ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <transcript>-- talbixu</transcript>
-          <definition> To grow a braid or a pigtail</definition>
+          <definition>To grow a braid or a pigtail</definition>
         </example>
       </examples>
     </entry_item>
@@ -106,7 +106,7 @@
         <example>
           <unicode>ᠲᠠᠪ ᠲᠠᠪ</unicode>
           <transcript>-- tab</transcript>
-          <definition> The sound of hammering (onomat. ).</definition>
+          <definition>The sound of hammering (onomat. ).</definition>
         </example>
       </examples>
     </entry_item>
@@ -153,7 +153,7 @@
       <page>901</page>
       <examples>
         <example>
-          <uighur>tab ügei</uighur>
+          <unicode>ᠲᠠᠪ ᠦᠭᠡᠢ</unicode>
           <definition>adj. Evil, bad, wretched. Indisposed.</definition>
         </example>
       </examples>
@@ -162,28 +162,28 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠪ</unicode>
       <cyrillic>ТАВ</cyrillic>
-      <definition>IV 1) заклёпка; металлљческая бляха; дэрний тав металлљческие бляхи на подушке; 2) головка, шляпка (гвоздя и т.п.); хадаасны тав шляпка гвоздя; шургийн тав головка винта; тав суулгах а) насаживать шляпку; б) клепать, заклёпывать; тав тавлах / тав төвх барих фланец скреплять; заклёпывать; 3) струп. </definition>
+      <definition>IV 1) заклёпка; металлљческая бляха; дэрний тав металлљческие бляхи на подушке; 2) головка, шляпка (гвоздя и т.п.); хадаасны тав шляпка гвоздя; шургийн тав головка винта; тав суулгах а) насаживать шляпку; б) клепать, заклёпывать; тав тавлах / тав төвх барих фланец скреплять; заклёпывать; 3) струп.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠪ</unicode>
       <cyrillic>ТАВ</cyrillic>
-      <definition>V 1) волосы на макушке, которые оставляют для отращивания косы; 2) хохол, чуб; оселедец; тав гэзэг чуб, отращиваемая коса (у мужчин); тав гэзэг тавих а) отращивать чуб; оставлять пучок волос на затылке для косы, а кругом выбрить (о мужчинах). </definition>
+      <definition>V 1) волосы на макушке, которые оставляют для отращивания косы; 2) хохол, чуб; оселедец; тав гэзэг чуб, отращиваемая коса (у мужчин); тав гэзэг тавих а) отращивать чуб; оставлять пучок волос на затылке для косы, а кругом выбрить (о мужчинах).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠪ</unicode>
       <cyrillic>ТАВ</cyrillic>
-      <definition>VI авиа.дуур. хлоп!, бац!, тап!, трах! (выражает хлопанье дверей); тав гэх / тав хийх а) захлопываться; б) издавать шум треска; лопаться, срываться; в) подойтљ, быть впору; хаалга тав хийв дверь захлопнулась; тав хийтэл как раз, точно. </definition>
+      <definition>VI авиа.дуур. хлоп!, бац!, тап!, трах! (выражает хлопанье дверей); тав гэх / тав хийх а) захлопываться; б) издавать шум треска; лопаться, срываться; в) подойтљ, быть впору; хаалга тав хийв дверь захлопнулась; тав хийтэл как раз, точно.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠪ</unicode>
       <cyrillic>ТАВ</cyrillic>
-      <definition>VII: яв тав хорш. умело, добротно, точно. </definition>
+      <definition>VII: яв тав хорш. умело, добротно, точно.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

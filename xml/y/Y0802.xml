@@ -6,6 +6,9 @@
     <transcript2>yabsarcilago</transcript2>
     <cyrillic>завсарчлах</cyrillic>
   </head>
+  <related_to>
+    <ref>Y0782</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -26,10 +29,10 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠵᠠᠪᠰᠠᠷᠴᠢᠯᠠᠬᠤ</unicode>
-      <definition>1 s'informer exactement, demander scrupuleusement, chercher à savoir: 
-
-2 accorder un délassement: 
-
+      <definition>1 s'informer exactement, demander scrupuleusement, chercher à savoir: &#13;
+&#13;
+2 accorder un délassement: &#13;
+&#13;
 3 condescendre</definition>
       <page>2266</page>
       <examples>
@@ -54,7 +57,7 @@
       <page>1178</page>
       <examples>
         <example>
-          <uighur>ǰabsarčilan asaγuqu</uighur>
+          <unicode>ᠵᠠᠪᠰᠠᠷᠴᠢᠯᠠᠨ ᠠᠰᠠᠭᠤᠬᠤ</unicode>
           <definition>To question. To crossexamine</definition>
         </example>
       </examples>
@@ -83,7 +86,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>завсарчлах</cyrillic>
-      <definition>1. Arbeit auf eine Pause aus sein
+      <definition>1. Arbeit auf eine Pause aus sein&#13;
 2. differenzieren; нэгийг дотонолон нeгoeg гадуурхан ~ einen bevorzugen und den anderen benachteiligen</definition>
       <page>114</page>
     </entry_item>
@@ -95,4 +98,4 @@
       <page>256</page>
     </entry_item>
   </entries>
-<related_to><ref>Y0782</ref></related_to></entry>
+</entry>

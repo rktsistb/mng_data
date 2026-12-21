@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4770">
   <head>
     <unicode>ᠪᠥᠺᠥᠢ</unicode>
@@ -19,27 +19,27 @@
         <example>
           <unicode>ᠪᠥᠺᠥᠢ ᠴᠢᠳᠠᠯ</unicode>
           <transcript>-- cidal</transcript>
-          <definition> All power, might or ability.</definition>
+          <definition>All power, might or ability.</definition>
         </example>
         <example>
           <unicode>ᠪᠣᠯᠪᠣᠰᠤᠷᠠᠢ ᠪᠥᠺᠥᠢ ᠺᠦᠮᠦᠨ</unicode>
           <transcript>bolbosurai -- kymyn</transcript>
-          <definition> Educated person.</definition>
+          <definition>Educated person.</definition>
         </example>
         <example>
           <unicode>ᠪᠤᠢ ᠪᠥᠺᠥᠢ</unicode>
           <transcript>bui --</transcript>
-          <definition> All that there is .</definition>
+          <definition>All that there is .</definition>
         </example>
         <example>
           <unicode>ᠣᠷᠴᠢᠮ ᠪᠥᠺᠥᠢ</unicode>
           <transcript>orcim --</transcript>
-          <definition> Nearby.</definition>
+          <definition>Nearby.</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠯᠠᠭᠤ ᠪᠥᠺᠥᠢ ᠦᠶᠡᠰ</unicode>
           <transcript>zalaγuu -- yjes</transcript>
-          <definition> When one is young; in one's youth,</definition>
+          <definition>When one is young; in one's youth,</definition>
         </example>
       </examples>
     </entry_item>
@@ -67,7 +67,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>бүхий</cyrillic>
-      <definition>1. habend; verfügend (über etw. -θ); боловсрол ~ хүн ein Mensch mit Bildung
+      <definition>1. habend; verfügend (über etw. -θ); боловсрол ~ хүн ein Mensch mit Bildung&#13;
 2. alle, ganz; ~ чадлаараа mit aller Kraft</definition>
       <page>67</page>
     </entry_item>
@@ -77,6 +77,27 @@
       <cyrillic>бүхий</cyrillic>
       <definition>1. байгаа; энд оршин бүхий амьтан; хадгалагдсан бүхий хөрөнгө;2. хамаг; хатан зориг бүхий чадлаараа хайрт монгол орноо мандуулъя; буй бүхий юмаа гаргав.</definition>
       <page>120</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүхий</cyrillic>
+      <definition>1. which is, which has, &#13;
+зэвсэг бүхий armed, &#13;
+өгүүлэгдэн үнэ бүхий valuable, &#13;
+хамжлага бүхий тайж a taij with serfs &#13;
+2. all, whole, &#13;
+буй бүхий all, all there is,&#13;
+&#13;
+бүхий л жилийн турш	all the year round, the whole year&#13;
+бүхий л төрлийн	of all types,&#13;
+бүхий үед	in the period under discussion,</definition>
+      <page>77</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүхүй</cyrillic>
+      <definition>(see бүхий)</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

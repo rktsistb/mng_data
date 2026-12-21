@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3769">
   <head>
     <unicode>ᠬᠣᠣᠪᠢ</unicode>
@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠬᠣᠣᠪᠢ ᠨᠡᠶᠢᠯᠡᠺᠦ</unicode>
           <transcript>-- neileky</transcript>
-          <definition> To hold a conference or a council; to decide, vote unanimously.</definition>
+          <definition>To hold a conference or a council; to decide, vote unanimously.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠣᠪᠢ ᠦᠢᠯᠡᠳᠺᠦ</unicode>
           <transcript>-- yiledky</transcript>
-          <definition> To hold a conference.</definition>
+          <definition>To hold a conference.</definition>
         </example>
       </examples>
     </entry_item>
@@ -39,13 +39,13 @@
       <examples>
         <example>
           <unicode>ᠬᠣᠣᠪᠢ ᠎ᠶᠢᠨ ᠰᠠᠶᠢᠳ</unicode>
-          <transcript>-- jin said </transcript>
+          <transcript>-- jin said</transcript>
           <definition>Councilor of state</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠣᠪᠢ ᠨᠡᠶᠢᠯᠡᠺᠦ</unicode>
           <transcript>-- neileky</transcript>
-          <definition> To confer, decide at a conference</definition>
+          <definition>To confer, decide at a conference</definition>
         </example>
       </examples>
     </entry_item>
@@ -88,7 +88,7 @@
       <page>628</page>
       <examples>
         <example>
-          <uighur>qoubi neyilekü</uighur>
+          <unicode>ᠬᠣᠤᠪᠢ ᠨᠡᠶᠢᠯᠡᠺᠦ</unicode>
           <definition>To discuss. To meet and negotiate a matter. To make a resolution or decision.</definition>
         </example>
       </examples>
@@ -104,7 +104,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠣᠪᠢ</unicode>
       <cyrillic>ХУУВЬ</cyrillic>
-      <definition>хуучир. совет, совещание; хуувь нийлэх совещаться, выносить общее решение; хуувийн сайд советник, министр; министр без портфеля; дөрвөн аймгаас монгол, манж хуувийн сайдыг гоцоход (хамгаалахад) хорь хорин цэрэг суулгав каждый из четырёх монгольских аймаков назначает по двадцать солдат для охраны маньчжурского и монгольского советника. </definition>
+      <definition>хуучир. совет, совещание; хуувь нийлэх совещаться, выносить общее решение; хуувийн сайд советник, министр; министр без портфеля; дөрвөн аймгаас монгол, манж хуувийн сайдыг гоцоход (хамгаалахад) хорь хорин цэрэг суулгав каждый из четырёх монгольских аймаков назначает по двадцать солдат для охраны маньчжурского и монгольского советника.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

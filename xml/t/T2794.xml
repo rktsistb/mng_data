@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T2794">
   <head>
     <unicode>ᠲᠠᠷᠬᠠᠭᠠᠬᠣ</unicode>
@@ -6,12 +6,12 @@
     <transcript2>dargagago</transcript2>
     <cyrillic>тархаах</cyrillic>
   </head>
-  <derivatives>
-    <ref>T2795</ref>
-  </derivatives>
   <see_also>
     <ref>T2600</ref>
   </see_also>
+  <derivatives>
+    <ref>T2795</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,37 +25,37 @@
         <example>
           <unicode>ᠲᠠᠷᠬᠠᠭᠠᠬᠣ ᠪᠢᠴᠢᠭ</unicode>
           <transcript>--xu bicig</transcript>
-          <definition> Circular (communication).</definition>
+          <definition>Circular (communication).</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠷᠬᠠᠭᠠᠵᠤ ᠬᠠᠶᠠᠬᠤ</unicode>
           <transcript>--zu xajaxu</transcript>
-          <definition> To scatter, throw about.</definition>
+          <definition>To scatter, throw about.</definition>
         </example>
         <example>
           <unicode>ᠳᠡᠯᠭᠡᠷᠡᠭᠦᠯᠦᠨ ᠲᠠᠷᠬᠠᠭᠠᠬᠣ</unicode>
           <transcript>delgeregylyn --xu</transcript>
-          <definition> To spread or disseminate (as idea)</definition>
+          <definition>To spread or disseminate (as idea)</definition>
         </example>
         <example>
           <unicode>... ᠡᠴᠡ ᠲᠠᠷᠬᠠᠭᠠᠮᠤᠢ</unicode>
-          <transcript> . . ece --mui. </transcript>
+          <transcript>. . ece --mui.</transcript>
           <definition>Is/are distributed by . . .</definition>
         </example>
         <example>
           <unicode>ᠦᠭᠡ ᠴᠤᠤᠷᠬᠠᠯ ᠢ ᠲᠠᠷᠬᠠᠭᠠᠬᠣ</unicode>
           <transcript>yge cuurxal i --xu</transcript>
-          <definition> To spread rumors.</definition>
+          <definition>To spread rumors.</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠷᠯᠢᠭ ᠲᠠᠷᠬᠠᠭᠠᠬᠣ</unicode>
           <transcript>zarliγ --xu</transcript>
-          <definition> To issue an edict.</definition>
+          <definition>To issue an edict.</definition>
         </example>
         <example>
           <unicode>ᠵᠡᠭᠡᠯ ᠡᠯᠭᠡ ᠎ᠶᠢ ᠲᠠᠷᠬᠠᠭᠠᠬᠣ</unicode>
           <transcript>zegel elge ji --xu</transcript>
-          <definition> To float a loan.</definition>
+          <definition>To float a loan.</definition>
         </example>
       </examples>
     </entry_item>
@@ -98,7 +98,7 @@
       <page>924</page>
       <examples>
         <example>
-          <uighur>tarqaγaqu ǰarliq</uighur>
+          <unicode>ᠲᠠᠷᠬᠠᠭᠠᠬᠤ ᠵᠠᠷᠯᠢᠬ</unicode>
           <definition>n. A proclamation.</definition>
         </example>
       </examples>

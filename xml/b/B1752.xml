@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1752">
   <head>
     <unicode>ᠪᠠᠯᠠᠵᠢᠺᠥᠯᠺᠥ</unicode>
@@ -30,6 +30,12 @@
       <cyrillic>бэлжүүлэх</cyrillic>
       <definition>бэлжихийн үйлдүүлэх хэв.</definition>
       <page>121</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэлжүүлэх</cyrillic>
+      <definition>to enrich</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

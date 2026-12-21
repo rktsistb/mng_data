@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4336">
   <head>
     <unicode>ᠪᠥᠲᠥᠺᠠᠺᠳᠠᠺᠥᠨ</unicode>
@@ -33,6 +33,14 @@
       <cyrillic>бүтээгдэхүүн</cyrillic>
       <definition>бүтээсэн юм; үйлдвэрийн бүтээгдэхүүн; бүтээгдэхүүний өөрийн өртгийг хямдруулах.</definition>
       <page>119</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүтээгдэхүүн</cyrillic>
+      <definition>1. output &#13;
+2. product, &#13;
+эцсийн бүтээгдэхүүн end-product</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

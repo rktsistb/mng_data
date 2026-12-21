@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S3968">
   <head>
     <unicode>ᠰᠢᠯᠭᠠᠷᠠᠬᠣ</unicode>
@@ -23,13 +23,13 @@
       <examples>
         <example>
           <unicode>ᠰᠢᠯᠭᠠᠷᠠᠭᠰᠠᠨ</unicode>
-          <transcript>--γsan </transcript>
+          <transcript>--γsan</transcript>
           <definition>Singled out, excellent</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠯᠭᠠᠷᠠᠨ ᠭᠠᠷᠬᠤ</unicode>
           <transcript>--n γarxu</transcript>
-          <definition> To excel, be outstanding</definition>
+          <definition>To excel, be outstanding</definition>
         </example>
       </examples>
     </entry_item>
@@ -53,11 +53,11 @@
       <page>1445</page>
       <examples>
         <example>
-          <uighur>silγaraqu abqu</uighur>
+          <unicode>ᠰᠢᠯᠭᠠᠷᠠᠬᠤ ᠠᠪᠬᠤ</unicode>
           <definition>To choose the best.</definition>
         </example>
         <example>
-          <uighur>silγaraqu γarqu</uighur>
+          <unicode>ᠰᠢᠯᠭᠠᠷᠠᠬᠤ ᠭᠠᠷᠬᠤ</unicode>
           <definition>To get through an examination.</definition>
         </example>
       </examples>
@@ -73,7 +73,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠭᠠᠷᠠᠬᠣ</unicode>
       <cyrillic>ШАЛГАРАХ</cyrillic>
-      <definition>1) отличаться, выдаваться вперёд, выделяться среди других; выдвигаться, дифференцироваться; бусдаасаа шалгарах выделяться среди других; тулалдаанд шалгарах отличаться в бою; тэмцээнд шалгарах отличаться в состязаниях; шалгаран гарах выдвинуться, отличиться; олон түмний дундаас шалгаран гарсан выдвинувшийся, вышедший из трудовой массы; шалгарсан баатар выдающийся герой; испытанный герой; шалгарсан удирдагч признанный руководитель; шалгарсан цэрэг отборное войско; шалгарсан эрдэмтэн выдающийся учёный; 2) быть испытанным, проверенным. </definition>
+      <definition>1) отличаться, выдаваться вперёд, выделяться среди других; выдвигаться, дифференцироваться; бусдаасаа шалгарах выделяться среди других; тулалдаанд шалгарах отличаться в бою; тэмцээнд шалгарах отличаться в состязаниях; шалгаран гарах выдвинуться, отличиться; олон түмний дундаас шалгаран гарсан выдвинувшийся, вышедший из трудовой массы; шалгарсан баатар выдающийся герой; испытанный герой; шалгарсан удирдагч признанный руководитель; шалгарсан цэрэг отборное войско; шалгарсан эрдэмтэн выдающийся учёный; 2) быть испытанным, проверенным.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

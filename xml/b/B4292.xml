@@ -5,9 +5,11 @@
     <transcript>bütegekü</transcript>
     <transcript2>bödegegö</transcript2>
     <cyrillic>бүтээх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>X0462</ref>
-  </derivatives><see_also>
+  </derivatives>
+  <see_also>
     <ref>B4334</ref>
   </see_also>
   <entries>
@@ -79,6 +81,13 @@
       <cyrillic>бүтээх /3</cyrillic>
       <definition>〔动〕盖上，蒙上，遮盖，遮掩：аргалаа ~ийг бод 想办法把牛藥盖上.</definition>
       <page>238</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүтээх /1</cyrillic>
+      <definition>1. (бүтээж далдлах) to cover &#13;
+2. to suffocate, to smother</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

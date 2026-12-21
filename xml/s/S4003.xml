@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S4003">
   <head>
     <unicode>ᠰᠢᠯᠲᠠᠬ</unicode>
@@ -18,8 +18,8 @@
       <examples>
         <example>
           <unicode>ᠰᠢᠯᠲᠠᠬ ᠡᠷᠢᠺᠦ</unicode>
-          <transcript>-- eriky </transcript>
-          <definition> To seek a pretext</definition>
+          <transcript>-- eriky</transcript>
+          <definition>To seek a pretext</definition>
         </example>
       </examples>
     </entry_item>
@@ -50,7 +50,7 @@
       <page>1446</page>
       <examples>
         <example>
-          <uighur>sildaq erikü</uighur>
+          <unicode>ᠰᠢᠯᠳᠠᠬ ᠡᠷᠢᠺᠦ</unicode>
           <definition>To look for faults. To seek for pretexts.</definition>
         </example>
       </examples>
@@ -59,14 +59,14 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠲᠠᠬ</unicode>
       <cyrillic>ШАЛТАГ</cyrillic>
-      <definition>I повод; предлог; отговорка, увёртка, мотив, причина; учир шалтаг причины, обстоятельства, мотивы, доводы; хоосон шалтаг пустая отговорка; ямар шалтгаар? по какому поводу?, под каким предлогом?; шалтаг болох служить поводом; шалтаг гаргах, шалтаг олох, шалтаг болгох отговариваться, найти повод; ямар нэг юманд шалтаг олгох дать повод к чему-л.; шалтаг заах отговариваться, пускаться на уловки; шалтаг хийх отговариваться; симулировать; шалтаг эрэх искать повод, искать причину; придираться. </definition>
+      <definition>I повод; предлог; отговорка, увёртка, мотив, причина; учир шалтаг причины, обстоятельства, мотивы, доводы; хоосон шалтаг пустая отговорка; ямар шалтгаар? по какому поводу?, под каким предлогом?; шалтаг болох служить поводом; шалтаг гаргах, шалтаг олох, шалтаг болгох отговариваться, найти повод; ямар нэг юманд шалтаг олгох дать повод к чему-л.; шалтаг заах отговариваться, пускаться на уловки; шалтаг хийх отговариваться; симулировать; шалтаг эрэх искать повод, искать причину; придираться.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠲᠠᠬ</unicode>
       <cyrillic>ШАЛТАГ</cyrillic>
-      <definition>II шалтгаа-г үз. </definition>
+      <definition>II шалтгаа-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

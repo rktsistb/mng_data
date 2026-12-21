@@ -9,6 +9,12 @@
   <see_also>
     <ref>S3777</ref>
   </see_also>
+  <derivatives>
+    <ref>S3779</ref>
+    <ref>S3780</ref>
+    <ref>S3781</ref>
+    <ref>S3785</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -205,35 +211,35 @@
       <page>1461</page>
       <examples>
         <example>
-          <uighur>sidun-u büil-e</uighur>
+          <unicode>ᠰᠢᠳᠤᠨ ᠤ ᠪᠦᠢᠯ ᠡ</unicode>
           <definition>n. The gums between the teeth.</definition>
         </example>
         <example>
-          <uighur>sidun-u ǰabsar</uighur>
+          <unicode>ᠰᠢᠳᠤᠨ ᠤ ᠵᠠᠪᠰᠠᠷ</unicode>
           <definition>n. Spaces between teeth.</definition>
         </example>
         <example>
-          <uighur>sidun-u Sikičilegür</uighur>
+          <unicode>ᠰᠢᠳᠤᠨ ᠤ ᠱᠢᠺᠢᠴᠢᠯᠡᠭᠦᠷ</unicode>
           <definition>n. A tooth-pick.</definition>
         </example>
         <example>
-          <uighur>sidu qabiraqu</uighur>
+          <unicode>ᠰᠢᠳᠤ ᠬᠠᠪᠢᠷᠠᠬᠤ</unicode>
           <definition>To gnash, to grind with the teeth.</definition>
         </example>
         <example>
-          <uighur>sidu qabčikinaqu</uighur>
+          <unicode>ᠰᠢᠳᠤ ᠬᠠᠪᠴᠢᠺᠢᠨᠠᠬᠤ</unicode>
           <definition>v.i. To chatter with the teeth because of cold or anxiety.</definition>
         </example>
         <example>
-          <uighur>sidu ǰaγuqu</uighur>
+          <unicode>ᠰᠢᠳᠤ ᠵᠠᠭᠤᠬᠤ</unicode>
           <definition>To bite the teeth together or show the teeth in wrath or madness.</definition>
         </example>
         <example>
-          <uighur>sidu ǰaγuraqu</uighur>
+          <unicode>ᠰᠢᠳᠤ ᠵᠠᠭᠤᠷᠠᠬᠤ</unicode>
           <definition>To bite the teeth together.</definition>
         </example>
         <example>
-          <uighur>sidu sikičilekü</uighur>
+          <unicode>ᠰᠢᠳᠤ ᠰᠢᠺᠢᠴᠢᠯᠡᠺᠦ</unicode>
           <definition>To pick one's teeth.</definition>
         </example>
       </examples>
@@ -268,4 +274,4 @@
       <page>393</page>
     </entry_item>
   </entries>
-<derivatives><ref>S3779</ref><ref>S3780</ref><ref>S3781</ref><ref>S3785</ref></derivatives></entry>
+</entry>

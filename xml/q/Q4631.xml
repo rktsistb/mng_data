@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4631">
   <head>
     <unicode>ᠬᠣᠪᠠᠬᠠᠢ</unicode>
@@ -19,27 +19,27 @@
         <example>
           <unicode>ᠬᠣᠪᠠᠬᠠᠢ ᠠᠭᠤᠯᠠ</unicode>
           <transcript>-- aγula</transcript>
-          <definition> Bare mountain, mountain without vegetation</definition>
+          <definition>Bare mountain, mountain without vegetation</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠪᠠᠬᠠᠢ ᠪᠡᠶ᠎ᠡ</unicode>
           <transcript>-- bej-e</transcript>
-          <definition> Emaciated body.</definition>
+          <definition>Emaciated body.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠪᠠᠬᠠᠢ ᠴᠠᠭᠠᠨ</unicode>
           <transcript>-- caγan</transcript>
-          <definition> Dried and pale.</definition>
+          <definition>Dried and pale.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠪᠠᠬᠠᠢ ᠴᠠᠭᠠᠨ ᠶᠠᠰᠤ</unicode>
           <transcript>-- caγan jasu</transcript>
-          <definition> Dry, bleached bones</definition>
+          <definition>Dry, bleached bones</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠪᠠᠬᠠᠢ ᠮᠣᠳᠤ</unicode>
           <transcript>-- modu</transcript>
-          <definition> Dry tree.</definition>
+          <definition>Dry tree.</definition>
         </example>
       </examples>
     </entry_item>
@@ -82,11 +82,11 @@
       <page>637</page>
       <examples>
         <example>
-          <uighur>qubaqai aγula</uighur>
+          <unicode>ᠬᠤᠪᠠᠬᠠᠢ ᠠᠭᠤᠯᠠ</unicode>
           <definition>A bare barren mountain without vegetation.</definition>
         </example>
         <example>
-          <uighur>qubaqai modu</uighur>
+          <unicode>ᠬᠤᠪᠠᠬᠠᠢ ᠮᠣᠳᠤ</unicode>
           <definition>A withered tree.</definition>
         </example>
       </examples>
@@ -102,13 +102,13 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠪᠠᠬᠠᠢ</unicode>
       <cyrillic>ХУВХАЙ</cyrillic>
-      <definition>1) засохший, высохший; хувхай мод засохшее дерево; хувхай өвс засохшая трава; 2) побелевший и увядший на воздухе; хувхай цагаан шилж. мертвенно-бледный; хувхай цайх быть мертвенно-бледным; резко бледнеть; хувхай яс кость, побелевшая от времени, высохшая на солнце и ветру; высохшие кости; голые кости (лежащие под палящим солнцем); 3) шилж.,жигш. голый, скудный растительностью; хувхай дов голый бугор; хувхай толгой череп, голый череп; хувхай уул голая гора, лишённая растительности; хувхай хоосон пустой, пустынный; хувхай хуудам угрюмый; 4) яриа.,үл.ойш. каналья. </definition>
+      <definition>1) засохший, высохший; хувхай мод засохшее дерево; хувхай өвс засохшая трава; 2) побелевший и увядший на воздухе; хувхай цагаан шилж. мертвенно-бледный; хувхай цайх быть мертвенно-бледным; резко бледнеть; хувхай яс кость, побелевшая от времени, высохшая на солнце и ветру; высохшие кости; голые кости (лежащие под палящим солнцем); 3) шилж.,жигш. голый, скудный растительностью; хувхай дов голый бугор; хувхай толгой череп, голый череп; хувхай уул голая гора, лишённая растительности; хувхай хоосон пустой, пустынный; хувхай хуудам угрюмый; 4) яриа.,үл.ойш. каналья.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хувхай</cyrillic>
-      <definition>1. durch Luft und Sonne ausgeblichen, bleich; morsch, verdorrt, vertrocknet; ~ мод[он] morscher Baum; ~ цагаан übertr totenbleich; ~ яс[ан] ausgebleichter Knochen
+      <definition>1. durch Luft und Sonne ausgeblichen, bleich; morsch, verdorrt, vertrocknet; ~ мод[он] morscher Baum; ~ цагаан übertr totenbleich; ~ яс[ан] ausgebleichter Knochen&#13;
 2. übertr ärmlich; Gegend öde, kahl; ~ газар öde Gegend; ~ мод барих idiom am Hungertuche nagen</definition>
       <page>324</page>
     </entry_item>

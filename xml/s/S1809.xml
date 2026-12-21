@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S1809">
   <head>
     <unicode>ᠰᠠᠷᠪᠠᠶᠢᠬᠣ</unicode>
@@ -22,12 +22,12 @@
         <example>
           <unicode>ᠰᠠᠷᠪᠠᠶᠢᠲᠠᠯᠠ ᠤᠨᠠᠬᠤ</unicode>
           <transcript>--tala unaxu</transcript>
-          <definition> To fall sprawling.</definition>
+          <definition>To fall sprawling.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠷᠪᠠᠶᠢᠵᠤ ᠺᠡᠪᠲᠡᠺᠦ</unicode>
           <transcript>--zu kebteky</transcript>
-          <definition> To lounge, sprawl, spread the limbs carelessly in a recumbent position.</definition>
+          <definition>To lounge, sprawl, spread the limbs carelessly in a recumbent position.</definition>
         </example>
       </examples>
     </entry_item>
@@ -62,17 +62,14 @@
       <page>1387</page>
       <examples>
         <example>
-          <uighur>sarbayin kebdekü</uighur>
+          <unicode>ᠰᠠᠷᠪᠠᠶᠢᠨ ᠺᠡᠪᠳᠡᠺᠦ</unicode>
           <definition>To lie on the back with straddling legs and outstretched arms.</definition>
         </example>
+        <example>
+          <unicode>ᠰᠠᠷᠪᠠᠶᠢᠳᠠᠯ ᠠ ᠣᠨᠤᠬᠤ</unicode>
+          <definition>To fall backwards.</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠰᠠᠷᠪᠠᠶᠢᠬᠣ</unicode>
-      <uighur>sarbayidal-a onuqu</uighur>
-      <definition>To fall backwards.</definition>
-      <page>1387</page>
     </entry_item>
     <entry_item>
       <dico>Chinese</dico>
@@ -85,20 +82,20 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠷᠪᠠᠶᠢᠬᠣ</unicode>
       <cyrillic>САРВАЙХ</cyrillic>
-      <definition>1) протягиваться; растопыриваться; раскидываться (о ветвях); разметаться (руками, ногами); салаалан сарвайх разветвляться; урагш сарвайх вперёд протянуть руки; сарвайгаад гар хүрэхгүй, жийгээд хөл хүрэхгүй зүйр., үгчил. сколько ни тянись, нельзя достать ни руками, ни ногами; сарвайн сэрвэх мелькать, маячить; сарвайн ургах расти раскидисто, топорщась, торча во все стороны; сарвайн хэвтэх лежать разметавшись; сарвайтал унах падать, раскинув руки и ноги; 2) шилж. напрягаться, прилагать усилие; усердно заниматься, стараться; 3) затекать, неметь (о руках); гар сарвайх а) неметь (от напряжения); б) шилж. подать руку помощи; в) шилж. поднять руку на кого-что-л.; миний гар сарвайчихлаа у меня немеют руки (от напряжения); бичсээр байтал гар сарвайчихлаа шүү пишу, пишу и рука ослабла; 4) размахивать руками, замахнуться рукой; 5) торчать, растрепаться (о волосах). </definition>
+      <definition>1) протягиваться; растопыриваться; раскидываться (о ветвях); разметаться (руками, ногами); салаалан сарвайх разветвляться; урагш сарвайх вперёд протянуть руки; сарвайгаад гар хүрэхгүй, жийгээд хөл хүрэхгүй зүйр., үгчил. сколько ни тянись, нельзя достать ни руками, ни ногами; сарвайн сэрвэх мелькать, маячить; сарвайн ургах расти раскидисто, топорщась, торча во все стороны; сарвайн хэвтэх лежать разметавшись; сарвайтал унах падать, раскинув руки и ноги; 2) шилж. напрягаться, прилагать усилие; усердно заниматься, стараться; 3) затекать, неметь (о руках); гар сарвайх а) неметь (от напряжения); б) шилж. подать руку помощи; в) шилж. поднять руку на кого-что-л.; миний гар сарвайчихлаа у меня немеют руки (от напряжения); бичсээр байтал гар сарвайчихлаа шүү пишу, пишу и рука ослабла; 4) размахивать руками, замахнуться рукой; 5) торчать, растрепаться (о волосах).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠷᠪᠠᠶᠢᠬᠣ</unicode>
       <cyrillic>САРВАЙСАН</cyrillic>
-      <definition>распростёртый; сарвайсан хумс торчащие ногти; выпущенные когти. </definition>
+      <definition>распростёртый; сарвайсан хумс торчащие ногти; выпущенные когти.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>сарвайх</cyrillic>
-      <definition>1. sich spreizen od ausstrecken; сарвайж үнах mit ausgestreckten Armen und Beinen [hin]fallen
+      <definition>1. sich spreizen od ausstrecken; сарвайж үнах mit ausgestreckten Armen und Beinen [hin]fallen&#13;
 2. vor Anstrengung gefühllos werden, absterben; гар сарвайсан die Hände sind gefühllos geworden</definition>
       <page>196</page>
     </entry_item>

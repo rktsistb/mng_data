@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1789">
   <head>
     <unicode>ᠪᠠᠯᠴᠠᠷᠠᠥ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бэлцрүү</cyrillic>
       <definition>цэврүү, булцруу.</definition>
       <page>122</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэлцрүү</cyrillic>
+      <definition>vesicle, small blister</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

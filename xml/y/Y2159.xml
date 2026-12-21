@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2159">
   <head>
-    <unicode>ᠶᠡᠺᠡᠲᠺᠦ</unicode>
+    <unicode>ᠶᠡᠺᠡᠳᠺᠦ</unicode>
     <transcript>yeketkü</transcript>
     <transcript2>yegedgö</transcript2>
     <cyrillic>ихтэх</cyrillic>
@@ -23,20 +23,21 @@
       <page>2318</page>
       <examples>
         <example>
-          <unicode>ᠶᠡᠺᠡᠲᠭᠡᠨ ᠥᠭᠦᠯᠡᠺᠦ</unicode>
+          <unicode>ᠶᠡᠺᠡᠳᠭᠡᠨ ᠥᠭᠦᠯᠡᠺᠦ</unicode>
           <definition>parler avec exagération</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
+      <unicode>ᠶᠡᠺᠡᠳᠺᠦ</unicode>
       <uighur>yekedkü</uighur>
       <definition>grösser seyn oder werden</definition>
       <page>290</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>yekedkü</uighur>
+      <unicode>ᠶᠡᠺᠡᠳᠺᠦ</unicode>
       <definition>v.i. To extend. To grow or become big.</definition>
       <page>1163</page>
     </entry_item>

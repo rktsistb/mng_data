@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4330">
   <head>
     <unicode>ᠪᠥᠲᠥᠺᠠᠮᠵᠢ</unicode>
@@ -56,6 +56,14 @@
       <cyrillic>бүтээмж</cyrillic>
       <definition>бүтэж байгаа явц; ажлын бүтээмж сайн байна.</definition>
       <page>119</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүтээмж</cyrillic>
+      <definition>1. productivity, &#13;
+хөдөлмөрийн бүтээмж labour-productivity &#13;
+2. capacity (machine, pump, etc.)</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

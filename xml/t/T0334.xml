@@ -5,9 +5,9 @@
     <transcript>taqa</transcript>
     <transcript2>daga</transcript2>
     <cyrillic>тах</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>T0657</ref>
-  
     <ref>T0333</ref>
   </see_also>
   <entries>
@@ -23,17 +23,17 @@
         <example>
           <unicode>ᠲᠠᠬ᠎ᠠ ᠎ᠶᠢᠨ ᠲᠤᠯᠭ᠎ᠠ</unicode>
           <transcript>-- jin tulγ-a</transcript>
-          <definition> Calk of a horseshoe.</definition>
+          <definition>Calk of a horseshoe.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠬ᠎ᠠ ᠎ᠶᠢᠨ ᠬᠠᠳᠠᠰᠤᠨ</unicode>
           <transcript>-- jin xadasun</transcript>
-          <definition> Horseshoe nail.</definition>
+          <definition>Horseshoe nail.</definition>
         </example>
         <example>
           <unicode>ᠭᠤᠲᠤᠯ ᠤᠨ ᠲᠠᠬ᠎ᠠ</unicode>
-          <transcript>γutul un -— </transcript>
-          <definition> Metal plates on the soles of boots.</definition>
+          <transcript>γutul un -—</transcript>
+          <definition>Metal plates on the soles of boots.</definition>
         </example>
       </examples>
     </entry_item>
@@ -70,13 +70,12 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠲᠠᠬᠠ</unicode>
-      <uighur>daq-a</uighur>
+      <unicode>ᠳᠠᠬ ᠠ</unicode>
       <definition>n. A horse-shoe. The iron-mountings on shoes and boots.</definition>
       <page>903</page>
       <examples>
         <example>
-          <uighur>daq-a bolqu</uighur>
+          <unicode>ᠳᠠᠬ ᠠ ᠪᠣᠯᠬᠤ</unicode>
           <definition>To become silent unable to answer.</definition>
         </example>
       </examples>
@@ -85,21 +84,21 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠬᠠ</unicode>
       <cyrillic>ТАХ</cyrillic>
-      <definition>I 1) подкова; 2) подмётка; цовт тах подбљвка на каблуках обуви; “кошки” для лазания по горам. </definition>
+      <definition>I 1) подкова; 2) подмётка; цовт тах подбљвка на каблуках обуви; “кошки” для лазания по горам.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠬᠠ</unicode>
       <cyrillic>ТАХ</cyrillic>
-      <definition>II загас. елец; лещ. </definition>
+      <definition>II загас. елец; лещ.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠬᠠ</unicode>
       <cyrillic>ТАХГҮЙ</cyrillic>
-      <definition>неподкованный; тахгүй морь неподкованный конь. </definition>
+      <definition>неподкованный; тахгүй морь неподкованный конь.</definition>
       <page>0</page>
     </entry_item>
   </entries>

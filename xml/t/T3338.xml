@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T3338">
   <head>
     <unicode>ᠲᠠᠩᠺᠠᠺᠠ</unicode>
@@ -9,6 +9,14 @@
   <see_also>
     <ref>T3339</ref>
   </see_also>
+  <derivatives>
+    <ref>T3342</ref>
+    <ref>T3343</ref>
+    <ref>T3346</ref>
+    <ref>T3346a</ref>
+    <ref>T3347</ref>
+    <ref>T3349a</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -22,36 +30,36 @@
         <example>
           <unicode>ᠲᠠᠩᠺᠠᠭᠡ ᠠᠯᠳᠠᠷᠠᠬᠤ</unicode>
           <transcript>-- aldaraxu</transcript>
-          <definition> To feel tired, be fatigued.</definition>
+          <definition>To feel tired, be fatigued.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩᠺᠠᠭᠡ ᠪᠠᠭ᠎ᠠ ᠎ᠲᠠᠢ</unicode>
           <transcript>-- baγ-a tai</transcript>
-          <definition> Weak, feeble, of little strength or ability.</definition>
+          <definition>Weak, feeble, of little strength or ability.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩᠺᠠᠭᠡ ᠮᠠᠭᠤᠳᠬᠤ</unicode>
           <transcript>-- maγudxu</transcript>
-          <definition> To worsen (of health).</definition>
+          <definition>To worsen (of health).</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩᠺᠠᠭᠡ ᠣᠷᠤᠬᠤ</unicode>
           <transcript>-- oruxu</transcript>
-          <definition> To become strong; to recover strength.</definition>
+          <definition>To become strong; to recover strength.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩᠺᠠᠭᠡ ᠲᠠᠮᠢᠷ</unicode>
           <transcript>-- tamir</transcript>
-          <definition> Physical strength.</definition>
+          <definition>Physical strength.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩᠺᠠᠭᠡ ᠲᠠᠰᠤᠷᠠᠬᠤ</unicode>
           <transcript>-- tasuraxu</transcript>
-          <definition> To feel tired.</definition>
+          <definition>To feel tired.</definition>
         </example>
         <example>
           <unicode>ᠪᠡᠶ᠎ᠡ ᠲᠠᠩᠺᠠᠭᠡ</unicode>
-          <transcript>bej-e -- - </transcript>
+          <transcript>bej-e -- -</transcript>
           <definition>Health</definition>
         </example>
       </examples>
@@ -77,7 +85,7 @@
       <page>942</page>
       <examples>
         <example>
-          <uighur>tengkeke ügei</uighur>
+          <unicode>ᠲᠡᠩᠺᠡᠺᠡ ᠦᠭᠡᠢ</unicode>
           <definition>adj. Feeble.</definition>
         </example>
       </examples>
@@ -93,21 +101,21 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠩᠺᠠᠺᠠ</unicode>
       <cyrillic>ТЭНХЭЭ</cyrillic>
-      <definition>I сљла, мощь; способность, ловкость; бие тэнхээ хорш. здоровье; таны бие тэнхээ ямар байна? как ваше здоровье?; биеийн тэнхээ физљческое состояние; сайн тэнхээ большая сљла, способность; тамир тэнхээ хорш. сљла, мощь; тарга тэнхээ хорш. тучность (скота); хүч тэнхээ хорш. сљла, мощь; чадал тэнхээ хорш. физљческая мощь, сљла; тэнхээ алдрах / тэнхээ тасрах терять сљлы, слабеть, изнемогать, истощаться, обессљлеть; чувствовать утомление, уставать; тэнхээ барах обессљливать, изнемогать; тэнхээ доройтох а) ослабевать; б) ухудшаться (о состоянии здоровья); в) ослабление, упадок сил; тэнхээ муудах ослабевать здоровьем, сљлой; тэнхээ муутай слабый, хљлый; тэнхээ орох набираться сил; тэнхээ тамир / тамир тэнхээ хорш. физљческая сљла, сљла, крепость; тэнхээ тамиргүй болох становљться слабым, слабеть, хиреть; тэнхээгээ үзэлцэх меряться сљлами, бороться; тэнхээгээ үзэх пробовать свољ сљлы, способности, испытывать свою сљлу. </definition>
+      <definition>I сљла, мощь; способность, ловкость; бие тэнхээ хорш. здоровье; таны бие тэнхээ ямар байна? как ваше здоровье?; биеийн тэнхээ физљческое состояние; сайн тэнхээ большая сљла, способность; тамир тэнхээ хорш. сљла, мощь; тарга тэнхээ хорш. тучность (скота); хүч тэнхээ хорш. сљла, мощь; чадал тэнхээ хорш. физљческая мощь, сљла; тэнхээ алдрах / тэнхээ тасрах терять сљлы, слабеть, изнемогать, истощаться, обессљлеть; чувствовать утомление, уставать; тэнхээ барах обессљливать, изнемогать; тэнхээ доройтох а) ослабевать; б) ухудшаться (о состоянии здоровья); в) ослабление, упадок сил; тэнхээ муудах ослабевать здоровьем, сљлой; тэнхээ муутай слабый, хљлый; тэнхээ орох набираться сил; тэнхээ тамир / тамир тэнхээ хорш. физљческая сљла, сљла, крепость; тэнхээ тамиргүй болох становљться слабым, слабеть, хиреть; тэнхээгээ үзэлцэх меряться сљлами, бороться; тэнхээгээ үзэх пробовать свољ сљлы, способности, испытывать свою сљлу.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠩᠺᠠᠺᠠ</unicode>
       <cyrillic>ТЭНХЭЭ</cyrillic>
-      <definition>II: тэнхээ зоос хуучир. монета, деньги (не бумажные), мелкое серебро; тэнхээ хүүдий хуучир. портмоне, кошелёк для денег; алтан тэнхээ золотая монета. </definition>
+      <definition>II: тэнхээ зоос хуучир. монета, деньги (не бумажные), мелкое серебро; тэнхээ хүүдий хуучир. портмоне, кошелёк для денег; алтан тэнхээ золотая монета.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠩᠺᠠᠺᠠ</unicode>
       <cyrillic>ТЭНХЭЭГҮЙ</cyrillic>
-      <definition>1. бессљльный, обессљленный; слабый, хљлый; 2. бессљлие. </definition>
+      <definition>1. бессљльный, обессљленный; слабый, хљлый; 2. бессљлие.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -118,12 +126,4 @@
       <page>577</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T3342</ref>
-    <ref>T3343</ref>
-    <ref>T3346</ref>
-    <ref>T3346a</ref>
-    <ref>T3347</ref>
-    <ref>T3349a</ref>
-  </derivatives>
 </entry>

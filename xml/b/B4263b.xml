@@ -5,7 +5,8 @@
     <transcript>büsečilekü</transcript>
     <transcript2>bösecilegö</transcript2>
     <cyrillic>бүсчлэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>X0451</ref>
   </derivatives>
   <entries>
@@ -15,6 +16,12 @@
       <cyrillic>бүсчлэх</cyrillic>
       <definition>〔动〕分地带，分地区；分片，分条；分层：~сэн зөвлөлгөөн 分片会议，分区会议.</definition>
       <page>235</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүсчлэн</cyrillic>
+      <definition>zonally</definition>
+      <page>76</page>
     </entry_item>
   </entries>
 </entry>

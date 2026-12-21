@@ -6,6 +6,11 @@
     <transcript2>damcig</transcript2>
     <cyrillic>дамжиг</cyrillic>
   </head>
+  <derivatives>
+    <ref>T2162</ref>
+    <ref>T2163</ref>
+    <ref>T2163a</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,17 +24,17 @@
         <example>
           <unicode>ᠳᠠᠮᠵᠢᠬ ᠠᠯᠪᠠ</unicode>
           <transcript>-- alba</transcript>
-          <definition> Indirect tax.</definition>
+          <definition>Indirect tax.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠮᠵᠢᠬ ᠦᠭᠡᠢ</unicode>
-          <transcript>-- ygei. </transcript>
+          <transcript>-- ygei.</transcript>
           <definition>Direct[ly], immediate[ly], guileless; without doubt, doubtless.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠮᠵᠢᠬ ᠦᠭᠡᠢ ᠦᠨᠡᠨ</unicode>
           <transcript>-- ygei ynen</transcript>
-          <definition> Doubtlessly true.</definition>
+          <definition>Doubtlessly true.</definition>
         </example>
       </examples>
     </entry_item>
@@ -48,7 +53,7 @@
       <page>1072</page>
       <examples>
         <example>
-          <uighur>damǰiq ügei</uighur>
+          <unicode>ᠳᠠᠮᠵᠢᠬ ᠦᠭᠡᠢ</unicode>
           <definition>Direct. Immediate</definition>
         </example>
       </examples>
@@ -64,14 +69,14 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠮᠵᠢᠬ</unicode>
       <cyrillic>ДАМЖИГ</cyrillic>
-      <definition>тө. 1) сомнение, колебание; 2) ошибка. </definition>
+      <definition>тө. 1) сомнение, колебание; 2) ошибка.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠮᠵᠢᠬ</unicode>
       <cyrillic>ДАМЖИГГҮЙ</cyrillic>
-      <definition>1. несомненный; безусловный; дамжиггүй үнэн непререкаемая истина, несомненная правда; 2. несомненно; безусловно; понятно; дамжиггүй үнэн несомненно правильно. </definition>
+      <definition>1. несомненный; безусловный; дамжиггүй үнэн непререкаемая истина, несомненная правда; 2. несомненно; безусловно; понятно; дамжиггүй үнэн несомненно правильно.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -100,4 +105,4 @@
       <page>186</page>
     </entry_item>
   </entries>
-<derivatives><ref>T2162</ref><ref>T2163</ref><ref>T2163a</ref></derivatives></entry>
+</entry>

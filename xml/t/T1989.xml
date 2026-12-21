@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T1989">
   <head>
     <unicode>ᠲᠠᠮᠠᠭ ᠠ</unicode>
@@ -152,7 +152,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тамга</cyrillic>
-      <definition>1. Siegel n, Stempel m; Zeichen n; Tier Brandmal n; ~ дарах siegeln (etw. -д), einen Stempel aufdrücken (auf etw. -д); Tier brandmarken; ~ дарсан бичиг versiegeltes Schreiben; лацны ~ Siegelzeichen n; тɵрийн ~ Staatssiegel n
+      <definition>1. Siegel n, Stempel m; Zeichen n; Tier Brandmal n; ~ дарах siegeln (etw. -д), einen Stempel aufdrücken (auf etw. -д); Tier brandmarken; ~ дарсан бичиг versiegeltes Schreiben; лацны ~ Siegelzeichen n; тɵрийн ~ Staatssiegel n&#13;
+&#13;
 2. Kart As n; гилийн ~ Pikas m</definition>
       <page>218</page>
     </entry_item>
@@ -162,6 +163,34 @@
       <cyrillic>тамга</cyrillic>
       <definition>1. засаг төрийн захирах байгууллагын албан бичиг хэрэгт дардаг засаглах эрхийн баталгаа болох оноосон нэртэй сүлд бүхий захирлага тэмдэг, мөн түүнийг цаас зэрэг дээр дарсан нь, яамны тамга, төрийн тамга, тамга дарсан бичиг;2. &lt;хуучирсан&gt;хушуудын төрийн хэрэг шийтгэх газар, хушууны тамгын газар, шавийн тамгын газар, тэдний тамганд тушаав, тамганд хэрэг мэдүүлэх, тамганд заалдах, тамганд захирагдсан ард;3. адуу мал, эд юманд тэмдэг болгон хайрах төмөр хэрэгсэл, чандмань тамгатай хээр морь;ташаан дээр нь дарсан тамга нь таван номын үсэтгэй дээ хөө&lt;дуу&gt;;4. хөзрийн нэг зүйл дүрс тэмдэг, буймангийн тамга, дөрвөлжингийн тамга, тамгаар гарав.</definition>
       <page>518</page>
+    </entry_item>
+    <entry_item>
+      <dico>Boberg</dico>
+      <unicode>ᠲᠠᠮᠠᠭ ᠠ</unicode>
+      <definition>An official seal, the state seal. A signet. A Mongolian court. A seal burned as mark on horses and other domestic animals.</definition>
+      <page>11</page>
+      <examples>
+        <example>
+          <unicode>ᠲᠠᠮᠠᠭ ᠠ ᠎ᠶᠢᠨ ᠪᠠᠷᠢᠬᠴᠢ</unicode>
+          <definition>Official in charge of the state seal.</definition>
+        </example>
+        <example>
+          <unicode>ᠲᠠᠮᠠᠭ ᠠ ᠎ᠶᠢᠨ ᠢᠰᠢ</unicode>
+          <definition>Handle of the state seal.</definition>
+        </example>
+        <example>
+          <unicode>ᠲᠠᠮᠠᠭ ᠠ ᠎ᠶᠢᠨ ᠪᠤᠳᠤᠬ</unicode>
+          <definition>n. Ink used for seals.</definition>
+        </example>
+        <example>
+          <unicode>ᠲᠠᠮᠠᠭ ᠠ ᠳᠠᠷᠤᠬᠤ</unicode>
+          <definition>v.t. To seal, to press the seal on a document.</definition>
+        </example>
+        <example>
+          <unicode>ᠲᠠᠮᠠᠭ ᠠ ᠎ᠲᠤ ᠺᠡᠷ ᠡ</unicode>
+          <definition>n. A stamped deed.</definition>
+        </example>
+      </examples>
     </entry_item>
   </entries>
 </entry>

@@ -5,7 +5,8 @@
     <transcript>bengnekü</transcript>
     <transcript2>bengnegö</transcript2>
     <cyrillic>бэгнэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B1672</ref>
   </derivatives>
   <entries>
@@ -29,6 +30,13 @@
       <cyrillic>БЭГНЭХҮЙ</cyrillic>
       <definition>укутывание.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэгнэх</cyrillic>
+      <definition>to wrap up warm, to keep warm, to wrap up,&#13;
+бэгнэж бөөцийлөх	to coddle</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

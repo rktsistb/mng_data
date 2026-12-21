@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T2674">
   <head>
     <unicode>ᠲᠠᠷᠢᠶᠠᠯᠠᠩ</unicode>
@@ -23,42 +23,42 @@
         <example>
           <unicode>ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ</unicode>
           <transcript>-- un</transcript>
-          <definition> Agricultural.</definition>
+          <definition>Agricultural.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠠᠵᠢᠯ</unicode>
           <transcript>-- un azil</transcript>
-          <definition> Agriculture.</definition>
+          <definition>Agriculture.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠪᠠᠭᠠᠵᠢ</unicode>
           <transcript>-- un baγazi</transcript>
-          <definition> Agricultural implement.</definition>
+          <definition>Agricultural implement.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠪᠣᠯᠪᠠᠰᠤᠷᠠᠯ</unicode>
           <transcript>-- un bolbasural</transcript>
-          <definition> Ripening of crops.</definition>
+          <definition>Ripening of crops.</definition>
         </example>
         <example>
           <unicode>ᠠᠯᠪᠠᠨ ᠤ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ</unicode>
-          <transcript>alban u -- </transcript>
-          <definition> Government fields; public fields.</definition>
+          <transcript>alban u --</transcript>
+          <definition>Government fields; public fields.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠵᠠᠷ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ</unicode>
           <transcript>γazar -- un</transcript>
-          <definition> Agricultural; agrarian.</definition>
+          <definition>Agricultural; agrarian.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠵᠠᠷ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ  ᠬᠤᠪᠢᠰᠬᠠᠯ</unicode>
           <transcript>γazar -- un xubisxal</transcript>
-          <definition> Agrarian revolution</definition>
+          <definition>Agrarian revolution</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠯ ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠶᠠᠮᠤᠨ</unicode>
           <transcript>mal -- un jamun</transcript>
-          <definition> Ministry of animal husbandry and agr1¢“1ture</definition>
+          <definition>Ministry of animal husbandry and agr1¢“1ture</definition>
         </example>
       </examples>
     </entry_item>
@@ -125,15 +125,15 @@
       <page>922</page>
       <examples>
         <example>
-          <uighur>tariyalanγ-un er-e</uighur>
+          <unicode>ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠡᠷ ᠡ</unicode>
           <definition>n. A farmer.</definition>
         </example>
         <example>
-          <uighur>tariyalanγ-un eǰen</uighur>
+          <unicode>ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠤᠨ ᠡᠵᠡᠨ</unicode>
           <definition>n. The guardian spirit of agriculture (Buddh.).</definition>
         </example>
         <example>
-          <uighur>tariyalang üiles</uighur>
+          <unicode>ᠲᠠᠷᠢᠶᠠᠯᠠᠩ ᠦᠢᠯᠡᠰ</unicode>
           <definition>n. Agriculture.</definition>
         </example>
       </examples>
@@ -142,20 +142,20 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠷᠢᠶᠠᠯᠠᠩ</unicode>
       <cyrillic>ТАРИАЛАН(Г)</cyrillic>
-      <definition>1. 1) земледелие; газар тариалан хорш. земледелие; газар тариалан өмчлөгч землевладелец, помещик; тариалан эрхлэх заниматься земледелием; 2) пашня, поле, нљва; 3) сев, посев; хаврын тариалан весенний сев; 2. земледельческий; албан цэргийн тариалан түүх. военно-земледельческая колония (в маньчжурскую эпоху). </definition>
+      <definition>1. 1) земледелие; газар тариалан хорш. земледелие; газар тариалан өмчлөгч землевладелец, помещик; тариалан эрхлэх заниматься земледелием; 2) пашня, поле, нљва; 3) сев, посев; хаврын тариалан весенний сев; 2. земледельческий; албан цэргийн тариалан түүх. военно-земледельческая колония (в маньчжурскую эпоху).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠷᠢᠶᠠᠯᠠᠩ</unicode>
       <cyrillic>ТАРИАЛАНГИЙН</cyrillic>
-      <definition>тариалан(г)-ийн харьяал., 1) земледельческий, аграрный; газар тариалангийн асуудал аграрный вопрос; газар тариалангийн мэргэжил агрономия; Мал тариалангийн яам хуучир. Министерство скотоводства и земледелия; тариалангийн аж ахуй земледельческое хозяйство; тариалангийн ажил земледелие; тариалангийн багаж земледельческий инвентарь; тариалангийн зэвсэг сельскохозяйственные орудия; тариалангийн орон земледельческая страна; 2) пахотный; посевной; хаврын тариалангийн кампани весенняя посевная кампания; тариалангийн газар пахотная земля; посевная площадь; тариалангийн зааг межа, гранљца между пашнями; тариалангийн нарийн цэс межевая кнљга, кнљга для записей причитающихся сборов; тариалангийн самнуур борона; тариалангийн талбай посевная площадь; тариалангийн хур орох улирал двухнедельный период выпадения осадков на посевы (приблизительно 20 апреля); † тариалангийн вандуй ург. горох посевной; тариалангийн төмөрдээ ург. чљна посевная. </definition>
+      <definition>тариалан(г)-ийн харьяал., 1) земледельческий, аграрный; газар тариалангийн асуудал аграрный вопрос; газар тариалангийн мэргэжил агрономия; Мал тариалангийн яам хуучир. Министерство скотоводства и земледелия; тариалангийн аж ахуй земледельческое хозяйство; тариалангийн ажил земледелие; тариалангийн багаж земледельческий инвентарь; тариалангийн зэвсэг сельскохозяйственные орудия; тариалангийн орон земледельческая страна; 2) пахотный; посевной; хаврын тариалангийн кампани весенняя посевная кампания; тариалангийн газар пахотная земля; посевная площадь; тариалангийн зааг межа, гранљца между пашнями; тариалангийн нарийн цэс межевая кнљга, кнљга для записей причитающихся сборов; тариалангийн самнуур борона; тариалангийн талбай посевная площадь; тариалангийн хур орох улирал двухнедельный период выпадения осадков на посевы (приблизительно 20 апреля); † тариалангийн вандуй ург. горох посевной; тариалангийн төмөрдээ ург. чљна посевная.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тариалан[г]</cyrillic>
-      <definition>1. Acker m, Feld n, Aussaat f
+      <definition>1. Acker m, Feld n, Aussaat f&#13;
 2. Ackerbau m</definition>
       <page>220</page>
     </entry_item>

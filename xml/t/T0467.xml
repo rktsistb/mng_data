@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T0467">
   <head>
     <unicode>ᠲᠠᠭᠠᠯᠠᠬᠣ</unicode>
@@ -6,15 +6,15 @@
     <transcript2>dagalago</transcript2>
     <cyrillic>таалах</cyrillic>
   </head>
+  <see_also>
+    <ref>T0466</ref>
+    <ref>T0468</ref>
+  </see_also>
   <derivatives>
     <ref>T0470</ref>
     <ref>T0472</ref>
     <ref>T0493</ref>
   </derivatives>
-  <see_also>
-    <ref>T0466</ref>
-    <ref>T0468</ref>
-  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -28,27 +28,27 @@
         <example>
           <unicode>ᠲᠠᠭᠠᠯᠠᠭᠰᠠᠨ ᠺᠡᠷᠡᠭ</unicode>
           <transcript>--γsan kereg</transcript>
-          <definition> Something wished for, wish, desire (hon.)</definition>
+          <definition>Something wished for, wish, desire (hon.)</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠶᠢᠰᠢᠶᠠᠨ ᠲᠠᠭᠠᠯᠠᠬᠤ</unicode>
           <transcript>saisijan --xu</transcript>
-          <definition> To praise and love.</definition>
+          <definition>To praise and love.</definition>
         </example>
         <example>
           <unicode>ᠱᠠᠰᠢᠨ᠎ᠠ ᠲᠠᠭᠠᠯᠠ</unicode>
-          <transcript>šasin-a –xu </transcript>
+          <transcript>šasin-a –xu</transcript>
           <definition>To be devout</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠶᠢᠷᠠᠯᠠᠨ ᠲᠠᠭᠠᠯᠠᠬᠤ</unicode>
-          <transcript>xairalan –xu </transcript>
+          <transcript>xairalan –xu</transcript>
           <definition>To love and be pleased (with someone)</definition>
         </example>
         <example>
           <unicode>ᠦᠨᠦᠰᠦᠨ ᠲᠠᠭᠠᠯᠠᠬᠤ</unicode>
           <transcript>ynysyn --xu</transcript>
-          <definition> To kiss.</definition>
+          <definition>To kiss.</definition>
         </example>
       </examples>
     </entry_item>
@@ -111,7 +111,7 @@
       <page>906</page>
       <examples>
         <example>
-          <uighur>daγalaqu ügei</uighur>
+          <unicode>ᠳᠠᠭᠠᠯᠠᠬᠤ ᠦᠭᠡᠢ</unicode>
           <definition>v.i. To be unwilling.</definition>
         </example>
       </examples>
@@ -127,14 +127,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠭᠠᠯᠠᠬᠣ</unicode>
       <cyrillic>ТААЛАХ</cyrillic>
-      <definition>1. 1) ласкать, нежить; целовать; прильнуть к чему-л.; илж таалах гладить и ласкать; үнсэж таалах целовать; 2) любљть; дурлан таалах любљть; 3) сочувствовать, хорошо относљться к кому-л.; ойшоон таалах ценљть, любљть, одобрять; 4) иметь своё мнение, высказывать своё суждение, изволить (о высших особах); 2. таалахуй-г үз. </definition>
+      <definition>1. 1) ласкать, нежить; целовать; прильнуть к чему-л.; илж таалах гладить и ласкать; үнсэж таалах целовать; 2) любљть; дурлан таалах любљть; 3) сочувствовать, хорошо относљться к кому-л.; ойшоон таалах ценљть, любљть, одобрять; 4) иметь своё мнение, высказывать своё суждение, изволить (о высших особах); 2. таалахуй-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠭᠠᠯᠠᠬᠣ</unicode>
       <cyrillic>ТААЛАХУЙ</cyrillic>
-      <definition>1) удовольствие, желание; 2) ласка. </definition>
+      <definition>1) удовольствие, желание; 2) ласка.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

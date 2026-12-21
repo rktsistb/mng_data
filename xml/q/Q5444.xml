@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5444">
   <head>
     <unicode>ᠬᠣᠯᠠᠬᠴᠢ</unicode>
@@ -24,7 +24,7 @@
       <page>657</page>
       <examples>
         <example>
-          <uighur>qulaqčin kegün</uighur>
+          <unicode>ᠬᠤᠯᠠᠬᠴᠢᠨ ᠺᠡᠭᠦᠨ</unicode>
           <definition>A yellowish light brown mare with black mane and tail.</definition>
         </example>
       </examples>
@@ -40,7 +40,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠯᠠᠬᠴᠢ</unicode>
       <cyrillic>ХУЛАГЧ</cyrillic>
-      <definition>саврасая (о кобылице с тёмным хвостом и гривой). </definition>
+      <definition>саврасая (о кобылице с тёмным хвостом и гривой).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

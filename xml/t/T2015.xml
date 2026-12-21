@@ -6,6 +6,15 @@
     <transcript2>damir</transcript2>
     <cyrillic>тамир</cyrillic>
   </head>
+  <derivatives>
+    <ref>T2016</ref>
+    <ref>T2017</ref>
+    <ref>T2020</ref>
+    <ref>T2021</ref>
+    <ref>T2022</ref>
+    <ref>T2023</ref>
+    <ref>T2027</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,62 +28,62 @@
         <example>
           <unicode>ᠲᠠᠮᠢᠷ ᠠᠯᠳᠠᠬᠤ</unicode>
           <transcript>-- aldaxu</transcript>
-          <definition> To lose strength.</definition>
+          <definition>To lose strength.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠮᠢᠷ ᠪᠠᠷᠠᠬᠤ</unicode>
           <transcript>-- baraxu</transcript>
-          <definition> To be exhausted.</definition>
+          <definition>To be exhausted.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠮᠢᠷ ᠳᠣᠤᠷ᠎ᠠ</unicode>
           <transcript>-- dour-a</transcript>
-          <definition> Feeble, weak.</definition>
+          <definition>Feeble, weak.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠮᠢᠷ ᠶᠡᠺᠡᠲᠡᠢ ᠺᠦᠮᠦᠨ</unicode>
           <transcript>-- jeketei kymyn</transcript>
-          <definition> Person with great strength, vigorous person.</definition>
+          <definition>Person with great strength, vigorous person.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠮᠢᠷ ᠮᠠᠭᠲᠠᠢ ᠪᠠᠶᠢᠬᠤ</unicode>
           <transcript>-- maγtai baixu</transcript>
-          <definition> To feel weak, have no strength.</definition>
+          <definition>To feel weak, have no strength.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠮᠢᠷ ᠣᠷᠤᠬᠤ</unicode>
           <transcript>-- oruxu</transcript>
-          <definition> To gain strength.</definition>
+          <definition>To gain strength.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠮᠢᠷ ᠲᠡᠩᠺᠡᠭᠡ</unicode>
           <transcript>-- tengkege</transcript>
-          <definition> Strength, energy; courage.</definition>
+          <definition>Strength, energy; courage.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠮᠢᠷ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Having no strength, feeble, weak.</definition>
+          <definition>Having no strength, feeble, weak.</definition>
         </example>
         <example>
           <unicode>ᠪᠡᠶ᠎ᠡ ᠎ᠶᠢᠨ ᠲᠠᠮᠢᠷ</unicode>
           <transcript>bej-e jin --</transcript>
-          <definition> Physical strength; physical culture.</definition>
+          <definition>Physical strength; physical culture.</definition>
         </example>
         <example>
           <unicode>ᠪᠡᠶ᠎ᠡ ᠎ᠶᠢᠨ ᠲᠠᠮᠢᠷ ᠪᠣᠯᠪᠠᠰᠤᠷᠠᠭᠤᠯᠬᠤ</unicode>
           <transcript>bej-e jin -- bolbasuraγulxu</transcript>
-          <definition> Physical culture.</definition>
+          <definition>Physical culture.</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠴᠦᠨ ᠲᠠᠮᠢᠷ</unicode>
-          <transcript>kycyn -- </transcript>
-          <definition> Strength.</definition>
+          <transcript>kycyn --</transcript>
+          <definition>Strength.</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠴᠦᠨ ᠲᠠᠮᠢᠷ ᠳᠠᠭᠤᠰᠬᠤ</unicode>
           <transcript>kycyn -- daγusxu</transcript>
-          <definition> To lose strength, become exhausted</definition>
+          <definition>To lose strength, become exhausted</definition>
         </example>
       </examples>
     </entry_item>
@@ -93,11 +102,11 @@
       <page>913</page>
       <examples>
         <example>
-          <uighur>tamir ügei</uighur>
+          <unicode>ᠲᠠᠮᠢᠷ ᠦᠭᠡᠢ</unicode>
           <definition>Powerless. Feeble. Impotent</definition>
         </example>
         <example>
-          <uighur>tamir baγuraqu</uighur>
+          <unicode>ᠲᠠᠮᠢᠷ ᠪᠠᠭᠤᠷᠠᠬᠤ</unicode>
           <definition>To become weak and feeble.</definition>
         </example>
       </examples>
@@ -113,21 +122,21 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠮᠢᠷ</unicode>
       <cyrillic>ТАМИР</cyrillic>
-      <definition>I хуучир. кровеносный сосуд; цусан тамир кровеносная жљла; тамир гол аорта. </definition>
+      <definition>I хуучир. кровеносный сосуд; цусан тамир кровеносная жљла; тамир гол аорта.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠮᠢᠷ</unicode>
       <cyrillic>ТАМИР</cyrillic>
-      <definition>II 1) сљла; энергия, здоровье; крепость (физическая); ажлын тамир трудоспособность; биеийн тамир физкультура; биеийн тэнхээ тамир муудав здоровье расшаталось; хүч тамир физљческая сљла; тамир алдах обессљлеть, утратить сљлы; тамир дарах / тамир доройтох изнемогать, изнурять, приводљть в изнеможение; тамир муудах / тамир доройтох выбиться из сил; ослабевать, становљться немощным; тамир муутай слабый, немощный; тамир орох / тамир тэнхээ орох набираться сил; тамир сайтай сљльный, могучий; тамир тэнхээ / тэнхээ тамир хорш. сљла; тамир тэнхээ орох набираться сил; окрепнуть; тамир тэнхээгээ барах терять сљлу; тамираа үзэх / тэнхээгээ сорих испытывать свољ сљлы; 2) сущность; өвчний тамир сущность болезни; тамирт тусах коснуться сердца, пронљкнуть в самую глубину чего-л. </definition>
+      <definition>II 1) сљла; энергия, здоровье; крепость (физическая); ажлын тамир трудоспособность; биеийн тамир физкультура; биеийн тэнхээ тамир муудав здоровье расшаталось; хүч тамир физљческая сљла; тамир алдах обессљлеть, утратить сљлы; тамир дарах / тамир доройтох изнемогать, изнурять, приводљть в изнеможение; тамир муудах / тамир доройтох выбиться из сил; ослабевать, становљться немощным; тамир муутай слабый, немощный; тамир орох / тамир тэнхээ орох набираться сил; тамир сайтай сљльный, могучий; тамир тэнхээ / тэнхээ тамир хорш. сљла; тамир тэнхээ орох набираться сил; окрепнуть; тамир тэнхээгээ барах терять сљлу; тамираа үзэх / тэнхээгээ сорих испытывать свољ сљлы; 2) сущность; өвчний тамир сущность болезни; тамирт тусах коснуться сердца, пронљкнуть в самую глубину чего-л.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠮᠢᠷ</unicode>
       <cyrillic>ТАМИР</cyrillic>
-      <definition>III хуучир. мысль, дума; гадуур тамир / хуурамч тамир нељскренность, притворство, лицемерие; дотуур тамир а) злонамерение, злой замысел; коварство; б) хљтрость. </definition>
+      <definition>III хуучир. мысль, дума; гадуур тамир / хуурамч тамир нељскренность, притворство, лицемерие; дотуур тамир а) злонамерение, злой замысел; коварство; б) хљтрость.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -173,7 +182,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тамир</cyrillic>
-      <definition>1. Kraft f, Stärke f; Energie f; ~ доройтох von Kräften kommen; ~ тэнхзэ орох zu Kräften kommen; ~аа тасартал ажиллах bis zur Erschöpfung arbeiten; ~аа үзэх seine Kräfte ausprobieren; биеийн ~ Sport m; Körperkultur f; дотуур ~ übertr unaufrichtig
+      <definition>1. Kraft f, Stärke f; Energie f; ~ доройтох von Kräften kommen; ~ тэнхзэ орох zu Kräften kommen; ~аа тасартал ажиллах bis zur Erschöpfung arbeiten; ~аа үзэх seine Kräfte ausprobieren; биеийн ~ Sport m; Körperkultur f; дотуур ~ übertr unaufrichtig&#13;
 2. alt Anat Blutgefäß n</definition>
       <page>218</page>
     </entry_item>
@@ -185,4 +194,4 @@
       <page>518</page>
     </entry_item>
   </entries>
-<derivatives><ref>T2016</ref><ref>T2017</ref><ref>T2020</ref><ref>T2021</ref><ref>T2022</ref><ref>T2023</ref><ref>T2027</ref></derivatives></entry>
+</entry>

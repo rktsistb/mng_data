@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S5173">
   <head>
     <unicode>ᠰᠣᠬᠠᠢ</unicode>
@@ -40,7 +40,7 @@
       <page>1471</page>
       <examples>
         <example>
-          <uighur>suqai modu</uighur>
+          <unicode>ᠰᠤᠬᠠᠢ ᠮᠣᠳᠤ</unicode>
           <definition>n. The mountain willow.</definition>
         </example>
       </examples>
@@ -56,7 +56,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠬᠠᠢ</unicode>
       <cyrillic>СУХАЙ</cyrillic>
-      <definition>ург. тамариск; улаан сухай яриа., хараал. чёрт. </definition>
+      <definition>ург. тамариск; улаан сухай яриа., хараал. чёрт.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

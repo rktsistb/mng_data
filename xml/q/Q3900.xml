@@ -150,17 +150,16 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠬᠣᠣᠷᠠ</unicode>
-      <uighur>qour-a</uighur>
+      <unicode>ᠬᠣᠤᠷ ᠠ</unicode>
       <definition>n. Poison. Harm, injury, malice. Animosity. Cruelty.</definition>
       <page>629</page>
       <examples>
         <example>
-          <uighur>qour-a-yin öli</uighur>
+          <unicode>ᠬᠣᠤᠷ ᠠ ᠎ᠶᠢᠨ ᠥᠯᠢ</unicode>
           <definition>Poisonous fungus.</definition>
         </example>
         <example>
-          <uighur>qour-a kürkekü</uighur>
+          <unicode>ᠬᠣᠤᠷ ᠠ ᠺᠦᠷᠺᠡᠺᠦ</unicode>
           <definition>To cause evil. To bring harm on a person.</definition>
         </example>
       </examples>

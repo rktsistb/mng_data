@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1985">
   <head>
     <unicode>ᠪᠠᠷ</unicode>
@@ -245,6 +245,20 @@
       <cyrillic>бэр /2</cyrillic>
       <definition>1. ярын гэр хальс;2. амьтны үр зулзаганы хальс.</definition>
       <page>123</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэр /2</cyrillic>
+      <definition>skin of a boil</definition>
+      <page>79</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэр цэцэг</cyrillic>
+      <definition>1. Delphinium grandiflorum &#13;
+2. Scabiosa comosa &#13;
+3. Yellow Scabious, S. ochroleuca</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

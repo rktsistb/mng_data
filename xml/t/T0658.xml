@@ -6,13 +6,14 @@
     <transcript2>dago</transcript2>
     <cyrillic>дах</cyrillic>
   </head>
-  <derivatives>
-    <ref>T0755</ref>
-  </derivatives>
   <see_also>
     <ref>T0657</ref>
     <ref>T0659</ref>
-  <ref>T0660</ref></see_also>
+    <ref>T0660</ref>
+  </see_also>
+  <derivatives>
+    <ref>T0755</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -62,7 +63,7 @@
       <page>1058</page>
       <examples>
         <example>
-          <uighur>daqu üsü</uighur>
+          <unicode>ᠳᠠᠬᠤ ᠦᠰᠦ</unicode>
           <definition>Smooth well-combed hair.</definition>
         </example>
       </examples>
@@ -78,7 +79,7 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠬᠣ</unicode>
       <cyrillic>ДАХ</cyrillic>
-      <definition>доха; меховая шуба; дааган дах доха из жеребячьей шкуры, жеребка; чонон дах доха из волчьей шкуры; ямаан дах козья доха, шуба из козьих шкур. </definition>
+      <definition>доха; меховая шуба; дааган дах доха из жеребячьей шкуры, жеребка; чонон дах доха из волчьей шкуры; ямаан дах козья доха, шуба из козьих шкур.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1721">
   <head>
     <unicode>ᠪᠠᠯᠠᠨ</unicode>
@@ -104,6 +104,18 @@
       <cyrillic>бэлэн</cyrillic>
       <definition>1. гарт бэлхэн байгаа; бэлэн зэлэн; бэлэн мөнгө; орон сууц бэлэн;2. бэлхэн; бэлэн боллоо; тариа хадахад бэлэн болов.</definition>
       <page>122</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэлэгшээх</cyrillic>
+      <definition>1. to consider as a good omen &#13;
+2. to symbolize&#13;
+бэлэн	(бэлэн зэлэн, бэлэн зэхээтэй) ready, өндөржүүлсэн бэлэн байдал enhanced state of preparedness,&#13;
+бэлэн байдал	readiness, preparedness,&#13;
+бэлэн бүтээгдэхүүн	finished product,&#13;
+бэлэн мөнгө	ready money, cash,&#13;
+бэлэн хувцас	ready-made clothes</definition>
+      <page>79</page>
     </entry_item>
   </entries>
 </entry>

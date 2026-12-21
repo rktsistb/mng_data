@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S0490">
   <head>
     <unicode>ᠰᠠᠭᠣᠳᠠᠯ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>sagodal</transcript2>
     <cyrillic>суудал</cyrillic>
   </head>
+  <derivatives>
+    <ref>S0491</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,27 +22,27 @@
         <example>
           <unicode>ᠰᠠᠭᠣᠳᠠᠯ ᠤᠨ ᠪᠢᠴᠢᠭᠡᠴᠢ</unicode>
           <transcript>-- un bicigeci</transcript>
-          <definition> Resident clerk (rotating office in the banner administration).</definition>
+          <definition>Resident clerk (rotating office in the banner administration).</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠭᠣᠳᠠᠯ ᠤᠨ ᠮᠠᠰᠢᠨᠠ</unicode>
           <transcript>-- un masina</transcript>
-          <definition> Passenger automobile.</definition>
+          <definition>Passenger automobile.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠭᠣᠳᠠᠯ ᠵᠡᠷᠭᠡ</unicode>
           <transcript>-- zerge</transcript>
-          <definition> Seat, rank; row.</definition>
+          <definition>Seat, rank; row.</definition>
         </example>
         <example>
           <unicode>ᠶᠠᠯᠠᠲᠠᠨ ᠤ ᠰᠠᠭᠣᠳᠠᠯ</unicode>
-          <transcript>jalatan u -- </transcript>
-          <definition> Place in court for the accused, dock.</definition>
+          <transcript>jalatan u --</transcript>
+          <definition>Place in court for the accused, dock.</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠷᠢᠭᠦᠨ ᠰᠠᠭᠣᠳᠠᠯ</unicode>
-          <transcript>terigyn -- </transcript>
-          <definition> Place of honor, first place in the audience.</definition>
+          <transcript>terigyn --</transcript>
+          <definition>Place of honor, first place in the audience.</definition>
         </example>
       </examples>
     </entry_item>
@@ -78,7 +81,7 @@
       <page>1375</page>
       <examples>
         <example>
-          <uighur>saγudal-un terigün</uighur>
+          <unicode>ᠰᠠᠭᠤᠳᠠᠯ ᠤᠨ ᠲᠡᠷᠢᠭᠦᠨ</unicode>
           <definition>The chief place or seat. The principal place.</definition>
         </example>
       </examples>
@@ -94,7 +97,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠭᠣᠳᠠᠯ</unicode>
       <cyrillic>СУУДАЛ</cyrillic>
-      <definition>1) сиденье, место для сиденья; седалище; арын суудал урлаг., яриа. галёрка; голын суудал урлаг., яриа. партер; голын суудалд суух сидеть в партере; дэлбэгчийн суудал козлы; облучок; жорлонгийн суудал стульчак; захиалсан суудал забронированное место; заказное место; зөөлөн суудалтай вагон мягкий вагон; сөхдөг суудал откидное сиденье; сул суудал свободное место; түшлэгтэй суудал сиденье со спинкой; хатуу суудалтай сандал жёсткое сиденье стула; ялтны суудал скамья подсудимых; энд нэг суудал байна здесь одно место; хүнд суудал тавьж өгөх уступить кому-л. своё место; суудлаа засах поправить под собою сиденье; дээрхи хүн суудлаа олохгүй бол доорхи хүн гүйдлээ олохгүй цэцэн. если начальник не находит своего стула, подчинённый не находит себе места; суудлаас босох встать с места; суудлын зэрэг ряд, порядок, распределение мест по старшинству; суудлын машин / суудлын тэрэг легковая машина; суудлын задгай машин пикап; суудлын тэрэгтэй болох приобретать легковую машину; суудлын галт тэрэг пассажирский поезд; суудлын нисэх онгоц пассажирский самолёт; суудлын тэргүүн первое, почётное место; 2) дежурство; би өнөө орой суудалтай у меня сегодня вечером дежурство; суудлын хүн дежурный. </definition>
+      <definition>1) сиденье, место для сиденья; седалище; арын суудал урлаг., яриа. галёрка; голын суудал урлаг., яриа. партер; голын суудалд суух сидеть в партере; дэлбэгчийн суудал козлы; облучок; жорлонгийн суудал стульчак; захиалсан суудал забронированное место; заказное место; зөөлөн суудалтай вагон мягкий вагон; сөхдөг суудал откидное сиденье; сул суудал свободное место; түшлэгтэй суудал сиденье со спинкой; хатуу суудалтай сандал жёсткое сиденье стула; ялтны суудал скамья подсудимых; энд нэг суудал байна здесь одно место; хүнд суудал тавьж өгөх уступить кому-л. своё место; суудлаа засах поправить под собою сиденье; дээрхи хүн суудлаа олохгүй бол доорхи хүн гүйдлээ олохгүй цэцэн. если начальник не находит своего стула, подчинённый не находит себе места; суудлаас босох встать с места; суудлын зэрэг ряд, порядок, распределение мест по старшинству; суудлын машин / суудлын тэрэг легковая машина; суудлын задгай машин пикап; суудлын тэрэгтэй болох приобретать легковую машину; суудлын галт тэрэг пассажирский поезд; суудлын нисэх онгоц пассажирский самолёт; суудлын тэргүүн первое, почётное место; 2) дежурство; би өнөө орой суудалтай у меня сегодня вечером дежурство; суудлын хүн дежурный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -105,7 +108,4 @@
       <page>492</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>S0491</ref>
-  </derivatives>
 </entry>

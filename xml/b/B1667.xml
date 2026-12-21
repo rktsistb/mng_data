@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1667">
   <head>
     <unicode>ᠪᠠᠨᠴᠢᠨ</unicode>
@@ -43,6 +43,12 @@
       <cyrillic>бэнчин</cyrillic>
       <definition>бэл, хөрөнгө чинээ; үүнийг авахад чиний бэнчин хүрэхгүй.</definition>
       <page>123</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэнчин</cyrillic>
+      <definition>capital, funds, money</definition>
+      <page>79</page>
     </entry_item>
   </entries>
 </entry>

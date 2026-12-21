@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4271">
   <head>
     <unicode>ᠬᠣᠩᠬᠣᠷ</unicode>
@@ -22,22 +22,22 @@
         <example>
           <unicode>ᠬᠣᠩᠬᠣᠷ ᠴᠣᠩᠬᠤᠷ</unicode>
           <transcript>-- congxur</transcript>
-          <definition> Uneven or rugged (of terrain).</definition>
+          <definition>Uneven or rugged (of terrain).</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠩᠬᠣᠷ ᠭᠠᠵᠠᠷ</unicode>
           <transcript>-- γazar</transcript>
-          <definition> Depression, cave-in.</definition>
+          <definition>Depression, cave-in.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠩᠬᠣᠷ ᠵᠤᠯᠠ</unicode>
           <transcript>-- zula</transcript>
-          <definition> Thistle, Olgaea leucophylla, Serratula cardunculus</definition>
+          <definition>Thistle, Olgaea leucophylla, Serratula cardunculus</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠢᠮ ᠤᠨ ᠬᠣᠩᠬᠣᠷ</unicode>
-          <transcript>takim un -- </transcript>
-          <definition> The hollow of the knee</definition>
+          <transcript>takim un --</transcript>
+          <definition>The hollow of the knee</definition>
         </example>
       </examples>
     </entry_item>
@@ -88,7 +88,7 @@
       <page>635</page>
       <examples>
         <example>
-          <uighur>qungqur čungqur</uighur>
+          <unicode>ᠬᠤᠩᠬᠤᠷ ᠴᠤᠩᠬᠤᠷ</unicode>
           <definition>Uneven. Small cavities on the top of a table, on the floor etc.</definition>
         </example>
       </examples>
@@ -104,13 +104,13 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠩᠬᠣᠷ</unicode>
       <cyrillic>ХОНХОР</cyrillic>
-      <definition>1. углубление, выбоина, впадина; ухаб, рытвина; ямка; алганы хонхор углубление на ладони; замын хонхор ухаб, выбоина на дороге; суганы хонхор подмышечная ямка; подмышка; тахимын хонхор подколенная ямка; хонхор нүх яма, углубление; хонхор цонхор хорш. углубление, впадина; 2. углублённый; впалый; хонхор газар котловина. </definition>
+      <definition>1. углубление, выбоина, впадина; ухаб, рытвина; ямка; алганы хонхор углубление на ладони; замын хонхор ухаб, выбоина на дороге; суганы хонхор подмышечная ямка; подмышка; тахимын хонхор подколенная ямка; хонхор нүх яма, углубление; хонхор цонхор хорш. углубление, впадина; 2. углублённый; впалый; хонхор газар котловина.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хонхор</cyrillic>
-      <definition>1. Aushöhlung f, Vertiefung f; Grube f, Senke f; konkave Wölbung; замын ~ Schlagloch n; суганы ~ Achselhöhle f; тахимын ~ Kniekehle f; хацрын ~ Wange Grübchen n
+      <definition>1. Aushöhlung f, Vertiefung f; Grube f, Senke f; konkave Wölbung; замын ~ Schlagloch n; суганы ~ Achselhöhle f; тахимын ~ Kniekehle f; хацрын ~ Wange Grübchen n&#13;
 2. ausgеhöhlt, eingefallen, eingesunken, konkav; ~ толь'[ин] Konkavspiegel m; ~ хэвлий eingefallener Bauch</definition>
       <page>310</page>
     </entry_item>

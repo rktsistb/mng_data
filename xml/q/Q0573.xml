@@ -4,9 +4,9 @@
     <unicode>ᠬᠠᠭᠠᠯᠣᠬᠣ</unicode>
     <transcript>qaγaluqu</transcript>
     <transcript2>gagalogo</transcript2>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>Q0574</ref>
-  
     <ref>Q0575</ref>
   </derivatives>
   <entries>
@@ -72,11 +72,11 @@
       <page>519</page>
       <examples>
         <example>
-          <uighur>qaγaluqsan urum</uighur>
+          <unicode>ᠬᠠᠭᠠᠯᠤᠬᠰᠠᠨ ᠤᠷᠤᠮ</unicode>
           <definition>n. A furrow, a cut.</definition>
         </example>
         <example>
-          <uighur>qaγaluqsan γaǰar</uighur>
+          <unicode>ᠬᠠᠭᠠᠯᠤᠬᠰᠠᠨ ᠭᠠᠵᠠᠷ</unicode>
           <definition>Plowed land.</definition>
         </example>
       </examples>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S0318">
   <head>
     <unicode>ᠰᠠᠭᠠᠳᠠᠬ</unicode>
@@ -18,13 +18,13 @@
       <examples>
         <example>
           <unicode>ᠰᠠᠭᠠᠳᠠᠬ ᠠᠭᠰᠠᠬᠤ</unicode>
-          <transcript>-- aγsaxu </transcript>
+          <transcript>-- aγsaxu</transcript>
           <definition>To put a quiver on</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠭᠠᠳᠠᠬ ᠤᠨ ᠬᠣᠷᠤᠮᠰᠠᠭ᠎ᠠ</unicode>
           <transcript>-- un xorumsaγ-a</transcript>
-          <definition> Bow-case</definition>
+          <definition>Bow-case</definition>
         </example>
       </examples>
     </entry_item>
@@ -60,11 +60,11 @@
       <page>1372</page>
       <examples>
         <example>
-          <uighur>saγadaq-un büslürge</uighur>
+          <unicode>ᠰᠠᠭᠠᠳᠠᠬ ᠤᠨ ᠪᠦᠰᠯᠦᠷᠭᠡ</unicode>
           <definition>Strap or belt for fastening the bow and arrows to the body.</definition>
         </example>
         <example>
-          <uighur>saγadaq-un qurmosoγ-a</uighur>
+          <unicode>ᠰᠠᠭᠠᠳᠠᠬ ᠤᠨ ᠬᠤᠷᠮᠣᠰᠣᠭ ᠠ</unicode>
           <definition>Case for bow and array,</definition>
         </example>
       </examples>
@@ -73,21 +73,21 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠭᠠᠳᠠᠬ</unicode>
       <cyrillic>СААДАГ</cyrillic>
-      <definition>I колчан (для стрел); сайдак; футляр для лука и стрел; саадаг агсах / саадаг бүслэх / саадаг зүүх опоясаться колчаном, надеть колчан; саадгийн бүслүүр / саадгийн бүслүүрэг ремень для ношения колчана; саадгийн овд внутренность колчана, гнёзда для стрел; саадгийн хоромсого налучник, футляр для лука и стрел; саадгийн этгээд сторона, с которой вешается колчан, правая сторона. </definition>
+      <definition>I колчан (для стрел); сайдак; футляр для лука и стрел; саадаг агсах / саадаг бүслэх / саадаг зүүх опоясаться колчаном, надеть колчан; саадгийн бүслүүр / саадгийн бүслүүрэг ремень для ношения колчана; саадгийн овд внутренность колчана, гнёзда для стрел; саадгийн хоромсого налучник, футляр для лука и стрел; саадгийн этгээд сторона, с которой вешается колчан, правая сторона.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠭᠠᠳᠠᠬ</unicode>
       <cyrillic>СААДАГ</cyrillic>
-      <definition>II дойный; саадаг үнээ дойная корова; саалийн-г үз. </definition>
+      <definition>II дойный; саадаг үнээ дойная корова; саалийн-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠭᠠᠳᠠᠬ</unicode>
       <cyrillic>СААДАГ</cyrillic>
-      <definition>III хуучир. походный мешочек; саадаг алчуур мешочек для чашки, который привешивается к поясу. </definition>
+      <definition>III хуучир. походный мешочек; саадаг алчуур мешочек для чашки, который привешивается к поясу.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

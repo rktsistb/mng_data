@@ -5,17 +5,16 @@
     <transcript>qolbuqu</transcript>
     <transcript2>golbogo</transcript2>
     <cyrillic>холбох</cyrillic>
-  </head><derivatives>
-    <ref>Q5747</ref>
-  
-    <ref>Q5749</ref>
-  
-    <ref>Q5773</ref>
-  </derivatives><see_also>
+  </head>
+  <see_also>
     <ref>Q5718</ref>
-  
     <ref>Q5745</ref>
   </see_also>
+  <derivatives>
+    <ref>Q5747</ref>
+    <ref>Q5749</ref>
+    <ref>Q5773</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -29,44 +28,44 @@
         <example>
           <unicode>ᠬᠣᠯᠪᠣᠬᠣ ᠡᠭᠡᠰᠢᠭ</unicode>
           <transcript>--xu egesig</transcript>
-          <definition> Connecting vowel, joining vowel.</definition>
+          <definition>Connecting vowel, joining vowel.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠯᠪᠣᠵᠤ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <transcript>--zu talbixu</transcript>
-          <definition> To tie or join together.</definition>
+          <definition>To tie or join together.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠯᠪᠣᠵᠤ ᠤᠶᠠᠬᠤ</unicode>
           <transcript>--zu iijaxu</transcript>
-          <definition> To connect, tie together.</definition>
+          <definition>To connect, tie together.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠢᠨ ᠎ᠯᠤᠭ᠎ᠠ ᠬᠣᠯᠪᠣᠬᠣ</unicode>
           <transcript>amin luγ-a --xu</transcript>
-          <definition> To make one's life dependent on something; to make something a matter of life and death.</definition>
+          <definition>To make one's life dependent on something; to make something a matter of life and death.</definition>
         </example>
         <example>
           <unicode>ᠮᠣᠷᠢᠨ᠎ᠠ ᠬᠣᠯᠪᠣᠬᠣ</unicode>
           <transcript>morin-a --xu</transcript>
-          <definition> To tie on a horse.</definition>
+          <definition>To tie on a horse.</definition>
         </example>
         <example>
           <unicode>ᠤᠷᠤᠭ ᠬᠣᠯᠪᠣᠬᠣ</unicode>
           <transcript>uruγ --xu</transcript>
-          <definition> To unite in marriage.</definition>
+          <definition>To unite in marriage.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠬᠣᠯᠪᠣᠨ</unicode>
-      <transcript>XOLBUN </transcript>
+      <transcript>XOLBUN</transcript>
       <page>1189</page>
       <examples>
         <example>
           <unicode>ᠬᠣᠯᠪᠤᠨ ᠨᠠᠶᠢᠷᠠᠭᠤᠯᠬᠤ</unicode>
-          <transcript>nairaγulxu; </transcript>
+          <transcript>nairaγulxu;</transcript>
           <definition>T. sdeb sbyor; S. chanda. Poetry.</definition>
         </example>
       </examples>
@@ -86,11 +85,11 @@
       <page>660</page>
       <examples>
         <example>
-          <uighur>qulbuqu üsüg</uighur>
+          <unicode>ᠬᠤᠯᠪᠤᠬᠤ ᠦᠰᠦᠭ</unicode>
           <definition>n. Letters belonging or havin relation to each other (e.g. so called masculine to masculine and feminine to feminine).</definition>
         </example>
         <example>
-          <uighur>qulbuču uyaqu</uighur>
+          <unicode>ᠬᠤᠯᠪᠤᠴᠤ ᠤᠶᠠᠬᠤ</unicode>
           <definition>To tie together.</definition>
         </example>
       </examples>
@@ -106,7 +105,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠯᠪᠣᠬᠣ</unicode>
       <cyrillic>ХОЛБОХ</cyrillic>
-      <definition>1. 1) соединять, связывать; увязывать, сочетать; зацеплять, сцеплять; спаривать; зуузай холбох бежать в ряд (о лошадях на скачках); онол практик хоёрыг холбох соединить теорию с практикой; сочетание теории с практикой; оосроор холбох соединять верёвкой; хоёр дөрөөгөө сураар холбох соединять стремена ремнём; хоёр хотыг машин замаар холбох соединить два города автострадой; нийтийн хөдөлгөөнтэй холбох увязывать с массовым движением; сүүл холбох рифмовать; рифма; сүүл холбосон шүлэг рифмованные стихи; толгой холбох а) утга.зох. аллитерировать (подбирать созвучные слоги в начале смежных строк стиха); б) шилж. жениться; хонь холбох связывать головы овец при доении (на одной длинной веревкой двумя рядами); хошуу холбох шилж. шушукаться по углам; холбох явдал сочетание; холбож хамтатгах соединять, связывать с чем-л.; холбон найруулах ухаан мелодика, просодия; холбосон утга хэл.шинж. сочинённое предложение; 2) соединять браком; тооно холбох, амьдралаа холбох жениться; тоонотой гэрт толгой холбох, тогоотой шөлөнд хошуу холбох зүйр. жениться (үгчил. соединять головы в юрте с дымоходом, соединять губы в котле с бульоном); 2. соединительный; относительный; холбох гишүүн өгүүлбэр придаточное относительное предложение; холбох дайвар үг относительное наречие; холбох нэхдэс анаг. соединительная ткань; холбох тийн ялгал соединительный падеж; холбох тодотгол относительное определение; холбох төлөөний нэр относительное местоимение; холбох тэмдэг дефис, чёрточка; холбох үг союзное слово; холбох хавсрал нэр относительное прилагательное; холбох хадаас скрепы; холбох шугам соединительная линия. </definition>
+      <definition>1. 1) соединять, связывать; увязывать, сочетать; зацеплять, сцеплять; спаривать; зуузай холбох бежать в ряд (о лошадях на скачках); онол практик хоёрыг холбох соединить теорию с практикой; сочетание теории с практикой; оосроор холбох соединять верёвкой; хоёр дөрөөгөө сураар холбох соединять стремена ремнём; хоёр хотыг машин замаар холбох соединить два города автострадой; нийтийн хөдөлгөөнтэй холбох увязывать с массовым движением; сүүл холбох рифмовать; рифма; сүүл холбосон шүлэг рифмованные стихи; толгой холбох а) утга.зох. аллитерировать (подбирать созвучные слоги в начале смежных строк стиха); б) шилж. жениться; хонь холбох связывать головы овец при доении (на одной длинной веревкой двумя рядами); хошуу холбох шилж. шушукаться по углам; холбох явдал сочетание; холбож хамтатгах соединять, связывать с чем-л.; холбон найруулах ухаан мелодика, просодия; холбосон утга хэл.шинж. сочинённое предложение; 2) соединять браком; тооно холбох, амьдралаа холбох жениться; тоонотой гэрт толгой холбох, тогоотой шөлөнд хошуу холбох зүйр. жениться (үгчил. соединять головы в юрте с дымоходом, соединять губы в котле с бульоном); 2. соединительный; относительный; холбох гишүүн өгүүлбэр придаточное относительное предложение; холбох дайвар үг относительное наречие; холбох нэхдэс анаг. соединительная ткань; холбох тийн ялгал соединительный падеж; холбох тодотгол относительное определение; холбох төлөөний нэр относительное местоимение; холбох тэмдэг дефис, чёрточка; холбох үг союзное слово; холбох хавсрал нэр относительное прилагательное; холбох хадаас скрепы; холбох шугам соединительная линия.</definition>
       <page>0</page>
     </entry_item>
   </entries>

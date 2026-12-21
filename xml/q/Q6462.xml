@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6462">
   <head>
     <unicode>ᠭᠣᠶᠠᠴᠢ</unicode>
@@ -23,12 +23,12 @@
         <example>
           <unicode>ᠭᠣᠶᠠᠴᠢ ᠺᠦᠰᠡᠯ</unicode>
           <transcript>-- kysel</transcript>
-          <definition> Partiality.</definition>
+          <definition>Partiality.</definition>
         </example>
         <example>
           <unicode>ᠭᠣᠶᠠᠴᠢ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Unbiased, impartial.</definition>
+          <definition>Unbiased, impartial.</definition>
         </example>
       </examples>
     </entry_item>
@@ -56,7 +56,7 @@
       <page>810</page>
       <examples>
         <example>
-          <uighur>γuyači ügei</uighur>
+          <unicode>ᠭᠤᠶᠠᠴᠢ ᠦᠭᠡᠢ</unicode>
           <definition>Impartial</definition>
         </example>
       </examples>

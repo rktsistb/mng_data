@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1750">
   <head>
     <unicode>ᠪᠠᠯᠠᠵᠢᠺᠥ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>бэлжих</cyrillic>
       <definition>бэл хөрөнгөтэй болох.</definition>
       <page>121</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэлжих</cyrillic>
+      <definition>to make money, to get rich</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

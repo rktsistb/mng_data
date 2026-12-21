@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1783">
   <head>
     <unicode>ᠪᠠᠯᠴᠠᠺᠠᠷ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бэлцгэр</cyrillic>
       <definition>цэлцгэр;бэлцгэр цэлцгэр&lt;хорш&gt;.</definition>
       <page>122</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэлцгэр</cyrillic>
+      <definition>fleshy, plump, succulent</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T0245">
   <head>
     <unicode>ᠲᠠᠩᠰᠣᠬ</unicode>
@@ -6,6 +6,12 @@
     <transcript2>dangsog</transcript2>
     <cyrillic>тансаг</cyrillic>
   </head>
+  <derivatives>
+    <ref>T0246</ref>
+    <ref>T0247</ref>
+    <ref>T0249</ref>
+    <ref>T0250</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,34 +25,34 @@
         <example>
           <unicode>ᠲᠠᠩᠰᠣᠬ ᠠᠮᠠᠲᠠᠨ</unicode>
           <transcript>-- amatan</transcript>
-          <definition> Delicious taste.</definition>
+          <definition>Delicious taste.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩᠰᠣᠬ ᠢᠳᠡᠭᠡ</unicode>
           <transcript>-- idege</transcript>
-          <definition> Delicate or exquisite food.</definition>
+          <definition>Delicate or exquisite food.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩᠰᠣᠬ ᠰᠡᠳᠺᠢᠯ ᠲᠥᠷᠦᠺᠦ</unicode>
           <transcript>-- sedkil tøryky</transcript>
-          <definition> To develop a craving for.</definition>
+          <definition>To develop a craving for.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩᠰᠣᠬ ᠎ᠲᠤᠷ ᠲᠠᠰᠢᠭᠤᠷᠠᠬᠤ</unicode>
           <transcript>-- tur tasiγuraxu</transcript>
-          <definition> To indulge in pleasures.</definition>
+          <definition>To indulge in pleasures.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩᠰᠣᠬ ᠦᠭᠡ</unicode>
           <transcript>-- yge</transcript>
-          <definition> Agreeable word[s].</definition>
+          <definition>Agreeable word[s].</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠲᠠᠩᠰᠣᠬ</unicode>
-      <transcript>TANGSUΓ </transcript>
+      <transcript>TANGSUΓ</transcript>
       <definition>(boluysan); T. rmad du byung ba; S.adbhuta. Woundrous, marvellous.</definition>
       <page>1185</page>
     </entry_item>
@@ -97,15 +103,15 @@
       <page>897</page>
       <examples>
         <example>
-          <uighur>tangsuq amda</uighur>
+          <unicode>ᠲᠠᠩᠰᠤᠬ ᠠᠮᠳᠠ</unicode>
           <definition>Pleasing taste or savour.</definition>
         </example>
         <example>
-          <uighur>tangsuq ideken</uighur>
+          <unicode>ᠲᠠᠩᠰᠤᠬ ᠢᠳᠡᠺᠡᠨ</unicode>
           <definition>n. Delicious food.</definition>
         </example>
         <example>
-          <uighur>tangsuq üge</uighur>
+          <unicode>ᠲᠠᠩᠰᠤᠬ ᠦᠭᠡ</unicode>
           <definition>n. Pleasing talk.</definition>
         </example>
       </examples>
@@ -114,13 +120,13 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠩᠰᠣᠬ</unicode>
       <cyrillic>ТАНСАГ</cyrillic>
-      <definition>1. 1) удовольствие; приятность; 2) радость; тансагаар жарган суух наслаждаться, жить радостно; тансагт ташуурах предаваться удовольствиям; 3) лакомство, сласти; 4) ласка; 2. 1) приятный, вкусный, сладкий; тансаг амт приятный вкус; тансаг идээ деликатес, изысканное кушанье; лакомство, сласти, яства; тансаг үнэрт благовонный, ароматный, душљстый; тансаг цэцэг пышный цветок; 2) радостный; тансаг сэтгэл пристрастие, увлечение; тансаг үг приятное, радостное слово; 3) прекрасный, чудный, дљвный, восхитљтельный, замечательный; 4) достопримечательный; 3. чудо, дљво. </definition>
+      <definition>1. 1) удовольствие; приятность; 2) радость; тансагаар жарган суух наслаждаться, жить радостно; тансагт ташуурах предаваться удовольствиям; 3) лакомство, сласти; 4) ласка; 2. 1) приятный, вкусный, сладкий; тансаг амт приятный вкус; тансаг идээ деликатес, изысканное кушанье; лакомство, сласти, яства; тансаг үнэрт благовонный, ароматный, душљстый; тансаг цэцэг пышный цветок; 2) радостный; тансаг сэтгэл пристрастие, увлечение; тансаг үг приятное, радостное слово; 3) прекрасный, чудный, дљвный, восхитљтельный, замечательный; 4) достопримечательный; 3. чудо, дљво.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тансаг</cyrillic>
-      <definition>1. Vergnügen n; Annehmlichkeit f; Pracht f; ~т ташуурах sich Vergnügungen hingeben
+      <definition>1. Vergnügen n; Annehmlichkeit f; Pracht f; ~т ташуурах sich Vergnügungen hingeben&#13;
 2. vergnüglich; prächtig, luxuriös, erlesen; ~ идзэ[н] erlesene Speise, Delikatesse f; ~ эссон хүүхэд verwöhntes Kind; ~ үгтэ[н] erfreuliche Worte; ~ үнэр Wohlgeruch m; ~ хиам Delikatessewurst f</definition>
       <page>220</page>
     </entry_item>
@@ -132,10 +138,4 @@
       <page>521</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T0246</ref>
-    <ref>T0247</ref>
-    <ref>T0249</ref>
-    <ref>T0250</ref>
-  </derivatives>
 </entry>

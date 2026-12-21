@@ -5,7 +5,8 @@
     <transcript>yaγuqan</transcript>
     <transcript2>yagogan</transcript2>
     <cyrillic>юухан</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Y0529</ref>
   </see_also>
   <entries>
@@ -64,7 +65,7 @@
       <page>1152</page>
       <examples>
         <example>
-          <uighur>yaγuqan ber ügei</uighur>
+          <unicode>ᠶᠠᠭᠤᠬᠠᠨ ᠪᠡᠷ ᠦᠭᠡᠢ</unicode>
           <definition>Not at all. By no means. Not the least.</definition>
         </example>
       </examples>
@@ -83,12 +84,11 @@
       <definition>юу I-н багас., юухан хүүхэн / юухан хээхэн хорш. мелочи, кое-какие вещи, пустяки; юухан хүүхэн цуглуулж байгаад юм хийх санаатай думаю собрать и сделать что-либо стоящее; юухан хээхэнээр оролдон цаг нөхцөөх проводить время, занимаясь пустяками.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>юухан</cyrillic>
-    <definition>ein paar od wenig, etwas</definition>
-    <page>409</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>юухан</cyrillic>
+      <definition>ein paar od wenig, etwas</definition>
+      <page>409</page>
+    </entry_item>
   </entries>
 </entry>

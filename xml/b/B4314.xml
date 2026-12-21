@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4314">
   <head>
     <unicode>ᠪᠥᠲᠥᠯᠲᠠᠢ</unicode>
@@ -40,6 +40,12 @@
       <cyrillic>бүтэлтэй</cyrillic>
       <definition>1. бүтэхдээ хялбар, бүтэл сайтай;2. бүтэмж сайтай, чадвар сайтай.</definition>
       <page>119</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүтэлтэй</cyrillic>
+      <definition>successful</definition>
+      <page>76</page>
     </entry_item>
   </entries>
 </entry>

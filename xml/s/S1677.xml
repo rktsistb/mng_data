@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S1677">
   <head>
     <unicode>ᠰᠠᠷᠠᠲᠣ</unicode>
@@ -38,23 +38,23 @@
       <page>1386</page>
       <examples>
         <example>
-          <uighur>saradu kekebči</uighur>
+          <unicode>ᠰᠠᠷᠠᠳᠤ ᠺᠡᠺᠡᠪᠴᠢ</unicode>
           <definition>n. A moon-shaped window.</definition>
         </example>
         <example>
-          <uighur>saradu ǰide</uighur>
+          <unicode>ᠰᠠᠷᠠᠳᠤ ᠵᠢᠳᠡ</unicode>
           <definition>n. A halberd</definition>
         </example>
         <example>
-          <uighur>saradu süni</uighur>
+          <unicode>ᠰᠠᠷᠠᠳᠤ ᠰᠦᠨᠢ</unicode>
           <definition>A night with moonlight</definition>
         </example>
         <example>
-          <uighur>saradu süni</uighur>
+          <unicode>ᠰᠠᠷᠠᠳᠤ ᠰᠦᠨᠢ</unicode>
           <definition>A night with moonlight</definition>
         </example>
         <example>
-          <uighur>saradu süni</uighur>
+          <unicode>ᠰᠠᠷᠠᠳᠤ ᠰᠦᠨᠢ</unicode>
           <definition>A night with moonlight</definition>
         </example>
       </examples>
@@ -63,7 +63,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠷᠠᠲᠣ</unicode>
       <cyrillic>САРТ</cyrillic>
-      <definition>I сартай I 1)-г үз., сарт гэгээвч круглое окно; сарт хүрэл хөөрөг круглые музыкальные тарелки, литавры; сарт хэнгэрэг круглый ручной барабан. </definition>
+      <definition>I сартай I 1)-г үз., сарт гэгээвч круглое окно; сарт хүрэл хөөрөг круглые музыкальные тарелки, литавры; сарт хэнгэрэг круглый ручной барабан.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -74,4 +74,4 @@
       <page>471</page>
     </entry_item>
   </entries>
-</entry>
+<related_to><ref>S1650</ref></related_to></entry>

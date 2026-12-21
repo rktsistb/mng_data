@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T1546">
   <head>
     <unicode>ᠲᠠᠲᠠᠭᠣᠷ</unicode>
@@ -22,22 +22,22 @@
         <example>
           <unicode>ᠲᠠᠲᠠᠭᠣᠷ ᠺᠢᠲᠤᠭ᠎ᠠ</unicode>
           <transcript>-- kituγ-a</transcript>
-          <definition> Sickle.</definition>
+          <definition>Sickle.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠲᠠᠭᠣᠷ ᠣᠩᠭᠤᠴᠠ</unicode>
           <transcript>-- onγguca</transcript>
-          <definition> Rowboat, small boat.</definition>
+          <definition>Rowboat, small boat.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠲᠠᠭᠣᠷ ᠰᠢᠭᠤᠮ</unicode>
           <transcript>-- siγum</transcript>
-          <definition> Carpenter’s string for marking lines</definition>
+          <definition>Carpenter’s string for marking lines</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠲᠠᠭᠣᠷ ᠤᠰᠤ</unicode>
           <transcript>usu</transcript>
-          <definition> Arm of a river.</definition>
+          <definition>Arm of a river.</definition>
         </example>
       </examples>
     </entry_item>
@@ -92,15 +92,15 @@
       <page>927</page>
       <examples>
         <example>
-          <uighur>tadaγur usu</uighur>
+          <unicode>ᠲᠠᠳᠠᠭᠤᠷ ᠤᠰᠤ</unicode>
           <definition>n. Pools of water left after floods etc. Stagnant water.</definition>
         </example>
         <example>
-          <uighur>tadaγur dekeǰi</uighur>
+          <unicode>ᠲᠠᠳᠠᠭᠤᠷ ᠳᠡᠺᠡᠵᠢ</unicode>
           <definition>Subscriptions made by members of a society.</definition>
         </example>
         <example>
-          <uighur>tadaγur suγum</uighur>
+          <unicode>ᠲᠠᠳᠠᠭᠤᠷ ᠰᠤᠭᠤᠮ</unicode>
           <definition>n. A carpenter's line and ink-holder for marking.</definition>
         </example>
       </examples>
@@ -116,63 +116,63 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠲᠠᠭᠣᠷ</unicode>
       <cyrillic>ТАТУУР</cyrillic>
-      <definition>I 1) весло; татуур онгоц челнок, весельная лодочка; 2) буксљр; 3) цахил. дроссель; катушка индуктљвности; 4) орудие, служащее для натягивания проводки чего-л.; все, что натянуто, проведено. </definition>
+      <definition>I 1) весло; татуур онгоц челнок, весельная лодочка; 2) буксљр; 3) цахил. дроссель; катушка индуктљвности; 4) орудие, служащее для натягивания проводки чего-л.; все, что натянуто, проведено.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠲᠠᠭᠣᠷ</unicode>
       <cyrillic>ТАТУУР</cyrillic>
-      <definition>II рукав (реки), протока, канал; татуур ус лужа, отвод воды. </definition>
+      <definition>II рукав (реки), протока, канал; татуур ус лужа, отвод воды.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠲᠠᠭᠣᠷ</unicode>
       <cyrillic>ТАТУУР</cyrillic>
-      <definition>III татуурга-ыг үз., 1) выдвижной ящик (стола); татуур ширээ / шургуул ширээ выдвижной ящик; стол с выдвижным ящиком; татуур шугам / шургуул шугам плотничий шнур; 2) складной нож, нож с вытяжным лезвием; татуур хутга а) изогнутый нож; нож-пила; скобель, нож для токарных работ; б) кривой нож (у резчиков по дереву). </definition>
+      <definition>III татуурга-ыг үз., 1) выдвижной ящик (стола); татуур ширээ / шургуул ширээ выдвижной ящик; стол с выдвижным ящиком; татуур шугам / шургуул шугам плотничий шнур; 2) складной нож, нож с вытяжным лезвием; татуур хутга а) изогнутый нож; нож-пила; скобель, нож для токарных работ; б) кривой нож (у резчиков по дереву).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠲᠠᠭᠣᠷ</unicode>
       <cyrillic>ТАТУУР</cyrillic>
-      <definition>IV: татуур дээж первый приз, первый выигрыш, первая взятка на старшую карту. </definition>
+      <definition>IV: татуур дээж первый приз, первый выигрыш, первая взятка на старшую карту.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠲᠠᠭᠣᠷ</unicode>
       <cyrillic>ТАТУУР</cyrillic>
-      <definition>V хуучир. украшение, принадлежность старљнного женского головного убора; очелок. </definition>
+      <definition>V хуучир. украшение, принадлежность старљнного женского головного убора; очелок.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠲᠠᠭᠣᠷ</unicode>
       <cyrillic>ТАТУУР</cyrillic>
-      <definition>VI: татуур өөш сетка для ловли рыбы, невод. </definition>
+      <definition>VI: татуур өөш сетка для ловли рыбы, невод.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠲᠠᠭᠣᠷ</unicode>
       <cyrillic>ТАТУУР</cyrillic>
-      <definition>VII яриа. татвар-ыг үз. </definition>
+      <definition>VII яриа. татвар-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠲᠠᠭᠣᠷ</unicode>
       <cyrillic>ТАТУУР</cyrillic>
-      <definition>VIII передняя подпруга (в сбруе). </definition>
+      <definition>VIII передняя подпруга (в сбруе).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>татуур</cyrillic>
-      <definition>1. Schlepper m, Zugmaschine f; alt Ruder n; ~ онгоц[он] Beiboot n, Kahn m
-2. = татуурга
+      <definition>1. Schlepper m, Zugmaschine f; alt Ruder n; ~ онгоц[он] Beiboot n, Kahn m&#13;
+2. = татуурга&#13;
 3. Mus Bogen m der Pferde-Geige</definition>
       <page>223</page>
     </entry_item>

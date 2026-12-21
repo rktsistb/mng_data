@@ -6,6 +6,9 @@
     <transcript2>gadagaso</transcript2>
     <cyrillic>хадаас</cyrillic>
   </head>
+  <see_also>
+    <ref>Q1632</ref>
+  </see_also>
   <derivatives>
     <ref>Q1515</ref>
     <ref>Q1516</ref>
@@ -14,9 +17,6 @@
     <ref>Q1518</ref>
     <ref>Q1518a</ref>
   </derivatives>
-  <see_also>
-    <ref>Q1632</ref>
-  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -105,7 +105,7 @@
       <page>564</page>
       <examples>
         <example>
-          <uighur>qadaγasu siγaqu</uighur>
+          <unicode>ᠬᠠᠳᠠᠭᠠᠰᠤ ᠰᠢᠭᠠᠬᠤ</unicode>
           <definition>v.t. To drive in a nail or peg</definition>
         </example>
       </examples>

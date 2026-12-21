@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2041">
   <head>
     <unicode>ᠪᠠᠷᠺᠠᠢ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>бэргэй</cyrillic>
       <definition>бэргэн.</definition>
       <page>123</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэргэй</cyrillic>
+      <definition>(see бэргэн 1.)</definition>
+      <page>79</page>
     </entry_item>
   </entries>
 </entry>

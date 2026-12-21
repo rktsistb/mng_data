@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1754">
   <head>
     <unicode>ᠪᠠᠯᠠᠺᠠᠨ</unicode>
@@ -69,6 +69,12 @@
       <cyrillic>бэлхэн</cyrillic>
       <definition>бэлэн зэлэн байгаа юм; бэлхэн цай; бэлэн байна; хэзээд бэлхэн.</definition>
       <page>122</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэлхэн</cyrillic>
+      <definition>ready</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4142">
   <head>
     <unicode>ᠪᠥᠥᠳᠠᠺᠠᠷ</unicode>
@@ -34,6 +34,13 @@
       <cyrillic>бүүдгэр</cyrillic>
       <definition>1. бүдэг, өнгө муутай; тэнгэр бүүдгэр болов;2. &lt;шилжсэн&gt;сэтгэлд ая эвгүй; дотор бүүдгэр болох.</definition>
       <page>120</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүүдгэр</cyrillic>
+      <definition>dull,overcast,&#13;
+бүүдгэр ногоон	dull green</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

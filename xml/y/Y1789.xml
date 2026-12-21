@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y1789">
   <head>
     <unicode>ᠵᠠᠷᠢᠮᠳᠣᠬ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>yarimdog</transcript2>
     <cyrillic>заримдаг</cyrillic>
   </head>
+  <derivatives>
+    <ref>Y1790</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -75,7 +78,7 @@
       <page>1195</page>
       <examples>
         <example>
-          <uighur>ǰarimduq sar-a</uighur>
+          <unicode>ᠵᠠᠷᠢᠮᠳᠤᠬ ᠰᠠᠷ ᠠ</unicode>
           <definition>The quarters of the moon.</definition>
         </example>
       </examples>
@@ -102,7 +105,4 @@
       <page>268</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>Y1790</ref>
-  </derivatives>
 </entry>

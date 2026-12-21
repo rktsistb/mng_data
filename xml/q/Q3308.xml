@@ -42,7 +42,7 @@
       <page>551</page>
       <examples>
         <example>
-          <uighur>qaramčaqui sedkil</uighur>
+          <unicode>ᠬᠠᠷᠠᠮᠴᠠᠬᠤᠢ ᠰᠡᠳᠺᠢᠯ</unicode>
           <definition>A greedy heart</definition>
         </example>
       </examples>
@@ -51,7 +51,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠷᠠᠮᠴᠠᠬᠣ</unicode>
       <cyrillic>ХАРАМЦАХ</cyrillic>
-      <definition>скупиться; завидовать. </definition>
+      <definition>скупиться; завидовать.</definition>
       <page>0</page>
     </entry_item>
   </entries>

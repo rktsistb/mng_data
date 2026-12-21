@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2156">
   <head>
-    <unicode>ᠶᠡᠺᠡᠲᠭᠡᠺᠦ</unicode>
+    <unicode>ᠶᠡᠺᠡᠳᠭᠡᠺᠦ</unicode>
     <transcript>yeketgekü</transcript>
     <transcript2>yegedgegö</transcript2>
     <cyrillic>ихтгэх</cyrillic>
@@ -37,14 +37,14 @@
       <page>2318</page>
       <examples>
         <example>
-          <unicode>ᠥᠪᠡᠷ ᠤᠨ ᠪᠡᠶ ᠡ ᠎ᠶᠢ ᠺᠦᠨᠳᠦᠯᠡᠨ ᠶᠡᠺᠡᠲᠭᠡᠺᠦ</unicode>
+          <unicode>ᠥᠪᠡᠷ ᠤᠨ ᠪᠡᠶ ᠡ ᠎ᠶᠢ ᠺᠦᠨᠳᠦᠯᠡᠨ ᠶᠡᠺᠡᠳᠭᠡᠺᠦ</unicode>
           <definition>se vanter soi-même</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
-      <uighur>yekedkekü</uighur>
+      <unicode>ᠶᠡᠺᠡᠳᠺᠡᠺᠦ</unicode>
       <definition>vergrössern.</definition>
       <page>290</page>
     </entry_item>

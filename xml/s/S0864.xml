@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S0864">
   <head>
     <unicode>ᠱᠠᠯᠠ</unicode>
@@ -50,7 +50,7 @@
         <example>
           <unicode>ᠱᠠᠯᠠ ᠾᠠᠯᠠ</unicode>
           <transcript>-- hala</transcript>
-          <definition> Mumble, words or talk without meaning.</definition>
+          <definition>Mumble, words or talk without meaning.</definition>
         </example>
       </examples>
     </entry_item>
@@ -91,11 +91,11 @@
       <page>1506</page>
       <examples>
         <example>
-          <uighur>šala bala</uighur>
+          <unicode>ᠱᠠᠯᠠ ᠪᠠᠯᠠ</unicode>
           <definition>(To talk) indistinctly.</definition>
         </example>
         <example>
-          <uighur>šala γaǰar</uighur>
+          <unicode>ᠱᠠᠯᠠ ᠭᠠᠵᠠᠷ</unicode>
           <definition>n. Stone pavement. Room or place paved with stones or bricks.</definition>
         </example>
       </examples>
@@ -104,14 +104,14 @@
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠯᠠ</unicode>
       <cyrillic>ШАЛ</cyrillic>
-      <definition>II пол (в жилище); помост, утрамбованная площадка, мостовая; газар шал земляной пол; гудамж шал мостовая; модон шал деревянный пол; овон товонтой шал шероховатый пол; холторхой шал щербатый пол; царсан шал паркет; чулуун шал каменный пол; шал ивэх мостить мостовую, выложить плитами; шалны завсар щель в полу; шалны хөвөө плинтус; шалны хулдаас линолеум. </definition>
+      <definition>II пол (в жилище); помост, утрамбованная площадка, мостовая; газар шал земляной пол; гудамж шал мостовая; модон шал деревянный пол; овон товонтой шал шероховатый пол; холторхой шал щербатый пол; царсан шал паркет; чулуун шал каменный пол; шал ивэх мостить мостовую, выложить плитами; шалны завсар щель в полу; шалны хөвөө плинтус; шалны хулдаас линолеум.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠱᠠᠯᠠ</unicode>
       <cyrillic>ШАЛ</cyrillic>
-      <definition>IV сухой солончак (твёрдый как камень в сухую погоду) с трещинами на поверхности, при полном отсутствии растительности (в Гоби). </definition>
+      <definition>IV сухой солончак (твёрдый как камень в сухую погоду) с трещинами на поверхности, при полном отсутствии растительности (в Гоби).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

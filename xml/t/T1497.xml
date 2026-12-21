@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T1497">
   <head>
-    <unicode>ᠲᠠᠰᠺᠢᠮᠠ</unicode>
+    <unicode>ᠲᠠᠰᠭᠢᠮ ᠠ</unicode>
     <transcript>tasgim-a</transcript>
     <transcript2>dasgim-a</transcript2>
     <cyrillic>тасгим</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>T1498</ref>
   </see_also>
   <entries>
@@ -21,7 +22,7 @@
         <example>
           <unicode>ᠲᠠᠰᠺᠢᠮ᠎ᠠᠺᠦᠢᠲᠡᠨ</unicode>
           <transcript>-- kyiten</transcript>
-          <definition> Ringing frost.</definition>
+          <definition>Ringing frost.</definition>
         </example>
       </examples>
     </entry_item>
@@ -33,7 +34,7 @@
       <page>938</page>
       <examples>
         <example>
-          <uighur>taskim-a küidün</uighur>
+          <unicode>ᠲᠠᠰᠺᠢᠮ ᠠ ᠺᠦᠢᠳᠦᠨ</unicode>
           <definition>Severely cold. A cold severe demeanor</definition>
         </example>
       </examples>
@@ -49,7 +50,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠰᠺᠢᠮᠠ</unicode>
       <cyrillic>ТАСГИМ</cyrillic>
-      <definition>лютый, трескучий (о морозе); тасгим хүйтэн трескучий мороз. </definition>
+      <definition>лютый, трескучий (о морозе); тасгим хүйтэн трескучий мороз.</definition>
       <page>0</page>
     </entry_item>
   </entries>

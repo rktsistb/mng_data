@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T3190">
   <head>
     <unicode>ᠲᠠᠩ</unicode>
@@ -23,27 +23,27 @@
         <example>
           <unicode>ᠲᠠᠩ ᠳᠤᠮᠳᠠᠭᠤᠷ = ᠲᠡᠭ ᠳᠤᠮᠳᠠᠭᠤᠷ</unicode>
           <transcript>-- dumdaγur = teg dumdaγur</transcript>
-          <definition> Right through the middle or center.</definition>
+          <definition>Right through the middle or center.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩ ᠰᠠᠴᠠᠭᠤ</unicode>
           <transcript>-- sacaγu</transcript>
-          <definition> Equal[ity].</definition>
+          <definition>Equal[ity].</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩ ᠤᠨ ᠮᠣᠳᠤᠨ</unicode>
           <transcript>-- yn modun</transcript>
-          <definition> Beam of a balance.</definition>
+          <definition>Beam of a balance.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩ ᠬᠠᠭᠠᠰ</unicode>
           <transcript>-- xaγas</transcript>
-          <definition> Exactly half.</definition>
+          <definition>Exactly half.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠩ ᠬᠤᠪᠢᠶᠠᠬᠤ</unicode>
           <transcript>-- xubijaxu</transcript>
-          <definition> To divide evenly.</definition>
+          <definition>To divide evenly.</definition>
         </example>
       </examples>
     </entry_item>
@@ -87,11 +87,11 @@
       <page>944</page>
       <examples>
         <example>
-          <uighur>teng-ü modu</uighur>
+          <unicode>ᠲᠡᠩ ᠤ ᠮᠣᠳᠤ</unicode>
           <definition>n. A pole equally heavy at both ends, which can be used instead of scales.</definition>
         </example>
         <example>
-          <uighur>teng sačaγu</uighur>
+          <unicode>ᠲᠡᠩ ᠰᠠᠴᠠᠭᠤ</unicode>
           <definition>Equal (in weight, height etc. ).</definition>
         </example>
       </examples>
@@ -100,36 +100,36 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠩ</unicode>
       <cyrillic>ТЭН(Г)</cyrillic>
-      <definition>I 1. 1) вьюк, поклажа (разделённая на две равные части); 2) верёвка, протянутая поверх юрты для укрепления, устойчивости (верёвочная петля с четырьмя концами, которой юрта крепится к земле, чтобы не опрокинул ветер); тэн татах натягивать верёвку поверх юрты для укрепления устойчивости; тэнгийн гадас колышки, к которым прикрепляются четыре конца тэн (веревки); 3) половљна чего-л.; тэн хагас равная половљна; замын тэн хагас половљна дороги; 4) равновесие, равенство; тэн болох выравниваться, становљться равным, находљться в равновесии; тэн тэнцүүлэх выравнивать (вес); тэнгийн мод коромысло безмена; 5) горные носљлки, кресла (для ношения по горам); 2. равный, одинаковый; тэн адил, тэн тэгш равный, одинаковый; тэн бүхэл полновесный, увесистый; тэн царцаахай шавж. мелкая зелёная гусеница (вредитель риса); тэн чацуу равновесие; совершенно равный, одинаковый; 3. равно, одинаково; наравне, поровну; тэн хуваах делљть, разделљть поровну. </definition>
+      <definition>I 1. 1) вьюк, поклажа (разделённая на две равные части); 2) верёвка, протянутая поверх юрты для укрепления, устойчивости (верёвочная петля с четырьмя концами, которой юрта крепится к земле, чтобы не опрокинул ветер); тэн татах натягивать верёвку поверх юрты для укрепления устойчивости; тэнгийн гадас колышки, к которым прикрепляются четыре конца тэн (веревки); 3) половљна чего-л.; тэн хагас равная половљна; замын тэн хагас половљна дороги; 4) равновесие, равенство; тэн болох выравниваться, становљться равным, находљться в равновесии; тэн тэнцүүлэх выравнивать (вес); тэнгийн мод коромысло безмена; 5) горные носљлки, кресла (для ношения по горам); 2. равный, одинаковый; тэн адил, тэн тэгш равный, одинаковый; тэн бүхэл полновесный, увесистый; тэн царцаахай шавж. мелкая зелёная гусеница (вредитель риса); тэн чацуу равновесие; совершенно равный, одинаковый; 3. равно, одинаково; наравне, поровну; тэн хуваах делљть, разделљть поровну.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠩ</unicode>
       <cyrillic>ТЭН</cyrillic>
-      <definition>II: тэн түн үгүй тупой, несообразљтельный. </definition>
+      <definition>II: тэн түн үгүй тупой, несообразљтельный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠩ</unicode>
       <cyrillic>ТЭНГҮЙ</cyrillic>
-      <definition>I неравный, не находящийся в равновесии, не одинаковый; неравносљльный; тэнгүй ачаа тэмээ малын зовлон, тэнцээргүй амраг сэтгэл санааны зовлон зүйр., үгчил. неуравновешенный вьюк животное мучает, неуравновешенный возлюбленный душу мучает. </definition>
+      <definition>I неравный, не находящийся в равновесии, не одинаковый; неравносљльный; тэнгүй ачаа тэмээ малын зовлон, тэнцээргүй амраг сэтгэл санааны зовлон зүйр., үгчил. неуравновешенный вьюк животное мучает, неуравновешенный возлюбленный душу мучает.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠩ</unicode>
       <cyrillic>ТЭНГҮЙ</cyrillic>
-      <definition>II тупой, несообразљтельный. </definition>
+      <definition>II тупой, несообразљтельный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тэн[г]</cyrillic>
-      <definition>1. gleichgewichtige Traglast; Gleichgewicht n
-2. Hälfte f; ~ харас die exakte Hälfte; өдрийн ~ Mitte des Tages
-3. Strick m, Schnur f zum Befestigung über das Dach der Jurte gespannt
+      <definition>1. gleichgewichtige Traglast; Gleichgewicht n&#13;
+2. Hälfte f; ~ харас die exakte Hälfte; өдрийн ~ Mitte des Tages&#13;
+3. Strick m, Schnur f zum Befestigung über das Dach der Jurte gespannt&#13;
 4. ausgeglichen; gleich, halbiert; ~ хуваах genau halbieren; ~ чаую völlig gleich, identisch</definition>
       <page>248</page>
     </entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1311">
   <head>
     <unicode>ᠬᠠᠰᠢ</unicode>
@@ -24,11 +24,11 @@
         <example>
           <unicode>ᠬᠠᠰᠢ ᠶᠠᠰᠢ</unicode>
           <transcript>--jasi</transcript>
-          <definition> CAreaess[ly], perfunctorily</definition>
+          <definition>CAreaess[ly], perfunctorily</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠰᠢ ᠺᠡᠷᠡᠭ</unicode>
-          <transcript>-- kereg </transcript>
+          <transcript>-- kereg</transcript>
           <definition>Superficial, careless or sloppy matter; unimportant matter</definition>
         </example>
       </examples>
@@ -57,41 +57,38 @@
       <page>573</page>
       <examples>
         <example>
-          <uighur>qasi-yin buram</uighur>
+          <unicode>ᠬᠠᠰᠢ ᠎ᠶᠢᠨ ᠪᠤᠷᠠᠮ</unicode>
           <definition>n. The bloom of a persimmon (a medicine).</definition>
         </example>
         <example>
-          <uighur>qasi kereg</uighur>
+          <unicode>ᠬᠠᠰᠢ ᠺᠡᠷᠡᠭ</unicode>
           <definition>Unimportant matter.</definition>
         </example>
+        <example>
+          <unicode>ᠬᠠᠰᠢ ᠵᠡᠰᠢ</unicode>
+          <definition>Careless. Carelessly.</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠬᠠᠰᠢ</unicode>
-      <uighur>qasi ǰesi</uighur>
-      <definition>Careless. Carelessly.</definition>
-      <page>575</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠰᠢ</unicode>
       <cyrillic>ХААШ</cyrillic>
-      <definition>II 1) какой, что за; 2) что-то неладное; хааш болов? что случилось?; хааш болох как быть; хааш боловч куда бы то ни было; как бы то ни было; хааш хэрэг что-то неладное, пустое, никчемное дело; кое-как, небрежно, халатно; хааш хэрэг болбол дуудаарай позови меня, если что случится; хааш яаш а) наскоро, небрежно, кое-как, поверхностно, как попало; б) никуда негодный; хэрэг хааш яаш болоход хүрэв дела пошли кое-как; хааш яаш үзэх смотреть с пренебрежением, относиться пренебрежительно; хааш яаш хийх делать на живую нитку; халтурить; хааш яашаар всячески. </definition>
+      <definition>II 1) какой, что за; 2) что-то неладное; хааш болов? что случилось?; хааш болох как быть; хааш боловч куда бы то ни было; как бы то ни было; хааш хэрэг что-то неладное, пустое, никчемное дело; кое-как, небрежно, халатно; хааш хэрэг болбол дуудаарай позови меня, если что случится; хааш яаш а) наскоро, небрежно, кое-как, поверхностно, как попало; б) никуда негодный; хэрэг хааш яаш болоход хүрэв дела пошли кое-как; хааш яаш үзэх смотреть с пренебрежением, относиться пренебрежительно; хааш яаш хийх делать на живую нитку; халтурить; хааш яашаар всячески.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠰᠢ</unicode>
       <cyrillic>ХАШ</cyrillic>
-      <definition>II: хаш бөс китайка (синяя бумажная ткань). </definition>
+      <definition>II: хаш бөс китайка (синяя бумажная ткань).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠰᠢ</unicode>
       <cyrillic>ХАШ</cyrillic>
-      <definition>III: хашийн бурам а) сахар, получаемый из персимона; налёт натурального сахара; б) смоквенные лепёшки. </definition>
+      <definition>III: хашийн бурам а) сахар, получаемый из персимона; налёт натурального сахара; б) смоквенные лепёшки.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

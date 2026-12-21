@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5218">
   <head>
     <unicode>ᠭᠣᠲᠣᠭᠠᠬᠣ</unicode>
@@ -22,7 +22,7 @@
         <example>
           <unicode>ᠨᠡᠷ᠎ᠡ ᠎ᠶᠢ ᠭᠣᠲᠣᠭᠠᠬᠣ</unicode>
           <transcript>ner-e ji --xu</transcript>
-          <definition> To disgrace, .dishonor.</definition>
+          <definition>To disgrace, .dishonor.</definition>
         </example>
       </examples>
     </entry_item>
@@ -43,11 +43,11 @@
       <dico>Boberg</dico>
       <unicode>ᠭᠣᠲᠣᠭᠠᠬᠣ</unicode>
       <uighur>γudoγaqu</uighur>
-      <definition>v.t.To corrupt, to ruin. To bring discredit to somebody. To walk viciously </definition>
+      <definition>v.t.To corrupt, to ruin. To bring discredit to somebody. To walk viciously</definition>
       <page>809</page>
       <examples>
         <example>
-          <uighur>γudoγaqu ügei</uighur>
+          <unicode>ᠭᠤᠳᠣᠭᠠᠬᠤ ᠦᠭᠡᠢ</unicode>
           <definition>Not disgracing.</definition>
         </example>
       </examples>
@@ -63,13 +63,13 @@
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠲᠣᠭᠠᠬᠣ</unicode>
       <cyrillic>ГУТААХ</cyrillic>
-      <definition>гутах-ын үйлдүүл., 1) портить; ухудшать, приводить в негодность; гутаан эвдэх портить; 2) срамить, позорить, порочить, бесчестить; алдар нэрийг гутаах порочить чьё-л. имя, подрывать репутацию, ронять авторитет, дискредитировать; компрометировать; хулить; нэрээ гутаах позориться, срамиться; үүргээ гутаасан хүн человек, который не оправдал себя; бузарлан гутаах обливать грязью, чернить; гутааж гүтгэх клеветать; 3) приводить в отчаяние, приводить в замешательство, смущать. </definition>
+      <definition>гутах-ын үйлдүүл., 1) портить; ухудшать, приводить в негодность; гутаан эвдэх портить; 2) срамить, позорить, порочить, бесчестить; алдар нэрийг гутаах порочить чьё-л. имя, подрывать репутацию, ронять авторитет, дискредитировать; компрометировать; хулить; нэрээ гутаах позориться, срамиться; үүргээ гутаасан хүн человек, который не оправдал себя; бузарлан гутаах обливать грязью, чернить; гутааж гүтгэх клеветать; 3) приводить в отчаяние, приводить в замешательство, смущать.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>гутаах</cyrillic>
-      <definition>1. Kaus von гутах
+      <definition>1. Kaus von гутах&#13;
 2. verleumden, blamieren, in Verruf bringen; schänden; нэрзэ ~ sich blamieren; хүний нэр ~; хүндийг ~ jmds. Autorität untergraben</definition>
       <page>81</page>
     </entry_item>

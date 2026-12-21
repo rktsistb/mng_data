@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4264">
   <head>
     <unicode>ᠪᠥᠰᠠᠺᠥᠢ</unicode>
@@ -50,6 +50,13 @@
       <cyrillic>бүсгүй</cyrillic>
       <definition>эмэгтэй хүн, бүсгүй хүүхэд.</definition>
       <page>119</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүсгүй</cyrillic>
+      <definition>1. without a belt &#13;
+2. (бүсгүй хүн) woman</definition>
+      <page>76</page>
     </entry_item>
   </entries>
 </entry>

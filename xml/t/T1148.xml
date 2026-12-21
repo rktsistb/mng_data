@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T1148">
   <head>
     <unicode>ᠲᠠᠪᠬᠠᠷ</unicode>
@@ -51,15 +51,15 @@
       <page>901</page>
       <examples>
         <example>
-          <uighur>tabqar aγul-a</uighur>
+          <unicode>ᠲᠠᠪᠬᠠᠷ ᠠᠭᠤᠯ ᠠ</unicode>
           <definition>A low mountain.</definition>
         </example>
         <example>
-          <uighur>tabqar ker</uighur>
+          <unicode>ᠲᠠᠪᠬᠠᠷ ᠭᠡᠷ</unicode>
           <definition>A low flat house.</definition>
         </example>
         <example>
-          <uighur>tabqar künük</uighur>
+          <unicode>ᠲᠠᠪᠬᠠᠷ ᠺᠦᠨᠦᠭ</unicode>
           <definition>A low water-bucket.</definition>
         </example>
       </examples>
@@ -75,14 +75,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠪᠬᠠᠷ</unicode>
       <cyrillic>ТАВХАР</cyrillic>
-      <definition>I тавхгар-ыг үз. </definition>
+      <definition>I тавхгар-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠪᠬᠠᠷ</unicode>
       <cyrillic>ТАВХАР</cyrillic>
-      <definition>II загас. кета. </definition>
+      <definition>II загас. кета.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

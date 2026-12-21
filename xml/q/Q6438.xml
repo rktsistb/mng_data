@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6438">
   <head>
     <unicode>ᠬᠣᠶᠠᠬ</unicode>
@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠬᠣᠶᠠᠬ ᠳᠤᠭᠤᠯᠭ᠎ᠠ</unicode>
           <transcript>-- duγulγ-a</transcript>
-          <definition> Armor and helmet; complete armor</definition>
+          <definition>Armor and helmet; complete armor</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠶᠠᠬ ᠡᠮᠦᠰᠺᠦ</unicode>
           <transcript>-- emysky</transcript>
-          <definition> To put an armor.</definition>
+          <definition>To put an armor.</definition>
         </example>
       </examples>
     </entry_item>
@@ -63,7 +63,7 @@
       <page>684</page>
       <examples>
         <example>
-          <uighur>quyaq emeskü</uighur>
+          <unicode>ᠬᠤᠶᠠᠬ ᠡᠮᠡᠰᠺᠦ</unicode>
           <definition>To put on armour.</definition>
         </example>
       </examples>
@@ -72,20 +72,20 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠶᠠᠬ</unicode>
       <cyrillic>ХУЯГ</cyrillic>
-      <definition>I 1) панцирь; кольчуга, забрало; дэглий хуяг короткий панцирь; хуяг дуулга хорш. панцирь и шлем; полное военное облачение; хуяг өмсөх надевать панцирь; хуягийн гэр покрышка, оболочка панциря; 2) броня; өвч хуяг боевое облачение, броня; хуяг нэвтлэх сум бронебойная пуля; 3) түүх. латник; хуяг болгох назначать латником, перевести в латники; хуяг цэрэг воин. </definition>
+      <definition>I 1) панцирь; кольчуга, забрало; дэглий хуяг короткий панцирь; хуяг дуулга хорш. панцирь и шлем; полное военное облачение; хуяг өмсөх надевать панцирь; хуягийн гэр покрышка, оболочка панциря; 2) броня; өвч хуяг боевое облачение, броня; хуяг нэвтлэх сум бронебойная пуля; 3) түүх. латник; хуяг болгох назначать латником, перевести в латники; хуяг цэрэг воин.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠶᠠᠬ</unicode>
       <cyrillic>ХУЯГ</cyrillic>
-      <definition>II 1) стражник, тюремный смотритель; конвой; гяндан сахих хуяг тюремная охрана; хуяг дагалдуулан хүргэх направлять под конвоем; 2) түүх. воин; 3) түүх. юрта, обязанная выставить одного воина; албат хуяг түүх. несущий воинскую повинность; хөөгч хуяг түүх. название младшей командной должности, командир взвода. </definition>
+      <definition>II 1) стражник, тюремный смотритель; конвой; гяндан сахих хуяг тюремная охрана; хуяг дагалдуулан хүргэх направлять под конвоем; 2) түүх. воин; 3) түүх. юрта, обязанная выставить одного воина; албат хуяг түүх. несущий воинскую повинность; хөөгч хуяг түүх. название младшей командной должности, командир взвода.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хуяг</cyrillic>
-      <definition>1. Panzerung f; Tier Panzer m; hist Rüstung f, Harnisch m; ~ нэвтлэх сум[ан] Mil Panzergeschoß n, panzerbrechendes Geschoß
+      <definition>1. Panzerung f; Tier Panzer m; hist Rüstung f, Harnisch m; ~ нэвтлэх сум[ан] Mil Panzergeschoß n, panzerbrechendes Geschoß&#13;
 2. Aufseher m, Wärter m</definition>
       <page>333</page>
     </entry_item>

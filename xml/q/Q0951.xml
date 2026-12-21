@@ -5,11 +5,15 @@
     <transcript>qabar</transcript>
     <transcript2>gabar</transcript2>
     <cyrillic>хамар</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q2355</ref>
-  
     <ref>Q0952</ref>
   </see_also>
+  <derivatives>
+    <ref>Q0953</ref>
+    <ref>Q0954</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -23,47 +27,47 @@
         <example>
           <unicode>ᠬᠠᠪᠠᠷ ᠤᠨ ᠪᠠᠭᠠᠨ᠎ᠠ</unicode>
           <transcript>-- un baγan-a</transcript>
-          <definition> Nasal septum.</definition>
+          <definition>Nasal septum.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠪᠠᠷ ᠤᠨ ᠡᠪᠡᠳᠴᠢᠨ</unicode>
           <transcript>-- un ebedcin</transcript>
-          <definition> Nasal ailments; glanders.</definition>
+          <definition>Nasal ailments; glanders.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠪᠠᠷ ᠤᠨ ᠨᠦᠺᠡ</unicode>
           <transcript>-- un nyke</transcript>
-          <definition> Nostril.</definition>
+          <definition>Nostril.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠪᠠᠷ ᠤᠨ ᠦᠵᠦᠭᠦᠷ</unicode>
           <transcript>-- un yzygyr</transcript>
-          <definition> Tip of the nose.</definition>
+          <definition>Tip of the nose.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠪᠠᠷ ᠥᠨᠴᠦᠭ</unicode>
           <transcript>-- øncyg</transcript>
-          <definition> Opposite angles.</definition>
+          <definition>Opposite angles.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠪᠠᠷ ᠬᠠᠰᠢᠶ᠎ᠠ</unicode>
           <transcript>-- xasij-a</transcript>
-          <definition> Adjacent courtyard.</definition>
+          <definition>Adjacent courtyard.</definition>
         </example>
         <example>
           <unicode>ᠠᠭᠤᠯᠠ ᠎ᠶᠢᠨ ᠬᠠᠪᠠᠷ</unicode>
-          <transcript>aγula jin -- </transcript>
-          <definition> Cape, promontory.</definition>
+          <transcript>aγula jin --</transcript>
+          <definition>Cape, promontory.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠷᠠᠭᠤᠨ ᠬᠠᠪᠠᠷ</unicode>
-          <transcript>baraγun -- </transcript>
-          <definition> Adjacent court on the western side.</definition>
+          <transcript>baraγun --</transcript>
+          <definition>Adjacent court on the western side.</definition>
         </example>
         <example>
           <unicode>ᠭᠤᠲᠤᠯ ᠤᠨ ᠬᠠᠪᠠᠷ</unicode>
-          <transcript>γutul un -- </transcript>
-          <definition> Toe of a shoe or boot.</definition>
+          <transcript>γutul un --</transcript>
+          <definition>Toe of a shoe or boot.</definition>
         </example>
       </examples>
     </entry_item>
@@ -166,27 +170,27 @@
       <page>508</page>
       <examples>
         <example>
-          <uighur>qabar ebedčin</uighur>
+          <unicode>ᠬᠠᠪᠠᠷ ᠡᠪᠡᠳᠴᠢᠨ</unicode>
           <definition>n(vet.). Glanders, a horse disease</definition>
         </example>
         <example>
-          <uighur>qabar-un nöke</uighur>
+          <unicode>ᠬᠠᠪᠠᠷ ᠤᠨ ᠨᠥᠺᠡ</unicode>
           <definition>n. The nostrils.</definition>
         </example>
         <example>
-          <uighur>qabar-un baγan-a</uighur>
+          <unicode>ᠬᠠᠪᠠᠷ ᠤᠨ ᠪᠠᠭᠠᠨ ᠠ</unicode>
           <definition>n. The partition between the nostrils.</definition>
         </example>
         <example>
-          <uighur>qabar-un γubil</uighur>
+          <unicode>ᠬᠠᠪᠠᠷ ᠤᠨ ᠭᠤᠪᠢᠯ</unicode>
           <definition>n. The side or wing of the nose.</definition>
         </example>
         <example>
-          <uighur>qabar-un samsa</uighur>
+          <unicode>ᠬᠠᠪᠠᠷ ᠤᠨ ᠰᠠᠮᠰᠠ</unicode>
           <definition>n. The cartilage or gristle of the nostrils, the nostrils themselves and their inside covering.</definition>
         </example>
         <example>
-          <uighur>qabar uqdulaqu</uighur>
+          <unicode>ᠬᠠᠪᠠᠷ ᠤᠬᠳᠤᠯᠠᠬᠤ</unicode>
           <definition>v.t. To cut off the nose.</definition>
         </example>
       </examples>
@@ -195,8 +199,8 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠪᠠᠷ</unicode>
       <cyrillic>ХАБАР</cyrillic>
-      <definition>монг.бичг. хамар-ыг үз. </definition>
+      <definition>монг.бичг. хамар-ыг үз.</definition>
       <page>0</page>
     </entry_item>
   </entries>
-<derivatives><ref>Q0953</ref><ref>Q0954</ref></derivatives></entry>
+</entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5214">
   <head>
     <unicode>ᠬᠣᠲᠣᠬ</unicode>
@@ -101,11 +101,11 @@
       <page>682</page>
       <examples>
         <example>
-          <uighur>quduq urtu</uighur>
+          <unicode>ᠬᠤᠳᠤᠬ ᠤᠷᠲᠤ</unicode>
           <definition>Long life.</definition>
         </example>
         <example>
-          <uighur>quduq γuyuqu</uighur>
+          <unicode>ᠬᠤᠳᠤᠬ ᠭᠤᠶᠤᠬᠤ</unicode>
           <definition>To pray for a good destination or rebirth (Buddh.)</definition>
         </example>
       </examples>
@@ -127,8 +127,10 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хутаг</cyrillic>
-      <definition>alt Rel
-1. Beglückung f, Segen m; ~ гуйх Segen erflehen (von -аас); олзий ~ Glückseligkeit f
+      <definition>alt Rel&#13;
+&#13;
+1. Beglückung f, Segen m; ~ гуйх Segen erflehen (von -аас); олзий ~ Glückseligkeit f&#13;
+&#13;
 2. Würde f; бурхны ~ олох die Buddhawürde erlangen</definition>
       <page>330</page>
     </entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S1833">
   <head>
     <unicode>ᠰᠠᠷᠲᠠᠭᠠᠷ</unicode>
@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠰᠠᠷᠲᠠᠭᠠᠷ ᠰᠠᠪᠠ</unicode>
           <transcript>-- saba</transcript>
-          <definition> Vessel with awide opening</definition>
+          <definition>Vessel with awide opening</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠷᠲᠠᠭᠠᠷ ᠬᠠᠪᠠᠷ</unicode>
           <transcript>-- xabar</transcript>
-          <definition> Nose with distended nostrils.</definition>
+          <definition>Nose with distended nostrils.</definition>
         </example>
       </examples>
     </entry_item>
@@ -59,7 +59,7 @@
       <page>1388</page>
       <examples>
         <example>
-          <uighur>sardaγar qabar</uighur>
+          <unicode>ᠰᠠᠷᠳᠠᠭᠠᠷ ᠬᠠᠪᠠᠷ</unicode>
           <definition>Pug-nosed. A nose with wide open nostrils.</definition>
         </example>
       </examples>
@@ -75,7 +75,7 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠠᠷᠲᠠᠭᠠᠷ</unicode>
       <cyrillic>САРТГАР</cyrillic>
-      <definition>с широкими ноздрями; зияющий, широко раскрытый; разинутый; сартгар хамартай имеющий нос с широкими ноздрями. </definition>
+      <definition>с широкими ноздрями; зияющий, широко раскрытый; разинутый; сартгар хамартай имеющий нос с широкими ноздрями.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

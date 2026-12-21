@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S3863">
   <head>
     <unicode>ᠰᠢᠯᠢᠯᠠᠺᠥ</unicode>
@@ -6,13 +6,13 @@
     <transcript2>sililegö</transcript2>
     <cyrillic>шиллэх</cyrillic>
   </head>
+  <see_also>
+    <ref>S4035</ref>
+  </see_also>
   <derivatives>
     <ref>S3864</ref>
     <ref>S3862</ref>
   </derivatives>
-  <see_also>
-    <ref>S4035</ref>
-  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -54,7 +54,7 @@
       <page>1441</page>
       <examples>
         <example>
-          <uighur>sililen yabuqu</uighur>
+          <unicode>ᠰᠢᠯᠢᠯᠡᠨ ᠶᠠᠪᠤᠬᠤ</unicode>
           <definition>To pass over low smooth mountain ridges.</definition>
         </example>
       </examples>
@@ -63,14 +63,14 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠢᠯᠠᠺᠥ</unicode>
       <cyrillic>ШИЛЛЭХ</cyrillic>
-      <definition>II идти по пригоркам, ходить по хребтам, по вершинам гор. </definition>
+      <definition>II идти по пригоркам, ходить по хребтам, по вершинам гор.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠯᠢᠯᠠᠺᠥ</unicode>
       <cyrillic>ШИЛЛЭХ</cyrillic>
-      <definition>III увивать, связывать жилою, струною; шиллэсэн нум обвитый жилами лук. </definition>
+      <definition>III увивать, связывать жилою, струною; шиллэсэн нум обвитый жилами лук.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

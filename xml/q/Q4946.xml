@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4946">
   <head>
     <unicode>ᠭᠣᠪᠴᠢᠭᠣᠷ</unicode>
@@ -22,12 +22,12 @@
         <example>
           <unicode>ᠭᠣᠪᠴᠢᠭᠣᠷ ᠺᠡᠯᠲᠦᠷᠢᠭᠦᠯᠺᠦ</unicode>
           <transcript>-- keltyrigylky</transcript>
-          <definition> To exempt from imposts or taxes.</definition>
+          <definition>To exempt from imposts or taxes.</definition>
         </example>
         <example>
           <unicode>ᠭᠣᠪᠴᠢᠭᠣᠷ ᠲᠠᠲᠠᠪᠤᠷᠢ</unicode>
           <transcript>-- tataburi</transcript>
-          <definition> Tax, impost.</definition>
+          <definition>Tax, impost.</definition>
         </example>
       </examples>
     </entry_item>
@@ -52,7 +52,7 @@
         <example>
           <unicode>ᠭᠣᠪᠴᠢᠭᠣᠷ ᠡᠮᠡᠭᠡᠯ</unicode>
           <transcript>-- emegel</transcript>
-          <definition> Pack saddle. [Gu.] Small saddle for use with a cart.</definition>
+          <definition>Pack saddle. [Gu.] Small saddle for use with a cart.</definition>
         </example>
       </examples>
     </entry_item>
@@ -87,7 +87,7 @@
       <page>798</page>
       <examples>
         <example>
-          <uighur>γubčiγur emekel</uighur>
+          <unicode>ᠭᠤᠪᠴᠢᠭᠤᠷ ᠡᠮᠡᠺᠡᠯ</unicode>
           <definition>A small saddle- or back-pad for a horse pulling a cart.</definition>
         </example>
       </examples>
@@ -103,48 +103,48 @@
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠪᠴᠢᠭᠣᠷ</unicode>
       <cyrillic>ГУВЧУУР</cyrillic>
-      <definition>I говчуур I-ыг үз. </definition>
+      <definition>I говчуур I-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠪᠴᠢᠭᠣᠷ</unicode>
       <cyrillic>ГУВЧУУР</cyrillic>
-      <definition>II говчуур II-ыг үз. </definition>
+      <definition>II говчуур II-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠪᠴᠢᠭᠣᠷ</unicode>
       <cyrillic>ГУВЧУУР</cyrillic>
-      <definition>III говчуур III-ыг үз. </definition>
+      <definition>III говчуур III-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠪᠴᠢᠭᠣᠷ</unicode>
       <cyrillic>ГУВЧУУРЫН</cyrillic>
-      <definition>I гувчуур I-ын харьяал. </definition>
+      <definition>I гувчуур I-ын харьяал.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠪᠴᠢᠭᠣᠷ</unicode>
       <cyrillic>ГУВЧУУРЫН</cyrillic>
-      <definition>II гувчуур II-ын харьяал. </definition>
+      <definition>II гувчуур II-ын харьяал.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠪᠴᠢᠭᠣᠷ</unicode>
       <cyrillic>ГУВЧУУРЫН</cyrillic>
-      <definition>III гувчуур III-ын харьяал. </definition>
+      <definition>III гувчуур III-ын харьяал.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>гувчуур</cyrillic>
-      <definition>1. alt Abgabe f, Tribut m
+      <definition>1. alt Abgabe f, Tribut m&#13;
 2. Fischnetz n</definition>
       <page>80</page>
     </entry_item>

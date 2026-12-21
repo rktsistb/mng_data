@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0195">
   <head>
     <unicode>ᠬᠠᠨᠲᠠᠷᠭ᠎ᠠ</unicode>
@@ -19,7 +19,7 @@
         <example>
           <unicode>ᠬᠠᠨᠲᠠᠷᠭ᠎ᠠ ᠴᠢᠯᠪᠤᠭᠤᠷ</unicode>
           <transcript>-- cilbuγur</transcript>
-          <definition> A martingale.</definition>
+          <definition>A martingale.</definition>
         </example>
       </examples>
     </entry_item>
@@ -43,7 +43,7 @@
       <page>507</page>
       <examples>
         <example>
-          <uighur>qandarγ-a čolbuγur</uighur>
+          <unicode>ᠬᠠᠨᠳᠠᠷᠭ ᠠ ᠴᠣᠯᠪᠤᠭᠤᠷ</unicode>
           <definition>n. A checkrein, a short rein looped over the checkhook to prevent horse from lowering the head.</definition>
         </example>
       </examples>

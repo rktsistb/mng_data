@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1260">
   <head>
     <unicode>ᠬᠠᠰ</unicode>
@@ -23,32 +23,32 @@
         <example>
           <unicode>ᠬᠠᠰ ᠣᠷᠳᠤ</unicode>
           <transcript>-- ordu</transcript>
-          <definition> The Imperial palace (Ch. yii-tien)</definition>
+          <definition>The Imperial palace (Ch. yii-tien)</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠰ ᠲᠠᠮᠠᠭ᠎ᠠ</unicode>
           <transcript>-- tamaγ-a</transcript>
-          <definition> Jade seal, imperial seal (Ch.yü-hsi).</definition>
+          <definition>Jade seal, imperial seal (Ch.yü-hsi).</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠰ ᠤᠷᠤᠭᠤᠯ ᠰᠢᠷᠭ᠎ᠠ</unicode>
           <transcript>-- uruγul sirγ-a</transcript>
-          <definition> Light bay horse with a white mouth.</definition>
+          <definition>Light bay horse with a white mouth.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠰ ᠤᠨ ᠰᠢᠢᠵᠢᠯᠡᠯ</unicode>
           <transcript>-- un siiizilel</transcript>
-          <definition> An ancient astronomical instrument (Ch. yü-heng).</definition>
+          <definition>An ancient astronomical instrument (Ch. yü-heng).</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠰ ᠤᠨ ᠲᠠᠤᠯᠠᠢ</unicode>
           <transcript>-- un taulai</transcript>
-          <definition> Moon (poetic).</definition>
+          <definition>Moon (poetic).</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠷ᠎ᠠ ᠬᠠᠰ</unicode>
-          <transcript>sir-a -- </transcript>
-          <definition> Topaz.</definition>
+          <transcript>sir-a --</transcript>
+          <definition>Topaz.</definition>
         </example>
       </examples>
     </entry_item>
@@ -64,12 +64,12 @@
         <example>
           <unicode>ᠬᠠᠰ ᠲᠡᠮᠳᠡᠭ</unicode>
           <transcript>-- temdeg</transcript>
-          <definition> Swastika.</definition>
+          <definition>Swastika.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠰ ᠦᠰᠦᠭ</unicode>
           <transcript>-- ysyg</transcript>
-          <definition> Swastika.</definition>
+          <definition>Swastika.</definition>
         </example>
       </examples>
     </entry_item>
@@ -135,15 +135,15 @@
       <page>576</page>
       <examples>
         <example>
-          <uighur>qas qadγur čečeg</uighur>
+          <unicode>ᠬᠠᠰ ᠬᠠᠳᠭᠤᠷ ᠴᠡᠴᠡᠭ</unicode>
           <definition>n. The tuberose, a kind of lily.</definition>
         </example>
         <example>
-          <uighur>qas duγuriγ-a</uighur>
+          <unicode>ᠬᠠᠰ ᠳᠤᠭᠤᠷᠢᠭ ᠠ</unicode>
           <definition>n. A chime of sixteen stones (musical stones used as bells) in two rows</definition>
         </example>
         <example>
-          <uighur>qas čilaγu</uighur>
+          <unicode>ᠬᠠᠰ ᠴᠢᠯᠠᠭᠤ</unicode>
           <definition>n. The jasper. Uncut jade</definition>
         </example>
       </examples>
@@ -152,28 +152,28 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠰ</unicode>
       <cyrillic>ХАС</cyrillic>
-      <definition>II 1. эрдэс. яшма; хас чулуу яшма; 2. 1) яшмовый; хас тамга яшмовая печать; хас тэнэгэр безделушки из яшмы; 2) яшмового цвета; хас цагаан белый; хас уруул шарга соловый конь с белыми губами; † хасын туулай ёгт. луна (үгчил. яшмовый заяц). </definition>
+      <definition>II 1. эрдэс. яшма; хас чулуу яшма; 2. 1) яшмовый; хас тамга яшмовая печать; хас тэнэгэр безделушки из яшмы; 2) яшмового цвета; хас цагаан белый; хас уруул шарга соловый конь с белыми губами; † хасын туулай ёгт. луна (үгчил. яшмовый заяц).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠰ</unicode>
       <cyrillic>ХАС</cyrillic>
-      <definition>III свастика; хас тамга / хас тэмдэг свастика. </definition>
+      <definition>III свастика; хас тамга / хас тэмдэг свастика.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠰ</unicode>
       <cyrillic>ХАС</cyrillic>
-      <definition>IV: хас хатгуур цэцэг ург. тубероза, красноднев белый; ландыш. </definition>
+      <definition>IV: хас хатгуур цэцэг ург. тубероза, красноднев белый; ландыш.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠰ</unicode>
       <cyrillic>ХАСЗУЛ</cyrillic>
-      <definition>ург. ольгая белолистная. </definition>
+      <definition>ург. ольгая белолистная.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

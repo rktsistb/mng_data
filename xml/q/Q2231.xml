@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2231">
   <head>
     <unicode>ᠬᠠᠯᠵᠠᠨ</unicode>
@@ -23,7 +23,7 @@
         <example>
           <unicode>ᠬᠠᠯᠵᠠᠨ ᠠᠩᠭᠢᠷ</unicode>
           <transcript>-- anggir</transcript>
-          <definition> White -headed widgeon (kind of duck).</definition>
+          <definition>White -headed widgeon (kind of duck).</definition>
         </example>
       </examples>
     </entry_item>
@@ -60,11 +60,11 @@
       <page>544</page>
       <examples>
         <example>
-          <uighur>qalǰan angkir</uighur>
+          <unicode>ᠬᠠᠯᠵᠠᠨ ᠠᠩᠺᠢᠷ</unicode>
           <definition>The Mandarin duck. An emblem of conjugal fidelity</definition>
         </example>
         <example>
-          <uighur>qalǰan quruγun-a</uighur>
+          <unicode>ᠬᠠᠯᠵᠠᠨ ᠬᠤᠷᠤᠭᠤᠨ ᠠ</unicode>
           <definition>A diving bird. A water-hen. A coot</definition>
         </example>
       </examples>
@@ -73,7 +73,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠯᠵᠠᠨ</unicode>
       <cyrillic>ХАЛЗАН</cyrillic>
-      <definition>1. лысый, плешивый (о человеке); халзан болох лысеть; халзан өвгөн лысый старик; 2. 1) лысина; хүрэн халзан морь рыжая лошадь с лысиной; 2) плешь; светлое пятно на голове; звёздочка на лбу (напр. у лошади); улаан халзан имеющий красное пятно на голове; 3) прогалина, открытое место; 4) ёгт. городская площадь; эрх чөлөөний халзан площадь свободы; † халзан ангир шувуу. турпан белоголовый; халзан харуу шувуу. лысуха, водяная курочка. </definition>
+      <definition>1. лысый, плешивый (о человеке); халзан болох лысеть; халзан өвгөн лысый старик; 2. 1) лысина; хүрэн халзан морь рыжая лошадь с лысиной; 2) плешь; светлое пятно на голове; звёздочка на лбу (напр. у лошади); улаан халзан имеющий красное пятно на голове; 3) прогалина, открытое место; 4) ёгт. городская площадь; эрх чөлөөний халзан площадь свободы; † халзан ангир шувуу. турпан белоголовый; халзан харуу шувуу. лысуха, водяная курочка.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

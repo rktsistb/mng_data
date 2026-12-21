@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T2656">
   <head>
     <unicode>ᠲᠠᠷᠢᠮᠠᠯ</unicode>
@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠲᠠᠷᠢᠮᠠᠯ ᠮᠣᠳᠤ</unicode>
           <transcript>-- modu</transcript>
-          <definition> Planted tree.</definition>
+          <definition>Planted tree.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠷᠢᠮᠠᠯ ᠨᠣᠭᠤᠭ᠎ᠠ</unicode>
           <transcript>-- noγuγ-a</transcript>
-          <definition> Vegetables, greens.</definition>
+          <definition>Vegetables, greens.</definition>
         </example>
       </examples>
     </entry_item>
@@ -58,11 +58,11 @@
       <page>919</page>
       <examples>
         <example>
-          <uighur>tarimal modu</uighur>
+          <unicode>ᠲᠠᠷᠢᠮᠠᠯ ᠮᠣᠳᠤ</unicode>
           <definition>n. Planted trees. Fruit-trees.</definition>
         </example>
         <example>
-          <uighur>tarimal ǰimis</uighur>
+          <unicode>ᠲᠠᠷᠢᠮᠠᠯ ᠵᠢᠮᠢᠰ</unicode>
           <definition>Fruit from the garden as contrasted with wild fruit.</definition>
         </example>
       </examples>
@@ -78,7 +78,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠷᠢᠮᠠᠯ</unicode>
       <cyrillic>ТАРИМАЛ</cyrillic>
-      <definition>посеянный, засеянный; посаженный; таримал вандуй горох посеянный; таримал гудамж бульвар; таримал жимс садовые плоды, фрукты; таримал ногоо зелень, овощи; таримал тутарга ург. рис культурный; таримал үсүү ург. кориандр посевной; таримал харуу цэцэг ург. куколь посевной; таримал цэцэрлэг цветнљк; таримал ширэг газон; таримал шүүр название растения, из которого делают метёлки и веники. </definition>
+      <definition>посеянный, засеянный; посаженный; таримал вандуй горох посеянный; таримал гудамж бульвар; таримал жимс садовые плоды, фрукты; таримал ногоо зелень, овощи; таримал тутарга ург. рис культурный; таримал үсүү ург. кориандр посевной; таримал харуу цэцэг ург. куколь посевной; таримал цэцэрлэг цветнљк; таримал ширэг газон; таримал шүүр название растения, из которого делают метёлки и веники.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

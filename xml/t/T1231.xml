@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T1231">
   <head>
     <unicode>ᠳᠠᠪᠲᠠᠬᠣ</unicode>
@@ -140,6 +140,23 @@
       <cyrillic>давтах</cyrillic>
       <definition>1. юмыг дэлдэж хавтгайлах, цохилхийлэх; төмөр давтах; шороо давтах;2. &lt;шилжсэн&gt;юмыг дахин дахин үйлдэх; үг давтах; давтан хэлэх;дахих давтах&lt;хорш&gt;;3. сургуулилсан зүйлийг дахин сэргээх; хичээл давтах;4. галтай зуухны яндангийн дээрээс салхи цохих; утаа давтах;5. нэг ажлыг оролдон байтал дахин дахин дээрээс нь ажил нэмж ирэх; ажил давхцан давтах;6. бусдыг дарах, дарлах; дарлан давтах; доромжлон давтах.</definition>
       <page>177</page>
+    </entry_item>
+    <entry_item>
+      <dico>Boberg</dico>
+      <unicode>ᠳᠠᠪᠠᠬᠣ</unicode>
+      <uighur>dabdaqu</uighur>
+      <definition>To flatten by hammering. To repeat constantly. To remind again and again by asking. To insist. To persist in asking and entreating. To say (over) again. To smelt metal.</definition>
+      <page>1056</page>
+      <examples>
+        <example>
+          <unicode>ᠳᠠᠪᠳᠠᠨ ᠳᠠᠪᠳᠠᠨ</unicode>
+          <definition>Time and again. Repeatedly. Worse and worse.</definition>
+        </example>
+        <example>
+          <unicode>ᠳᠠᠪᠳᠠᠬᠤ ᠠᠯᠠᠬ ᠠ</unicode>
+          <definition>n A hammer</definition>
+        </example>
+      </examples>
     </entry_item>
   </entries>
 </entry>

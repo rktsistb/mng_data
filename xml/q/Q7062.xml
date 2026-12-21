@@ -5,7 +5,8 @@
     <transcript>qorumǰitu</transcript>
     <transcript2>goromcido</transcript2>
     <cyrillic>хоромжит</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q7061</ref>
   </see_also>
   <entries>
@@ -21,7 +22,7 @@
         <example>
           <unicode>ᠬᠣᠷᠣᠮᠵᠢᠲᠣ ᠶᠠᠭᠤᠮ᠎ᠠ</unicode>
           <transcript>-- jaγum-a</transcript>
-          <definition> A costly affair</definition>
+          <definition>A costly affair</definition>
         </example>
       </examples>
     </entry_item>
@@ -47,11 +48,11 @@
       <page>671</page>
       <examples>
         <example>
-          <uighur>qurumǰitu nökür</uighur>
+          <unicode>ᠬᠤᠷᠤᠮᠵᠢᠲᠤ ᠨᠥᠺᠦᠷ</unicode>
           <definition>n. A harmful friend.</definition>
         </example>
         <example>
-          <uighur>qurumǰitu ǰaγum-a</uighur>
+          <unicode>ᠬᠤᠷᠤᠮᠵᠢᠲᠤ ᠵᠠᠭᠤᠮ ᠠ</unicode>
           <definition>A poor small matter.</definition>
         </example>
       </examples>
@@ -67,15 +68,14 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠷᠣᠮᠵᠢᠲᠣ</unicode>
       <cyrillic>ХОРОМЖИТ</cyrillic>
-      <definition>убыточный, невыгодный, нерентабельный; наносящий ущерб; хоромжит нөхөр компрометирующий друг. </definition>
+      <definition>убыточный, невыгодный, нерентабельный; наносящий ущерб; хоромжит нөхөр компрометирующий друг.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>хоромжит</cyrillic>
-    <definition>nachteilig, schädlich, schlecht</definition>
-    <page>312</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>хоромжит</cyrillic>
+      <definition>nachteilig, schädlich, schlecht</definition>
+      <page>312</page>
+    </entry_item>
   </entries>
-</entry>
+<related_to><ref>Q7060</ref></related_to></entry>

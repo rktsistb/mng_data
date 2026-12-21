@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1947">
   <head>
     <unicode>ᠪᠠᠺᠴᠠᠶᠢᠺᠥ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бэгцийх</cyrillic>
       <definition>бэгцгэр болох, бэгцийж харагдах.</definition>
       <page>121</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэгцийх</cyrillic>
+      <definition>to be hunched up</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

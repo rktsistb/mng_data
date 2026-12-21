@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4772">
   <head>
     <unicode>ᠪᠥᠺᠥᠨ</unicode>
@@ -183,6 +183,13 @@
       <cyrillic>бүхэн</cyrillic>
       <definition>нэгбүр, цөм;хүн бүхэн адилгүй, хүлэг бүхэн жороогүй&lt;зүйр&gt;; газар бүхнээ; та бүхэнд сонсгоё.</definition>
       <page>120</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүхэн</cyrillic>
+      <definition>each, every, all, everything, &#13;
+хэн бүхэн everyone, энэ бүхнээс үзвэл in the light of all this</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="S6103">
   <head>
     <unicode>ᠰᠣᠶᠣᠯ</unicode>
@@ -19,27 +19,27 @@
         <example>
           <unicode>ᠰᠣᠶᠣᠯ ᠪᠠᠳᠠᠷᠠᠭᠤᠯᠬᠤ</unicode>
           <transcript>-- badaraγulxu</transcript>
-          <definition> To spread culture; to civilize.</definition>
+          <definition>To spread culture; to civilize.</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠶᠣᠯ ᠪᠣᠯᠪᠠᠰᠤᠷᠠᠯ</unicode>
           <transcript>-- bolbasural</transcript>
-          <definition> Culture, civilization, cultural level</definition>
+          <definition>Culture, civilization, cultural level</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠶᠣᠯ ᠪᠣᠯᠪᠠᠰᠤᠷᠠᠯ ᠢ ᠳᠡᠪᠰᠢᠭᠦᠯᠺᠦ</unicode>
           <transcript>-- bolbasura i debsigylky</transcript>
-          <definition> To raise the cultural level</definition>
+          <definition>To raise the cultural level</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠶᠣᠯ ᠭᠡᠭᠡᠷᠡᠯ</unicode>
           <transcript>-- gegerel</transcript>
-          <definition> Culture, civilization.</definition>
+          <definition>Culture, civilization.</definition>
         </example>
         <example>
           <unicode>ᠰᠣᠶᠣᠯ ᠤᠨ</unicode>
           <transcript>-- un</transcript>
-          <definition> Cultural</definition>
+          <definition>Cultural</definition>
         </example>
       </examples>
     </entry_item>
@@ -78,11 +78,11 @@
       <page>1489</page>
       <examples>
         <example>
-          <uighur>suyul udq-a</uighur>
+          <unicode>ᠰᠤᠶᠤᠯ ᠤᠳᠬ ᠠ</unicode>
           <definition>n. Classical language. Literary talk</definition>
         </example>
         <example>
-          <uighur>suyul delgerekülkü</uighur>
+          <unicode>ᠰᠤᠶᠤᠯ ᠳᠡᠯᠭᠡᠷᠡᠺᠦᠯᠺᠦ</unicode>
           <definition>v.t. To teach, to instruct. To expound or proclaim the doctrine. To preach.</definition>
         </example>
       </examples>
@@ -98,21 +98,21 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠶᠣᠯ</unicode>
       <cyrillic>СОЁЛ</cyrillic>
-      <definition>1. культура; просвещение, образование; оюуны соёл духовная культура; үндэсний соёл национальная культура; эдийн засаг, соёл өрнөн хөгжив развивается экономика и культура; эрдэм соёл хорш. образование; наука; культура; эрдэм соёлыг дээшлүүлэн хөгжүүлэх развивать и поднимать культуру; соёл аж байдлын нөхцөл культурно-бытовые условия; соёл боловсрол хорш. культура; өргөн олны соёл боловсролын ажил культмассовая работа; соёл боловсролын үнэ бүхий зүйлүүд культурные ценности; соёл иргэншил хорш. цивилизация; соёл олон түмний ажил культурно-массовая работа; соёл сургаал хорш. наставление; соёл техникийн төвшин культурно-технический уровень; соёл техникийн хөгжил культурно-техническое развитие; соёлыг баллагч вандалы; 2. культурный; cоёл үйлчилгээ культурное обслуживание. </definition>
+      <definition>1. культура; просвещение, образование; оюуны соёл духовная культура; үндэсний соёл национальная культура; эдийн засаг, соёл өрнөн хөгжив развивается экономика и культура; эрдэм соёл хорш. образование; наука; культура; эрдэм соёлыг дээшлүүлэн хөгжүүлэх развивать и поднимать культуру; соёл аж байдлын нөхцөл культурно-бытовые условия; соёл боловсрол хорш. культура; өргөн олны соёл боловсролын ажил культмассовая работа; соёл боловсролын үнэ бүхий зүйлүүд культурные ценности; соёл иргэншил хорш. цивилизация; соёл олон түмний ажил культурно-массовая работа; соёл сургаал хорш. наставление; соёл техникийн төвшин культурно-технический уровень; соёл техникийн хөгжил культурно-техническое развитие; соёлыг баллагч вандалы; 2. культурный; cоёл үйлчилгээ культурное обслуживание.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠶᠣᠯ</unicode>
       <cyrillic>СОЁЛГҮЙ</cyrillic>
-      <definition>бескультурье; бескультурный. </definition>
+      <definition>бескультурье; бескультурный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠣᠶᠣᠯ</unicode>
       <cyrillic>СОЁЛЫН</cyrillic>
-      <definition>соёл-ын харьяал., культурный; соёлын ажилтан культурный работник, культработник; соёлын аугаа их үнэт зүйлс великие культурные ценности; соёлын байгууллагууд культурные учреждения; соёлын голомт культурный очаг; соёлын довтолгоо культпоход; соёлын дурсгал памятник культуры; соёлын орд дворец культуры; соёлын өв культурное наследие; соёлын талаар в культурном отношении; соёлын төвшин / соёлын хэмжээ культурный уровень; соёлын түүх история культуры; история цивилизации; соёлын харилцаа культурные отношения; соёлын холбоо культурная связь; соёлын хоцрогдолтой тэмцэх бороться с культурной отсталостью; соёлын хувьсгал культурная революция. </definition>
+      <definition>соёл-ын харьяал., культурный; соёлын ажилтан культурный работник, культработник; соёлын аугаа их үнэт зүйлс великие культурные ценности; соёлын байгууллагууд культурные учреждения; соёлын голомт культурный очаг; соёлын довтолгоо культпоход; соёлын дурсгал памятник культуры; соёлын орд дворец культуры; соёлын өв культурное наследие; соёлын талаар в культурном отношении; соёлын төвшин / соёлын хэмжээ культурный уровень; соёлын түүх история культуры; история цивилизации; соёлын харилцаа культурные отношения; соёлын холбоо культурная связь; соёлын хоцрогдолтой тэмцэх бороться с культурной отсталостью; соёлын хувьсгал культурная революция.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3514">
   <head>
     <unicode>ᠭᠠᠷᠭᠠᠬᠣ</unicode>
@@ -6,14 +6,14 @@
     <transcript2>gargago</transcript2>
     <cyrillic>гаргах</cyrillic>
   </head>
+  <see_also>
+    <ref>Q3515</ref>
+  </see_also>
   <derivatives>
     <ref>Q3517</ref>
     <ref>Q3519</ref>
     <ref>Q3533</ref>
   </derivatives>
-  <see_also>
-    <ref>Q3515</ref>
-  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -27,82 +27,82 @@
         <example>
           <unicode>ᠭᠠᠷᠭᠠᠬᠣ ᠪᠠᠷᠠᠭ᠎ᠠ</unicode>
           <transcript>- -xu baraγ-a</transcript>
-          <definition> Export goods .</definition>
+          <definition>Export goods .</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠷᠭᠠᠵᠤ ᠠᠪᠬᠤ</unicode>
           <transcript>--zu abxu</transcript>
-          <definition> To take out.</definition>
+          <definition>To take out.</definition>
         </example>
         <example>
           <unicode>ᠳᠡᠭᠡᠳᠦ ᠰᠠᠲᠤᠨ᠎ᠠ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>degedy satun-a --xu</transcript>
-          <definition> To raise to a higher level.</definition>
+          <definition>To raise to a higher level.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠳᠠᠭᠰᠢ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>γadaγsi --xu</transcript>
-          <definition> To take out, lead out; chase out ( of a place); to export.</definition>
+          <definition>To take out, lead out; chase out ( of a place); to export.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠳᠠᠨ᠎ᠠ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>γadan-a --xu</transcript>
-          <definition> To take out.</definition>
+          <definition>To take out.</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠷᠡᠯ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>gerel --xu</transcript>
-          <definition> To emit rays, shine.</definition>
+          <definition>To emit rays, shine.</definition>
         </example>
         <example>
           <unicode>ᠺᠡᠯᠡᠨ ᠢᠶᠡᠨ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>kelen ijen --xu</transcript>
-          <definition> To stick one's tongue out.</definition>
+          <definition>To stick one's tongue out.</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠯᠪᠤᠰᠤ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>nilbusu --xu</transcript>
-          <definition> To shed tears.</definition>
+          <definition>To shed tears.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠭᠠᠯᠭ᠎ᠠ᠎ᠠᠸᠠ ᠭᠠᠳᠠᠷᠰᠢ ᠪᠤᠤ ᠭᠠᠷᠭ᠎ᠠ</unicode>
           <transcript>xaγalγ-a ece γadarsi buu - -!</transcript>
-          <definition> Do not let [him, etc.] out of the gate!.</definition>
+          <definition>Do not let [him, etc.] out of the gate!.</definition>
         </example>
         <example>
           <unicode>ᠪᠣᠰᠤᠯᠭ᠎ᠠ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>bosulγ-a --xu</transcript>
-          <definition> To start a revolt.</definition>
+          <definition>To start a revolt.</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠮ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>gem ---xu</transcript>
-          <definition> To commit a crime or sin.</definition>
+          <definition>To commit a crime or sin.</definition>
         </example>
         <example>
           <unicode>ᠢᠯᠭᠠᠪᠤᠷᠢ ᠎ᠶᠢ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>ilγaburi ji --xu</transcript>
-          <definition> To make a distinction, discriminate.</definition>
+          <definition>To make a distinction, discriminate.</definition>
         </example>
         <example>
           <unicode>ᠺᠡᠷᠡᠭ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>kereg --xu</transcript>
-          <definition> To make trouble, provoke a scandal, commit a crime.</definition>
+          <definition>To make trouble, provoke a scandal, commit a crime.</definition>
         </example>
         <example>
           <unicode>ᠬᠤᠳᠠᠯ ᠴᠤᠤᠷᠬᠠᠯ ᠢ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>xudal cuurxal i - -xu</transcript>
-          <definition> To start or spread false rumors.</definition>
+          <definition>To start or spread false rumors.</definition>
         </example>
         <example>
           <unicode>ᠠᠰᠠᠭᠤᠯᠲᠠ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>asaγulta '--xu</transcript>
-          <definition> To put questions; to create a problem.</definition>
+          <definition>To put questions; to create a problem.</definition>
         </example>
         <example>
           <unicode>ᠠᠰᠢᠭ ᠲᠤᠰᠠ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>asiγ tusa --xu</transcript>
-          <definition> To derive profit or benefit from.</definition>
+          <definition>To derive profit or benefit from.</definition>
         </example>
         <example>
           <unicode>ᠳᠦᠩ ᠢ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
@@ -112,117 +112,117 @@
         <example>
           <unicode>ᠭᠡᠮ ᠢᠶᠡᠨ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>gem ijen --xu</transcript>
-          <definition> To show or reveal one's defects.</definition>
+          <definition>To show or reveal one's defects.</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠮᠲᠡᠨ ᠢ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>gemten i --xu</transcript>
-          <definition> To expose or detect criminals.</definition>
+          <definition>To expose or detect criminals.</definition>
         </example>
         <example>
           <unicode>ᠢᠳᠡᠪᠺᠢ ᠰᠠᠨᠠᠭᠠᠴᠢᠯᠭ᠎ᠠ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>idebki sanaγacilγ-a --xu</transcript>
-          <definition> To show initiative.</definition>
+          <definition>To show initiative.</definition>
         </example>
         <example>
           <unicode>ᠺᠡᠯᠡ ᠠᠮᠠ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>kele ama --xu</transcript>
-          <definition> To spread rumors or gossip; to provoke an altercation.</definition>
+          <definition>To spread rumors or gossip; to provoke an altercation.</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠭᠤ ᠠᠶᠠᠰᠢ ᠪᠡᠨ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>maγu ayasi ben --xu</transcript>
-          <definition> To reveal one's bad character 'or conduct.</definition>
+          <definition>To reveal one's bad character 'or conduct.</definition>
         </example>
         <example>
           <unicode>ᠲᠤᠰᠢᠶᠠᠯ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>tusijal --xu</transcript>
-          <definition> To give instructions or orders.</definition>
+          <definition>To give instructions or orders.</definition>
         </example>
         <example>
           <unicode>ᠤᠴᠢᠷ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>ucir --xu</transcript>
-          <definition> To reveal the cause, reason or motive.</definition>
+          <definition>To reveal the cause, reason or motive.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠤᠯᠢ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>xauli --xu</transcript>
-          <definition> To publish a law.</definition>
+          <definition>To publish a law.</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠪᠰᠠᠷᠯᠠᠨ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>zabsarlan --xu</transcript>
-          <definition> To free, exclude, isolate,</definition>
+          <definition>To free, exclude, isolate,</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠮ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>zam ~-xu</transcript>
-          <definition> To 'build or open a road; to pave the way (fig.).</definition>
+          <definition>To 'build or open a road; to pave the way (fig.).</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠩ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>zang --xu</transcript>
-          <definition> To show a certain character or behavior.</definition>
+          <definition>To show a certain character or behavior.</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠷᠯᠠᠯ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>zarlal --xu</transcript>
-          <definition> To proclaim or announce.</definition>
+          <definition>To proclaim or announce.</definition>
         </example>
         <example>
           <unicode>ᠵᠡᠭᠡᠯᠡᠯᠭᠡ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>zegelelge - -xu</transcript>
-          <definition> To issue or float a loan.</definition>
+          <definition>To issue or float a loan.</definition>
         </example>
         <example>
           <unicode>ᠠᠯᠪᠠᠨ ᠡᠴᠡ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>alban ece --xu</transcript>
-          <definition> To fire, expel from office.</definition>
+          <definition>To fire, expel from office.</definition>
         </example>
         <example>
           <unicode>ᠠᠵᠢᠯ ᠡᠴᠡ ᠺᠥᠭᠡᠭᠡᠨ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
-          <transcript>azil ece køgegen - -xu </transcript>
+          <transcript>azil ece køgegen - -xu</transcript>
           <definition>To dismiss from work</definition>
         </example>
         <example>
           <unicode>ᠴᠡᠪᠡᠷᠯᠡᠵᠦ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>ceberlezy --xu</transcript>
-          <definition> To purge; to expunge; to dismiss.</definition>
+          <definition>To purge; to expunge; to dismiss.</definition>
         </example>
         <example>
           <unicode>ᠺᠥᠭᠡᠭᠡᠨ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>køgegen --xu</transcript>
-          <definition> To exclude, dismiss, expel, discharge.</definition>
+          <definition>To exclude, dismiss, expel, discharge.</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠴᠦ ᠪᠡᠨ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>kycy ben --xu</transcript>
-          <definition> To exert one's strength.</definition>
+          <definition>To exert one's strength.</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠴᠦᠨ ᠴᠢᠳᠠᠯ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>kycyn cidal --xu</transcript>
-          <definition> To exert oneself, make efforts, exhaust one's strength.</definition>
+          <definition>To exert oneself, make efforts, exhaust one's strength.</definition>
         </example>
         <example>
           <unicode>ᠠᠮᠢᠨ ᠢᠶᠠᠨ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>amin ijen --xu</transcript>
-          <definition> To save one's life.</definition>
+          <definition>To save one's life.</definition>
         </example>
         <example>
           <unicode>ᠠᠷᠭ᠎ᠠ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>arγ-a --xu</transcript>
-          <definition> To find ways and means.</definition>
+          <definition>To find ways and means.</definition>
         </example>
         <example>
           <unicode>ᠦᠰᠦᠭ ᠭᠠᠷᠭᠠᠬᠣ</unicode>
           <transcript>ysyg --xu</transcript>
-          <definition> To be able to read.</definition>
+          <definition>To be able to read.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠯᠲᠤ ᠮᠥᠯᠲᠦ ᠭᠠᠷᠭᠠᠳᠠᠭ</unicode>
           <transcript>xaltu mølty --daγ</transcript>
-          <definition> (One) who can hardly read.</definition>
+          <definition>(One) who can hardly read.</definition>
         </example>
       </examples>
     </entry_item>
@@ -348,11 +348,11 @@
       <page>761</page>
       <examples>
         <example>
-          <uighur>γarγan uγuraqu</uighur>
+          <unicode>ᠭᠠᠷᠭᠠᠨ ᠤᠭᠤᠷᠠᠬᠤ</unicode>
           <definition>v.t.To throw out or away.</definition>
         </example>
         <example>
-          <uighur>γarγaqu bičik</uighur>
+          <unicode>ᠭᠠᠷᠭᠠᠬᠤ ᠪᠢᠴᠢᠭ</unicode>
           <definition>A notice, a proclamation.</definition>
         </example>
       </examples>
@@ -368,28 +368,28 @@
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠷᠭᠠᠬᠣ</unicode>
       <cyrillic>ГАРГАХ</cyrillic>
-      <definition>гарах-ын үйлдүүл., 1. 1) выносить, выставлять, вытаскивать, вынимать, выпроваживать; выпускать; амьсгал гаргах выдыхать; буу гаргах вытаскивать, вынимать револьвер; гадаа гаргах выставлять, выносить, вытаскивать на улицу; выпускать на улицу; газрын тос гаргах добывать нефть; гал гаргах добывать огонь (посредством кремня и огнива); гал гаргах зүйл зажигательные принадлежности; цагийн манаа гаргах выставлять часовых; нулимс гаргах лить слёзы, плакать; цус гаргах пускать кровь, проливать кровь; дээд шатнаа гаргах переводить, выдвигать на высшую ступень; шүүс гаргах пускать, выжимать сок; яс гаргах хоронить покойника; 2) выпускать, издавать, производить; бүтээгдэхүүн гаргах выпускать продукцию; зээллэг гаргах выпускать заём; ном гаргах выпускать, издавать книгу; санал гаргах делать предложение, предлагать; сугалаа гаргах производить розыгрыш, устраивать лотерею; гарган аваачих вывозить, экспортировать товары; 3) выгонять, отстранять, исключать, увольнять; удалять, устранять; выселять; ажлаас гаргах отстранять от должности; 4) выносить, принимать; нэрс гаргах намечать кандидатов (на выборах); тогтоол гаргах выносить постановление; томилон гаргах посылать в командировку, командировать; назначать на должность; шийдвэр гаргах принимать решение; 5) написать, подавать, заявлять; баримт гаргах написать счёт; баталгаа гаргах заверять; гомдол гаргах подавать жалобу; жаловаться; өргөдөл гаргах подавать заявление; 6) проявлять, обнаруживать; выявлять, проявлять; делать, производить, совершать, допускать; ааш гаргах вести себя капризно; ашиг тус гаргах извлекать пользу, получать выгоду; алдаа гаргах допускать промахи, совершать ошибки; арга гаргах изобрести средство, придумать способ; дүн гаргах подводить итоги, подытоживать; дээрэнгүй зан гаргах проявлять высокомерие; их зан гаргах проявлять высокомерие, надменность, относиться свысока; муу зан гаргах проявлять себя с плохой стороны; баатар зориг гаргах проявлять героизм; идэвхи гаргах проявлять активность, инициативу; ил гаргах выявлять, обнаруживать; оролдлого гаргах проявлять старание, стремление, стараться, прилагать усилия; өчиг мэдүүлэг гаргах давать показания (на суде); сонор сэрэмж гаргах проявлять бдительность, быть бдительным; ажлын тайлан гаргах отчитываться о работе; тушаал гаргах отдавать приказ, приказывать; эвдрэл гаргах вносить смуту, приводить к разрухе, дезорганизовать, доводить до разрушения; эсэргүүцэл гаргах оказывать сопротивление; ялгавар гаргах проводить различие; 7) поднимать, начинать; бослого гаргах поднимать мятеж; дуу гаргах запевать; үг гаргах / үг өгүүлэл гаргах / үг хэл гаргах поднимать разговор (при несогласии с чем-л.); возражать, выражать недовольство; чимээ гаргах поднимать шум, шуметь; 8) рожать; порождать; хүүхэд гаргах родить ребёнка; 9) выводить наружу, вырисовывать; хээ гаргах выводить рисунок; 10) уметь читать; бичиг гаргах уметь читать; үсэг гаргах а) уметь читать немного (только буквы); б) выводить буквы; 11) эер. зарезать; хонь гаргах а) выгонять овцу; б) зарезать барана, заколоть овцу; 12) заахын т.я.-д буй нэр үгтэй хоршин (в сочетании с винительным падежом имён); амь гаргах спасать жизнь, даровать жизнь, помиловать; асуулт гаргах ставить вопрос; гараас гаргах шилж. закончить что-л.; дүн гаргах подводить итог, подытоживать; мөнгө гаргах выдавать деньги; снабжать деньгами; ассигновать; выпускать деньги; өндөг гаргах класть яйца; сонин гаргах выпускать газету; тогтоол гаргах выносить решение, постановление; принимать резолјцию; тушаал гаргах давать приказ, распоряжение; приказывать; хууль гаргах издавать законы; хуруу гаргах тогл. азартная игра на пальцах; цэрэг гаргах отправлять войска, выводить войска; шийдвэр гаргах принимать решение; шүрэв гаргах нарезать винт; 13) туслах үйл үгийн үүргээр (в качестве вспомогательного глагола); байцаан гаргах выяснить, выявлять, обнаруживать, разоблачать (в результате расследования); бэлтгэн гаргах подготавливать; долоож гаргах вылизывать (гной, соринки из глаз и т.д.); зарлан гаргах опубликовать; малтаж гаргах выкапывать; добывать; төрүүлж гаргах порождать; түрж гаргах выгонять, изгонять; үдэж гаргах провожать; үлдэн гаргах изгонять, выгонять; хэвлэн гаргах издавать, печатать; гаргаж өгөх выдавать; гарган томилох назначать (на должность); гарган үзүүлэх представлять (на рассмотрение, для просмотра, проверки); гарган хэлэх высказывать, рассказывать, разъяснять; 2. гаргахуй-г үз.; † гаргах бичиг хуучир. а) уведомление (в официальной переписке между чиновниками одного ранга); б) обвинение, жалоба; исходящие бумаги. </definition>
+      <definition>гарах-ын үйлдүүл., 1. 1) выносить, выставлять, вытаскивать, вынимать, выпроваживать; выпускать; амьсгал гаргах выдыхать; буу гаргах вытаскивать, вынимать револьвер; гадаа гаргах выставлять, выносить, вытаскивать на улицу; выпускать на улицу; газрын тос гаргах добывать нефть; гал гаргах добывать огонь (посредством кремня и огнива); гал гаргах зүйл зажигательные принадлежности; цагийн манаа гаргах выставлять часовых; нулимс гаргах лить слёзы, плакать; цус гаргах пускать кровь, проливать кровь; дээд шатнаа гаргах переводить, выдвигать на высшую ступень; шүүс гаргах пускать, выжимать сок; яс гаргах хоронить покойника; 2) выпускать, издавать, производить; бүтээгдэхүүн гаргах выпускать продукцию; зээллэг гаргах выпускать заём; ном гаргах выпускать, издавать книгу; санал гаргах делать предложение, предлагать; сугалаа гаргах производить розыгрыш, устраивать лотерею; гарган аваачих вывозить, экспортировать товары; 3) выгонять, отстранять, исключать, увольнять; удалять, устранять; выселять; ажлаас гаргах отстранять от должности; 4) выносить, принимать; нэрс гаргах намечать кандидатов (на выборах); тогтоол гаргах выносить постановление; томилон гаргах посылать в командировку, командировать; назначать на должность; шийдвэр гаргах принимать решение; 5) написать, подавать, заявлять; баримт гаргах написать счёт; баталгаа гаргах заверять; гомдол гаргах подавать жалобу; жаловаться; өргөдөл гаргах подавать заявление; 6) проявлять, обнаруживать; выявлять, проявлять; делать, производить, совершать, допускать; ааш гаргах вести себя капризно; ашиг тус гаргах извлекать пользу, получать выгоду; алдаа гаргах допускать промахи, совершать ошибки; арга гаргах изобрести средство, придумать способ; дүн гаргах подводить итоги, подытоживать; дээрэнгүй зан гаргах проявлять высокомерие; их зан гаргах проявлять высокомерие, надменность, относиться свысока; муу зан гаргах проявлять себя с плохой стороны; баатар зориг гаргах проявлять героизм; идэвхи гаргах проявлять активность, инициативу; ил гаргах выявлять, обнаруживать; оролдлого гаргах проявлять старание, стремление, стараться, прилагать усилия; өчиг мэдүүлэг гаргах давать показания (на суде); сонор сэрэмж гаргах проявлять бдительность, быть бдительным; ажлын тайлан гаргах отчитываться о работе; тушаал гаргах отдавать приказ, приказывать; эвдрэл гаргах вносить смуту, приводить к разрухе, дезорганизовать, доводить до разрушения; эсэргүүцэл гаргах оказывать сопротивление; ялгавар гаргах проводить различие; 7) поднимать, начинать; бослого гаргах поднимать мятеж; дуу гаргах запевать; үг гаргах / үг өгүүлэл гаргах / үг хэл гаргах поднимать разговор (при несогласии с чем-л.); возражать, выражать недовольство; чимээ гаргах поднимать шум, шуметь; 8) рожать; порождать; хүүхэд гаргах родить ребёнка; 9) выводить наружу, вырисовывать; хээ гаргах выводить рисунок; 10) уметь читать; бичиг гаргах уметь читать; үсэг гаргах а) уметь читать немного (только буквы); б) выводить буквы; 11) эер. зарезать; хонь гаргах а) выгонять овцу; б) зарезать барана, заколоть овцу; 12) заахын т.я.-д буй нэр үгтэй хоршин (в сочетании с винительным падежом имён); амь гаргах спасать жизнь, даровать жизнь, помиловать; асуулт гаргах ставить вопрос; гараас гаргах шилж. закончить что-л.; дүн гаргах подводить итог, подытоживать; мөнгө гаргах выдавать деньги; снабжать деньгами; ассигновать; выпускать деньги; өндөг гаргах класть яйца; сонин гаргах выпускать газету; тогтоол гаргах выносить решение, постановление; принимать резолјцию; тушаал гаргах давать приказ, распоряжение; приказывать; хууль гаргах издавать законы; хуруу гаргах тогл. азартная игра на пальцах; цэрэг гаргах отправлять войска, выводить войска; шийдвэр гаргах принимать решение; шүрэв гаргах нарезать винт; 13) туслах үйл үгийн үүргээр (в качестве вспомогательного глагола); байцаан гаргах выяснить, выявлять, обнаруживать, разоблачать (в результате расследования); бэлтгэн гаргах подготавливать; долоож гаргах вылизывать (гной, соринки из глаз и т.д.); зарлан гаргах опубликовать; малтаж гаргах выкапывать; добывать; төрүүлж гаргах порождать; түрж гаргах выгонять, изгонять; үдэж гаргах провожать; үлдэн гаргах изгонять, выгонять; хэвлэн гаргах издавать, печатать; гаргаж өгөх выдавать; гарган томилох назначать (на должность); гарган үзүүлэх представлять (на рассмотрение, для просмотра, проверки); гарган хэлэх высказывать, рассказывать, разъяснять; 2. гаргахуй-г үз.; † гаргах бичиг хуучир. а) уведомление (в официальной переписке между чиновниками одного ранга); б) обвинение, жалоба; исходящие бумаги.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠷᠭᠠᠬᠣ</unicode>
       <cyrillic>ГАРГАХГҮЙ</cyrillic>
-      <definition>неграмотный; бичиг үсэг гаргахгүй неграмотный. </definition>
+      <definition>неграмотный; бичиг үсэг гаргахгүй неграмотный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠷᠭᠠᠬᠣ</unicode>
       <cyrillic>ГАРГАХУЙ</cyrillic>
-      <definition>вывод, вынесение; проявление. </definition>
+      <definition>вывод, вынесение; проявление.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>гаргах</cyrillic>
-      <definition>1. Kaus von гарах
-2. erzeugen, machen, hervorbringen; гэрэл ~ Licht machen; дүгнэлт ~ Schlußfolgerungen ziehen (aus -ын); ном ~ ein Buch herausgeben; нүүрс ~ Kohle fördern; хууль ~ ein Gesetz erlassen; хүүхэд ~ ein Kind zur Welt bringen; хүч чармайлт ~ Anstrengungen unternehmen (für -ын тeлoо)
+      <definition>1. Kaus von гарах&#13;
+2. erzeugen, machen, hervorbringen; гэрэл ~ Licht machen; дүгнэлт ~ Schlußfolgerungen ziehen (aus -ын); ном ~ ein Buch herausgeben; нүүрс ~ Kohle fördern; хууль ~ ein Gesetz erlassen; хүүхэд ~ ein Kind zur Welt bringen; хүч чармайлт ~ Anstrengungen unternehmen (für -ын тeлoо)&#13;
 3. nach Konv: бэлтгэн ~ vorbereiten; тyрж ~ hinausschieben; үдэж ~ begleiten; хэвлэн ~ herausgeben, drucken</definition>
       <page>75</page>
     </entry_item>

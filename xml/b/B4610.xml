@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4610">
   <head>
     <unicode>ᠪᠥᠴᠢᠺᠥ</unicode>
@@ -56,6 +56,12 @@
       <cyrillic>бүчих</cyrillic>
       <definition>хурж шавах; манай урлагийн төлөөлөгдийг нисэх онгоцнооос буумагц үй олон хүн хушууран бүчлээ; ялаа бүчих.</definition>
       <page>120</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүчих</cyrillic>
+      <definition>to surround, to hem in, to crowd round</definition>
+      <page>78</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,9 +5,15 @@
     <transcript>qadum</transcript>
     <transcript2>gadom</transcript2>
     <cyrillic>хадам</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q1643</ref>
   </see_also>
+  <derivatives>
+    <ref>Q1755</ref>
+    <ref>Q1756</ref>
+    <ref>Q1757</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -21,37 +27,37 @@
         <example>
           <unicode>ᠬᠠᠳᠣᠮ ᠠᠬ᠎ᠠ</unicode>
           <transcript>-- ax-a</transcript>
-          <definition> Elder brother-in-law.</definition>
+          <definition>Elder brother-in-law.</definition>
         </example>
         <example>
-          <unicode> ᠬᠠᠳᠣᠮ ᠪᠡᠷᠭᠡᠨ</unicode>
+          <unicode>ᠬᠠᠳᠣᠮ ᠪᠡᠷᠭᠡᠨ</unicode>
           <transcript>-- bergen</transcript>
-          <definition> Wife of elder brother-in-law.</definition>
+          <definition>Wife of elder brother-in-law.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠳᠣᠮ ᠎ᠳᠤ ᠭᠠᠷᠬᠤ</unicode>
           <transcript>-- du γarxu</transcript>
-          <definition> To marry (of a woman).</definition>
+          <definition>To marry (of a woman).</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠳᠣᠮ ᠡᠴᠢᠭᠡ</unicode>
           <transcript>-- ecige</transcript>
-          <definition> Father-in-law.</definition>
+          <definition>Father-in-law.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠳᠣᠮ ᠡᠭᠡᠴᠢ</unicode>
           <transcript>-- egeci</transcript>
-          <definition> Elder sister-in-law.</definition>
+          <definition>Elder sister-in-law.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠳᠣᠮ ᠡᠺᠡ</unicode>
           <transcript>-- eke</transcript>
-          <definition> Mother-in-law.</definition>
+          <definition>Mother-in-law.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠳᠣᠮ ᠺᠡᠯᠡᠯᠴᠡᠺᠦ</unicode>
           <transcript>-- kelelceky</transcript>
-          <definition> To seek in marriage.</definition>
+          <definition>To seek in marriage.</definition>
         </example>
       </examples>
     </entry_item>
@@ -76,19 +82,19 @@
       <page>567</page>
       <examples>
         <example>
-          <uighur>qadum aq-a</uighur>
+          <unicode>ᠬᠠᠳᠤᠮ ᠠᠬ ᠠ</unicode>
           <definition>n. An elder brother-in-law on the husband's side.</definition>
         </example>
         <example>
-          <uighur>qadum eke</uighur>
+          <unicode>ᠬᠠᠳᠤᠮ ᠡᠺᠡ</unicode>
           <definition>n. Mother-in-law. A husband's mother.</definition>
         </example>
         <example>
-          <uighur>qadum ekeči</uighur>
+          <unicode>ᠬᠠᠳᠤᠮ ᠡᠺᠡᠴᠢ</unicode>
           <definition>n. An elder sister-in-law on the husband's side.</definition>
         </example>
         <example>
-          <uighur>qadum ečike</uighur>
+          <unicode>ᠬᠠᠳᠤᠮ ᠡᠴᠢᠺᠡ</unicode>
           <definition>n. Father-in-law. Father of husband.</definition>
         </example>
       </examples>
@@ -101,4 +107,4 @@
       <page>1272</page>
     </entry_item>
   </entries>
-<derivatives><ref>Q1755</ref><ref>Q1756</ref><ref>Q1757</ref></derivatives></entry>
+</entry>

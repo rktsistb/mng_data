@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2281">
   <head>
-    <unicode>ᠵᠡᠭᠦᠲᠭᠡᠯ</unicode>
+    <unicode>ᠵᠡᠭᠦᠳᠭᠡᠯ</unicode>
     <transcript>ǰegütgel</transcript>
     <transcript2>yegödgel</transcript2>
     <cyrillic>зүүтгэл</cyrillic>
@@ -19,6 +19,7 @@
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
+      <unicode>ᠵᠡᠭᠦᠳᠬᠡᠯ</unicode>
       <cyrillic>ЗҮҮТГЭЛ</cyrillic>
       <definition>зүүлт 1)-ийг үз.</definition>
       <page>0</page>

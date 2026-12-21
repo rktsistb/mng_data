@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4315a">
   <head>
     <unicode>ᠪᠦᠲᠦᠯ᠎ᠦᠭᠡᠢ</unicode>
@@ -33,6 +33,14 @@
       <cyrillic>бүтэлгүй</cyrillic>
       <definition>1. бүтэл муутай; бүтэлгүй үйл;2. бүтэмжгүй, чадвар муутай; бүтэлгүй хүн.</definition>
       <page>119</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүтэлгүй</cyrillic>
+      <definition>1. unsuccessful &#13;
+2. unfortunate, regrettable,&#13;
+бүтэлгүй явдал	regrettable activities</definition>
+      <page>76</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q7319">
   <head>
     <unicode>ᠬᠣᠷᠴᠢᠺᠢᠨᠠᠬᠣ</unicode>
@@ -6,14 +6,14 @@
     <transcript2>gorciginago</transcript2>
     <cyrillic>хорчигнох</cyrillic>
   </head>
-  <derivatives>
-    <ref>Q7323</ref>
-  </derivatives>
   <see_also>
     <ref>Q7318</ref>
     <ref>Q7320</ref>
     <ref>Q7321</ref>
   </see_also>
+  <derivatives>
+    <ref>Q7323</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -27,12 +27,12 @@
         <example>
           <unicode>ᠬᠣᠷᠴᠢᠺᠢᠨᠠᠬᠣᠢ ᠬᠤᠷ᠎ᠠ</unicode>
           <transcript>--xui xur-a</transcript>
-          <definition> Torrential rain</definition>
+          <definition>Torrential rain</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠳᠡᠰᠦ ᠬᠣᠷᠴᠢᠺᠢᠨᠠᠬᠣ</unicode>
           <transcript>gedesy --xu</transcript>
-          <definition> Rumbling in the intestines.</definition>
+          <definition>Rumbling in the intestines.</definition>
         </example>
       </examples>
     </entry_item>
@@ -71,19 +71,19 @@
       <page>676</page>
       <examples>
         <example>
-          <uighur>qurčikinaqui qur-a</uighur>
+          <unicode>ᠬᠤᠷᠴᠢᠺᠢᠨᠠᠬᠤᠢ ᠬᠤᠷ ᠠ</unicode>
           <definition>A violent rain.</definition>
         </example>
         <example>
-          <uighur>qurčikinaqu orosqu</uighur>
+          <unicode>ᠬᠤᠷᠴᠢᠺᠢᠨᠠᠬᠤ ᠣᠷᠣᠰᠬᠤ</unicode>
           <definition>The noise of a waterfall</definition>
         </example>
         <example>
-          <uighur>qurčikinadal-a uγuqu</uighur>
+          <unicode>ᠬᠤᠷᠴᠢᠺᠢᠨᠠᠳᠠᠯ ᠠ ᠤᠭᠤᠬᠤ</unicode>
           <definition>To lap up. To drink noisily.</definition>
         </example>
         <example>
-          <uighur>qurčikinedal-aomdaqu</uighur>
+          <unicode>ᠬᠤᠷᠴᠢᠺᠢᠨᠠᠳᠠᠯ ᠠ ᠣᠮᠳᠠᠬᠤ</unicode>
           <definition>To snore.</definition>
         </example>
       </examples>
@@ -99,20 +99,20 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠷᠴᠢᠺᠢᠨᠠᠬᠣ</unicode>
       <cyrillic>ХОРЧГОНОХ</cyrillic>
-      <definition>хорчилзох-ыг үз. </definition>
+      <definition>хорчилзох-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠷᠴᠢᠺᠢᠨᠠᠬᠣ</unicode>
       <cyrillic>ХОРЧИГНОХ</cyrillic>
-      <definition>урчать, бурчать в животе; бурлить, журчать; хорчигнож уух выпить залпом; выпить с шумом; горхи хорчигнон урсаж байна журчит ручей; хорчигнотол урсах течь с шумом, с бурлением. </definition>
+      <definition>урчать, бурчать в животе; бурлить, журчать; хорчигнож уух выпить залпом; выпить с шумом; горхи хорчигнон урсаж байна журчит ручей; хорчигнотол урсах течь с шумом, с бурлением.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хорчигнох</cyrillic>
-      <definition>1. Wasser plätschern, rieseln
+      <definition>1. Wasser plätschern, rieseln&#13;
 2. sich verziehen (riffeln)</definition>
       <page>313</page>
     </entry_item>

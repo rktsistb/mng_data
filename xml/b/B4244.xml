@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4244">
   <head>
     <unicode>ᠪᠥᠰ</unicode>
@@ -52,6 +52,12 @@
       <cyrillic>бүс /2</cyrillic>
       <definition>&lt;зурхай&gt;сарны зурхайн ёсны хорин найман одны нэр.</definition>
       <page>119</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүс /2</cyrillic>
+      <definition>(see бөс)</definition>
+      <page>76</page>
     </entry_item>
   </entries>
 </entry>

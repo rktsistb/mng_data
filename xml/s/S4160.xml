@@ -8,12 +8,13 @@
   </head>
   <see_also>
     <ref>S4161</ref>
-  <ref>S4159</ref></see_also>
+    <ref>S4159</ref>
+  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠰᠢᠮᠨᠣᠰ</unicode>
-      <transcript>SIMNUS </transcript>
+      <transcript>SIMNUS</transcript>
       <definition>T. Bdud; S. Māra. The Evil One, the Tempter. See Pt.I.</definition>
       <page>1183</page>
     </entry_item>
@@ -88,11 +89,11 @@
       <page>1439</page>
       <examples>
         <example>
-          <uighur>simnos-un qan</uighur>
+          <unicode>ᠰᠢᠮᠨᠣᠰ ᠤᠨ ᠬᠠᠨ</unicode>
           <definition>n. The ruler of the world of lusts, the spirit of love and affections (Buddh.).</definition>
         </example>
         <example>
-          <uighur>simnos-un sorbi</uighur>
+          <unicode>ᠰᠢᠮᠨᠣᠰ ᠤᠨ ᠰᠣᠷᠪᠢ</unicode>
           <definition>n. The gods of Gleditsia. Gleditsia sinensis.</definition>
         </example>
       </examples>
@@ -101,21 +102,21 @@
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠮᠨᠣᠰ</unicode>
       <cyrillic>ШИМНУС</cyrillic>
-      <definition>шимну-н олон. </definition>
+      <definition>шимну-н олон.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠮᠨᠣᠰ</unicode>
       <cyrillic>ШУЛАМС</cyrillic>
-      <definition>шулам-ын олон. </definition>
+      <definition>шулам-ын олон.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠰᠢᠮᠨᠣᠰ</unicode>
       <cyrillic>ШУЛМАС</cyrillic>
-      <definition>шуламс-ыг үз. </definition>
+      <definition>шуламс-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

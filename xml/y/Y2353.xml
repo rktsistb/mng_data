@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2353">
   <head>
     <unicode>ᠶᠡᠷᠥᠨᠳᠡᠺ</unicode>
@@ -9,6 +9,10 @@
   <see_also>
     <ref>Y2357</ref>
   </see_also>
+  <derivatives>
+    <ref>Y2355</ref>
+    <ref>Y2356</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Kowalewski</dico>
@@ -47,17 +51,17 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠶᠡᠷᠥᠨᠳᠡᠺ</unicode>
+      <unicode>ᠶᠡᠷᠦᠨᠳᠡᠭ</unicode>
       <uighur>yeründeg</uighur>
       <definition>An opponent.  An adversary. Contrary. Antidote.</definition>
       <page>1165</page>
       <examples>
         <example>
-          <uighur>yeründeg-ün nom</uighur>
+          <unicode>ᠶᠡᠷᠦᠨᠳᠡᠭ ᠤᠨ ᠨᠣᠮ</unicode>
           <definition>n. Doctrine or teaching of an opponent or adversary.</definition>
         </example>
         <example>
-          <uighur>yeründeg ǰokiyaqu</uighur>
+          <unicode>ᠶᠡᠷᠦᠨᠳᠡᠭ ᠵᠣᠺᠢᠶᠠᠬᠤ</unicode>
           <definition>To do or confirm the contrary or opposite</definition>
         </example>
       </examples>
@@ -84,8 +88,4 @@
       <page>233</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>Y2355</ref>
-    <ref>Y2356</ref>
-  </derivatives>
 </entry>

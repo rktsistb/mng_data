@@ -5,7 +5,8 @@
     <transcript>örtege</transcript>
     <transcript2>ördege</transcript2>
     <cyrillic>өртөө</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>O2109</ref>
   </see_also>
   <entries>
@@ -20,47 +21,47 @@
       <examples>
         <example>
           <unicode>ᠥᠷᠲᠡᠭᠡ ᠠᠯᠪᠠ</unicode>
-          <transcript>-- alba </transcript>
+          <transcript>-- alba</transcript>
           <definition>Postal relay duty</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠲᠡᠭᠡᠨ ᠤ ᠠᠶᠢᠯ</unicode>
-          <transcript>--n y ail </transcript>
+          <transcript>--n y ail</transcript>
           <definition>Families taking care of relay stations</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠲᠡᠭᠡᠨ ᠤ ᠠᠯᠪᠠ ᠺᠢᠺᠦ</unicode>
-          <transcript>--n y alba kiky </transcript>
+          <transcript>--n y alba kiky</transcript>
           <definition>To do relay or post duty</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠲᠡᠭᠡᠨ ᠤ ᠠᠯᠪᠠ ᠬᠠᠭᠠᠬᠤ = ᠥᠷᠲᠡᠭᠡ ᠤᠯᠠᠭ᠎ᠠ ᠺᠢᠺᠦ</unicode>
-          <transcript>--n y alba xaγaxu = -- [ulaγ-a] kiky </transcript>
+          <transcript>--n y alba xaγaxu = -- [ulaγ-a] kiky</transcript>
           <definition>To serve on postal relay</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠲᠡᠭᠡᠨ ᠤ ᠳᠠᠷᠤᠭ᠎ᠠ</unicode>
-          <transcript>--n y daruγ-a </transcript>
+          <transcript>--n y daruγ-a</transcript>
           <definition>Head of relay station</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠲᠡᠭᠡᠨ ᠤ ᠺᠦᠷᠢᠶ᠎ᠡ</unicode>
-          <transcript>--n y kyrij-e </transcript>
+          <transcript>--n y kyrij-e</transcript>
           <definition>Post station, relay station</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠲᠡᠭᠡᠨ ᠤ ᠵᠠᠮ</unicode>
           <transcript>--n y zam</transcript>
-          <definition> Post road.</definition>
+          <definition>Post road.</definition>
         </example>
         <example>
           <unicode>ᠥᠷᠲᠡᠭᠡᠨ ᠤ ᠵᠠᠰᠠᠭ</unicode>
           <transcript>-- y zasaγ</transcript>
-          <definition> The administration of the relay service; horse relay system</definition>
+          <definition>The administration of the relay service; horse relay system</definition>
         </example>
         <example>
           <unicode>ᠮᠣᠷᠢᠨ ᠥᠷᠲᠡᠭᠡᠨ ᠤ ᠠᠯᠪᠠ</unicode>
-          <transcript>morin --n y alba </transcript>
+          <transcript>morin --n y alba</transcript>
           <definition>Horse relay service</definition>
         </example>
       </examples>
@@ -116,7 +117,7 @@
       <page>296</page>
       <examples>
         <example>
-          <uighur>ürdegen-ü ayil</uighur>
+          <unicode>ᠦᠷᠳᠡᠭᠡᠨ ᠤ ᠠᠶᠢᠯ</unicode>
           <definition>A lodging house, an inn.</definition>
         </example>
       </examples>
@@ -125,14 +126,14 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠷᠲᠠᠺᠠ</unicode>
       <cyrillic>ӨРТӨӨ(Н)</cyrillic>
-      <definition>1) хуучир. уртон, ям, ямская связь; эстафета, станция; перегонная почтовая связь; урьд бол морин өртөө байв раньше существовал конный уртон; суурь өртөө постоянный уртон; түр өртөө временный уртон; өртөө дамжих проезжать по уртонам; өртөө захирах яам түүх. управление уртонов; өртөө суулгах поселять на уртоне для несения уртонской службы, организовать уртон; өртөө суух проживать на уртоне (для несения уртонской службы); өртөө улаа хорш. уртонные средства передвижения; өртөө харуул хорш. конный караул; өртөөгөөр мэдээ хүргэх отправить донесение эстафетой; өртөөгөөр явах ехать на уртонных лошадях; сохор харын өртөөнд очих хэлц. отойти ко сну; 2) станция; бага өртөө подстанция; төмөр замын өртөө железнодорожная станция; Москвагийн метроны өртөөнүүдийг гантигаар доторложээ станции Московского метро облицованы мрамором; 3) уртон; расстояние, равное перегону между уртонами (тридцать-сорок километров); гурван өртөө газар расстояние в три уртона; арван өртөөнөөс ойр бус не ближе десяти уртонов. </definition>
+      <definition>1) хуучир. уртон, ям, ямская связь; эстафета, станция; перегонная почтовая связь; урьд бол морин өртөө байв раньше существовал конный уртон; суурь өртөө постоянный уртон; түр өртөө временный уртон; өртөө дамжих проезжать по уртонам; өртөө захирах яам түүх. управление уртонов; өртөө суулгах поселять на уртоне для несения уртонской службы, организовать уртон; өртөө суух проживать на уртоне (для несения уртонской службы); өртөө улаа хорш. уртонные средства передвижения; өртөө харуул хорш. конный караул; өртөөгөөр мэдээ хүргэх отправить донесение эстафетой; өртөөгөөр явах ехать на уртонных лошадях; сохор харын өртөөнд очих хэлц. отойти ко сну; 2) станция; бага өртөө подстанция; төмөр замын өртөө железнодорожная станция; Москвагийн метроны өртөөнүүдийг гантигаар доторложээ станции Московского метро облицованы мрамором; 3) уртон; расстояние, равное перегону между уртонами (тридцать-сорок километров); гурван өртөө газар расстояние в три уртона; арван өртөөнөөс ойр бус не ближе десяти уртонов.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠥᠷᠲᠠᠺᠠ</unicode>
       <cyrillic>ӨРТӨӨНИЙ</cyrillic>
-      <definition>өртөө(н)-ий харьяал., уртонный; өртөөний айл уртонная юрта, уртонный двор; өртөөний алба уртонная должность; өртөөний занги уртонный смотритель. </definition>
+      <definition>өртөө(н)-ий харьяал., уртонный; өртөөний айл уртонная юрта, уртонный двор; өртөөний алба уртонная должность; өртөөний занги уртонный смотритель.</definition>
       <page>0</page>
     </entry_item>
   </entries>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1861">
   <head>
     <unicode>ᠪᠠᠮᠪᠠᠶᠢᠺᠥ</unicode>
@@ -34,6 +34,12 @@
       <cyrillic>бэмбийх</cyrillic>
       <definition>бэмбэгэр болох.</definition>
       <page>122</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэмбийх</cyrillic>
+      <definition>to get swollen, to get puffy</definition>
+      <page>79</page>
     </entry_item>
   </entries>
 </entry>

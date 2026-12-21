@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2997">
   <head>
     <unicode>ᠬᠠᠶᠢᠳᠠᠬ</unicode>
@@ -19,17 +19,17 @@
         <example>
           <unicode>ᠬᠠᠶᠢᠳᠠᠬ ᠮᠣᠳᠤ</unicode>
           <transcript>-- modu</transcript>
-          <definition> Lonely or isolated tree.</definition>
+          <definition>Lonely or isolated tree.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠶᠢᠳᠠᠬ ᠮᠣᠷᠢ</unicode>
           <transcript>-- mori</transcript>
-          <definition> A single horse.</definition>
+          <definition>A single horse.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠶᠢᠳᠠᠬ ᠦᠨᠢᠶ᠎ᠡ</unicode>
           <transcript>-- ynij-e</transcript>
-          <definition> Milch cow whose calf has been weaned or has died.</definition>
+          <definition>Milch cow whose calf has been weaned or has died.</definition>
         </example>
       </examples>
     </entry_item>
@@ -61,11 +61,11 @@
       <page>499</page>
       <examples>
         <example>
-          <uighur>qayidaq üniyen</uighur>
+          <unicode>ᠬᠠᠶᠢᠳᠠᠬ ᠦᠨᠢᠶᠡᠨ</unicode>
           <definition>A cow whose calf has died.</definition>
         </example>
         <example>
-          <uighur>qayidaq mori</uighur>
+          <unicode>ᠬᠠᠶᠢᠳᠠᠬ ᠮᠣᠷᠢ</unicode>
           <definition>A single horse, a horse by itself (apart from the herd).</definition>
         </example>
       </examples>
@@ -74,27 +74,27 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠶᠢᠳᠠᠬ</unicode>
       <cyrillic>ХАЙДАГ</cyrillic>
-      <definition>I самка животных, доящаяся без подпускания детёныша; хайдаг ингэ верблюдица без верблюжонка; хайдаг үнээ корова, доящаяся без телёнка, корова, у которой отнят телёнок. </definition>
+      <definition>I самка животных, доящаяся без подпускания детёныша; хайдаг ингэ верблюдица без верблюжонка; хайдаг үнээ корова, доящаяся без телёнка, корова, у которой отнят телёнок.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠶᠢᠳᠠᠬ</unicode>
       <cyrillic>ХАЙДАГ</cyrillic>
-      <definition>II одинокий, только один; все тот же, один и тот же, отдельная вершина, пик среди равнины; хайдаг ав а) облава, облавная охота; б) одиночная охота; хайдаг толгой маленький одинокий холмик; хайдаг морь верховая лошадь, на которой выехал кто-л. не взяв с собою на поводу запасного коня; хайдаг мод а) отдельно стоящее дерево; б) кокоры, рёбра судна (соединяющие борта с днищем); дөрөөний хайдаг круглое железное кольцо (стремян); тохмын хайдаг чепрак, куски кожи, прикрывающие ремни стремян. </definition>
+      <definition>II одинокий, только один; все тот же, один и тот же, отдельная вершина, пик среди равнины; хайдаг ав а) облава, облавная охота; б) одиночная охота; хайдаг толгой маленький одинокий холмик; хайдаг морь верховая лошадь, на которой выехал кто-л. не взяв с собою на поводу запасного коня; хайдаг мод а) отдельно стоящее дерево; б) кокоры, рёбра судна (соединяющие борта с днищем); дөрөөний хайдаг круглое железное кольцо (стремян); тохмын хайдаг чепрак, куски кожи, прикрывающие ремни стремян.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠶᠢᠳᠠᠬ</unicode>
       <cyrillic>ХАЙДАГ</cyrillic>
-      <definition>III льстивый. </definition>
+      <definition>III льстивый.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>хайдаг</cyrillic>
-      <definition>1. laktierendes Tierweibchen ohne Jungtier; ~ үнэзэ[н] laktierende Kuh ohne Kalb
+      <definition>1. laktierendes Tierweibchen ohne Jungtier; ~ үнэзэ[н] laktierende Kuh ohne Kalb&#13;
 2.: ~ цэцэг Bot Schiefblatt n</definition>
       <page>284</page>
     </entry_item>

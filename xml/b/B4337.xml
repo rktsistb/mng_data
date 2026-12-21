@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B4337">
   <head>
     <unicode>ᠪᠥᠲᠥᠺᠠᠺᠴᠢ</unicode>
@@ -53,6 +53,12 @@
       <cyrillic>бүтээгч</cyrillic>
       <definition>бүтээдэг.</definition>
       <page>119</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бүтээгч</cyrillic>
+      <definition>creator, producer</definition>
+      <page>77</page>
     </entry_item>
   </entries>
 </entry>

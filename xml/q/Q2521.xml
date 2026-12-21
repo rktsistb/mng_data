@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2521">
   <head>
     <unicode>ᠬᠠᠮᠳᠣᠳᠬᠠᠯ</unicode>
@@ -37,7 +37,7 @@
       <page>533</page>
       <examples>
         <example>
-          <uighur>qamtudqal-un demdeg</uighur>
+          <unicode>ᠬᠠᠮᠲᠤᠳᠬᠠᠯ ᠤᠨ ᠳᠡᠮᠳᠡᠭ</unicode>
           <definition>n. A tally. A piece of Jade or other material broken in two at betrothal, one piece held by each party as evidence. A contract.</definition>
         </example>
       </examples>
@@ -53,7 +53,7 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠠᠮᠳᠣᠳᠬᠠᠯ</unicode>
       <cyrillic>ХАМТАТГАЛ</cyrillic>
-      <definition>объединение; обобществление. </definition>
+      <definition>объединение; обобществление.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

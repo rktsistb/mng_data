@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="O1796">
   <head>
     <unicode>ᠥᠶᠥᠺᠠ</unicode>
@@ -54,7 +54,7 @@
       <page>303</page>
       <examples>
         <example>
-          <uighur>üyüge čaγan üker</uighur>
+          <unicode>ᠦᠶᠦᠭᠡ ᠴᠠᠭᠠᠨ ᠦᠺᠡᠷ</unicode>
           <definition>(ö)n. Horned cattle with white brisket.</definition>
         </example>
       </examples>
@@ -70,7 +70,7 @@
       <dico>lamrd</dico>
       <unicode>ᠥᠶᠥᠺᠠ</unicode>
       <cyrillic>ӨЕХ</cyrillic>
-      <definition>өехий-г үз. </definition>
+      <definition>өехий-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

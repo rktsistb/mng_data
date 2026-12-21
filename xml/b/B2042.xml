@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2042">
   <head>
     <unicode>ᠪᠠᠷᠺᠠᠨ</unicode>
@@ -69,6 +69,13 @@
       <cyrillic>бэргэн</cyrillic>
       <definition>ахын гэргий.</definition>
       <page>123</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэргэн</cyrillic>
+      <definition>1. wife of the elder son &#13;
+2. older women who assist at a wedding to settle the couple in and to admonish them</definition>
+      <page>79</page>
     </entry_item>
   </entries>
 </entry>

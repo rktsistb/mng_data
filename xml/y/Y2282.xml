@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2282">
   <head>
-    <unicode>ᠶᠡᠭᠦᠲᠭᠡᠯᠲᠡᠢ</unicode>
+    <unicode>ᠶᠡᠭᠦᠳᠭᠡᠯᠲᠡᠢ</unicode>
     <transcript>yegütgeltei</transcript>
     <transcript2>yegödgeldei</transcript2>
     <cyrillic>егүүтгэлтэй</cyrillic>
@@ -9,6 +9,7 @@
   <entries>
     <entry_item>
       <dico>lamrd</dico>
+      <unicode>ᠶᠡᠭᠦᠳᠭᠡᠯᠲᠡᠢ</unicode>
       <cyrillic>ЕГҮҮТГЭЛТЭЙ</cyrillic>
       <definition>переменчивый, преходящий, бренный.</definition>
       <page>0</page>

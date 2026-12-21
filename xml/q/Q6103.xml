@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6103">
   <head>
     <unicode>ᠬᠣᠮᠬᠣᠷᠣᠣ</unicode>
@@ -43,7 +43,7 @@
       <page>654</page>
       <examples>
         <example>
-          <uighur>qumquruu quqǰiraqu</uighur>
+          <unicode>ᠬᠤᠮᠬᠤᠷᠤᠤ ᠬᠤᠬᠵᠢᠷᠠᠬᠤ</unicode>
           <definition>The falling off of scab from a sore.</definition>
         </example>
       </examples>
@@ -59,14 +59,14 @@
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠮᠬᠣᠷᠣᠣ</unicode>
       <cyrillic>ХОМХРУУ</cyrillic>
-      <definition>I хомхруус-ыг үз. </definition>
+      <definition>I хомхруус-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠬᠣᠮᠬᠣᠷᠣᠣ</unicode>
       <cyrillic>ХОМХРУУ</cyrillic>
-      <definition>II перхоть; хомхруу хогжрох а) отваливаться, шелушиться; б) шелушение струпьев. </definition>
+      <definition>II перхоть; хомхруу хогжрох а) отваливаться, шелушиться; б) шелушение струпьев.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

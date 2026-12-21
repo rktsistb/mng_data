@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2029">
   <head>
     <unicode>ᠪᠠᠷᠲᠠᠺᠴᠢᠨ</unicode>
@@ -94,6 +94,13 @@
       <cyrillic>бэртэгчин</cyrillic>
       <definition>эгэл, доод; бэртэгчин хүн; бэртэгчин үзэл; бэртэгчин явдал.</definition>
       <page>123</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэртэгчин</cyrillic>
+      <definition>1. philistine &#13;
+2. uncultured, vulgar</definition>
+      <page>79</page>
     </entry_item>
   </entries>
 </entry>

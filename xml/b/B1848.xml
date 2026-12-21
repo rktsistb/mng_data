@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1848">
   <head>
     <unicode>ᠪᠠᠮᠪᠠᠺᠠᠨᠠᠺᠥ</unicode>
@@ -52,6 +52,12 @@
       <cyrillic>бэмбэгнэх</cyrillic>
       <definition>1. бэмбэгэр юмны бэмбэг, бэмбэг хийх;2. айн чичрэх.</definition>
       <page>122</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэмбэгнэх</cyrillic>
+      <definition>to tremble, to shiver, to shake</definition>
+      <page>79</page>
     </entry_item>
   </entries>
 </entry>
