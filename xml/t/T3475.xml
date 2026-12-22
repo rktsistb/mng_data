@@ -5,7 +5,8 @@
     <transcript>debil</transcript>
     <transcript2>debil</transcript2>
     <cyrillic>дэвэл</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>T3402</ref>
   </see_also>
   <entries>
@@ -24,39 +25,39 @@
       <page>1088</page>
       <examples>
         <example>
-          <uighur>debil eskekü</uighur>
+          <unicode>ᠳᠡᠪᠢᠯ ᠡᠰᠺᠡᠺᠦ</unicode>
           <definition>To cut out, to cut garments.</definition>
         </example>
         <example>
-          <uighur>debil-ün angkir</uighur>
+          <unicode>ᠳᠡᠪᠢᠯ ᠤᠨ ᠠᠩᠺᠢᠷ</unicode>
           <definition>n. A large lapel. An overlap of a Mongolian garment, that buttons on the right shoulder.</definition>
         </example>
         <example>
-          <uighur>debil-ün qančui</uighur>
+          <unicode>ᠳᠡᠪᠢᠯ ᠤᠨ ᠬᠠᠨᠴᠤᠢ</unicode>
           <definition>n. The sleeves of garnment.</definition>
         </example>
         <example>
-          <uighur>debil-ün qumai</uighur>
+          <unicode>ᠳᠡᠪᠢᠯ ᠤᠨ ᠬᠤᠮᠠᠢ</unicode>
           <definition>n. The coat-tail.</definition>
         </example>
         <example>
-          <uighur>debil-ün köbeke</uighur>
+          <unicode>ᠳᠡᠪᠢᠯ ᠤᠨ ᠺᠥᠪᠡᠺᠡ</unicode>
           <definition>n. The borders of dresses,</definition>
         </example>
         <example>
-          <uighur>debil-ün γadar</uighur>
+          <unicode>ᠳᠡᠪᠢᠯ ᠤᠨ ᠭᠠᠳᠠᠷ</unicode>
           <definition>n. The outside or facing of a garment.</definition>
         </example>
         <example>
-          <uighur>debil-ün daγurai</uighur>
+          <unicode>ᠳᠡᠪᠢᠯ ᠤᠨ ᠳᠠᠭᠤᠷᠠᠢ</unicode>
           <definition>Horse-shoe-shaped sleeve-cuffs on a Mongolian garment.</definition>
         </example>
         <example>
-          <uighur>debil-ün dodor</uighur>
+          <unicode>ᠳᠡᠪᠢᠯ ᠤᠨ ᠳᠣᠳᠣᠷ</unicode>
           <definition>n. The lining of a garment.</definition>
         </example>
         <example>
-          <uighur>debil-ün ǰiq-a</uighur>
+          <unicode>ᠳᠡᠪᠢᠯ ᠤᠨ ᠵᠢᠬ ᠠ</unicode>
           <definition>n. The collar of a garment</definition>
         </example>
       </examples>
@@ -72,7 +73,7 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠪᠢᠯ</unicode>
       <cyrillic>ДЭВЭЛ</cyrillic>
-      <definition>I взмах; бүргэдийн дэвэл орлиный взмах. </definition>
+      <definition>I взмах; бүргэдийн дэвэл орлиный взмах.</definition>
       <page>0</page>
     </entry_item>
   </entries>

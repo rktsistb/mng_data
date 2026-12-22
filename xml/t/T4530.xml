@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T4530">
   <head>
-    <unicode>ᠲᠠᠺᠥᠰᠺᠠᠯ</unicode>
+    <unicode>ᠲᠡᠭᠦᠰᠭᠡᠯ</unicode>
     <transcript>tegüsgel</transcript>
     <transcript2>degösgel</transcript2>
     <cyrillic>төгсгөл</cyrillic>
@@ -19,22 +19,22 @@
         <example>
           <unicode>ᠲᠠᠺᠥᠰᠺᠠᠯ ᠦᠭᠡ</unicode>
           <transcript>-- yge</transcript>
-          <definition> Epilogue.</definition>
+          <definition>Epilogue.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠥᠰᠺᠠᠯ ᠤᠨ ᠦᠭᠡ</unicode>
           <transcript>-- yn yge</transcript>
-          <definition> Concluding remark</definition>
+          <definition>Concluding remark</definition>
         </example>
         <example>
           <unicode>ᠪᠣᠳᠠᠰ ᠤᠨ ᠡᠭᠦᠰᠺᠡᠯ ᠲᠠᠺᠥᠰᠺᠠᠯ</unicode>
-          <transcript>bodas un egyskel -- </transcript>
-          <definition> Beginning and end of things</definition>
+          <transcript>bodas un egyskel --</transcript>
+          <definition>Beginning and end of things</definition>
         </example>
         <example>
           <unicode>ᠺᠡᠷᠡᠭ ᠤᠨ ᠲᠠᠺᠥᠰᠺᠠᠯ</unicode>
-          <transcript>kereg yn -- </transcript>
-          <definition> The end or settling of a business or matter.</definition>
+          <transcript>kereg yn --</transcript>
+          <definition>The end or settling of a business or matter.</definition>
         </example>
       </examples>
     </entry_item>
@@ -67,13 +67,13 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠲᠠᠺᠥᠰᠺᠠᠯ</unicode>
+      <unicode>ᠲᠡᠭᠦᠰᠭᠡᠯ</unicode>
       <uighur>tegüskel</uighur>
       <definition>End. Ending. The end of. Finishing. Result, achievment. The final issue.</definition>
       <page>951</page>
       <examples>
         <example>
-          <uighur>tegüskel-ün ekesik</uighur>
+          <unicode>ᠲᠡᠭᠦᠰᠭᠡᠯ ᠤᠨ ᠡᠺᠡᠰᠢᠺ</unicode>
           <definition>n. A kind of chorus which appears at the end of Mongolian songs</definition>
         </example>
       </examples>
@@ -89,14 +89,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠥᠰᠺᠠᠯ</unicode>
       <cyrillic>ТӨГСГӨЛ</cyrillic>
-      <definition>конец, завершение, окончание, отбой, заключение, исполнение; исход; концовка; финал; үр төгсгөл хорш. конечный результат; плоды работы; үүсгэл төгсгөл хорш. начало и конец, возникновение и завершение; хувьсгалын төгсгөл исход революции; эцсийн төгсгөлд в самом конце, в конце концов; төгсгөл болгох завершать что-л., останавливаться на чем-л.; төгсгөл үг эпилог; төгсгөл хүртэл до конца. </definition>
+      <definition>конец, завершение, окончание, отбой, заключение, исполнение; исход; концовка; финал; үр төгсгөл хорш. конечный результат; плоды работы; үүсгэл төгсгөл хорш. начало и конец, возникновение и завершение; хувьсгалын төгсгөл исход революции; эцсийн төгсгөлд в самом конце, в конце концов; төгсгөл болгох завершать что-л., останавливаться на чем-л.; төгсгөл үг эпилог; төгсгөл хүртэл до конца.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠥᠰᠺᠠᠯ</unicode>
       <cyrillic>ТӨГСГӨЛИЙН</cyrillic>
-      <definition>төгсгөл-ийн харьяал., заключљтельный; завершающий; төгсгөлийн анги заключљтельная часть, последняя часть; төгсгөлийн үг заключљтельное слово; төгсгөлийн билиг эгшиг хөгжим. минорные лады. </definition>
+      <definition>төгсгөл-ийн харьяал., заключљтельный; завершающий; төгсгөлийн анги заключљтельная часть, последняя часть; төгсгөлийн үг заключљтельное слово; төгсгөлийн билиг эгшиг хөгжим. минорные лады.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

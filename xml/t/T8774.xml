@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8774">
   <head>
     <unicode>ᠲᠥᠯᠥᠺᠠᠰᠥ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>dölögesö</transcript2>
     <cyrillic>төлөөс</cyrillic>
   </head>
+  <derivatives>
+    <ref>T8775</ref>
+    <ref>T8777</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -83,11 +87,11 @@
       <page>1034</page>
       <examples>
         <example>
-          <uighur>tülükesü ügei</uighur>
+          <unicode>ᠲᠦᠯᠦᠭᠡᠰᠦ ᠦᠭᠡᠢ</unicode>
           <definition>Without payment. Freely, gratis.</definition>
         </example>
         <example>
-          <uighur>tülükesü ber abqu</uighur>
+          <unicode>ᠲᠦᠯᠦᠭᠡᠰᠦ ᠪᠡᠷ ᠠᠪᠬᠤ</unicode>
           <definition>To receive for payment,</definition>
         </example>
       </examples>
@@ -127,8 +131,4 @@
       <page>550</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T8775</ref>
-    <ref>T8777</ref>
-  </derivatives>
 </entry>

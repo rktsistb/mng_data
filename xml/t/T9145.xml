@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T9145">
   <head>
-    <unicode>ᠲᠥᠺᠰᠢᠯ</unicode>
+    <unicode>ᠲᠦᠭᠰᠢᠯ</unicode>
     <transcript>tügsil</transcript>
     <transcript2>dögsil</transcript2>
     <cyrillic>түгшил</cyrillic>
@@ -18,13 +18,13 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠲᠥᠺᠰᠢᠯ</unicode>
+      <unicode>ᠲᠦᠭᠰᠢᠯ</unicode>
       <uighur>tüksil</uighur>
       <definition>n. Accident.</definition>
       <page>1030</page>
       <examples>
         <example>
-          <uighur>tüksil-i qamaγalaqu</uighur>
+          <unicode>ᠲᠦᠭᠰᠢᠯ ᠢ ᠬᠠᠮᠠᠭᠠᠯᠠᠬᠤ</unicode>
           <definition>Accident insurance. Insurance.</definition>
         </example>
       </examples>
@@ -40,14 +40,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠺᠰᠢᠯ</unicode>
       <cyrillic>ТҮГШИЛ</cyrillic>
-      <definition>трепет, дрожь; страх. </definition>
+      <definition>трепет, дрожь; страх.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠺᠰᠢᠯ</unicode>
       <cyrillic>ТҮГШИЛГҮЙ</cyrillic>
-      <definition>безопасный; спокойный, безмятежный. </definition>
+      <definition>безопасный; спокойный, безмятежный.</definition>
       <page>0</page>
     </entry_item>
   </entries>

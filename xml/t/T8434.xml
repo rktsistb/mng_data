@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8434">
   <head>
     <unicode>ᠲᠥᠪᠰᠢᠨ</unicode>
@@ -22,47 +22,47 @@
         <example>
           <unicode>ᠲᠥᠪᠰᠢᠨ ᠪᠣᠯᠬᠤ</unicode>
           <transcript>-- bolxu</transcript>
-          <definition> To be[come] level; to straighten out; to be[come] peaceful; to be[come] just or upright</definition>
+          <definition>To be[come] level; to straighten out; to be[come] peaceful; to be[come] just or upright</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠪᠰᠢᠨ᠎ᠡ ᠪᠠᠶᠢᠭᠤᠯᠬᠤ</unicode>
-          <transcript>-- -e baiγulxu </transcript>
+          <transcript>-- -e baiγulxu</transcript>
           <definition>To establish something on a just or solid foundation; to establish firmly</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠪᠰᠢᠨ ᠭᠠᠵᠠᠷ</unicode>
-          <transcript>-- γazar </transcript>
+          <transcript>-- γazar</transcript>
           <definition>Level place or area</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠪᠰᠢᠨ ᠺᠦᠮᠦᠨ</unicode>
           <transcript>-- kymyn</transcript>
-          <definition> Just or upright person.</definition>
+          <definition>Just or upright person.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠪᠰᠢᠨ ᠰᠠᠨᠠᠭ᠎ᠠ</unicode>
           <transcript>-- sanay-a</transcript>
-          <definition> Just or upright mind.</definition>
+          <definition>Just or upright mind.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠪᠰᠢᠨ ᠰᠡᠳᠺᠢᠯ</unicode>
           <transcript>-- sedkil</transcript>
-          <definition> Peaceful or upright mind.</definition>
+          <definition>Peaceful or upright mind.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠪᠰᠢᠨ ᠵᠠᠮ</unicode>
           <transcript>-- zam</transcript>
-          <definition> Level road.</definition>
+          <definition>Level road.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠯᠠᠢ ᠎ᠶᠢᠨ ᠲᠥᠪᠰᠢᠨ</unicode>
-          <transcript>dalai jin -- </transcript>
-          <definition> Sea level.</definition>
+          <transcript>dalai jin --</transcript>
+          <definition>Sea level.</definition>
         </example>
         <example>
           <unicode>ᠡᠩᠺᠡ ᠲᠥᠪᠰᠢᠨ</unicode>
-          <transcript>engke -- </transcript>
-          <definition> Peace.</definition>
+          <transcript>engke --</transcript>
+          <definition>Peace.</definition>
         </example>
       </examples>
     </entry_item>
@@ -133,11 +133,11 @@
       <page>1024</page>
       <examples>
         <example>
-          <uighur>tübsin kümün</uighur>
+          <unicode>ᠲᠦᠪᠰᠢᠨ ᠺᠦᠮᠦᠨ</unicode>
           <definition>A frank quiet person with a sincere, straightfowrad and upright character.</definition>
         </example>
         <example>
-          <uighur>tübsin γaǰar</uighur>
+          <unicode>ᠲᠦᠪᠰᠢᠨ ᠭᠠᠵᠠᠷ</unicode>
           <definition>n. Level, even, smooth land without any hillocks or low ground.</definition>
         </example>
       </examples>
@@ -153,7 +153,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠪᠰᠢᠨ</unicode>
       <cyrillic>ТҮВШИН</cyrillic>
-      <definition>төвшин-г үз. </definition>
+      <definition>төвшин-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

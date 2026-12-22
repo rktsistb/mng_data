@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T7067">
   <head>
     <unicode>ᠳᠣᠯᠺᠢᠨ</unicode>
@@ -18,7 +18,7 @@
       <examples>
         <example>
           <unicode>ᠳᠣᠯᠺᠢᠨ ᠮᠣᠷᠢ</unicode>
-          <transcript>-- mori </transcript>
+          <transcript>-- mori</transcript>
           <definition>Spirited horse</definition>
         </example>
         <example>
@@ -28,7 +28,7 @@
         </example>
         <example>
           <unicode>ᠳᠣᠯᠺᠢᠨ ᠵᠠᠩ ᠲᠠᠢ</unicode>
-          <transcript>-- zang tai </transcript>
+          <transcript>-- zang tai</transcript>
           <definition>Of a fiery character, temperamental</definition>
         </example>
       </examples>
@@ -72,7 +72,7 @@
       <page>1123</page>
       <examples>
         <example>
-          <uighur>dolkin kümün</uighur>
+          <unicode>ᠳᠣᠯᠺᠢᠨ ᠺᠦᠮᠦᠨ</unicode>
           <definition>Flippant, not trustworthy (of a person).</definition>
         </example>
       </examples>
@@ -88,7 +88,7 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠣᠯᠺᠢᠨ</unicode>
       <cyrillic>ДОЛГИН</cyrillic>
-      <definition>1) поверхностный, легкомыcленный, ветреный; 2) резвый, ретивый, строптивый; долгин морь ретивый конь. </definition>
+      <definition>1) поверхностный, легкомыcленный, ветреный; 2) резвый, ретивый, строптивый; долгин морь ретивый конь.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

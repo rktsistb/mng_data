@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6401">
   <head>
     <unicode>ᠲᠣᠰ</unicode>
@@ -22,67 +22,67 @@
         <example>
           <unicode>ᠲᠣᠰ ᠭᠠᠵᠠᠷ</unicode>
           <transcript>-- γazar</transcript>
-          <definition> This very place, this same place.</definition>
+          <definition>This very place, this same place.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰ ᠺᠡᠷᠡᠭᠬ</unicode>
           <transcript>-- kereg</transcript>
-          <definition> The said matter, the matter in question, this very matter.</definition>
+          <definition>The said matter, the matter in question, this very matter.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰ ᠪᠦᠷᠢ</unicode>
           <transcript>-- byri</transcript>
-          <definition> See tusburi.</definition>
+          <definition>See tusburi.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰ ᠪᠦᠷᠢ ᠎ᠶᠢᠨ ᠡᠭᠦᠷᠭᠡ</unicode>
           <transcript>-- byri jin egyrge</transcript>
-          <definition> The particular duty of each individual.</definition>
+          <definition>The particular duty of each individual.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰ ᠰᠠᠪᠢᠬᠤ</unicode>
           <transcript>-- sakixu</transcript>
-          <definition> To attend to or mind one's own affairs.</definition>
+          <definition>To attend to or mind one's own affairs.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰ ᠲᠣᠰ</unicode>
           <transcript>-- tus</transcript>
-          <definition> Correspondingly, respectively; each individually, everyone.</definition>
+          <definition>Correspondingly, respectively; each individually, everyone.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰ ᠲᠣᠰ ᠢᠶᠠᠷ</unicode>
           <transcript>-- tus ijer</transcript>
-          <definition> Each one separately.</definition>
+          <definition>Each one separately.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰ ᠲᠣᠰ ᠎ᠲᠤᠷ</unicode>
           <transcript>-- tus tur</transcript>
-          <definition> To each one.</definition>
+          <definition>To each one.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰ ᠲᠣᠰ ᠤᠨ ᠭᠡᠷ ᠎ᠲᠡᠭᠡᠨ ᠪᠤᠴᠠᠯᠤᠭ᠎ᠠ</unicode>
           <transcript>-- tus un ger tegen bucaluγ-a</transcript>
-          <definition> Each returned to his own house.</definition>
+          <definition>Each returned to his own house.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰ ᠤᠨ ᠺᠡᠷᠡᠭ</unicode>
           <transcript>-- un kereg</transcript>
-          <definition> Personal affair, one's own affair</definition>
+          <definition>Personal affair, one's own affair</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰ ᠪᠣᠯᠬᠤ</unicode>
           <transcript>-- bolxu</transcript>
-          <definition> To be near; to be present; to face, appear in front of, happen to be present or near.</definition>
+          <definition>To be near; to be present; to face, appear in front of, happen to be present or near.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰ ᠡᠮᠦᠨᠡ ᠪᠡᠨ ᠬᠠᠷᠠᠬᠤ</unicode>
           <transcript>-- emyne ben xaraxu</transcript>
-          <definition> To look straight ahead.</definition>
+          <definition>To look straight ahead.</definition>
         </example>
         <example>
           <unicode>ᠡᠭᠦᠳᠡᠨ ᠲᠣᠰ</unicode>
-          <transcript>egyden -- </transcript>
-          <definition> In front of the door.</definition>
+          <transcript>egyden --</transcript>
+          <definition>In front of the door.</definition>
         </example>
       </examples>
     </entry_item>
@@ -97,12 +97,12 @@
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠲᠣᠰ</unicode>
-      <transcript>TUS </transcript>
+      <transcript>TUS</transcript>
       <page>1187</page>
       <examples>
         <example>
           <unicode>ᠲᠤᠰ ᠲᠤᠰ ᠤᠨ ᠲᠥᠷᠦᠯᠺᠢᠲᠦ</unicode>
-          <transcript>tus un tørylkity. </transcript>
+          <transcript>tus un tørylkity.</transcript>
           <definition>See øber-e øber-e tørylkiten.</definition>
         </example>
       </examples>
@@ -186,23 +186,23 @@
       <page>1012</page>
       <examples>
         <example>
-          <uighur>tus bey-e</uighur>
+          <unicode>ᠲᠤᠰ ᠪᠡᠶ ᠡ</unicode>
           <definition>n. An individual.</definition>
         </example>
         <example>
-          <uighur>tus büri</uighur>
+          <unicode>ᠲᠤᠰ ᠪᠦᠷᠢ</unicode>
           <definition>Every, each. Either. Either part.</definition>
         </example>
         <example>
-          <uighur>tus qosiγu</uighur>
+          <unicode>ᠲᠤᠰ ᠬᠣᠰᠢᠭᠤ</unicode>
           <definition>This banner (tribe).</definition>
         </example>
         <example>
-          <uighur>tus kereg</uighur>
+          <unicode>ᠲᠤᠰ ᠺᠡᠷᠡᠭ</unicode>
           <definition>A characteristic affair.</definition>
         </example>
         <example>
-          <uighur>tus tus</uighur>
+          <unicode>ᠲᠤᠰ ᠲᠤᠰ</unicode>
           <definition>Every. Each. Either. Mutual. Opposite. Individually. Differently.</definition>
         </example>
       </examples>
@@ -211,21 +211,21 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠰ</unicode>
       <cyrillic>ТУС</cyrillic>
-      <definition>II 1) данный, Їтот; настоящий; 2) наш; тус аймаг а) данный аймак; б) наш аймак; тус газар а) окрестность; б) в окрестностях; в) албан. данное учреждение, данная организация; г) наше учреждение, наша организация; тус тус хорш. каждый в отдельности; соответственно; тус тус адилгүй не все одинаковы; не для всех одинаково; тус тус гарын үсэг зурав каждый расписался за себя; все расписались по отдельности; тус тус сонгох выбрать каждого по отдельности (т.е. не “списком”); тус тус сонгон томилох назначать каждого на отдельный пост; назначать каждого по отдельности, раздельно; тус тус нутаглан сууж байсан кочевали отдельно друг от друга, каждый кочевал в свољх местах; тус тус суулгах рассадљть каждого по отдельности; тус тусаар каждый из...; каждый в отдельности, каждый самостоятельно; тус тусаар явах болсон разошлљсь в разные стороны; тус тусдаа у каждого в отдельности; каждый себе, к себе, у себя, каждый в отдельности, раздельно, по отдельности; тус тусад нь тогтоох выносить решение в каждом отдельном случае; санаа тус тусдаа тул так как нет единогласия; в виду разногласия; хариуцлага тус тусдаа хүлээнэ каждый принимает на себя ответственность; каждый несёт персональную ответственность; тус тусын каждого, соответственный, соответствующий, данный, названный, указанный; тус тусын байранд очих возвращаться на свољ места; тус тусын ялгаа бий у каждого есть свољ особенности, каждый имеет свољ разлљчия; тус улс а) Їто государство; данная страна; б) наше государство, наша страна; тус хэрэг данное дело. </definition>
+      <definition>II 1) данный, Їтот; настоящий; 2) наш; тус аймаг а) данный аймак; б) наш аймак; тус газар а) окрестность; б) в окрестностях; в) албан. данное учреждение, данная организация; г) наше учреждение, наша организация; тус тус хорш. каждый в отдельности; соответственно; тус тус адилгүй не все одинаковы; не для всех одинаково; тус тус гарын үсэг зурав каждый расписался за себя; все расписались по отдельности; тус тус сонгох выбрать каждого по отдельности (т.е. не “списком”); тус тус сонгон томилох назначать каждого на отдельный пост; назначать каждого по отдельности, раздельно; тус тус нутаглан сууж байсан кочевали отдельно друг от друга, каждый кочевал в свољх местах; тус тус суулгах рассадљть каждого по отдельности; тус тусаар каждый из...; каждый в отдельности, каждый самостоятельно; тус тусаар явах болсон разошлљсь в разные стороны; тус тусдаа у каждого в отдельности; каждый себе, к себе, у себя, каждый в отдельности, раздельно, по отдельности; тус тусад нь тогтоох выносить решение в каждом отдельном случае; санаа тус тусдаа тул так как нет единогласия; в виду разногласия; хариуцлага тус тусдаа хүлээнэ каждый принимает на себя ответственность; каждый несёт персональную ответственность; тус тусын каждого, соответственный, соответствующий, данный, названный, указанный; тус тусын байранд очих возвращаться на свољ места; тус тусын ялгаа бий у каждого есть свољ особенности, каждый имеет свољ разлљчия; тус улс а) Їто государство; данная страна; б) наше государство, наша страна; тус хэрэг данное дело.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠰ</unicode>
       <cyrillic>ТУС</cyrillic>
-      <definition>III дагавар. о, об, по поводу, относљтельно, у, к, по, против; насчёт, касательно; малгайн тус гар хүргэх поднимать, прикладывать руку к шапке; толгойн тус жанчих бить по голове; тоононы тус против дымового круга юрты; хувьсгалын тус о революции; цэх тус прямо. </definition>
+      <definition>III дагавар. о, об, по поводу, относљтельно, у, к, по, против; насчёт, касательно; малгайн тус гар хүргэх поднимать, прикладывать руку к шапке; толгойн тус жанчих бить по голове; тоононы тус против дымового круга юрты; хувьсгалын тус о революции; цэх тус прямо.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠰ</unicode>
       <cyrillic>ТУСБҮР</cyrillic>
-      <definition>каждый в отдельности; арван зүйлийн номоос тусбүр нэгийг авлаа получљл по одному экземпляру из десятљ названий книг; сургууль тусбүрийн дэргэд при каждой школе. </definition>
+      <definition>каждый в отдельности; арван зүйлийн номоос тусбүр нэгийг авлаа получљл по одному экземпляру из десятљ названий книг; сургууль тусбүрийн дэргэд при каждой школе.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

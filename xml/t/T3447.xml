@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T3447">
   <head>
     <unicode>ᠲᠠᠪᠠᠷᠢᠺᠥ</unicode>
@@ -6,14 +6,14 @@
     <transcript2>deberigö</transcript2>
     <cyrillic>тэврэх</cyrillic>
   </head>
+  <see_also>
+    <ref>T3448</ref>
+  </see_also>
   <derivatives>
     <ref>T3449</ref>
     <ref>T3450</ref>
     <ref>T3446</ref>
   </derivatives>
-  <see_also>
-    <ref>T3448</ref>
-  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -27,32 +27,32 @@
         <example>
           <unicode>ᠲᠠᠪᠠᠷᠢᠭᠡᠳ ᠠᠪᠬᠤ</unicode>
           <transcript>--ged abxu</transcript>
-          <definition> To embrace, clasp, or gird.</definition>
+          <definition>To embrace, clasp, or gird.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠪᠠᠷᠢᠨ ᠦᠨᠦᠰᠺᠦ</unicode>
           <transcript>--n ynysky</transcript>
-          <definition> To embrace and kiss.</definition>
+          <definition>To embrace and kiss.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠪᠠᠷᠢᠨ ᠵᠣᠯᠭᠠᠬᠤ</unicode>
           <transcript>--n zolγaxu</transcript>
-          <definition> To greet with an embrace.</definition>
+          <definition>To greet with an embrace.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠪᠠᠷᠢᠵᠦ ᠡᠷᠭᠦᠺᠦ</unicode>
           <transcript>--zy ergyky</transcript>
-          <definition> To lift up with an embrace.</definition>
+          <definition>To lift up with an embrace.</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠵᠦᠨ ᠢ ᠲᠠᠪᠠᠷᠢᠺᠦ</unicode>
           <transcript>kyzyn i --ky</transcript>
-          <definition> To throw one's arms around somebody's neck.</definition>
+          <definition>To throw one's arms around somebody's neck.</definition>
         </example>
         <example>
           <unicode>ᠥᠪᠦᠷ ᠎ᠲᠤᠷ ᠲᠠᠪᠠᠷᠢᠺᠦ</unicode>
           <transcript>øbyr tyr --ky</transcript>
-          <definition> To clasp to one's breast.</definition>
+          <definition>To clasp to one's breast.</definition>
         </example>
       </examples>
     </entry_item>
@@ -107,7 +107,7 @@
       <page>945</page>
       <examples>
         <example>
-          <uighur>teberin ǰolγaqu</uighur>
+          <unicode>ᠲᠡᠪᠡᠷᠢᠨ ᠵᠣᠯᠭᠠᠬᠤ</unicode>
           <definition>To embrace and greet one another.</definition>
         </example>
       </examples>
@@ -123,7 +123,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠪᠠᠷᠢᠺᠥ</unicode>
       <cyrillic>ТЭВРЭХ</cyrillic>
-      <definition>1) обнимать; гараа тэврэх / өвчүүгээ тэврэх / элгээ тэврэх скрестљть руки на грудљ, сложљть руки на грудљ; үнсэн тэврэх обнимать и целовать; тэврэн золгох обниматься (при встрече); 2) обхватывать; брать в охапку что-л.; тэвэрч өргөх брать на руки (ребёнка); 3) шилж. нервничать; хий тэврэх нервы пошаливают; начинается нервная болезнь. </definition>
+      <definition>1) обнимать; гараа тэврэх / өвчүүгээ тэврэх / элгээ тэврэх скрестљть руки на грудљ, сложљть руки на грудљ; үнсэн тэврэх обнимать и целовать; тэврэн золгох обниматься (при встрече); 2) обхватывать; брать в охапку что-л.; тэвэрч өргөх брать на руки (ребёнка); 3) шилж. нервничать; хий тэврэх нервы пошаливают; начинается нервная болезнь.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

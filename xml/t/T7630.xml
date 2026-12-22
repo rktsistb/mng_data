@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T7630">
   <head>
     <unicode>ᠳᠣᠷᠠᠰᠢᠯ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>dorasil</transcript2>
     <cyrillic>дуршил</cyrillic>
   </head>
+  <derivatives>
+    <ref>T7631</ref>
+    <ref>T7630a</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,22 +23,22 @@
         <example>
           <unicode>ᠳᠣᠷᠠᠰᠢᠯ ᠡᠭᠦᠰᠭᠡᠺᠦ</unicode>
           <transcript>-- egysgeky</transcript>
-          <definition> To desire, have a mind to, be inclined to.</definition>
+          <definition>To desire, have a mind to, be inclined to.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠷᠠᠰᠢᠯ ᠨᠡᠭᠡᠭᠡᠺᠦ</unicode>
           <transcript>-- negegeky</transcript>
-          <definition> To [show one's] desire.</definition>
+          <definition>To [show one's] desire.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠷᠠᠰᠢᠯ ᠦᠯᠦ ᠠᠮᠤᠬᠤ</unicode>
           <transcript>-- yly amuxu</transcript>
-          <definition> For the desire not to cease.</definition>
+          <definition>For the desire not to cease.</definition>
         </example>
         <example>
           <unicode>ᠴᠢᠨᠠᠳᠤ ᠡᠭᠦᠨ ᠢ ᠠᠪᠬᠤ ᠳᠣᠷᠠᠰᠢᠯ ᠪᠠᠶᠢᠨ᠎ᠠ ᠤᠤ</unicode>
           <transcript>cimadu egyn i abxu -- bain-a uu</transcript>
-          <definition> Do you want to buy this?.</definition>
+          <definition>Do you want to buy this?.</definition>
         </example>
       </examples>
     </entry_item>
@@ -73,7 +77,7 @@
       <page>1126</page>
       <examples>
         <example>
-          <uighur>dorasil egüskekü</uighur>
+          <unicode>ᠳᠣᠷᠠᠰᠢᠯ ᠡᠭᠦᠰᠺᠡᠺᠦ</unicode>
           <definition>To beget desire or inclination to something.</definition>
         </example>
       </examples>
@@ -82,7 +86,7 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠣᠷᠠᠰᠢᠯ</unicode>
       <cyrillic>ДУРШИЛ</cyrillic>
-      <definition>1) желание, склонность; 2) позыв, вожделение, аппетит; дуршил зохимж тэгш сайн хоол излюбленная пища. </definition>
+      <definition>1) желание, склонность; 2) позыв, вожделение, аппетит; дуршил зохимж тэгш сайн хоол излюбленная пища.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -99,8 +103,4 @@
       <page>212</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T7631</ref>
-    <ref>T7630a</ref>
-  </derivatives>
 </entry>

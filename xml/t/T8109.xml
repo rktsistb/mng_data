@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8109">
   <head>
+    <unicode>ᠲᠦᠢᠳᠬᠡᠬᠦ</unicode>
     <transcript>tüitgekü</transcript>
     <transcript2>döidgegö</transcript2>
     <cyrillic>түйтгэх</cyrillic>
@@ -23,12 +24,14 @@
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
+      <unicode>ᠲᠦᠢᠳᠬᠡᠬᠦ</unicode>
       <uighur>düidkekü</uighur>
       <definition>hindern, aufhalten</definition>
       <page>257</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
+      <unicode>ᠲᠦᠢᠳᠬᠡᠬᠦ</unicode>
       <uighur>tüidgekü</uighur>
       <definition>v.t. To delay, to hold up. To hinder.</definition>
       <page>1020</page>

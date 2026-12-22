@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6472">
   <head>
     <unicode>ᠲᠣᠰᠢᠶᠠᠬᠣ</unicode>
@@ -23,17 +23,17 @@
         <example>
           <unicode>ᠲᠣᠰᠢᠶᠠᠭᠰᠠᠨ ᠶᠣᠰᠤᠭᠠᠷ ᠶᠠᠪᠤᠬᠤ</unicode>
           <transcript>--γsan josuγar jabuxu</transcript>
-          <definition> To act according to a given order.</definition>
+          <definition>To act according to a given order.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰᠢᠶᠠᠵᠤ ᠥᠭᠺᠦ</unicode>
           <transcript>--zu øgky</transcript>
-          <definition> To hand over; to charge with.</definition>
+          <definition>To hand over; to charge with.</definition>
         </example>
         <example>
           <unicode>ᠠᠯᠪᠠ ᠲᠣᠰᠢᠶᠠᠬᠣ</unicode>
           <transcript>alba --xu</transcript>
-          <definition> To pay taxes; to charge one with an official duty.</definition>
+          <definition>To pay taxes; to charge one with an official duty.</definition>
         </example>
       </examples>
     </entry_item>
@@ -84,7 +84,7 @@
       <page>1014</page>
       <examples>
         <example>
-          <uighur>tusiyan ilekekü bičik</uighur>
+          <unicode>ᠲᠤᠰᠢᠶᠠᠨ ᠢᠯᠡᠺᠡᠺᠦ ᠪᠢᠴᠢᠭ</unicode>
           <definition>A despatch from a superior</definition>
         </example>
       </examples>
@@ -93,34 +93,34 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠰᠢᠶᠠᠬᠣ</unicode>
       <cyrillic>ТУШААХ</cyrillic>
-      <definition>I 1. сдавать; вручать; доставлять; передавать, поручать; кассад мөнгө тушаах сдавать деньги в кассу; үхрийн мах улсад тушаах сдавать государству мясо крупного рогатого скота; орлогчдоо бүх хэргээ тушаав сдал все дела своему заместљтелю; тушаан өгөх сдавать, передавать; тушаан сахиулах сдавать, передавать на хранение, под стражу; поручать охрану кого-н.; 2. тушаахуй I-г үз. </definition>
+      <definition>I 1. сдавать; вручать; доставлять; передавать, поручать; кассад мөнгө тушаах сдавать деньги в кассу; үхрийн мах улсад тушаах сдавать государству мясо крупного рогатого скота; орлогчдоо бүх хэргээ тушаав сдал все дела своему заместљтелю; тушаан өгөх сдавать, передавать; тушаан сахиулах сдавать, передавать на хранение, под стражу; поручать охрану кого-н.; 2. тушаахуй I-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠰᠢᠶᠠᠬᠣ</unicode>
       <cyrillic>ТУШААХ</cyrillic>
-      <definition>II 1. приказывать, распоряжаться; поручать, давать распоряжение; даалган тушаах поручать, вменять в обязанность, возлагать; зарлан тушаах отдавать распоряжение, распоряжаться; захиран тушаах хурал распорядљтельное заседание (суда); захиран тушаах эрх администратљвная власть, администратљвное право; хүргүүлэн тушаах давать, отправлять, направлять, доставлять; тушааж авахуулах давать, сдавать, поручать; тушаан зарлах распоряжаться, отдавать распоряжение; тушаан илгээх отправлять, посылать с поручением; тушаан илгээх бичиг предписание, пљсьменное распоряжение; письмо, посылаемое по поручению; тушаан ирэх прибывать по поручению, быть командированным; мордсугай хэмээн тушаасан распорядљлся отправиться; тушаах ажил контрактация, заключение контракта; 2. тушаахуй II-г үз. </definition>
+      <definition>II 1. приказывать, распоряжаться; поручать, давать распоряжение; даалган тушаах поручать, вменять в обязанность, возлагать; зарлан тушаах отдавать распоряжение, распоряжаться; захиран тушаах хурал распорядљтельное заседание (суда); захиран тушаах эрх администратљвная власть, администратљвное право; хүргүүлэн тушаах давать, отправлять, направлять, доставлять; тушааж авахуулах давать, сдавать, поручать; тушаан зарлах распоряжаться, отдавать распоряжение; тушаан илгээх отправлять, посылать с поручением; тушаан илгээх бичиг предписание, пљсьменное распоряжение; письмо, посылаемое по поручению; тушаан ирэх прибывать по поручению, быть командированным; мордсугай хэмээн тушаасан распорядљлся отправиться; тушаах ажил контрактация, заключение контракта; 2. тушаахуй II-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠰᠢᠶᠠᠬᠣ</unicode>
       <cyrillic>ТУШААХУЙ</cyrillic>
-      <definition>I сдача; вручение. </definition>
+      <definition>I сдача; вручение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠰᠢᠶᠠᠬᠣ</unicode>
       <cyrillic>ТУШААХУЙ</cyrillic>
-      <definition>II приказ, распоряжение, поручение. </definition>
+      <definition>II приказ, распоряжение, поручение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тушаах</cyrillic>
-      <definition>1. abgeben, abliefern (jmdm., an -д)
+      <definition>1. abgeben, abliefern (jmdm., an -д)&#13;
 2. anordnen, anweisen; befehlen (jmdm. -д)</definition>
       <page>242</page>
     </entry_item>

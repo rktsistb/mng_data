@@ -6,10 +6,15 @@
     <transcript2>döriyesölegö</transcript2>
     <cyrillic>түрээслэх</cyrillic>
   </head>
+  <related_to>
+    <ref>T9308</ref>
+  </related_to>
   <derivatives>
     <ref>T9313</ref>
     <ref>T9310</ref>
-  <ref>T9309</ref><ref>T9314</ref></derivatives>
+    <ref>T9309</ref>
+    <ref>T9314</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -28,7 +33,7 @@
       <page>1038</page>
       <examples>
         <example>
-          <uighur>türiyesülekü γaǰar</uighur>
+          <unicode>ᠲᠦᠷᠢᠶᠡᠰᠦᠯᠡᠺᠦ ᠭᠠᠵᠠᠷ</unicode>
           <definition>Rented land.</definition>
         </example>
       </examples>
@@ -44,7 +49,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠷᠢᠶᠠᠰᠥᠯᠠᠺᠥ</unicode>
       <cyrillic>ТҮРЭЭСЛЭХ</cyrillic>
-      <definition>1) арендовать; газар түрээслэх арендовать землю; аренда землљ; түрээслэн авах брать в аренду, арендовать; түрээслэн авагч арендатор; түрээслэн авсан газар земля, взятая в аренду, арендованная земля; түрээслэн хэрэглэх пользоваться на арендных началах; 2) сдавать в аренду; түрээслэн олгох / түрээслэн өгөх сдавать в аренду. </definition>
+      <definition>1) арендовать; газар түрээслэх арендовать землю; аренда землљ; түрээслэн авах брать в аренду, арендовать; түрээслэн авагч арендатор; түрээслэн авсан газар земля, взятая в аренду, арендованная земля; түрээслэн хэрэглэх пользоваться на арендных началах; 2) сдавать в аренду; түрээслэн олгох / түрээслэн өгөх сдавать в аренду.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -55,4 +60,4 @@
       <page>569</page>
     </entry_item>
   </entries>
-<related_to><ref>T9308</ref></related_to></entry>
+</entry>

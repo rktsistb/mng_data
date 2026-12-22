@@ -1,11 +1,15 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8110">
   <head>
-    <unicode>ᠲᠦᠢᠲᠭᠡᠷ</unicode>
+    <unicode>ᠲᠦᠢᠳᠬᠡᠷ</unicode>
     <transcript>tüitger</transcript>
     <transcript2>döidger</transcript2>
     <cyrillic>түйтгэр</cyrillic>
   </head>
+  <derivatives>
+    <ref>T8110a</ref>
+    <ref>T8111</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -63,12 +67,14 @@
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
+      <unicode>ᠲᠦᠢᠳᠬᠡᠷ</unicode>
       <uighur>düidker</uighur>
       <definition>die Hinderung, das Hinderniss, der Aufenthalt</definition>
       <page>257</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
+      <unicode>ᠲᠦᠢᠳᠬᠡᠷ</unicode>
       <uighur>tüidger</uighur>
       <definition>n. Hindrance. Delay.</definition>
       <page>1020</page>
@@ -82,6 +88,7 @@
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
+      <unicode>ᠲᠦᠢᠳᠬᠡᠷ</unicode>
       <cyrillic>ТҮЙТГЭР</cyrillic>
       <definition>помеха, препятствие (к усвоению чего-л.).</definition>
       <page>0</page>
@@ -94,8 +101,4 @@
       <page>565</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T8110a</ref>
-    <ref>T8111</ref>
-  </derivatives>
 </entry>

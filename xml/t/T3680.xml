@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T3680">
   <head>
     <unicode>ᠲᠠᠰ</unicode>
@@ -21,47 +21,47 @@
         <example>
           <unicode>ᠲᠠᠰ ᠳᠠᠷᠠᠭ᠎ᠠ</unicode>
           <transcript>-- daraγ-a</transcript>
-          <definition> Sequence, order.</definition>
+          <definition>Sequence, order.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠰ ᠳᠠᠷᠠᠭ᠎ᠠ ᠪᠡᠷ</unicode>
           <transcript>-- daraγ-a ber</transcript>
-          <definition> In [proper] order, one after another, in numerical order.</definition>
+          <definition>In [proper] order, one after another, in numerical order.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠰ ᠳᠠᠷᠠᠭᠠᠯᠠᠨ</unicode>
           <transcript>-- daraγalan</transcript>
-          <definition> In [proper] order, one after another.</definition>
+          <definition>In [proper] order, one after another.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠰ ᠳᠡᠰᠯᠡᠺᠦ</unicode>
           <transcript>-- desleky</transcript>
-          <definition> To arrange in order.</definition>
+          <definition>To arrange in order.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠰ ᠳᠤᠭᠠᠷ</unicode>
           <transcript>-- duγar</transcript>
-          <definition> Serial number.</definition>
+          <definition>Serial number.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠰ ᠢᠶᠡᠷ</unicode>
           <transcript>-- ijer</transcript>
-          <definition> One after the other, in file, according to order, continually.</definition>
+          <definition>One after the other, in file, according to order, continually.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠰ ᠲᠡᠷᠢᠭᠦᠯᠡᠭᠴᠢ</unicode>
           <transcript>-- terigylegci</transcript>
-          <definition> Deputy chief.</definition>
+          <definition>Deputy chief.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠰ ᠲᠦᠰᠢᠮᠡᠯ</unicode>
           <transcript>-- tysimel</transcript>
-          <definition> Deputy minister.</definition>
+          <definition>Deputy minister.</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠭᠡᠨ ᠵᠢᠯ ᠤᠨ ᠲᠠᠰ</unicode>
-          <transcript>nigen zil un -- </transcript>
-          <definition> The course of a year, a whole year.</definition>
+          <transcript>nigen zil un --</transcript>
+          <definition>The course of a year, a whole year.</definition>
         </example>
       </examples>
     </entry_item>
@@ -152,19 +152,19 @@
       <page>1108</page>
       <examples>
         <example>
-          <uighur>des darγalan</uighur>
+          <unicode>ᠳᠡᠰ ᠳᠠᠷᠭᠠᠯᠠᠨ</unicode>
           <definition>In order.</definition>
         </example>
         <example>
-          <uighur>des deser</uighur>
+          <unicode>ᠳᠡᠰ ᠳᠡᠰᠡᠷ</unicode>
           <definition>One after the other. In order</definition>
         </example>
         <example>
-          <uighur>des dokiqči</uighur>
+          <unicode>ᠳᠡᠰ ᠳᠣᠺᠢᠬᠴᠢ</unicode>
           <definition>n. A magistrate. A military leader</definition>
         </example>
         <example>
-          <uighur>des ǰerge</uighur>
+          <unicode>ᠳᠡᠰ ᠵᠡᠷᠭᠡ</unicode>
           <definition>n. Class. Degree.</definition>
         </example>
       </examples>
@@ -180,7 +180,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠰ</unicode>
       <cyrillic>ДЭС</cyrillic>
-      <definition>1. второй, следующий; зэрэг дэс второй, следующий; дэс цагаан амуу второсортный рис; дэс болгох делать соучастником, становиться соучастником в деле, пособником в преступлении; дэс дохигч түүх. младший полицейский чиновник; дэс залангийн занги түүх. подполковник (в знаменных войсках); дэс жардын залангийн занги түүх. помощник командира полка гвардейского знамённого отряда; дэс зарагсад түүх. помощник заведующего; дэс захирагч дарга түүх. помощник инспектора; дэс өмөг зурх. вторая стража (название звезды в созвездии Цефея); дэс өргөгсөд түүх. державший экзамен в главном городе провинции на звание магистра, но не внесённый в главный список удостоенных звания, а лишь отмеченный в дополнительном списке и потому не имеющий прав магистра; дэс түшмэл түүх. заместитель министра; дэс дуулгагч түшмэл түүх. товарищ председателя комитета по принятию докладов из провинций; дэс сургагч түшмэл түүх. помощник ректора; помощник директора (школы); дэс туслагч түүх. второй помощник; дэс тэтгэгч зурх. второй попечитель (название звезды в созвездии Дракона); 2. порядок следования; очерёдность, последовательность; в течение; журам дэс хорш. непрерывная линия; один за другим, друг за другом; нэг жилийн дэс весь год, целый год, в течении всего года; томъёоны ухааны хямцааны дэс тоо. порядок алгебраической линии; дэс дараа порядок (следования), следующий (по порядку), последовательность, порядковое расположение; дэс дараагаар по порядку, одно или один за другим; дэс дараалан последовательно, систематически, одно за другим, по порядку; дэс дараалах продолжать делать что-л. последовательно, подряд; преемствовать, наследовать (звание, положение, должность); ставить одно за другим; вступать во второй брак; дэс дараатай арга хэмжээ последовательные меры; дэс дугаар номер по порядку, порядковый номер; дэс дэслэх делать что-л. последовательно; располагать по порядку, званию, степени; выдавать зарплату; дэсээр бодох хуучир. принимать во внимание степень, звание лица. </definition>
+      <definition>1. второй, следующий; зэрэг дэс второй, следующий; дэс цагаан амуу второсортный рис; дэс болгох делать соучастником, становиться соучастником в деле, пособником в преступлении; дэс дохигч түүх. младший полицейский чиновник; дэс залангийн занги түүх. подполковник (в знаменных войсках); дэс жардын залангийн занги түүх. помощник командира полка гвардейского знамённого отряда; дэс зарагсад түүх. помощник заведующего; дэс захирагч дарга түүх. помощник инспектора; дэс өмөг зурх. вторая стража (название звезды в созвездии Цефея); дэс өргөгсөд түүх. державший экзамен в главном городе провинции на звание магистра, но не внесённый в главный список удостоенных звания, а лишь отмеченный в дополнительном списке и потому не имеющий прав магистра; дэс түшмэл түүх. заместитель министра; дэс дуулгагч түшмэл түүх. товарищ председателя комитета по принятию докладов из провинций; дэс сургагч түшмэл түүх. помощник ректора; помощник директора (школы); дэс туслагч түүх. второй помощник; дэс тэтгэгч зурх. второй попечитель (название звезды в созвездии Дракона); 2. порядок следования; очерёдность, последовательность; в течение; журам дэс хорш. непрерывная линия; один за другим, друг за другом; нэг жилийн дэс весь год, целый год, в течении всего года; томъёоны ухааны хямцааны дэс тоо. порядок алгебраической линии; дэс дараа порядок (следования), следующий (по порядку), последовательность, порядковое расположение; дэс дараагаар по порядку, одно или один за другим; дэс дараалан последовательно, систематически, одно за другим, по порядку; дэс дараалах продолжать делать что-л. последовательно, подряд; преемствовать, наследовать (звание, положение, должность); ставить одно за другим; вступать во второй брак; дэс дараатай арга хэмжээ последовательные меры; дэс дугаар номер по порядку, порядковый номер; дэс дэслэх делать что-л. последовательно; располагать по порядку, званию, степени; выдавать зарплату; дэсээр бодох хуучир. принимать во внимание степень, звание лица.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

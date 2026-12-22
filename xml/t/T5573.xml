@@ -1,6 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T5573">
   <head>
+    <unicode>ᠳᠣᠩᠷᠣᠢ</unicode>
     <transcript>dongrui</transcript>
     <transcript2>dongroi</transcript2>
     <cyrillic>донрой</cyrillic>
@@ -22,6 +23,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
+      <unicode>ᠳᠣᠩᠷᠣᠢ</unicode>
       <uighur>tungrui</uighur>
       <definition>n. Realgar. Flowers of sulphur.</definition>
       <page>980</page>
@@ -36,13 +38,13 @@
     <entry_item>
       <dico>lamrd</dico>
       <cyrillic>ДОНРОЙ</cyrillic>
-      <definition>I тө. 1) жёлтая охра, краска; 2) жёлтый сернистый мышьяк. </definition>
+      <definition>I тө. 1) жёлтая охра, краска; 2) жёлтый сернистый мышьяк.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <cyrillic>ДОНРОЙ</cyrillic>
-      <definition>II тө. рельеф. </definition>
+      <definition>II тө. рельеф.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

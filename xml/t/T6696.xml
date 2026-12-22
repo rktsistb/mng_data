@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6696">
   <head>
+    <unicode>ᠲᠣᠳᠣᠳᠬᠠᠭᠤᠯᠬᠤ</unicode>
     <transcript>todutqaγulqu</transcript>
     <transcript2>dododgagolgo</transcript2>
     <cyrillic>тодотгуулах</cyrillic>
@@ -17,6 +18,7 @@
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
+      <unicode>ᠲᠣᠳᠣᠳᠬᠠᠭᠤᠯᠬᠤ</unicode>
       <uighur>dudodqaγulqu</uighur>
       <definition>aufklären lassen, aufhellen lassen</definition>
       <page>255</page>
@@ -36,6 +38,7 @@
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
+      <unicode>ᠲᠣᠳᠣᠳᠬᠠᠭᠤᠯᠬᠤ</unicode>
       <cyrillic>ТОДОТГУУЛАХ</cyrillic>
       <definition>тодотгох-ын үйлдүүл.</definition>
       <page>0</page>

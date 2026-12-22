@@ -6,6 +6,12 @@
     <transcript2>demege</transcript2>
     <cyrillic>тэмээ</cyrillic>
   </head>
+  <derivatives>
+    <ref>T4098</ref>
+    <ref>T4099</ref>
+    <ref>T4103</ref>
+    <ref>T4105</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -137,32 +143,32 @@
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
-      <unicode>ᠲᠠᠮᠠᠺᠠ</unicode>
+      <unicode>ᠲᠠᠮᠠᠭᠠ</unicode>
       <uighur>demeken</uighur>
       <definition>das Kameel</definition>
       <page>242</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠲᠠᠮᠠᠺᠠ</unicode>
+      <unicode>ᠲᠠᠮᠠᠭᠠ</unicode>
       <uighur>temeke</uighur>
       <definition>n Camel. The eleventh year of the cycle</definition>
       <page>955</page>
       <examples>
         <example>
-          <uighur>temeken-ü öngge</uighur>
+          <unicode>ᠲᠡᠮᠡᠭᠡᠨ ᠤ ᠥᠩᠭᠡ</unicode>
           <definition>Camel-colour</definition>
         </example>
         <example>
-          <uighur>temeken-ü buruqtuq</uighur>
+          <unicode>ᠲᠡᠮᠡᠭᠡᠨ ᠤ ᠪᠤᠷᠤᠬᠲᠤᠬ</unicode>
           <definition>A rope for leading camels</definition>
         </example>
         <example>
-          <uighur>temeken-ü bükük</uighur>
+          <unicode>ᠲᠡᠮᠡᠭᠡᠨ ᠤ ᠪᠦᠺᠦᠺ</unicode>
           <definition>n. The humps of camels.</definition>
         </example>
         <example>
-          <uighur>temeken-ü ǰuqdor</uighur>
+          <unicode>ᠲᠡᠮᠡᠭᠡᠨ ᠤ ᠵᠤᠬᠳᠣᠷ</unicode>
           <definition>The long wool on a camel's neck.</definition>
         </example>
       </examples>
@@ -182,4 +188,4 @@
       <page>0</page>
     </entry_item>
   </entries>
-<derivatives><ref>T4098</ref><ref>T4099</ref><ref>T4103</ref><ref>T4105</ref></derivatives></entry>
+</entry>

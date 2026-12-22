@@ -1,17 +1,17 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T9199">
   <head>
-    <unicode>ᠲᠥᠺᠳᠥᠶᠢᠺᠥ</unicode>
+    <unicode>ᠲᠦᠭᠳᠦᠶᠢᠺᠦ</unicode>
     <transcript>tügdüyikü</transcript>
     <transcript2>dögdöyigö</transcript2>
     <cyrillic>түгдийх</cyrillic>
   </head>
-  <derivatives>
-    <ref>T9198</ref>
-  </derivatives>
   <see_also>
     <ref>T9200</ref>
   </see_also>
+  <derivatives>
+    <ref>T9198</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -43,13 +43,13 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠲᠥᠺᠳᠥᠶᠢᠺᠥ</unicode>
+      <unicode>ᠲᠦᠭᠳᠦᠶᠢᠺᠦ</unicode>
       <uighur>tükdüyikü</uighur>
       <definition>To get bulged out. To be lifted up (e.g. piecces of ice over stones in a river). The sprouts pushing up the earth. Piling itself up. Towering up.</definition>
       <page>1029</page>
       <examples>
         <example>
-          <uighur>tükdüyiǰü köldükü</uighur>
+          <unicode>ᠲᠦᠭᠳᠦᠶᠢᠵᠫ ᠺᠥᠯᠳᠦᠺᠦ</unicode>
           <definition>To freeze together one piece of ice on the top of another.</definition>
         </example>
       </examples>
@@ -65,7 +65,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠺᠳᠥᠶᠢᠺᠥ</unicode>
       <cyrillic>ТҮГДИЙХ</cyrillic>
-      <definition>1) становљться горбатым, сутулым; сутулиться, горбиться; 2) высовываться, выдаваться, выпучиваться, высунуться, торчать, всходљть (о хлебах). </definition>
+      <definition>1) становљться горбатым, сутулым; сутулиться, горбиться; 2) высовываться, выдаваться, выпучиваться, высунуться, торчать, всходљть (о хлебах).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

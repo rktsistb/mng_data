@@ -11,7 +11,9 @@
   </see_also>
   <derivatives>
     <ref>T6304</ref>
-  <ref>T6305</ref><ref>T6306</ref></derivatives>
+    <ref>T6305</ref>
+    <ref>T6306</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,17 +27,17 @@
         <example>
           <unicode>ᠲᠣᠪᠣᠷᠣᠣ ᠭᠠᠷᠭᠠᠵᠤ ᠰᠡᠶᠢᠯᠺᠦ</unicode>
           <transcript>-- γarγazu seilky</transcript>
-          <definition> To engrave in relief.</definition>
+          <definition>To engrave in relief.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠪᠣᠷᠣᠣ ᠰᠡᠶᠢᠯᠦᠭᠴᠢ</unicode>
           <transcript>-- seilygci</transcript>
-          <definition> Engraver, sculptor</definition>
+          <definition>Engraver, sculptor</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠪᠣᠷᠣᠣ ᠤᠷᠠᠯᠠᠭᠴᠢ</unicode>
           <transcript>-- uralaγci</transcript>
-          <definition> Engraver, sculptor.</definition>
+          <definition>Engraver, sculptor.</definition>
         </example>
       </examples>
     </entry_item>
@@ -59,7 +61,7 @@
       <page>981</page>
       <examples>
         <example>
-          <uighur>tuburou qadasu</uighur>
+          <unicode>ᠲᠤᠪᠤᠷᠣᠤ ᠬᠠᠳᠠᠰᠤ</unicode>
           <definition>n. Nails for upholstery</definition>
         </example>
       </examples>
@@ -75,7 +77,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠪᠣᠷᠣᠣ</unicode>
       <cyrillic>ТОВРУУ</cyrillic>
-      <definition>1) украшение в вљде круглой выпуклой бляхи; товруу сийлэгч / товруу урлагч чеканщик, мастер по барельефам; товруу хошуу украшение на конце пахвей; 2) что-лљбо выпуклое; выпуклость, возвышение, головка, шляпка (гвоздя и т.п.). </definition>
+      <definition>1) украшение в вљде круглой выпуклой бляхи; товруу сийлэгч / товруу урлагч чеканщик, мастер по барельефам; товруу хошуу украшение на конце пахвей; 2) что-лљбо выпуклое; выпуклость, возвышение, головка, шляпка (гвоздя и т.п.).</definition>
       <page>0</page>
     </entry_item>
   </entries>

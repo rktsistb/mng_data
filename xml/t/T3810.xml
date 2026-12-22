@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T3810">
   <head>
     <unicode>ᠲᠡᠳᠭᠦᠺᠦ</unicode>
@@ -61,13 +61,13 @@
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
-      <uighur>dedgükü</uighur>
+      <unicode>ᠳᠡᠳᠭᠦᠺᠦ</unicode>
       <definition>schützen, in Schutz nehmen, erhalten</definition>
       <page>244</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>tedkükü</uighur>
+      <unicode>ᠲᠡᠳᠺᠦᠺᠦ</unicode>
       <definition>To support, to sustain. To uphold in life. To aid. To give alms. To relieve distress. To strengthen. To preserve. To defend. To protect. To second (a proposal)</definition>
       <page>968</page>
     </entry_item>

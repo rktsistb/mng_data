@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8108">
   <head>
+    <unicode>ᠲᠦᠢᠳᠬᠡᠯ</unicode>
     <transcript>tüitgel</transcript>
     <transcript2>döidgel</transcript2>
     <cyrillic>түйтгэл</cyrillic>
@@ -16,7 +17,7 @@
     <entry_item>
       <dico>lamrd</dico>
       <cyrillic>ТҮЙТГЭЛ</cyrillic>
-      <definition>түйтгэр-ийг үз. </definition>
+      <definition>түйтгэр-ийг үз.</definition>
       <page>0</page>
     </entry_item>
   </entries>

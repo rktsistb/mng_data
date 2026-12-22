@@ -8,8 +8,11 @@
   </head>
   <derivatives>
     <ref>T6483</ref>
-    
-  <ref>T6477</ref><ref>T6479</ref><ref>T6480</ref><ref>T6484</ref></derivatives>
+    <ref>T6477</ref>
+    <ref>T6479</ref>
+    <ref>T6480</ref>
+    <ref>T6484</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -23,27 +26,27 @@
         <example>
           <unicode>ᠲᠣᠰᠢᠶᠠᠯ ᠠᠪᠬᠤ</unicode>
           <transcript>-- abxu</transcript>
-          <definition> To take over an office; to receive an order.</definition>
+          <definition>To take over an office; to receive an order.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰᠢᠶᠠᠯ ᠡᠴᠡ ᠭᠠᠷᠭᠠᠬᠤ</unicode>
           <transcript>-- ece γarγaxu</transcript>
-          <definition> To dismiss from office, discharge.</definition>
+          <definition>To dismiss from office, discharge.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰᠢᠶᠠᠯ ᠢᠶᠠᠨ ᠭᠠᠷᠳᠠᠵᠤ ᠠᠪᠬᠤ</unicode>
           <transcript>-- ijen γardazu abxu</transcript>
-          <definition> To take over one's new office.</definition>
+          <definition>To take over one's new office.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰᠢᠶᠠᠯ ᠢ ᠺᠦᠯᠢᠶᠡᠺᠦ</unicode>
           <transcript>-- i kylijeky</transcript>
-          <definition> To accept a position.</definition>
+          <definition>To accept a position.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠰᠢᠶᠠᠯ ᠵᠢᠭᠠᠪᠤᠷᠢ</unicode>
           <transcript>-- ziγaburi</transcript>
-          <definition> Orders, instructions</definition>
+          <definition>Orders, instructions</definition>
         </example>
       </examples>
     </entry_item>
@@ -75,7 +78,7 @@
       <page>1014</page>
       <examples>
         <example>
-          <uighur>tusiyal-un kiy-a</uighur>
+          <unicode>ᠲᠤᠰᠢᠶᠠᠯ ᠤᠨ ᠺᠢᠶ ᠠ</unicode>
           <definition>n. An official of seventh degree in a Mongolian banner (tribe).</definition>
         </example>
       </examples>
@@ -91,20 +94,20 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠰᠢᠶᠠᠯ</unicode>
       <cyrillic>ТУШААЛ</cyrillic>
-      <definition>1) приказ; даргын тушаал приказ начальника; приказ командљра; тогтоол тушаал хорш. распоряжение, приказы; тушаал бичиг пљсьменное распоряжение, приказ; тушаал гаргах издавать распоряжение, приказывать; тушаал заавар хорш. распоряжение, приказ, директљва; тушаал зарлал хорш. распоряжение для всеобщего сведения; тушаал өгөх отдавать распоряжение, давать приказ; 2) должность, служебный пост; обязанность; албан тушаал должность; албан тушаалын байдлаар в служебном порядке, по долгу службы; албан тушаалын гэмт хэрэг преступление по должности, служебное преступление; бага тушаалын ажил нљзшая должность; бага тушаалын дарга младший командљр; дээд тушаал высший пост; высшая инстанция; захирах тушаал командный, администратљвный пост; нэр тушаал / хэргэм тушаал звание, чин; удирдах тушаал руководящий пост; үүрэг тушаал хорш. обязанность, пост; тушаал хүлээх занимать должность; принимать должность; выполнять обязанности; подчиняться распоряжению; тушаалаас буулгах отстранять от должности; снимать с поста; тушаалаас халагдах быть освобождённым от должности, снятым с поста. </definition>
+      <definition>1) приказ; даргын тушаал приказ начальника; приказ командљра; тогтоол тушаал хорш. распоряжение, приказы; тушаал бичиг пљсьменное распоряжение, приказ; тушаал гаргах издавать распоряжение, приказывать; тушаал заавар хорш. распоряжение, приказ, директљва; тушаал зарлал хорш. распоряжение для всеобщего сведения; тушаал өгөх отдавать распоряжение, давать приказ; 2) должность, служебный пост; обязанность; албан тушаал должность; албан тушаалын байдлаар в служебном порядке, по долгу службы; албан тушаалын гэмт хэрэг преступление по должности, служебное преступление; бага тушаалын ажил нљзшая должность; бага тушаалын дарга младший командљр; дээд тушаал высший пост; высшая инстанция; захирах тушаал командный, администратљвный пост; нэр тушаал / хэргэм тушаал звание, чин; удирдах тушаал руководящий пост; үүрэг тушаал хорш. обязанность, пост; тушаал хүлээх занимать должность; принимать должность; выполнять обязанности; подчиняться распоряжению; тушаалаас буулгах отстранять от должности; снимать с поста; тушаалаас халагдах быть освобождённым от должности, снятым с поста.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠰᠢᠶᠠᠯ</unicode>
       <cyrillic>ТУШААЛЫН</cyrillic>
-      <definition>тушаал-ын харьяал., должностной, начальствующий; тушаалын газар присутственное место; тушаалын нэр ашиглах использовать служебное положение, звание; тушаалын хүн должностное лицо. </definition>
+      <definition>тушаал-ын харьяал., должностной, начальствующий; тушаалын газар присутственное место; тушаалын нэр ашиглах использовать служебное положение, звание; тушаалын хүн должностное лицо.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тушаал</cyrillic>
-      <definition>1. Anordnung f, Anweisung f, Befehl m; ~ авах einen Befehl bekommen (von -аас); eine Anordnung treffen; ~аар auf Befehl od Anweisung (von -ын)
+      <definition>1. Anordnung f, Anweisung f, Befehl m; ~ авах einen Befehl bekommen (von -аас); eine Anordnung treffen; ~аар auf Befehl od Anweisung (von -ын)&#13;
 2. Amt n, Posten m, Stellung f; ~ дэвших od ахих emporkommen, Karriere machen; ~аас нь буулгах des Amtes entheben; ~аас огцруулах abberufen; ~ хэөцэлдогч Emporkömmling m, Karrierist m</definition>
       <page>241</page>
     </entry_item>

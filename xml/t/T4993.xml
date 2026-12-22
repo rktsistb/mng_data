@@ -5,7 +5,8 @@
     <transcript>derkirekü</transcript>
     <transcript2>dergiregö</transcript2>
     <cyrillic>дэрхрэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>T4994</ref>
   </derivatives>
   <entries>
@@ -20,7 +21,7 @@
         <example>
           <unicode>ᠳᠠᠷᠺᠢᠷᠠᠨ ᠪᠣᠰᠬᠤ</unicode>
           <transcript>--n bosxu</transcript>
-          <definition> To rise suddenly, jump up</definition>
+          <definition>To rise suddenly, jump up</definition>
         </example>
       </examples>
     </entry_item>
@@ -51,7 +52,7 @@
       <page>1108</page>
       <examples>
         <example>
-          <uighur>derkiren bosqu</uighur>
+          <unicode>ᠳᠡᠷᠺᠢᠷᠡᠨ ᠪᠣᠰᠬᠤ</unicode>
           <definition>v.i. To stand up quickly. To lift rapidly or suddenly (of birds)</definition>
         </example>
       </examples>
@@ -60,7 +61,7 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠷᠺᠢᠷᠠᠺᠥ</unicode>
       <cyrillic>ДЭРХРЭХ</cyrillic>
-      <definition>бегать взапуски, состязаться в беге; оспаривать. </definition>
+      <definition>бегать взапуски, состязаться в беге; оспаривать.</definition>
       <page>0</page>
     </entry_item>
   </entries>

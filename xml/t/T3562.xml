@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T3562">
   <head>
     <unicode>ᠳᠠᠪᠲᠠᠷ</unicode>
@@ -6,6 +6,10 @@
     <transcript2>debder</transcript2>
     <cyrillic>дэвтэр</cyrillic>
   </head>
+  <derivatives>
+    <ref>T3567</ref>
+    <ref>T3570</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -18,23 +22,23 @@
       <examples>
         <example>
           <unicode>ᠳᠠᠭᠤᠨ ᠤ ᠳᠠᠪᠲᠠᠷ</unicode>
-          <transcript>daγun u -- </transcript>
+          <transcript>daγun u --</transcript>
           <definition>Song book</definition>
         </example>
         <example>
           <unicode>ᠳᠡᠭᠡᠳᠦ ᠳᠠᠪᠲᠠᠷ</unicode>
-          <transcript>degedy -- </transcript>
-          <definition> First volume (of two or three).</definition>
+          <transcript>degedy --</transcript>
+          <definition>First volume (of two or three).</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠤᠷᠠᠳᠤ ᠳᠠᠪᠲᠠᠷ</unicode>
-          <transcript>douradu -- </transcript>
-          <definition> Last volume ( of two or three).</definition>
+          <transcript>douradu --</transcript>
+          <definition>Last volume ( of two or three).</definition>
         </example>
         <example>
           <unicode>ᠥᠪᠦᠷ ᠤᠨ ᠳᠠᠪᠲᠠᠷ</unicode>
-          <transcript>øbyr yn -- </transcript>
-          <definition> Pocket notebook.</definition>
+          <transcript>øbyr yn --</transcript>
+          <definition>Pocket notebook.</definition>
         </example>
       </examples>
     </entry_item>
@@ -77,11 +81,11 @@
       <page>1091</page>
       <examples>
         <example>
-          <uighur>debder-ün γadar</uighur>
+          <unicode>ᠳᠡᠪᠳᠡᠷ ᠤᠨ ᠭᠠᠳᠠᠷ</unicode>
           <definition>n. The covers of a book.</definition>
         </example>
         <example>
-          <uighur>debder bolqu</uighur>
+          <unicode>ᠳᠡᠪᠳᠡᠷ ᠪᠣᠯᠬᠤ</unicode>
           <definition>To become dull and foolish from much wine-drinking and intemperance.</definition>
         </example>
       </examples>
@@ -97,14 +101,14 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠪᠲᠠᠷ</unicode>
       <cyrillic>ДЭВТЭР</cyrillic>
-      <definition>ге. 1) тетрадь; блокнот; книжка; ангийн бүртгэлийн дэвтэр классный журнал; данс дэвтэр хорш. журнал, реестр; зургийн дэвтэр тетрадь для рисования; ноотны дэвтэр нотная тетрадь; өврийн дэвтэр записная книжка; падааны дэвтэр квитанционная книга; тэмдэглэлийн дэвтэр записная книжка, блокнот; ухуулагчийн дэвтэр блокнот агитатора; үнэмлэх дэвтэр билет, удостоверение; хичээлийн дэвтэр ученическая (үгчил. учебная) тетрадь; хээрийн дэвтэр цэрэг. полевая книжка; 2) брошюра, книга; том, часть (сочинения), выпуск; доод дэвтэр последний том в двух и трёхтомных изданиях; дэд дэвтэр вторая книга; второй том; дээд дэвтэр / тэргүүн дэвтэр первый том, выпуск; ном дэвтэр хорш. литература (как печатная продукция); унших дэвтэр книга для чтения, хрестоматия. </definition>
+      <definition>ге. 1) тетрадь; блокнот; книжка; ангийн бүртгэлийн дэвтэр классный журнал; данс дэвтэр хорш. журнал, реестр; зургийн дэвтэр тетрадь для рисования; ноотны дэвтэр нотная тетрадь; өврийн дэвтэр записная книжка; падааны дэвтэр квитанционная книга; тэмдэглэлийн дэвтэр записная книжка, блокнот; ухуулагчийн дэвтэр блокнот агитатора; үнэмлэх дэвтэр билет, удостоверение; хичээлийн дэвтэр ученическая (үгчил. учебная) тетрадь; хээрийн дэвтэр цэрэг. полевая книжка; 2) брошюра, книга; том, часть (сочинения), выпуск; доод дэвтэр последний том в двух и трёхтомных изданиях; дэд дэвтэр вторая книга; второй том; дээд дэвтэр / тэргүүн дэвтэр первый том, выпуск; ном дэвтэр хорш. литература (как печатная продукция); унших дэвтэр книга для чтения, хрестоматия.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠪᠲᠠᠷ</unicode>
       <cyrillic>ДЭВТРИЙН</cyrillic>
-      <definition>дэвтэр-ийн харьяал., дэвтрийн гадар обложка, суперобложка, переплёт (книги); дэвтрийн нүүр заглавный лист, обложка тетради, книги; дэвтрийн товхиос нитки, которыми сшита книга; дэвтрийн хавтас обложка тетради, переплёт. </definition>
+      <definition>дэвтэр-ийн харьяал., дэвтрийн гадар обложка, суперобложка, переплёт (книги); дэвтрийн нүүр заглавный лист, обложка тетради, книги; дэвтрийн товхиос нитки, которыми сшита книга; дэвтрийн хавтас обложка тетради, переплёт.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -121,8 +125,4 @@
       <page>221</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T3567</ref>
-    <ref>T3570</ref>
-  </derivatives>
 </entry>

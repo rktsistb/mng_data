@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8812">
   <head>
     <unicode>ᠲᠥᠯᠺᠠ</unicode>
@@ -6,6 +6,11 @@
     <transcript2>dölge</transcript2>
     <cyrillic>төлөг</cyrillic>
   </head>
+  <derivatives>
+    <ref>T8814</ref>
+    <ref>T8816</ref>
+    <ref>T8818</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -18,38 +23,38 @@
       <examples>
         <example>
           <unicode>ᠲᠥᠯᠺᠠ ᠪᠠᠷᠢᠬᠤ</unicode>
-          <transcript>-- barixu </transcript>
+          <transcript>-- barixu</transcript>
           <definition>To practice divination</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠯᠺᠠ ᠭᠤᠶᠤᠬᠤ</unicode>
           <transcript>-- γujuxu</transcript>
-          <definition> To consult an oracle.</definition>
+          <definition>To consult an oracle.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠯᠺᠠ ᠰᠢᠨᠵᠢᠺᠦ</unicode>
           <transcript>-- sinziky</transcript>
-          <definition> To examine the portents divine</definition>
+          <definition>To examine the portents divine</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠯᠺᠠ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <transcript>-- talbixu</transcript>
-          <definition> To practice fortunetelling.</definition>
+          <definition>To practice fortunetelling.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠯᠺᠠ ᠦᠵᠡᠺᠦ</unicode>
           <transcript>-- yzeky</transcript>
-          <definition> To divine, draw lots, tell fortunes, consult a book of divination</definition>
+          <definition>To divine, draw lots, tell fortunes, consult a book of divination</definition>
         </example>
         <example>
           <unicode>ᠮᠠᠭᠤ ᠲᠥᠯᠺᠠ</unicode>
-          <transcript>maγu -- </transcript>
-          <definition> Bad portent (obtained through divination)</definition>
+          <transcript>maγu --</transcript>
+          <definition>Bad portent (obtained through divination)</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠶᠢᠨ ᠲᠥᠯᠺᠠ ᠭᠠᠪᠤᠬᠤ</unicode>
           <transcript>sain -- baγuxu</transcript>
-          <definition> A good portent appears.</definition>
+          <definition>A good portent appears.</definition>
         </example>
       </examples>
     </entry_item>
@@ -100,11 +105,11 @@
       <page>1035</page>
       <examples>
         <example>
-          <uighur>tülke orkiqu</uighur>
+          <unicode>ᠲᠦᠯᠭᠡ ᠣᠷᠺᠢᠬᠤ</unicode>
           <definition>To divine by lot. To foretell, to interpret signs. To cast a horoscope.</definition>
         </example>
         <example>
-          <uighur>tülke γuyuqu</uighur>
+          <unicode>ᠲᠦᠯᠭᠡ ᠭᠤᠶᠤᠬᠤ</unicode>
           <definition>To divine by lot.</definition>
         </example>
       </examples>
@@ -113,21 +118,21 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠯᠺᠠ</unicode>
       <cyrillic>ТӨЛГӨ</cyrillic>
-      <definition>I 1) знамение, предзнаменование; муу төлгө плохое предзнаменование; дурной знак; төлгө бэлгэ хорш. предзнаменование; 2) гадание; жребий; мэргэ төлгө хорш. гадание; сайн төлгө буув выпал благоприятный жребий; төлгө орхих / төлгө тавих / төлгө үзэх гадать на чём-л., бросить жребий; шоо төлгөнд үзэх гадать на костях; гадать. </definition>
+      <definition>I 1) знамение, предзнаменование; муу төлгө плохое предзнаменование; дурной знак; төлгө бэлгэ хорш. предзнаменование; 2) гадание; жребий; мэргэ төлгө хорш. гадание; сайн төлгө буув выпал благоприятный жребий; төлгө орхих / төлгө тавих / төлгө үзэх гадать на чём-л., бросить жребий; шоо төлгөнд үзэх гадать на костях; гадать.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠯᠺᠠ</unicode>
       <cyrillic>ТӨЛГӨ</cyrillic>
-      <definition>II: төлгө өвс ург. тысячелљстник; бор төлгө ург. полынь. </definition>
+      <definition>II: төлгө өвс ург. тысячелљстник; бор төлгө ург. полынь.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠯᠺᠠ</unicode>
       <cyrillic>ТӨЛӨГ</cyrillic>
-      <definition>II төлгө I, II-ийг үз. </definition>
+      <definition>II төлгө I, II-ийг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -145,9 +150,4 @@
       <page>550</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T8814</ref>
-    <ref>T8816</ref>
-    <ref>T8818</ref>
-  </derivatives>
 </entry>

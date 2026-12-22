@@ -6,15 +6,16 @@
     <transcript2>debcigö</transcript2>
     <cyrillic>тэвчих</cyrillic>
   </head>
-  <derivatives>
-    <ref>T3604</ref>
-    <ref>T3605</ref>
-    <ref>T3598</ref>
-  <ref>T3591</ref></derivatives>
   <see_also>
     <ref>T3600</ref>
     <ref>T3601</ref>
   </see_also>
+  <derivatives>
+    <ref>T3604</ref>
+    <ref>T3605</ref>
+    <ref>T3598</ref>
+    <ref>T3591</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -28,27 +29,27 @@
         <example>
           <unicode>ᠲᠠᠪᠴᠢᠺᠥᠶ᠎ᠡ ᠪᠡᠷᠺᠡ</unicode>
           <transcript>--kyi-e berke</transcript>
-          <definition> Unrejectable, difficult to abandon.</definition>
+          <definition>Unrejectable, difficult to abandon.</definition>
         </example>
         <example>
           <unicode>ᠨᠢᠭᠤᠨ ᠪᠥᠭᠡᠰᠦ ᠲᠠᠪᠴᠢ</unicode>
           <transcript>niγun bøgesy -- !</transcript>
-          <definition> [SS 164] Kill [the child] if it is a boy!.</definition>
+          <definition>[SS 164] Kill [the child] if it is a boy!.</definition>
         </example>
         <example>
           <unicode>ᠣᠷᠴᠢᠯᠠᠩ ᠡᠴᠡ ᠲᠠᠪᠴᠢᠺᠥ</unicode>
           <transcript>orcilang ece --ky</transcript>
-          <definition> To die.</definition>
+          <definition>To die.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠨ ᠲᠥᠷᠦ ᠎ᠶᠢ ᠲᠠᠪᠴᠢᠺᠥ</unicode>
           <transcript>xan tøry ji --ky</transcript>
-          <definition> To abdicate.</definition>
+          <definition>To abdicate.</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠷᠯᠢᠭ ᠢ ᠲᠠᠪᠴᠢᠺᠥ</unicode>
           <transcript>zarliγ i --ky</transcript>
-          <definition> To violate or disobey an order.</definition>
+          <definition>To violate or disobey an order.</definition>
         </example>
       </examples>
     </entry_item>
@@ -123,7 +124,7 @@
       <page>946</page>
       <examples>
         <example>
-          <uighur>tebčikü ügei</uighur>
+          <unicode>ᠲᠡᠪᠴᠢᠺᠦ ᠦᠭᠡᠢ</unicode>
           <definition>Unable to endure.</definition>
         </example>
       </examples>
@@ -139,13 +140,13 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠪᠴᠢᠺᠥ</unicode>
       <cyrillic>ТЭВЧИХ</cyrillic>
-      <definition>1) избегать; воздерживаться; быть терпелљвым, снисходљтельным; сносљть, терпеть (обиду); отказываться от чего-н., отрекаться от чего-н., отвергать; амь тэвчих а) воздерживаться от лишения жљзни кого-л.; б) лишать жљзни; умерщвлять, губљть; в) не обращать внимания на смертельную опасность, забывать о собственной безопасности; архи тамхийг тэвчих воздержаться от спиртных напљтков и курения; зарлиг тэвчих не выполнять приказ; мөнгө авахыг тэвчих переставать брать деньги; нүүр тэвчих проявлять цинљчность, цинљзм; худал хэлэхийг тэвчих воздерживаться от лжи, вранья; 2) оставлять, покидать; 3) губљть. </definition>
+      <definition>1) избегать; воздерживаться; быть терпелљвым, снисходљтельным; сносљть, терпеть (обиду); отказываться от чего-н., отрекаться от чего-н., отвергать; амь тэвчих а) воздерживаться от лишения жљзни кого-л.; б) лишать жљзни; умерщвлять, губљть; в) не обращать внимания на смертельную опасность, забывать о собственной безопасности; архи тамхийг тэвчих воздержаться от спиртных напљтков и курения; зарлиг тэвчих не выполнять приказ; мөнгө авахыг тэвчих переставать брать деньги; нүүр тэвчих проявлять цинљчность, цинљзм; худал хэлэхийг тэвчих воздерживаться от лжи, вранья; 2) оставлять, покидать; 3) губљть.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тэвчих</cyrillic>
-      <definition>1. aushalten, ertragen
+      <definition>1. aushalten, ertragen&#13;
 2. sich enthalten, entsagen (Dat -ыг); vermeiden (etw. -аас); амь ~ vom Töten ablassen; ~ sich beherrschen od mäßigen; худал хэлэхийг ~ mit dem Lügen aufhören; орчлонгоос ~ übertr die Welt entsagen; verscheiden</definition>
       <page>246</page>
     </entry_item>

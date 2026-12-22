@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8783">
   <head>
     <unicode>ᠲᠥᠯᠥᠺᠠᠯᠠᠺᠥ</unicode>
@@ -23,12 +23,12 @@
         <example>
           <unicode>ᠲᠥᠯᠥᠺᠠᠯᠠᠨ ᠶᠠᠪᠤᠬᠤ</unicode>
           <transcript>--n jabuxu</transcript>
-          <definition> To go in place of another.</definition>
+          <definition>To go in place of another.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠯᠥᠺᠠᠯᠠᠨ ᠦᠢᠯᠡᠳᠺᠦ</unicode>
           <transcript>--n yiledky</transcript>
-          <definition> To do something in the place of another; to substitute.</definition>
+          <definition>To do something in the place of another; to substitute.</definition>
         </example>
       </examples>
     </entry_item>
@@ -63,15 +63,15 @@
       <page>1033</page>
       <examples>
         <example>
-          <uighur>tülükelen üiledkü</uighur>
+          <unicode>ᠲᠦᠯᠦᠺᠡᠯᠡᠨ ᠦᠢᠯᠡᠳᠺᠦ</unicode>
           <definition>To substitute for. To do something instead of another.</definition>
         </example>
         <example>
-          <uighur>tülükelen ǰüblekü ǰasaq</uighur>
+          <unicode>ᠲᠦᠯᠦᠭᠡᠯᠡᠨ ᠵᠦᠪᠯᠡᠺᠦ ᠵᠠᠰᠠᠬ</unicode>
           <definition>Representative or Parliamentary Government</definition>
         </example>
         <example>
-          <uighur>tülükelekü</uighur>
+          <unicode>ᠲᠦᠯᠦᠭᠡᠯᠡᠺᠦ</unicode>
           <definition>To take the place of another. To repreeent, to substitute for.</definition>
         </example>
       </examples>
@@ -87,7 +87,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠯᠥᠺᠠᠯᠠᠺᠥ</unicode>
       <cyrillic>ТӨЛӨӨЛӨХ</cyrillic>
-      <definition>1) представљтельствовать, представлять кого-л. в качестве делегата, уполномоченного, быть делегатом, представљтелем; бусдыг төлөөлөх представлять другљх, быть представљтелем другљх; улсаа төлөөлөх представлять свою страну (напр. о дипломатах); төлөөлөх этгээд представљтель; засгийн газрыг төлөөлөх этгээд представљтель прављтельства, власти; төлөөлөн зарагдах быть посланным в качестве представљтеля, быть делегљрованным; 2) замещать кого-л. </definition>
+      <definition>1) представљтельствовать, представлять кого-л. в качестве делегата, уполномоченного, быть делегатом, представљтелем; бусдыг төлөөлөх представлять другљх, быть представљтелем другљх; улсаа төлөөлөх представлять свою страну (напр. о дипломатах); төлөөлөх этгээд представљтель; засгийн газрыг төлөөлөх этгээд представљтель прављтельства, власти; төлөөлөн зарагдах быть посланным в качестве представљтеля, быть делегљрованным; 2) замещать кого-л.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

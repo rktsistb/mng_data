@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T4256">
   <head>
     <unicode>ᠳᠠᠺᠠᠪᠥᠷ</unicode>
@@ -9,6 +9,11 @@
   <see_also>
     <ref>T4257</ref>
   </see_also>
+  <derivatives>
+    <ref>T4262</ref>
+    <ref>T4267</ref>
+    <ref>T4270</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Kowalewski</dico>
@@ -39,13 +44,12 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠳᠠᠺᠠᠪᠥᠷ</unicode>
-      <uighur>dekebür</uighur>
+      <unicode>ᠳᠡᠭᠡᠪᠦᠷ</unicode>
       <definition>n. The roof of a yurt or house.</definition>
       <page>1093</page>
       <examples>
         <example>
-          <uighur>dekebür-iyer bürgükekü</uighur>
+          <unicode>ᠳᠡᠭᠡᠪᠦᠷ ᠢᠶᠡᠷ ᠪᠦᠷᠭᠦᠺᠡᠺᠦ</unicode>
           <definition>To supply a house with a roof.</definition>
         </example>
       </examples>
@@ -54,35 +58,35 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠺᠠᠪᠥᠷ</unicode>
       <cyrillic>ДЭЭВЭР</cyrillic>
-      <definition>1. крыша, кровля; кров; байшингийн дээвэр крыша дома; байшингийн дээвэр дээр на крыше дома; вааран дээвэр черепичная крыша; гэрийн дээвэр войлочное покрывало юрты; сүрлэн дээвэр соломенная крыша; сүүдэвчийн дээвэр маковка на беседке; төмөр дээвэр железная кровля, железная крыша; эсгий дээвэр войлочное покрывало верхней части юрты; дээвэр дор под крышей; хараацай дээвэрт орогножээ ласточка приютилась под крышей; дээвэр дэлдэх стучать по крыше; дээвэр дээр на крыше; 2. кровельный; дээвэр уруултай губастый. </definition>
+      <definition>1. крыша, кровля; кров; байшингийн дээвэр крыша дома; байшингийн дээвэр дээр на крыше дома; вааран дээвэр черепичная крыша; гэрийн дээвэр войлочное покрывало юрты; сүрлэн дээвэр соломенная крыша; сүүдэвчийн дээвэр маковка на беседке; төмөр дээвэр железная кровля, железная крыша; эсгий дээвэр войлочное покрывало верхней части юрты; дээвэр дор под крышей; хараацай дээвэрт орогножээ ласточка приютилась под крышей; дээвэр дэлдэх стучать по крыше; дээвэр дээр на крыше; 2. кровельный; дээвэр уруултай губастый.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠺᠠᠪᠥᠷ</unicode>
       <cyrillic>ДЭЭВРЭЭР</cyrillic>
-      <definition>дээвэр-ийн үйлдэх., по крыше; дээврээр явах / дээвэр дээгүүр явах ходить по крыше. </definition>
+      <definition>дээвэр-ийн үйлдэх., по крыше; дээврээр явах / дээвэр дээгүүр явах ходить по крыше.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠺᠠᠪᠥᠷ</unicode>
       <cyrillic>ДЭЭВРЭЭС</cyrillic>
-      <definition>дээвэр-ийн гарах., с крыши. </definition>
+      <definition>дээвэр-ийн гарах., с крыши.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠺᠠᠪᠥᠷ</unicode>
       <cyrillic>ДЭЭВРИЙН</cyrillic>
-      <definition>дээвэр-ийн харьяал., относящийся к крыше, кровле; кровельный; дээврийн мод настил из досок под черепичной кровлей; дээврийн налуу скат крыши; дээврийн нуруу конёк; дээврийн оосор верёвка войлочной крыши юрты; дээврийн төмөр кровельное железо; дээврийн хоолой водосточная труба. </definition>
+      <definition>дээвэр-ийн харьяал., относящийся к крыше, кровле; кровельный; дээврийн мод настил из досок под черепичной кровлей; дээврийн налуу скат крыши; дээврийн нуруу конёк; дээврийн оосор верёвка войлочной крыши юрты; дээврийн төмөр кровельное железо; дээврийн хоолой водосточная труба.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠺᠠᠪᠥᠷ</unicode>
       <cyrillic>ДЭЭВЭРГҮЙ</cyrillic>
-      <definition>непокрытый; без кровли; дээвэргүй гэр непокрытая юрта. </definition>
+      <definition>непокрытый; без кровли; дээвэргүй гэр непокрытая юрта.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -93,9 +97,4 @@
       <page>230</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T4262</ref>
-    <ref>T4267</ref>
-    <ref>T4270</ref>
-  </derivatives>
 </entry>

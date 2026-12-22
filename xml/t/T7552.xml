@@ -6,6 +6,9 @@
     <transcript2>doyil</transcript2>
     <cyrillic>туйл</cyrillic>
   </head>
+  <derivatives>
+    <ref>T7576</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,37 +22,37 @@
         <example>
           <unicode>ᠲᠣᠶᠢᠯ ᠳ᠋‍‍ᠤ‍ᠷ ᠺᠦᠷᠭᠡᠺᠦ</unicode>
           <transcript>-- dur kyrgeky</transcript>
-          <definition> To carry to the extreme; to carry through, complete.</definition>
+          <definition>To carry to the extreme; to carry through, complete.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠶᠢᠯ ᠢᠶᠠᠷ</unicode>
           <transcript>-- ijer</transcript>
-          <definition> Extremely, finally, completely, entirely.</definition>
+          <definition>Extremely, finally, completely, entirely.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠶᠢᠯ ᠤᠨ</unicode>
           <transcript>-- un</transcript>
-          <definition> Extreme, utmost; very; final, complete, entire (also adv. modifying adj. or another adv. ).</definition>
+          <definition>Extreme, utmost; very; final, complete, entire (also adv. modifying adj. or another adv. ).</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠶᠢᠯ ᠤᠨ ᠴᠢᠬᠤᠯᠠ</unicode>
           <transcript>-- un cixula</transcript>
-          <definition> Extremely important, essential</definition>
+          <definition>Extremely important, essential</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠶᠢᠯ ᠤᠨ ᠰᠠᠶᠢᠬᠠᠨ</unicode>
           <transcript>-- un saixan</transcript>
-          <definition> Extremely beautiful, most beautiful.</definition>
+          <definition>Extremely beautiful, most beautiful.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠶᠢᠯ ᠤᠨ ᠵᠣᠷᠢᠯᠭ᠎ᠠ</unicode>
           <transcript>-- un zorilγ-a</transcript>
-          <definition> Final goal, ideal.</definition>
+          <definition>Final goal, ideal.</definition>
         </example>
         <example>
           <unicode>ᠡᠮᠦᠨ᠎ᠡ ᠲᠣᠶᠢᠯ</unicode>
-          <transcript>emyn-e -- </transcript>
-          <definition> South Pole; the antarctic region.</definition>
+          <transcript>emyn-e --</transcript>
+          <definition>South Pole; the antarctic region.</definition>
         </example>
         <example>
           <unicode>ᠶᠡᠺᠡ ᠲᠣᠶᠢᠯ</unicode>
@@ -57,12 +60,12 @@
         </example>
         <example>
           <unicode>ᠰᠠᠶᠢᠨ ᠤ ᠲᠣᠶᠢᠯ</unicode>
-          <transcript>sayin u – </transcript>
+          <transcript>sayin u –</transcript>
           <definition>The highest good</definition>
         </example>
         <example>
           <unicode>ᠤᠮᠠᠷ᠎ᠠ ᠲᠣᠶᠢᠯ</unicode>
-          <transcript>umar-a – </transcript>
+          <transcript>umar-a –</transcript>
           <definition>North pole, the artic region</definition>
         </example>
       </examples>
@@ -118,11 +121,11 @@
       <page>975</page>
       <examples>
         <example>
-          <uighur>tuyil-un em-e tngri</uighur>
+          <unicode>ᠲᠤᠶᠢᠯ ᠤᠨ ᠡᠮ ᠡ ᠲᠩᠷᠢ</unicode>
           <definition>n. The negative or female principle in nature.</definition>
         </example>
         <example>
-          <uighur>tuyil-dur kürkü</uighur>
+          <unicode>ᠲᠤᠶᠢᠯ ᠳ᠋‍‍ᠤ‍ᠷ ᠺᠦᠷᠺᠦ</unicode>
           <definition>To reach the extreme or utmost</definition>
         </example>
       </examples>
@@ -138,35 +141,35 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠶᠢᠯ</unicode>
       <cyrillic>ТУЙЛ</cyrillic>
-      <definition>1) конец, предел; край, крайний пункт; крайность; буурайн туйл предел падения; зуны туйл летний поворот солнца, летнее солнцестояние (десятое из 24 делений года, падающее приблизительно на 21-е июня); сайны туйл совершенство; хоосны туйл абсолютная пустота; туйл болох приходљть к концу, достигать предела; туйлдаа хүрэх доходљть до предела, исчерпать все свољ возможности; приходљть к своему концу, завершаться; туйлд нь хүргэх доводљть до конца; завершать, доводљть до крайности; туйлд хүртэл до конца; туйлд хүртэл өргөтгөх расширять до предела, крайности; 2) полюс; өмнө туйл а) южный полюс; б) Антарктика; умар туйл а) северный полюс; б) Арктика; в) холбоо. пик. </definition>
+      <definition>1) конец, предел; край, крайний пункт; крайность; буурайн туйл предел падения; зуны туйл летний поворот солнца, летнее солнцестояние (десятое из 24 делений года, падающее приблизительно на 21-е июня); сайны туйл совершенство; хоосны туйл абсолютная пустота; туйл болох приходљть к концу, достигать предела; туйлдаа хүрэх доходљть до предела, исчерпать все свољ возможности; приходљть к своему концу, завершаться; туйлд нь хүргэх доводљть до конца; завершать, доводљть до крайности; туйлд хүртэл до конца; туйлд хүртэл өргөтгөх расширять до предела, крайности; 2) полюс; өмнө туйл а) южный полюс; б) Антарктика; умар туйл а) северный полюс; б) Арктика; в) холбоо. пик.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠶᠢᠯ</unicode>
       <cyrillic>ТУЙЛААР</cyrillic>
-      <definition>туйл-ын үйлдэх., крайне, совершенно, совсем, окончательно; туйлаар хичээнгүйлэх проявлять чрезвычайное старание; туйлаар ядрах окончательно обессљлеть, совершенно изнемогать. </definition>
+      <definition>туйл-ын үйлдэх., крайне, совершенно, совсем, окончательно; туйлаар хичээнгүйлэх проявлять чрезвычайное старание; туйлаар ядрах окончательно обессљлеть, совершенно изнемогать.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠶᠢᠯ</unicode>
       <cyrillic>ТУЙЛААС</cyrillic>
-      <definition>туйл-ын гарах., крайне; туйлаас баярлах чрезвычайно обрадоваться; эртний туйлаас нааш с самого древнего времени, с самого начала. </definition>
+      <definition>туйл-ын гарах., крайне; туйлаас баярлах чрезвычайно обрадоваться; эртний туйлаас нааш с самого древнего времени, с самого начала.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠶᠢᠯ</unicode>
       <cyrillic>ТУЙЛГҮЙ</cyrillic>
-      <definition>1. бесконечный, беспредельный; 2. бесконечно, беспредельно; туйлгүй их а) бесконечно большой; б) бесчљсленное множество. </definition>
+      <definition>1. бесконечный, беспредельный; 2. бесконечно, беспредельно; туйлгүй их а) бесконечно большой; б) бесчљсленное множество.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠶᠢᠯ</unicode>
       <cyrillic>ТУЙЛЫН</cyrillic>
-      <definition>туйл-ын харьяал., 1. 1) абсолютный; туйлын хүйтэн абсолютный нуль (температура - 273`); 2) предельный, крайний, чрезвычайный; совершенный; туйлын бэрхшээл крайние трудности, чрезвычайные затруднения; туйлын дээд наивысший; туйлын жигшүүртэй отвратљтельный; крайне мерзкий, позорнейший; туйлын зорилго конечная цель; туйлын үнэн совершенная правда; љстинная правда; туйлын хүндэтгэх оказывать чрезвычайный почёт; туйлын хүслэн идеал; туйлын хүчдэл үйлдвэр. максимальное напряжение; туйлын хэмжээ чрезвычайная мера; туйлын хязгаар крайний предел; туйлын шийдвэр окончательное решение; 3) полярный; туйлын аварга загас загас. полярная акула; туйлын агшин полярный момент; туйлын бүслүүр полярная зона; туйлын туяа полярное сияние; туйлын цахлай шувуу. полярная чайка; хоёр туйлын солбицогч тоо. биполярные координаты; 2. крайне, чрезвычайно; совершенно; совсем; очень; туйлын бага крайне малый, очень мало; мљнимум; туйлын зөв совершенно правильный; абсолютно правильно; туйлын ёсгүй совершенно недопустљмый; абсолютно недопустљмо; туйлын итгэлтэй очень надёжный; туйлын их чрезвычайно большой; чрезвычайно много; туйлын сайн чрезвычайно хороший; туйлын хоосон ядуу крайне обнищалый; туйлын хортой чрезвычайно вредный; туйлын чухал крайне важный; чрезвычайно актуальный; туйлын эрчимтэй чрезвычайно энергљчно. </definition>
+      <definition>туйл-ын харьяал., 1. 1) абсолютный; туйлын хүйтэн абсолютный нуль (температура - 273`); 2) предельный, крайний, чрезвычайный; совершенный; туйлын бэрхшээл крайние трудности, чрезвычайные затруднения; туйлын дээд наивысший; туйлын жигшүүртэй отвратљтельный; крайне мерзкий, позорнейший; туйлын зорилго конечная цель; туйлын үнэн совершенная правда; љстинная правда; туйлын хүндэтгэх оказывать чрезвычайный почёт; туйлын хүслэн идеал; туйлын хүчдэл үйлдвэр. максимальное напряжение; туйлын хэмжээ чрезвычайная мера; туйлын хязгаар крайний предел; туйлын шийдвэр окончательное решение; 3) полярный; туйлын аварга загас загас. полярная акула; туйлын агшин полярный момент; туйлын бүслүүр полярная зона; туйлын туяа полярное сияние; туйлын цахлай шувуу. полярная чайка; хоёр туйлын солбицогч тоо. биполярные координаты; 2. крайне, чрезвычайно; совершенно; совсем; очень; туйлын бага крайне малый, очень мало; мљнимум; туйлын зөв совершенно правильный; абсолютно правильно; туйлын ёсгүй совершенно недопустљмый; абсолютно недопустљмо; туйлын итгэлтэй очень надёжный; туйлын их чрезвычайно большой; чрезвычайно много; туйлын сайн чрезвычайно хороший; туйлын хоосон ядуу крайне обнищалый; туйлын хортой чрезвычайно вредный; туйлын чухал крайне важный; чрезвычайно актуальный; туйлын эрчимтэй чрезвычайно энергљчно.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -177,4 +180,4 @@
       <page>554</page>
     </entry_item>
   </entries>
-<derivatives><ref>T7576</ref></derivatives></entry>
+</entry>

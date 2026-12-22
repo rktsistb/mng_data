@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T7283">
   <head>
     <unicode>ᠳᠣᠮᠳᠠᠳᠣ</unicode>
@@ -19,37 +19,37 @@
         <example>
           <unicode>ᠳᠣᠮᠳᠠᠳᠣ ᠠᠷᠠᠳ ᠤᠯᠤᠰ</unicode>
           <transcript>-- arad ulus</transcript>
-          <definition> The Republic of China;</definition>
+          <definition>The Republic of China;</definition>
         </example>
         <example>
-          <unicode> ᠳᠠᠯᠠᠢ</unicode>
+          <unicode>ᠳᠠᠯᠠᠢ</unicode>
           <transcript>-- dalai</transcript>
-          <definition> The Mediterranean Sea.</definition>
+          <definition>The Mediterranean Sea.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠮᠳᠠᠳᠣ ᠳᠣᠷᠤᠨ᠎ᠠ</unicode>
           <transcript>-- dorun-a</transcript>
-          <definition> The Middle East.</definition>
+          <definition>The Middle East.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠮᠳᠠᠳᠣ ᠡᠷᠲᠡ ᠎ᠶᠢᠨ ᠦᠶ᠎ᠡ</unicode>
           <transcript>-- erte jin yj-e</transcript>
-          <definition> Middle Ages.</definition>
+          <definition>Middle Ages.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠮᠳᠠᠳᠣ ᠡᠷᠲᠡᠨ</unicode>
-          <transcript>-- erten </transcript>
-          <definition> Middle Ages. ,</definition>
+          <transcript>-- erten</transcript>
+          <definition>Middle Ages. ,</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠮᠳᠠᠳᠣ ᠭᠠᠵᠠᠷ</unicode>
           <transcript>-- γ</transcript>
-          <definition> The Middle Kingdom - China.</definition>
+          <definition>The Middle Kingdom - China.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠮᠳᠠᠳᠣ ᠤᠯᠤᠰ</unicode>
           <transcript>-- ulus</transcript>
-          <definition> The Middle Kingdom, China.</definition>
+          <definition>The Middle Kingdom, China.</definition>
         </example>
       </examples>
     </entry_item>
@@ -124,31 +124,31 @@
       <page>1119</page>
       <examples>
         <example>
-          <uighur>domdatu ulus</uighur>
+          <unicode>ᠳᠣᠮᠳᠠᠲᠤ ᠤᠯᠤᠰ</unicode>
           <definition>n. The Chinese nation and people.</definition>
         </example>
         <example>
-          <uighur>domdatu oron</uighur>
+          <unicode>ᠳᠣᠮᠳᠠᠲᠤ ᠣᠷᠣᠨ</unicode>
           <definition>The middle kingdom (China)</definition>
         </example>
         <example>
-          <uighur>domdatu bilik ekesik</uighur>
+          <unicode>ᠳᠣᠮᠳᠠᠲᠤ ᠪᠢᠯᠢᠭ ᠡᠺᠡᠰᠢᠭ</unicode>
           <definition>One of the eight musical tones.</definition>
         </example>
         <example>
-          <uighur>domdatu quruγu</uighur>
+          <unicode>ᠳᠣᠮᠳᠠᠲᠤ ᠬᠤᠷᠤᠭᠤ</unicode>
           <definition>n. The middle finger.</definition>
         </example>
         <example>
-          <uighur>domdatu γorin</uighur>
+          <unicode>ᠳᠣᠮᠳᠠᠲᠤ ᠭᠣᠷᠢᠨ</unicode>
           <definition>n. China.</definition>
         </example>
         <example>
-          <uighur>domdatu küg</uighur>
+          <unicode>ᠳᠣᠮᠳᠠᠲᠤ ᠺᠦᠭ</unicode>
           <definition>n. One of the eight musical tones. One of the pitch-pipes of ancient music.</definition>
         </example>
         <example>
-          <uighur>domdatu čimüge</uighur>
+          <unicode>ᠳᠣᠮᠳᠠᠲᠤ ᠴᠢᠮᠦᠭᠡ</unicode>
           <definition>n. The bones of the leg.</definition>
         </example>
       </examples>
@@ -164,14 +164,14 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠣᠮᠳᠠᠳᠣ</unicode>
       <cyrillic>ДУМДАД</cyrillic>
-      <definition>дундад-ыг үз. </definition>
+      <definition>дундад-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠣᠮᠳᠠᠳᠣ</unicode>
       <cyrillic>ДУНДАД</cyrillic>
-      <definition>средний, центральный, срединный; Дундад Ази Средняя Азия; Дундад Иргэн Улс түүх. Китай (үгчил. срединное государство); Газрын Дундад тэнгэс Средиземное море; дундад зуун / дундад эртэн средние века, средневековье (V-XV вв.); дундад зууны үе / дундад эртний үе средневековье; средневековый; дундад төрмөл газар.суд. мезозой, мезозойская эра. </definition>
+      <definition>средний, центральный, срединный; Дундад Ази Средняя Азия; Дундад Иргэн Улс түүх. Китай (үгчил. срединное государство); Газрын Дундад тэнгэс Средиземное море; дундад зуун / дундад эртэн средние века, средневековье (V-XV вв.); дундад зууны үе / дундад эртний үе средневековье; средневековый; дундад төрмөл газар.суд. мезозой, мезозойская эра.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

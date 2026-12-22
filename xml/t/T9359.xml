@@ -6,13 +6,14 @@
     <transcript2>dörögö</transcript2>
     <cyrillic>төрөх</cyrillic>
   </head>
+  <see_also>
+    <ref>T9360</ref>
+    <ref>T9361</ref>
+  </see_also>
   <derivatives>
     <ref>T9377</ref>
     <ref>T9382</ref>
   </derivatives>
-  <see_also>
-    <ref>T9360</ref>
-  <ref>T9361</ref></see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -26,94 +27,94 @@
         <example>
           <unicode>ᠲᠥᠷᠥᠭᠰᠡᠭᠡᠷ ᠰᠣᠬᠤᠷ</unicode>
           <transcript>--gseger soxur</transcript>
-          <definition> Born blind.</definition>
+          <definition>Born blind.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠭᠰᠡᠨ ᠡᠪᠦᠭᠡ</unicode>
           <transcript>--gsen ebyge</transcript>
-          <definition> Paternal grandfather.</definition>
+          <definition>Paternal grandfather.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠭᠰᠡᠨ ᠡᠳᠦᠷ</unicode>
           <transcript>--gsen edyr</transcript>
-          <definition> Birthday; the day of one's birth.</definition>
+          <definition>Birthday; the day of one's birth.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠭᠰᠡᠨ ᠡᠺᠡ</unicode>
           <transcript>--gsen eke</transcript>
-          <definition> One's real mother.</definition>
+          <definition>One's real mother.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠭᠰᠡᠨ ᠡᠮᠡᠭᠡ</unicode>
           <transcript>--gsen emege</transcript>
-          <definition> Paternal grandmother.</definition>
+          <definition>Paternal grandmother.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠭᠰᠡᠨ ᠨᠤᠲᠤᠭ</unicode>
           <transcript>--gsen nutuγ</transcript>
-          <definition> Birthplace, home, native country.</definition>
+          <definition>Birthplace, home, native country.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠭᠰᠡᠨ ᠦᠷ᠎ᠡ</unicode>
           <transcript>--gsen yr-e</transcript>
-          <definition> One's own children.</definition>
+          <definition>One's own children.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠺᠥᠢ ᠎ᠶᠢᠨ ᠣᠷᠤᠨ</unicode>
           <transcript>-kyi jin orun</transcript>
-          <definition> Uterus; pudendum.</definition>
+          <definition>Uterus; pudendum.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠥᠨ ᠭᠠᠷᠭᠠᠬᠤ</unicode>
           <transcript>--n γarγaxu</transcript>
-          <definition> To cause to be born, generate, produce.</definition>
+          <definition>To cause to be born, generate, produce.</definition>
         </example>
         <example>
           <unicode>ᠠᠳᠬᠠᠭ ᠰᠡᠳᠺᠢᠯ ᠲᠥᠷᠥᠺᠥ</unicode>
           <transcript>adxaγ [sedkil] --ky</transcript>
-          <definition> To become envious or jealous; to become indignant.</definition>
+          <definition>To become envious or jealous; to become indignant.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠶᠠᠷ ᠲᠥᠷᠥᠺᠥ</unicode>
           <transcript>bajar --ky</transcript>
-          <definition> To rejoice, be happy.</definition>
+          <definition>To rejoice, be happy.</definition>
         </example>
         <example>
           <unicode>ᠰᠦᠰᠦᠭ ᠲᠥᠷᠥᠺᠥ</unicode>
           <transcript>sysyg --ky</transcript>
-          <definition> To be filled with religious inspiration.</definition>
+          <definition>To be filled with religious inspiration.</definition>
         </example>
         <example>
           <unicode>ᠤᠶᠠᠷᠠᠬᠤ ᠰᠠᠨᠠᠭ᠎ᠠ ᠲᠥᠷᠥᠺᠥ</unicode>
           <transcript>ujaraxu sanaγ-a --ky</transcript>
-          <definition> To become touched,</definition>
+          <definition>To become touched,</definition>
         </example>
         <example>
           <unicode>ᠵᠣᠷᠢᠭ ᠲᠥᠷᠥᠺᠥ</unicode>
           <transcript>zoriy --ky</transcript>
-          <definition> To become inspired; to gain courage or will power.</definition>
+          <definition>To become inspired; to gain courage or will power.</definition>
         </example>
         <example>
           <unicode>ᠠᠵᠤ ᠲᠥᠷᠥᠺᠥ</unicode>
           <transcript>azu --ky</transcript>
-          <definition> To live, lead a life; to subsist; to earn a living.</definition>
+          <definition>To live, lead a life; to subsist; to earn a living.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠲᠥᠷᠥᠭᠰᠡᠨ</unicode>
-      <transcript>TØRYGSEN </transcript>
+      <transcript>TØRYGSEN</transcript>
       <page>1186</page>
       <examples>
         <example>
           <unicode>ᠬᠠᠮᠲᠤ ᠲᠥᠷᠦᠭᠰᠡᠨ</unicode>
-          <transcript>xamtu -- ; </transcript>
-          <definition>T. lhan skyes; S. sahaja. Connate, congenital. Originally applied to amitan which were born simultaneously with the Buddha (friends, teachers, a horse, etc. ). In the Vacir Kølgen the term acquired an esoteric meaning. </definition>
+          <transcript>xamtu -- ;</transcript>
+          <definition>T. lhan skyes; S. sahaja. Connate, congenital. Originally applied to amitan which were born simultaneously with the Buddha (friends, teachers, a horse, etc. ). In the Vacir Kølgen the term acquired an esoteric meaning.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠶᠠᠷ ᠲᠥᠷᠦᠭᠰᠡᠨ</unicode>
-          <transcript>+++ xojar --; </transcript>
+          <transcript>+++ xojar --;</transcript>
           <definition>T. gnyis skyes; S. dvija. Originally one belonging to the uppermost caste of the Hindus (brahmana ) ; oviparous.</definition>
         </example>
       </examples>
@@ -121,12 +122,12 @@
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠲᠥᠷᠥᠺᠥ</unicode>
-      <transcript>TØRYKY </transcript>
+      <transcript>TØRYKY</transcript>
       <page>1186</page>
       <examples>
         <example>
           <unicode>ᠲᠥᠷᠦᠺᠦ ᠦᠭᠡᠢ</unicode>
-          <transcript>ygei; </transcript>
+          <transcript>ygei;</transcript>
           <definition>T. skye med pa; S. anutpada. Not born, without origination</definition>
         </example>
       </examples>
@@ -134,13 +135,13 @@
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠲᠥᠷᠥᠺᠥᠢ</unicode>
-      <transcript>TØRYKYI </transcript>
-      <definition>T. skye ba; S. jati. One of the eight zobalang mentioned in the first ‘sermon of the Bu. </definition>
+      <transcript>TØRYKYI</transcript>
+      <definition>T. skye ba; S. jati. One of the eight zobalang mentioned in the first ‘sermon of the Bu.</definition>
       <page>1186</page>
       <examples>
         <example>
           <unicode>ᠲᠥᠷᠦᠺᠦᠢ ᠳ᠋‍‍ᠤ‍ᠷ ᠡᠷᠺᠡ</unicode>
-          <transcript>+++ -- dyr erke; </transcript>
+          <transcript>+++ -- dyr erke;</transcript>
           <definition>T. skye ba la dbang ba; S. upapattivaçita = utpatti -vaçita. Mastery of reincarnation, the freedom of choosing the class of beings desirable for one's rebirth, 5th mastery of Bo. ED l38b</definition>
         </example>
       </examples>
@@ -244,19 +245,19 @@
       <page>1039</page>
       <examples>
         <example>
-          <uighur>türüksen aq-a</uighur>
+          <unicode>ᠲᠦᠷᠦᠭᠰᠡᠨ ᠠᠬ ᠠ</unicode>
           <definition>Brothers by the same mother</definition>
         </example>
         <example>
-          <uighur>türüksen eke</uighur>
+          <unicode>ᠲᠦᠷᠦᠭᠰᠡᠨ ᠡᠺᠡ</unicode>
           <definition>One's own mother.</definition>
         </example>
         <example>
-          <uighur>türüksen ečike</uighur>
+          <unicode>ᠲᠦᠷᠦᠭᠰᠡᠨ ᠡᠴᠢᠺᠡ</unicode>
           <definition>One's own father.</definition>
         </example>
         <example>
-          <uighur>türüksen ür-e</uighur>
+          <unicode>ᠲᠦᠷᠦᠭᠰᠡᠨ ᠦᠷ ᠡ</unicode>
           <definition>One's own children, Loved. descendants.</definition>
         </example>
       </examples>
@@ -272,34 +273,34 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠷᠥᠺᠥ</unicode>
       <cyrillic>ТӨРӨХ</cyrillic>
-      <definition>1. 1) рожать; рождаться (о человеке); есөн сар болж төрөх рождаться через девять месяцев; өндөг төрөх класть яйца, нестљсь (о птицах); өндөгнөөс төрөх вылупляться из яйца; өсч төрөх растљ, вырасти, подняться на ногљ (о детях); ургаж төрөх растљ; үр хүүхэд төрөх рождаться; хаан болж төрөх родљться ханом; хувилан төрөх шашин. перерождаться; төрж гарах рождаться, появляться; төрж нярайлах рожать; төрж ядаж төлгөнд эх болов хууч., үгчил. сама едва родљлась, а уже сделалась матерью овцы-двухлетки; хүү төрөв а) родљлся мальчик; б) родила мальчика; төрөөгүй хүүхдэд төмөр өлгий бэлтгэх зүйр. неродљвшемуся ребёнку приготовить железную колыбель; ~ делљть шкуру неубљтого медведя; не убљл, а уже отеребљл; 2) шилж. рождаться, появляться, возникать, происходљть (о переживаниях); баяр төрөх обрадоваться; гомдол төрөх чувствовать обљду, обижаться; обљдеться; гуниг төрөх загрустљть, вызывать грусть, напасть (о грусти); гутамшиг төрөх почувствовать стыд, устыдљться, смутљться, сконфузиться; жилбэ төрөх посчастлљвиться, удаваться, случаться как раз кстати; зориг төрөх воспрянуть духом, ободрљться, осмелеть, набраться храбрости; возыметь желание; санаа төрөх подумать; прийтљ (о мысли); сүсэг төрөх веровать, проникаться верой; сэжиг төрөх сомневаться, подозревать; сэтгэл төрөх возникать (о мысли), появляться чувство чего-л.; ичих сэтгэл төрөх застыдљться; уйтгар төрөх загрустљть; хилэн төрөх вспыхнуть от гнева, гневаться, разгневаться; санал төрөв вознљкла мысль; 2. родљльный (в форме причастия будущего времени); төрөх газар / төрөх тасаг родљльный дом; төрөх сар хуучир. название десятого месяца (по древнеиндийскому календарю); төрөх эхнэр роженица; төрөхийн орон ёгт. утроба; 3. төрөхүй-г үз. </definition>
+      <definition>1. 1) рожать; рождаться (о человеке); есөн сар болж төрөх рождаться через девять месяцев; өндөг төрөх класть яйца, нестљсь (о птицах); өндөгнөөс төрөх вылупляться из яйца; өсч төрөх растљ, вырасти, подняться на ногљ (о детях); ургаж төрөх растљ; үр хүүхэд төрөх рождаться; хаан болж төрөх родљться ханом; хувилан төрөх шашин. перерождаться; төрж гарах рождаться, появляться; төрж нярайлах рожать; төрж ядаж төлгөнд эх болов хууч., үгчил. сама едва родљлась, а уже сделалась матерью овцы-двухлетки; хүү төрөв а) родљлся мальчик; б) родила мальчика; төрөөгүй хүүхдэд төмөр өлгий бэлтгэх зүйр. неродљвшемуся ребёнку приготовить железную колыбель; ~ делљть шкуру неубљтого медведя; не убљл, а уже отеребљл; 2) шилж. рождаться, появляться, возникать, происходљть (о переживаниях); баяр төрөх обрадоваться; гомдол төрөх чувствовать обљду, обижаться; обљдеться; гуниг төрөх загрустљть, вызывать грусть, напасть (о грусти); гутамшиг төрөх почувствовать стыд, устыдљться, смутљться, сконфузиться; жилбэ төрөх посчастлљвиться, удаваться, случаться как раз кстати; зориг төрөх воспрянуть духом, ободрљться, осмелеть, набраться храбрости; возыметь желание; санаа төрөх подумать; прийтљ (о мысли); сүсэг төрөх веровать, проникаться верой; сэжиг төрөх сомневаться, подозревать; сэтгэл төрөх возникать (о мысли), появляться чувство чего-л.; ичих сэтгэл төрөх застыдљться; уйтгар төрөх загрустљть; хилэн төрөх вспыхнуть от гнева, гневаться, разгневаться; санал төрөв вознљкла мысль; 2. родљльный (в форме причастия будущего времени); төрөх газар / төрөх тасаг родљльный дом; төрөх сар хуучир. название десятого месяца (по древнеиндийскому календарю); төрөх эхнэр роженица; төрөхийн орон ёгт. утроба; 3. төрөхүй-г үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠷᠥᠺᠥ</unicode>
       <cyrillic>ТӨРӨХҮЙ</cyrillic>
-      <definition>1) рождение (человека); 2) шилж. рождение, появление, возникновение, происхождение; аж төрөхүй а) существовать; добывать средства к существованию; жить; б) существование. </definition>
+      <definition>1) рождение (человека); 2) шилж. рождение, появление, возникновение, происхождение; аж төрөхүй а) существовать; добывать средства к существованию; жить; б) существование.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠷᠥᠺᠥ</unicode>
       <cyrillic>ТӨРСӨН</cyrillic>
-      <definition>родной; рождённый; сая төрсөн новорождённый; төрсөн газар / төрсөн орон родное место, родина; төрсөн газрын шороо зөөлөн цэцэн. в родной стране и земля мягка; төрсөн он год рождения; төрсөн хүүхэд родное дитя; төрсөн эх родная мать; төрсөн эцэг родной отец. </definition>
+      <definition>родной; рождённый; сая төрсөн новорождённый; төрсөн газар / төрсөн орон родное место, родина; төрсөн газрын шороо зөөлөн цэцэн. в родной стране и земля мягка; төрсөн он год рождения; төрсөн хүүхэд родное дитя; төрсөн эх родная мать; төрсөн эцэг родной отец.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠷᠥᠺᠥ</unicode>
       <cyrillic>ТӨРӨГСӨД</cyrillic>
-      <definition>рождённые, урождённые; төрөл төрөгсөд хорш. родственники, родня; шинээр төрөгсөд новорождённые. </definition>
+      <definition>рождённые, урождённые; төрөл төрөгсөд хорш. родственники, родня; шинээр төрөгсөд новорождённые.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>төрөх</cyrillic>
-      <definition>1. gebären, niederkommen, zur Welt bringen; ~ газар Entbindungsheim n; ~ тасар Med Kreißsaal m; ~ эх Med Gebärende f; Gebärerin f; ~ нутар Heimat f; төрсөн нутар Heimat f; төрсөн ойгоо тэмдэглэх seinen Geburtstag feiern; төрсөн он Geburtsjahr n; төрсөн эх leibliche Mutter; Med Wöchnerin f ◇ төрөгүй хүүхэд темор элгий бэлтгэх für ein noch nicht geborenes Kind eine eiserne Wiege vorbereiten
+      <definition>1. gebären, niederkommen, zur Welt bringen; ~ газар Entbindungsheim n; ~ тасар Med Kreißsaal m; ~ эх Med Gebärende f; Gebärerin f; ~ нутар Heimat f; төрсөн нутар Heimat f; төрсөн ойгоо тэмдэглэх seinen Geburtstag feiern; төрсөн он Geburtsjahr n; төрсөн эх leibliche Mutter; Med Wöchnerin f ◇ төрөгүй хүүхэд темор элгий бэлтгэх für ein noch nicht geborenes Kind eine eiserne Wiege vorbereiten&#13;
 2. entstehen, aufkommen; аж ~ leben, existieren; зориг ~ Mut fassen</definition>
       <page>236</page>
     </entry_item>

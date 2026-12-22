@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T4507">
   <head>
-    <unicode>ᠲᠠᠺᠥᠨ</unicode>
+    <unicode>ᠲᠡᠭᠦᠨ</unicode>
     <transcript>tegün</transcript>
     <transcript2>degön</transcript2>
     <cyrillic>түүн</cyrillic>
@@ -19,51 +19,51 @@
         <example>
           <unicode>ᠲᠠᠺᠥᠨ ᠎ᠳᠦ = ᠲᠠᠺᠥᠨ ᠳ᠋‍‍ᠤ‍ᠷ = ᠲᠠᠺᠥᠨᠳᠦᠷ</unicode>
           <transcript>-- dy = -- dyr = tegyndyr</transcript>
-          <definition> Dative-locative of tere ; therefore, for that reason</definition>
+          <definition>Dative-locative of tere ; therefore, for that reason</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠥᠨ᠎ᠡ</unicode>
           <transcript>-- -e</transcript>
-          <definition> Dative-locative of tere; therefore</definition>
+          <definition>Dative-locative of tere; therefore</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠥᠨ ᠡᠴᠡ = ᠲᠠᠺᠥᠨᠴᠡ</unicode>
-          <transcript>-- ece = tegynce </transcript>
+          <transcript>-- ece = tegynce</transcript>
           <definition>Abl of tere</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠥᠨ ᠡᠴᠡ ᠡᠺᠢᠯᠡᠨ</unicode>
           <transcript>-- ece ekilen</transcript>
-          <definition> Beginning then, since then, thenceforth</definition>
+          <definition>Beginning then, since then, thenceforth</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠥᠨ ᠡᠴᠡ ᠬᠣᠶᠢᠰᠢ</unicode>
           <transcript>-- ece xoisi</transcript>
-          <definition> Thereupon, then.</definition>
+          <definition>Thereupon, then.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠥᠨ ᠢ</unicode>
-          <transcript>-- i </transcript>
+          <transcript>-- i</transcript>
           <definition>Acc of tere</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠥᠨ ᠤ = ᠲᠡᠭᠦᠨᠡᠢ = ᠲᠡᠷᠡᠨᠡᠢ</unicode>
           <transcript>-- y = tegynei, terenei</transcript>
-          <definition> Gen of tere: his, her, its</definition>
+          <definition>Gen of tere: his, her, its</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠥᠨ ᠤ ᠠᠴᠢ ᠪᠡᠷ</unicode>
           <transcript>-- y aci ber</transcript>
-          <definition> Thank to him. her, or it.</definition>
+          <definition>Thank to him. her, or it.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠥᠨ ᠤ ᠡᠮᠦᠨ᠎ᠡ</unicode>
-          <transcript>-- y emyn-e </transcript>
+          <transcript>-- y emyn-e</transcript>
           <definition>Before this</definition>
         </example>
         <example>
           <unicode> ᠤ ᠺᠢ = ᠲᠠᠺᠥᠨᠡᠶᠢᠺᠢ = ᠲᠡᠷᠡᠨᠡᠶᠢᠺᠢ</unicode>
-          <transcript>-- y ki = tegyneiki, tereneiki </transcript>
+          <transcript>-- y ki = tegyneiki, tereneiki</transcript>
           <definition>His, her, or its</definition>
         </example>
       </examples>
@@ -77,33 +77,33 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠲᠠᠺᠥᠨ</unicode>
+      <unicode>ᠲᠡᠭᠦᠨ</unicode>
       <uighur>tegün</uighur>
       <definition>He. She. Third person singular masc. or fem. Nominative case.</definition>
       <page>949</page>
       <examples>
         <example>
-          <uighur>tegün-eče</uighur>
+          <unicode>ᠲᠡᠭᠦᠨ ᠡᠴᠡ</unicode>
           <definition>From him, it or her. Ablative case.</definition>
         </example>
         <example>
-          <uighur>tegün-i</uighur>
+          <unicode>ᠲᠡᠭᠦᠨ ᠢ</unicode>
           <definition>Him, her or it. Acc. case.</definition>
         </example>
         <example>
-          <uighur>tegün-ü</uighur>
+          <unicode>ᠲᠡᠭᠦᠨ ᠤ</unicode>
           <definition>His, her or its. Poss. case.</definition>
         </example>
         <example>
-          <uighur>tegün-ü ačibar</uighur>
+          <unicode>ᠲᠡᠭᠦᠨ ᠤ ᠠᠴᠢᠪᠠᠷ</unicode>
           <definition>Because of his kindness.</definition>
         </example>
         <example>
-          <uighur>tegün-lüge</uighur>
+          <unicode>ᠲᠡᠭᠦᠨ ᠯᠦᠭᠡ</unicode>
           <definition>With him,her or it. Second Instrumental case.</definition>
         </example>
         <example>
-          <uighur>tegün-dür</uighur>
+          <unicode>ᠲᠡᠭᠦᠨ ᠳ᠋‍‍ᠤ‍ᠷ</unicode>
           <definition>To him, her or it. First Dative case.</definition>
         </example>
       </examples>
@@ -119,35 +119,35 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠥᠨ</unicode>
       <cyrillic>ТҮҮН</cyrillic>
-      <definition>заах төлөөний үг “тэр”-ийн ганц тооны үндэс (основа указательного местоимения единственного числа “тэр”, употребляющаяся только с послелогами и в косвенных падежах); түүн тийш к нему, в его сторону; түүний ачаар благодаря ему, вследствие того; түүний бие он; түүний өмнө перед ним; түүний улмаас в результате того. </definition>
+      <definition>заах төлөөний үг “тэр”-ийн ганц тооны үндэс (основа указательного местоимения единственного числа “тэр”, употребляющаяся только с послелогами и в косвенных падежах); түүн тийш к нему, в его сторону; түүний ачаар благодаря ему, вследствие того; түүний бие он; түүний өмнө перед ним; түүний улмаас в результате того.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠥᠨ</unicode>
       <cyrillic>ТҮҮНИЙ</cyrillic>
-      <definition>түүн-ий харьяал., его; түүний адил похожий на него, одинаковый; түүний гадна кроме того, вследствие того; түүний дэргэд около него; түүний тулд для того, для него, поЇтому, потому; түүний хойно после того; вслед за ним; позадљ него; түүний хойноос вслед за ним, следом за тем; түүний хүү его сын; түүний хэлэх нь его речь, изложение, разговор; то, что он говорљт; түүний хэлсэн нь тот сказал следующее...; то, что он сказал...; түүний явах нь маш хурдан он ходит очень быстро. </definition>
+      <definition>түүн-ий харьяал., его; түүний адил похожий на него, одинаковый; түүний гадна кроме того, вследствие того; түүний дэргэд около него; түүний тулд для того, для него, поЇтому, потому; түүний хойно после того; вслед за ним; позадљ него; түүний хойноос вслед за ним, следом за тем; түүний хүү его сын; түүний хэлэх нь его речь, изложение, разговор; то, что он говорљт; түүний хэлсэн нь тот сказал следующее...; то, что он сказал...; түүний явах нь маш хурдан он ходит очень быстро.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠥᠨ</unicode>
       <cyrillic>ТҮҮНИЙХ</cyrillic>
-      <definition>гуравдугаар биеийн ганц тооны хамаадуулах төлөөний үг (притяжательное местоимение третьего лица единственного числа); его, её (о людях или предметах, находящихся в отдалении или отсутствующих ); энэ түүнийх Їто его (её). </definition>
+      <definition>гуравдугаар биеийн ганц тооны хамаадуулах төлөөний үг (притяжательное местоимение третьего лица единственного числа); его, её (о людях или предметах, находящихся в отдалении или отсутствующих ); энэ түүнийх Їто его (её).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠥᠨ</unicode>
       <cyrillic>ТҮҮНТЭЙ</cyrillic>
-      <definition>түүн-ий хамтрах., с ним; түүнтэй суух а) сидеть с ним; б) яриа. женљться на ней или выйти замуж за него; түүнтэй явах идтљ с ним. </definition>
+      <definition>түүн-ий хамтрах., с ним; түүнтэй суух а) сидеть с ним; б) яриа. женљться на ней или выйти замуж за него; түүнтэй явах идтљ с ним.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠥᠨ</unicode>
       <cyrillic>ТҮҮНЭЭС</cyrillic>
-      <definition>түүн-ий гарах., у него; из-за него; после него; түүнээс авав взял у него; түүнээс болж вследствие того; из-за него; түүнээс өндөр выше того, выше его, выше чем тот; түүнээс өөргүй больше нечего сказать; түүнээс удалгүй вскоре после того; түүнээс урьд перед тем; түүнээс үндэслэн основываясь на том; отсюда, вследствие того; түүнээс хойш после него, после того, затем; түүнээс хүчирхэг сильнее того; түүнээс эхлэн начиная с тех пор, с той поры, с того времени; оттуда. </definition>
+      <definition>түүн-ий гарах., у него; из-за него; после него; түүнээс авав взял у него; түүнээс болж вследствие того; из-за него; түүнээс өндөр выше того, выше его, выше чем тот; түүнээс өөргүй больше нечего сказать; түүнээс удалгүй вскоре после того; түүнээс урьд перед тем; түүнээс үндэслэн основываясь на том; отсюда, вследствие того; түүнээс хойш после него, после того, затем; түүнээс хүчирхэг сильнее того; түүнээс эхлэн начиная с тех пор, с той поры, с того времени; оттуда.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

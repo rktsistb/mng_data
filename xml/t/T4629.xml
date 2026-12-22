@@ -6,6 +6,9 @@
     <transcript2>degsidgel</transcript2>
     <cyrillic>тэгшитгэл</cyrillic>
   </head>
+  <related_to>
+    <ref>T4631</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -31,13 +34,14 @@
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
+      <unicode>ᠲᠡᠭᠰᠢᠳᠭᠡᠯ</unicode>
       <uighur>deksidkel</uighur>
       <definition>die Gleichstellung, Geradestellung</definition>
       <page>242</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <uighur>teksidgel</uighur>
+      <unicode>ᠲᠡᠭᠰᠢᠳᠭᠡᠯ</unicode>
       <definition>The act of making equal, even or straight.</definition>
       <page>955</page>
     </entry_item>
@@ -68,4 +72,4 @@
       <page>573</page>
     </entry_item>
   </entries>
-<related_to><ref>T4631</ref></related_to></entry>
+</entry>

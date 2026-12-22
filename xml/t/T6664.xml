@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6664">
   <head>
     <unicode>ᠳᠣᠲᠣᠭᠣᠷ</unicode>
@@ -19,17 +19,17 @@
         <example>
           <unicode>ᠳᠣᠲᠣᠭᠣᠷ ᠪᠣᠯᠬᠤ</unicode>
           <transcript>-- bolxu</transcript>
-          <definition> To become like a member of somebody's family, become intimate.</definition>
+          <definition>To become like a member of somebody's family, become intimate.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠲᠣᠭᠣᠷ ᠡᠴᠡ</unicode>
           <transcript>-- ece</transcript>
-          <definition> From inside, from within.</definition>
+          <definition>From inside, from within.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠲᠣᠭᠣᠷ ᠬᠤᠪᠴᠠᠰᠤ</unicode>
           <transcript>-- xubcasu</transcript>
-          <definition> Under-garment, underwear.</definition>
+          <definition>Under-garment, underwear.</definition>
         </example>
       </examples>
     </entry_item>
@@ -54,7 +54,7 @@
       <page>1132</page>
       <examples>
         <example>
-          <uighur>doduγur-iyar</uighur>
+          <unicode>ᠳᠣᠳᠤᠭᠤᠷ ᠢᠶᠠᠷ</unicode>
           <definition>adv. Secretly</definition>
         </example>
       </examples>
@@ -70,13 +70,13 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠣᠲᠣᠭᠣᠷ</unicode>
       <cyrillic>ДОТУУР</cyrillic>
-      <definition>1. 1) нижний; дотуур өмд подштанники; кальсоны; дотуур хувцас нижнее бельё; дотуур цамц нижняя рубашка; тельник; 2) внутренний; дотуур тамир шилж. змеиная мудрость; коварство; дотуур тамиртай шилж. эгоистический, себялюбивый; себе на уме; 2. внутри чего-л.; в, под; арьсан дотуур яриа. под кожей; гэр дотуур в юрте; усан дотуур яриа. под водою, по воде; хальсан дотуур под корой, кожицей, шелухой; хүрээний дотуур гадуур как вне, так и внутри куреня (города); † дотуур байр интернат; дотуур байртай сургууль школа-интернат; пансион; оюутны дотуур байр студенческое общежитие; дотуур дэгээ б.т. подставлять ногу в виде крюка, крюк (приём национальной борьбы). </definition>
+      <definition>1. 1) нижний; дотуур өмд подштанники; кальсоны; дотуур хувцас нижнее бельё; дотуур цамц нижняя рубашка; тельник; 2) внутренний; дотуур тамир шилж. змеиная мудрость; коварство; дотуур тамиртай шилж. эгоистический, себялюбивый; себе на уме; 2. внутри чего-л.; в, под; арьсан дотуур яриа. под кожей; гэр дотуур в юрте; усан дотуур яриа. под водою, по воде; хальсан дотуур под корой, кожицей, шелухой; хүрээний дотуур гадуур как вне, так и внутри куреня (города); † дотуур байр интернат; дотуур байртай сургууль школа-интернат; пансион; оюутны дотуур байр студенческое общежитие; дотуур дэгээ б.т. подставлять ногу в виде крюка, крюк (приём национальной борьбы).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>дотуур</cyrillic>
-      <definition>1. innen, innere; Unter-; ~ цамц[ан] Unterhemd n; ~ байр[ан] Internat n
+      <definition>1. innen, innere; Unter-; ~ цамц[ан] Unterhemd n; ~ байр[ан] Internat n&#13;
 2.: ~ тамиртай egoistisch</definition>
       <page>97</page>
     </entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T4854">
   <head>
     <unicode>ᠲᠠᠷᠢᠺᠥᠯᠠᠺᠴᠢ</unicode>
@@ -19,32 +19,32 @@
         <example>
           <unicode>ᠲᠠᠷᠢᠺᠥᠯᠠᠺᠴᠢ ᠴᠡᠴᠡᠭ</unicode>
           <transcript>-- ceceg</transcript>
-          <definition> Plum-flower (Ch. mei ).</definition>
+          <definition>Plum-flower (Ch. mei ).</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠷᠢᠺᠥᠯᠠᠺᠴᠢᠳ = ᠲᠠᠷᠢᠺᠥᠯᠠᠺᠴᠢ ᠨᠠᠷ</unicode>
           <transcript>--d -= -- nar</transcript>
-          <definition> The leaders, heads, the board of directors.</definition>
+          <definition>The leaders, heads, the board of directors.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠷᠢᠺᠥᠯᠠᠺᠴᠢ ᠭᠡᠰᠢᠭᠦᠨ</unicode>
           <transcript>-- gesigyn</transcript>
-          <definition> Member of the presidium.</definition>
+          <definition>Member of the presidium.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠷᠢᠺᠥᠯᠠᠺᠴᠢ ᠰᠠᠶᠢᠳ = ᠲᠡᠷᠢᠭᠦᠨ ᠰᠠᠶᠢᠳ</unicode>
           <transcript>-- said = terigyn said</transcript>
-          <definition> Prime minister.</definition>
+          <definition>Prime minister.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠷᠢᠺᠥᠯᠠᠺᠴᠢ ᠎ᠶᠢᠨ ᠭᠠᠵᠠᠷ</unicode>
           <transcript>-- yn γazar</transcript>
-          <definition> Board of regents or directors; directorate, executive board.</definition>
+          <definition>Board of regents or directors; directorate, executive board.</definition>
         </example>
         <example>
           <unicode>ᠭᠡᠷ ᠤᠨ ᠲᠠᠷᠢᠺᠥᠯᠠᠺᠴᠢ</unicode>
-          <transcript>ger yn -- </transcript>
-          <definition> Head of a household.</definition>
+          <transcript>ger yn --</transcript>
+          <definition>Head of a household.</definition>
         </example>
       </examples>
     </entry_item>
@@ -62,7 +62,7 @@
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
-      <unicode>ᠲᠠᠷᠢᠺᠥᠯᠠᠺᠴᠢ</unicode>
+      <unicode>ᠲᠡᠷᠢᠭᠦᠯᠡᠭᠴᠢ</unicode>
       <uighur>derigülekči</uighur>
       <definition>der Anführer</definition>
       <page>244</page>
@@ -75,7 +75,7 @@
       <page>964</page>
       <examples>
         <example>
-          <uighur>terigülekči čečeg</uighur>
+          <unicode>ᠲᠡᠷᠢᠭᠦᠯᠡᠭᠴᠢ ᠴᠡᠴᠡᠭ</unicode>
           <definition>n. Plum blossoms.</definition>
         </example>
       </examples>
@@ -91,20 +91,20 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠷᠢᠺᠥᠯᠠᠺᠴᠢ</unicode>
       <cyrillic>ТЭРГҮҮЛЭГЧ</cyrillic>
-      <definition>1. 1) глава; предводљтель; гэрийн тэргүүлэгч / өрхийн тэргүүлэгч глава семьљ, домохозяин; отгийн тэргүүлэгч предводљтель племени, племенной вождь; 2) член презљдиума; председатель, лљдер, руководљтель; аймгийн тэргүүлэгч председатель аймачного управления; Улсын Их Хурлын тэргүүлэгч член презљдиума Велљкого Хурала; удирдах тэргүүлэгч руководљтель; хөдөлмөрчин ангийн тэргүүлэгч лљдер рабочего класса; тэргүүлэгч гишүүн член презљдиума; 2. возглавляющий; ведущий; тэргүүлэгч тушаал ведущая должность, командный пост; тэргүүлэгч хонь вожатая (овца в стаде); † тэргүүлэгч цэцэг ург. роза; слљва японская; абрикос муме, абрикос японский. </definition>
+      <definition>1. 1) глава; предводљтель; гэрийн тэргүүлэгч / өрхийн тэргүүлэгч глава семьљ, домохозяин; отгийн тэргүүлэгч предводљтель племени, племенной вождь; 2) член презљдиума; председатель, лљдер, руководљтель; аймгийн тэргүүлэгч председатель аймачного управления; Улсын Их Хурлын тэргүүлэгч член презљдиума Велљкого Хурала; удирдах тэргүүлэгч руководљтель; хөдөлмөрчин ангийн тэргүүлэгч лљдер рабочего класса; тэргүүлэгч гишүүн член презљдиума; 2. возглавляющий; ведущий; тэргүүлэгч тушаал ведущая должность, командный пост; тэргүүлэгч хонь вожатая (овца в стаде); † тэргүүлэгч цэцэг ург. роза; слљва японская; абрикос муме, абрикос японский.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠷᠢᠺᠥᠯᠠᠺᠴᠢ</unicode>
       <cyrillic>ТЭРГҮҮЛЭГЧИД</cyrillic>
-      <definition>презљдиум; Их Хурлын тэргүүлэгчид презљдиум Велљкого Хурала; тэргүүлэгчид сонгох избирать презљдиум. </definition>
+      <definition>презљдиум; Их Хурлын тэргүүлэгчид презљдиум Велљкого Хурала; тэргүүлэгчид сонгох избирать презљдиум.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тэргүүлэгч</cyrillic>
-      <definition>1. Oberhaupt n; ~ гишуун Präsidiumsmitglied n; өрхийн ~ Familienoberhaupt m; сурэг ~ Leittier n
+      <definition>1. Oberhaupt n; ~ гишуун Präsidiumsmitglied n; өрхийн ~ Familienoberhaupt m; сурэг ~ Leittier n&#13;
 2. führend</definition>
       <page>250</page>
     </entry_item>

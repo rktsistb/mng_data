@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T3869">
   <head>
     <unicode>ᠳᠠᠯᠠᠺᠠᠢ</unicode>
@@ -19,42 +19,42 @@
         <example>
           <unicode>ᠳᠠᠯᠠᠺᠠᠢ ᠳᠠᠺᠢᠨ</unicode>
           <transcript>-- dakin</transcript>
-          <definition> Universal, world (in cpds..).</definition>
+          <definition>Universal, world (in cpds..).</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠯᠠᠺᠠᠢ ᠎ᠶᠢᠨ</unicode>
           <transcript>-- jin</transcript>
-          <definition> World, universal, global.</definition>
+          <definition>World, universal, global.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠯᠠᠺᠠᠢ ᠎ᠶᠢᠨ ᠪᠠᠶᠠᠯᠢᠭ</unicode>
           <transcript>-- jin bajalig</transcript>
-          <definition> Natural resources.</definition>
+          <definition>Natural resources.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠯᠠᠺᠠᠢ ᠎ᠶᠢᠨ ᠪᠥᠮᠪᠦᠷᠴᠡᠭ</unicode>
           <transcript>-- jin bømbyrceg</transcript>
-          <definition> Terrestrial globe.</definition>
+          <definition>Terrestrial globe.</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠯᠠᠺᠠᠢ ᠎ᠶᠢᠨ ᠡᠵᠡᠨ</unicode>
           <transcript>-- jin ezen</transcript>
-          <definition> Lor-dof the earth, deity of the earth.</definition>
+          <definition>Lor-dof the earth, deity of the earth.</definition>
         </example>
         <example>
           <unicode>ᠠᠯᠲᠠᠨ ᠳᠠᠯᠠᠺᠠᠢ</unicode>
-          <transcript>altan -- </transcript>
-          <definition> The </definition>
+          <transcript>altan --</transcript>
+          <definition>The</definition>
         </example>
         <example>
           <unicode>ᠪᠦᠺᠦ ᠳᠠᠯᠠᠺᠠᠢ ᠎ᠶᠢᠨ</unicode>
           <transcript>byky -- jin</transcript>
-          <definition> Of the whole world, universal.</definition>
+          <definition>Of the whole world, universal.</definition>
         </example>
         <example>
           <unicode>ᠭᠠᠵᠠᠷ ᠳᠠᠯᠠᠺᠠᠢ</unicode>
-          <transcript>γazar -- </transcript>
-          <definition> The earth.</definition>
+          <transcript>γazar --</transcript>
+          <definition>The earth.</definition>
         </example>
       </examples>
     </entry_item>
@@ -97,7 +97,7 @@
       <page>1103</page>
       <examples>
         <example>
-          <uighur>delekei dekin</uighur>
+          <unicode>ᠳᠡᠯᠡᠺᠡᠢ ᠳᠡᠺᠢᠨ</unicode>
           <definition>The world. On the earth. Those who live on earth.</definition>
         </example>
       </examples>
@@ -113,14 +113,14 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠯᠠᠺᠠᠢ</unicode>
       <cyrillic>ДЭЛХИЙ</cyrillic>
-      <definition>мир, земля, свет; вселенная; алтан дэлхий земля-матушка (үгчил. золотая земля), мир, белый свет; бүх дэлхий весь мир; бүх дэлхийн мировой, всемирный, всего мира; газар дэлхий хорш. земля, мир; хөрст дэлхий земля (үгчил. користая земля, корою покрытая земля); дэлхий дахин весь мир; находящийся на земле, на земном шаре; дэлхий дахины всех стран, всего мира, всемирный; дэлхий дээр в мире, во всём мире, на земле, на свете, на земном шаре; дэлхий ертөнц хорш. мир, вселенная; дэлхий тойрон жуулчлах путешествовать вокруг света. </definition>
+      <definition>мир, земля, свет; вселенная; алтан дэлхий земля-матушка (үгчил. золотая земля), мир, белый свет; бүх дэлхий весь мир; бүх дэлхийн мировой, всемирный, всего мира; газар дэлхий хорш. земля, мир; хөрст дэлхий земля (үгчил. користая земля, корою покрытая земля); дэлхий дахин весь мир; находящийся на земле, на земном шаре; дэлхий дахины всех стран, всего мира, всемирный; дэлхий дээр в мире, во всём мире, на земле, на свете, на земном шаре; дэлхий ертөнц хорш. мир, вселенная; дэлхий тойрон жуулчлах путешествовать вокруг света.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠯᠠᠺᠠᠢ</unicode>
       <cyrillic>ДЭЛХИЙН</cyrillic>
-      <definition>дэлхий-н харьяал., мировой, всемирный; земной; дэлхийн байдал а) состояние мира; б) география; дэлхийн бөмбөрцөг а) земной шар; б) глобус; дэлхийн бүслүүр экватор; дэлхийн гарал үүсэл происхождение земли; дэлхийн зах зээл мировой рынок; дэлхийн соронзон земной магнетизм; дэлхийн туйл полюс; дэлхийн хүйс пуп земли; дэлхийн царцдас земная кора. </definition>
+      <definition>дэлхий-н харьяал., мировой, всемирный; земной; дэлхийн байдал а) состояние мира; б) география; дэлхийн бөмбөрцөг а) земной шар; б) глобус; дэлхийн бүслүүр экватор; дэлхийн гарал үүсэл происхождение земли; дэлхийн зах зээл мировой рынок; дэлхийн соронзон земной магнетизм; дэлхийн туйл полюс; дэлхийн хүйс пуп земли; дэлхийн царцдас земная кора.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

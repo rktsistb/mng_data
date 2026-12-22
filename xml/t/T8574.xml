@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8574">
   <head>
     <unicode>ᠲᠥᠰᠥᠷ</unicode>
@@ -19,22 +19,22 @@
         <example>
           <unicode>ᠲᠥᠰᠥᠷ ᠳᠠᠭᠤᠷᠢᠰᠬᠤᠢ</unicode>
           <transcript>-- dayurisxui</transcript>
-          <definition> The distance at which a shout may be heard.</definition>
+          <definition>The distance at which a shout may be heard.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠰᠥᠷ ᠳᠥᠺᠦᠮ</unicode>
           <transcript>-- døkym</transcript>
-          <definition> Short‘cut, direct road; easy or simple way.</definition>
+          <definition>Short‘cut, direct road; easy or simple way.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠰᠥᠷ ᠵᠠᠮ</unicode>
           <transcript>-- zam</transcript>
-          <definition> Short cut.</definition>
+          <definition>Short cut.</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠮᠤᠨ ᠲᠥᠰᠥᠷ ᠢᠶᠡᠷ ᠶᠠᠪᠤᠬᠤ</unicode>
           <transcript>zamun -- ijer jabuxu</transcript>
-          <definition> To take a short cut.</definition>
+          <definition>To take a short cut.</definition>
         </example>
       </examples>
     </entry_item>
@@ -69,11 +69,11 @@
       <page>1047</page>
       <examples>
         <example>
-          <uighur>tüsür daγurisqui</uighur>
+          <unicode>ᠲᠦᠰᠦᠷ ᠳᠠᠭᠤᠷᠢᠰᠬᠤᠢ</unicode>
           <definition>The distance within which a voice can be heard.</definition>
         </example>
         <example>
-          <uighur>tüsür düküm</uighur>
+          <unicode>ᠲᠦᠰᠦᠷ ᠳᠦᠺᠦᠮ</unicode>
           <definition>In a straight line. In a straight way.</definition>
         </example>
       </examples>
@@ -89,14 +89,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠰᠥᠷ</unicode>
       <cyrillic>ТӨСӨР</cyrillic>
-      <definition>1. 1) төсөг-ийг үз., ближайший, кратчайший, напрямљк (о расстоянии); ойр төсөр хорш. блљзкий, ближайший; вблизљ; төсөр дөхөм хорш. ближайший, удобный (по расстоянию); 2) дешёвый; хямд төсөр хорш. дешевле; 2. 1) недалеко, блљзко; 2) дёшево. </definition>
+      <definition>1. 1) төсөг-ийг үз., ближайший, кратчайший, напрямљк (о расстоянии); ойр төсөр хорш. блљзкий, ближайший; вблизљ; төсөр дөхөм хорш. ближайший, удобный (по расстоянию); 2) дешёвый; хямд төсөр хорш. дешевле; 2. 1) недалеко, блљзко; 2) дёшево.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠰᠥᠷ</unicode>
       <cyrillic>ТӨСӨРГҮЙ</cyrillic>
-      <definition>1) далеко, далёко, не блљзко; 2) давно. </definition>
+      <definition>1) далеко, далёко, не блљзко; 2) давно.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

@@ -1,6 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8262">
   <head>
+    <unicode>ᠲᠦᠩᠰᠢᠭᠦᠷ</unicode>
     <transcript>tüngsigür</transcript>
     <transcript2>döngsigör</transcript2>
     <cyrillic>түншүүр</cyrillic>
@@ -14,6 +15,7 @@
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
+      <unicode>ᠲᠦᠩᠰᠢᠭᠦᠷ</unicode>
       <uighur>döngsiγur</uighur>
       <definition>0ne thousand million. Sometimss used for one hundred million.</definition>
       <page>1137</page>
@@ -28,7 +30,7 @@
     <entry_item>
       <dico>lamrd</dico>
       <cyrillic>ТҮНШҮҮР</cyrillic>
-      <definition>1) колотушка для сбивания кедровых шљшек; 2) таран, стенобљтное орудие. </definition>
+      <definition>1) колотушка для сбивания кедровых шљшек; 2) таран, стенобљтное орудие.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

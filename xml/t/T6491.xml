@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6491">
   <head>
     <unicode>ᠲᠣᠰᠣ</unicode>
@@ -174,19 +174,19 @@
       <page>1015</page>
       <examples>
         <example>
-          <uighur>tusun abqu</uighur>
+          <unicode>ᠲᠤᠰᠤᠨ ᠠᠪᠬᠤ</unicode>
           <definition>To catch something that is in motion.</definition>
         </example>
         <example>
-          <uighur>tusun qarγai</uighur>
+          <unicode>ᠲᠤᠰᠤᠨ ᠬᠠᠷᠭᠠᠢ</unicode>
           <definition>n. Pine</definition>
         </example>
         <example>
-          <uighur>tusun čaerčaqu</uighur>
+          <unicode>ᠲᠤᠰᠤᠨ ᠴᠠᠷᠴᠠᠬᠤ</unicode>
           <definition>The congealing of butter or melted grease</definition>
         </example>
         <example>
-          <uighur>tusu siγaqu</uighur>
+          <unicode>ᠲᠤᠰᠤ ᠰᠢᠭᠠᠬᠤ</unicode>
           <definition>v.t. To press oil.</definition>
         </example>
       </examples>

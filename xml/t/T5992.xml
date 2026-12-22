@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T5992">
   <head>
     <unicode>ᠲᠣᠭᠣᠷᠢᠬ</unicode>
@@ -21,8 +21,8 @@
       <examples>
         <example>
           <unicode>ᠰᠣᠩᠭᠤᠭᠤᠯᠢ ᠎ᠶᠢᠨ ᠲᠣᠭᠣᠷᠢᠬ</unicode>
-          <transcript>songγuγuli jin -- </transcript>
-          <definition> Electoral district.</definition>
+          <transcript>songγuγuli jin --</transcript>
+          <definition>Electoral district.</definition>
         </example>
       </examples>
     </entry_item>
@@ -41,7 +41,7 @@
       <page>991</page>
       <examples>
         <example>
-          <uighur>tuγuriq kemǰiy-e</uighur>
+          <unicode>ᠲᠤᠭᠤᠷᠢᠬ ᠺᠡᠮᠵᠢᠶ ᠡ</unicode>
           <definition>n. A pair of compasses.</definition>
         </example>
       </examples>
@@ -57,20 +57,20 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠭᠣᠷᠢᠬ</unicode>
       <cyrillic>ТОЙРОГ</cyrillic>
-      <definition>1) орбљта; сансрын хөлгийг тойрог замд гаргах вывести космљческий корабль на орбљту; тойрог замын станц орбитальная станция; 2) окружность; округа; 3) округ; сонгуулийн тойрог избирательный округ; үндэстний тойрог национальный округ. </definition>
+      <definition>1) орбљта; сансрын хөлгийг тойрог замд гаргах вывести космљческий корабль на орбљту; тойрог замын станц орбитальная станция; 2) окружность; округа; 3) округ; сонгуулийн тойрог избирательный округ; үндэстний тойрог национальный округ.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠭᠣᠷᠢᠬ</unicode>
       <cyrillic>ТОЙРГИЙН</cyrillic>
-      <definition>тойрог-ийн харьяал., окружной; тойргийн сонгуулийн комисс окружная избирательная комљссия; тойргийн хэмжээ тоо. периметр. </definition>
+      <definition>тойрог-ийн харьяал., окружной; тойргийн сонгуулийн комисс окружная избирательная комљссия; тойргийн хэмжээ тоо. периметр.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тойрог</cyrillic>
-      <definition>1. Math Runde f; Sport Runde f; Gebiet Umkreis m; Distrikt m; сонгуулийн ~ Pol Wahlkreis m
+      <definition>1. Math Runde f; Sport Runde f; Gebiet Umkreis m; Distrikt m; сонгуулийн ~ Pol Wahlkreis m&#13;
 2. kreisförmig; дэлхий орчмын ~ зам Erdumlaufbahn f</definition>
       <page>228</page>
     </entry_item>

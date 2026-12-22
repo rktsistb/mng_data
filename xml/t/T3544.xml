@@ -4,11 +4,13 @@
     <unicode>ᠲᠠᠪᠰᠢᠺᠥᠯᠺᠥ</unicode>
     <transcript>tebsigülkü</transcript>
     <transcript2>debsigölgö</transcript2>
-  </head><related_to>
-    <ref>T3542</ref>
-  </related_to><see_also>
+  </head>
+  <see_also>
     <ref>T3545</ref>
   </see_also>
+  <related_to>
+    <ref>T3542</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Schmidt</dico>
@@ -23,19 +25,6 @@
       <uighur>tebsigülkü</uighur>
       <definition>To cause or permit to kill or murder.</definition>
       <page>947</page>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠲᠠᠪᠰᠢᠺᠥᠯᠺᠥ</unicode>
-      <uighur>debsigülkü</uighur>
-      <definition>v.t. To raise, to exalt, to help someone to high office</definition>
-      <page>1092</page>
-      <examples>
-        <example>
-          <uighur>debsigülkü bičik</uighur>
-          <definition>n. Despatches between equals.</definition>
-        </example>
-      </examples>
     </entry_item>
   </entries>
 </entry>

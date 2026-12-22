@@ -9,17 +9,17 @@
   <entries>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠲᠠᠺᠠᠷᠺᠠᠢ</unicode>
+      <unicode>ᠲᠡᠭᠡᠷᠺᠡᠢ</unicode>
       <uighur>dekerkei</uighur>
       <definition>That which (or who) is the top. The one that is highest.</definition>
       <page>1095</page>
       <examples>
         <example>
-          <uighur>dekerkei oroul</uighur>
+          <unicode>ᠲᠡᠭᠡᠷᠺᠡᠢ ᠣᠷᠣᠤᠯ</unicode>
           <definition>The upper lip.</definition>
         </example>
         <example>
-          <uighur>dekerkei sidün</uighur>
+          <unicode>ᠲᠡᠭᠡᠷᠺᠡᠢ ᠰᠢᠳᠦᠨ</unicode>
           <definition>The teeth in the upper jaw</definition>
         </example>
       </examples>
@@ -35,7 +35,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠠᠷᠺᠠᠢ</unicode>
       <cyrillic>ТЭЭРХИЙ</cyrillic>
-      <definition>половой орган. </definition>
+      <definition>половой орган.</definition>
       <page>0</page>
     </entry_item>
   </entries>

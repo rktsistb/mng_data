@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T5956">
   <head>
     <unicode>ᠲᠣᠭᠣᠷ</unicode>
@@ -55,15 +55,15 @@
       <page>990</page>
       <examples>
         <example>
-          <uighur>tuγur kölmi</uighur>
+          <unicode>ᠲᠤᠭᠤᠷ ᠺᠥᠯᠮᠢ</unicode>
           <definition>n. A fishing-net. Fowler's net.</definition>
         </example>
         <example>
-          <uighur>tuγur talbiqu</uighur>
+          <unicode>ᠲᠤᠭᠤᠷ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <definition>To lay a net or a snare.</definition>
         </example>
         <example>
-          <uighur>tuγur-iyar birgükü</uighur>
+          <unicode>ᠲᠤᠭᠤᠷ ᠢᠶᠠᠷ ᠪᠢᠷᠭᠦᠺᠦ</unicode>
           <definition>To cover with net- or lattice-work.</definition>
         </example>
       </examples>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6704">
   <head>
     <unicode>ᠳᠣᠳᠣᠮ</unicode>
@@ -30,46 +30,46 @@
         <example>
           <unicode>ᠡᠳᠦᠷ ᠳᠣᠳᠣᠮ</unicode>
           <transcript>edyr --</transcript>
-          <definition> Each day.</definition>
+          <definition>Each day.</definition>
         </example>
         <example>
           <unicode>ᠡᠳᠦᠷ ᠢᠷᠡᠺᠦ ᠳᠣᠳᠣᠮ</unicode>
-          <transcript>edyr ireky -- </transcript>
-          <definition> From day to day.</definition>
+          <transcript>edyr ireky --</transcript>
+          <definition>From day to day.</definition>
         </example>
         <example>
           <unicode>ᠡᠳᠦᠷ ᠳᠣᠳᠣᠮ ᠤᠨ</unicode>
           <transcript>edyr -- un</transcript>
-          <definition> Daily.</definition>
+          <definition>Daily.</definition>
         </example>
         <example>
           <unicode>ᠢᠳᠡᠺᠦ ᠳᠣᠳᠣᠮ ᠥᠯᠦᠰᠺᠦ</unicode>
           <transcript>ideky -- ølysky</transcript>
-          <definition> The more you eat, the hungrier you are.</definition>
+          <definition>The more you eat, the hungrier you are.</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠮᠦᠨ ᠳᠣᠳᠣᠮ</unicode>
-          <transcript>kymyn -- </transcript>
-          <definition> Each person, each one</definition>
+          <transcript>kymyn --</transcript>
+          <definition>Each person, each one</definition>
         </example>
         <example>
           <unicode>ᠣᠶᠢᠷᠠᠲᠤᠬᠤ ᠳᠣᠳᠣᠮ</unicode>
-          <transcript>oiratuxu -- </transcript>
-          <definition> The closer one comes. . .</definition>
+          <transcript>oiratuxu --</transcript>
+          <definition>The closer one comes. . .</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠷ᠎ᠠ ᠳᠣᠳᠣᠮ</unicode>
-          <transcript>sar-a -- </transcript>
+          <transcript>sar-a --</transcript>
           <definition>Ever month, monthly</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠪᠤᠨ ᠬᠣᠨᠤᠬ ᠳᠣᠳᠣᠮ</unicode>
-          <transcript>tabun xonuγ – </transcript>
+          <transcript>tabun xonuγ –</transcript>
           <definition>every five days</definition>
         </example>
         <example>
           <unicode>ᠵᠢᠯ ᠡᠴᠡ ᠵᠢᠯ ᠢᠷᠡᠺᠦ ᠳᠣᠳᠣᠮ ᠦᠭᠡᠶᠢᠷᠡᠺᠦ</unicode>
-          <transcript>zil ece zil ireky – ygeireky </transcript>
+          <transcript>zil ece zil ireky – ygeireky</transcript>
           <definition>To become poorer from year to year</definition>
         </example>
       </examples>
@@ -89,7 +89,7 @@
       <page>1009</page>
       <examples>
         <example>
-          <uighur>edür tudum</uighur>
+          <unicode>ᠡᠳᠦᠷ ᠲᠤᠳᠤᠮ</unicode>
           <definition>Every day</definition>
         </example>
       </examples>
@@ -105,7 +105,7 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠣᠳᠣᠮ</unicode>
       <cyrillic>ТУТАМ</cyrillic>
-      <definition>дагавар. еже-, каждый; өдөр тутам ежедневно, повседневно, каждый день; хүн тутам каждый человек; шинэ тутам вновь испечённый, каждый новенький (о ком-л.). </definition>
+      <definition>дагавар. еже-, каждый; өдөр тутам ежедневно, повседневно, каждый день; хүн тутам каждый человек; шинэ тутам вновь испечённый, каждый новенький (о ком-л.).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

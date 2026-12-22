@@ -5,7 +5,8 @@
     <transcript>teǰigebür</transcript>
     <transcript2>decigebör</transcript2>
     <cyrillic>тэжээвэр</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>T4200</ref>
   </see_also>
   <entries>
@@ -30,7 +31,7 @@
       <page>969</page>
       <examples>
         <example>
-          <uighur>teǰikebür nuγusu</uighur>
+          <unicode>ᠲᠡᠵᠢᠭᠡᠪᠦᠷ ᠨᠤᠭᠤᠰᠤ</unicode>
           <definition>n. A tame duck.</definition>
         </example>
       </examples>

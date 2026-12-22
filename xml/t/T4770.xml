@@ -6,6 +6,12 @@
     <transcript2>deyimö</transcript2>
     <cyrillic>тийм</cyrillic>
   </head>
+  <derivatives>
+    <ref>T4771</ref>
+    <ref>T4772</ref>
+    <ref>T4773</ref>
+    <ref>T4774</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,47 +25,47 @@
         <example>
           <unicode>ᠲᠠᠶᠢᠮᠥ ᠪᠠᠶᠢᠪᠠ</unicode>
           <transcript>-- baiba</transcript>
-          <definition> So it was.</definition>
+          <definition>So it was.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠶᠢᠮᠥ ᠪᠣᠯᠪᠠᠴᠤ</unicode>
           <transcript>-- bolbacu</transcript>
-          <definition> Even if it is so; nevertheless. however.</definition>
+          <definition>Even if it is so; nevertheless. however.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠶᠢᠮᠥ ᠪᠣᠯᠪᠠᠰᠤ</unicode>
           <transcript>-- bolbasu</transcript>
-          <definition> If so; in such case.</definition>
+          <definition>If so; in such case.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠶᠢᠮᠥ ᠪᠣᠯᠲᠤᠭᠠᠢ</unicode>
           <transcript>-- boltuγai</transcript>
-          <definition> Let it be so.</definition>
+          <definition>Let it be so.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠶᠢᠮᠥ ᠪᠣᠯᠬᠤ</unicode>
           <transcript>-- bolxu</transcript>
-          <definition> To be[come] sucha one, so, or like that.</definition>
+          <definition>To be[come] sucha one, so, or like that.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠶᠢᠮᠥ ᠪᠤᠢᠶ᠎ᠠ</unicode>
           <transcript>-- bui z-a</transcript>
-          <definition> May be so.</definition>
+          <definition>May be so.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠶᠢᠮᠥ ᠎ᠶᠢᠨ ᠲᠤᠯᠠ</unicode>
           <transcript>-- jin tula</transcript>
-          <definition> For this reason, therefore.</definition>
+          <definition>For this reason, therefore.</definition>
         </example>
         <example>
           <unicode>ᠡᠶᠢᠮᠦ ᠲᠠᠶᠢᠮᠥ</unicode>
           <transcript>eimy --</transcript>
-          <definition> Such and such.</definition>
+          <definition>Such and such.</definition>
         </example>
         <example>
           <unicode>ᠡᠶᠢᠮᠦ ᠲᠠᠶᠢᠮᠥ ᠪᠣᠯᠪᠠᠰᠤ</unicode>
           <transcript>eimy -- bolbasu</transcript>
-          <definition> If something should happen.</definition>
+          <definition>If something should happen.</definition>
         </example>
       </examples>
     </entry_item>
@@ -110,11 +116,11 @@
       <page>939</page>
       <examples>
         <example>
-          <uighur>teyimü-yin tula</uighur>
+          <unicode>ᠲᠡᠶᠢᠮᠦ ᠎ᠶᠢᠨ ᠲᠤᠯᠠ</unicode>
           <definition>On this account. In consequence of. Inferring from this.</definition>
         </example>
         <example>
-          <uighur>teyimü-yin tulada</uighur>
+          <unicode>ᠲᠡᠶᠢᠮᠦ ᠎ᠶᠢᠨ ᠲᠤᠯᠠᠳᠠ</unicode>
           <definition>Because of. Therefore.</definition>
         </example>
       </examples>
@@ -130,28 +136,28 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠶᠢᠮᠥ</unicode>
       <cyrillic>ТИЙМ</cyrillic>
-      <definition>1. такой, подобный; тийм аваас / тийм болбоос если так, в таком случае; тогда; тийм бол в таком случае; если так, то...; тийм ийм / ийм тийм такой-сякой, разный, всякий; ийм тийм саналгүйгээр без всякой задней мысли; без кривотолков; без сомнений; не помышляя ни о чём; тийм ийм хэмээх говорљть обо всем; беседовать о том и о сём; препираться; тийм ийм хэмээн хэлж говоря обо всём; говоря о том, о сём; всячески заговаривая; болтая всё, что вздумается, отделываясь пустыми словами; тийм их такой, столь большой; тийм сайхан такой красљвый, прекрасный; тийм тул потому, следовательно; тэр чинь тийм л хүн дээ он ведь такой человек; тийм хэмээн өгүүлж үл болно нельзя сказать, что таково...; трудно сказать, что љменно так; так нельзя сказать; 2. так, да; столь; хэдий тийм авч как бы то ни было; хэдийгээр тийм атугай ч хотя и так, но...; тийм ахул а итак; тийм авч хотя и так, но...; как бы то ни было, но...; тем не менее; всё же; но всё-таки; тийм байв так было; тийм боловч тем не менее, однако; тийм болтугай да будет так, такљм; тийм буйзаа может быть и так; наверное так; вероятно так; тийм бус не так; эрхбиш тийм бус љменно не так; определённо не так; тийм бус хэмээвээс коли не так, если не так; в протљвном случае; тийм нь ч тийм л дээ так-то оно так, но...; тийм, тийм так, так! такље-то; тийм, тийм, чи зөв ярьж байна так, так, ты правильно говорљшь; учир тийм дээрээс по той причљне, поЇтому. </definition>
+      <definition>1. такой, подобный; тийм аваас / тийм болбоос если так, в таком случае; тогда; тийм бол в таком случае; если так, то...; тийм ийм / ийм тийм такой-сякой, разный, всякий; ийм тийм саналгүйгээр без всякой задней мысли; без кривотолков; без сомнений; не помышляя ни о чём; тийм ийм хэмээх говорљть обо всем; беседовать о том и о сём; препираться; тийм ийм хэмээн хэлж говоря обо всём; говоря о том, о сём; всячески заговаривая; болтая всё, что вздумается, отделываясь пустыми словами; тийм их такой, столь большой; тийм сайхан такой красљвый, прекрасный; тийм тул потому, следовательно; тэр чинь тийм л хүн дээ он ведь такой человек; тийм хэмээн өгүүлж үл болно нельзя сказать, что таково...; трудно сказать, что љменно так; так нельзя сказать; 2. так, да; столь; хэдий тийм авч как бы то ни было; хэдийгээр тийм атугай ч хотя и так, но...; тийм ахул а итак; тийм авч хотя и так, но...; как бы то ни было, но...; тем не менее; всё же; но всё-таки; тийм байв так было; тийм боловч тем не менее, однако; тийм болтугай да будет так, такљм; тийм буйзаа может быть и так; наверное так; вероятно так; тийм бус не так; эрхбиш тийм бус љменно не так; определённо не так; тийм бус хэмээвээс коли не так, если не так; в протљвном случае; тийм нь ч тийм л дээ так-то оно так, но...; тийм, тийм так, так! такље-то; тийм, тийм, чи зөв ярьж байна так, так, ты правильно говорљшь; учир тийм дээрээс по той причљне, поЇтому.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠶᠢᠮᠥ</unicode>
       <cyrillic>ТИЙМД</cyrillic>
-      <definition>тийм-ийн ө.о., поЇтому; да, љменно так; да, таковы дела; да таково положение; такой же, љменно такой. </definition>
+      <definition>тийм-ийн ө.о., поЇтому; да, љменно так; да, таковы дела; да таково положение; такой же, љменно такой.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠶᠢᠮᠥ</unicode>
       <cyrillic>ТИЙМИЙН</cyrillic>
-      <definition>тийм-ийн харьяал., такое, о том; такого; что такой; а потому; следовательно (при подтверждении); тиймийн тул поЇтому. </definition>
+      <definition>тийм-ийн харьяал., такое, о том; такого; что такой; а потому; следовательно (при подтверждении); тиймийн тул поЇтому.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠶᠢᠮᠥ</unicode>
       <cyrillic>ТИЙМЭЭС</cyrillic>
-      <definition>из-за Їтого, ввиду Їтого, поЇтому. </definition>
+      <definition>из-за Їтого, ввиду Їтого, поЇтому.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -168,4 +174,4 @@
       <page>530</page>
     </entry_item>
   </entries>
-<derivatives><ref>T4771</ref><ref>T4772</ref><ref>T4773</ref><ref>T4774</ref></derivatives></entry>
+</entry>

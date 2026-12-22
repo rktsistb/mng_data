@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6961">
   <head>
     <unicode>ᠲᠣᠯᠭᠠᠭᠣᠷᠢ</unicode>
@@ -18,38 +18,38 @@
       <examples>
         <example>
           <unicode>ᠭᠡᠷ ᠤᠨ ᠲᠣᠯᠭᠠᠭᠣᠷᠢ</unicode>
-          <transcript>ger yn -- </transcript>
-          <definition> Pillar, column of a house.</definition>
+          <transcript>ger yn --</transcript>
+          <definition>Pillar, column of a house.</definition>
         </example>
         <example>
           <unicode>ᠰᠠᠭᠤᠷᠢ ᠲᠣᠯᠭᠠᠭᠣᠷᠢ</unicode>
-          <transcript>saγuri -- </transcript>
-          <definition> Basis, support, foundation</definition>
+          <transcript>saγuri --</transcript>
+          <definition>Basis, support, foundation</definition>
         </example>
         <example>
           <unicode>ᠲᠦᠰᠢᠭ ᠲᠣᠯᠭᠠᠭᠣᠷᠢ</unicode>
-          <transcript>tysig -- </transcript>
-          <definition> Basis, support.</definition>
+          <transcript>tysig --</transcript>
+          <definition>Basis, support.</definition>
         </example>
         <example>
           <unicode>ᠤᠯᠤᠰ ᠤᠨ ᠲᠣᠯᠭᠠᠭᠣᠷᠢ</unicode>
-          <transcript>ulus un -- </transcript>
-          <definition> Pillar of the nation.</definition>
+          <transcript>ulus un --</transcript>
+          <definition>Pillar of the nation.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠯᠭᠠᠭᠣᠷᠢ ᠠᠶᠢᠯ</unicode>
           <transcript>-- ail</transcript>
-          <definition> Immediate or close neighbor or family.</definition>
+          <definition>Immediate or close neighbor or family.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠯᠭᠠᠭᠣᠷᠢ ᠺᠡᠷᠡᠭ</unicode>
           <transcript>-- kereg</transcript>
-          <definition> A pressing or urgent matter.</definition>
+          <definition>A pressing or urgent matter.</definition>
         </example>
         <example>
           <unicode>ᠡᠳᠦᠷ ᠲᠣᠯᠭᠠᠭᠣᠷᠢ ᠪᠣᠯᠬᠤ</unicode>
           <transcript>edyr -- bolxu</transcript>
-          <definition> The day approaches, is close at hand.</definition>
+          <definition>The day approaches, is close at hand.</definition>
         </example>
       </examples>
     </entry_item>
@@ -73,7 +73,7 @@
       <page>1003</page>
       <examples>
         <example>
-          <uighur>tulγaγuri ügei</uighur>
+          <unicode>ᠲᠤᠯᠭᠠᠭᠤᠷᠢ ᠦᠭᠡᠢ</unicode>
           <definition>Helpless, perplexed. Weak. Feeble.</definition>
         </example>
       </examples>
@@ -89,13 +89,13 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠯᠭᠠᠭᠣᠷᠢ</unicode>
       <cyrillic>ТУЛГУУР</cyrillic>
-      <definition>II тулгар I-ыг үз. </definition>
+      <definition>II тулгар I-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тулгуурь</cyrillic>
-      <definition>= тулгуур
+      <definition>= тулгуур&#13;
 1.</definition>
       <page>238</page>
     </entry_item>

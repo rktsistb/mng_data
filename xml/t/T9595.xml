@@ -6,6 +6,10 @@
     <transcript2>dörgöm</transcript2>
     <cyrillic>төрхөм</cyrillic>
   </head>
+  <derivatives>
+    <ref>T9598</ref>
+    <ref>T9601</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,12 +23,12 @@
         <example>
           <unicode>ᠲᠥᠷᠺᠥᠮ ᠡᠴᠢᠭᠡ</unicode>
           <transcript>-- ecige</transcript>
-          <definition> Father of wife.</definition>
+          <definition>Father of wife.</definition>
         </example>
         <example>
           <unicode>ᠲᠥᠷᠺᠥᠮ ᠡᠺᠡ</unicode>
           <transcript>-- eke</transcript>
-          <definition> Mother of wife.</definition>
+          <definition>Mother of wife.</definition>
         </example>
       </examples>
     </entry_item>
@@ -59,11 +63,11 @@
       <page>1043</page>
       <examples>
         <example>
-          <uighur>türgüm eke</uighur>
+          <unicode>ᠲᠦᠷᠭᠦᠮ ᠡᠺᠡ</unicode>
           <definition>n. A mother-in-law (wife's mother).</definition>
         </example>
         <example>
-          <uighur>türgüm ečike</uighur>
+          <unicode>ᠲᠦᠷᠭᠦᠮ ᠡᠴᠢᠺᠡ</unicode>
           <definition>n. A father-in-law (wife's father).</definition>
         </example>
       </examples>
@@ -79,7 +83,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠷᠺᠥᠮ</unicode>
       <cyrillic>ТӨРХӨМ</cyrillic>
-      <definition>родљтели, родня (замужней женщины); төрхөм эх тёща; төрхөм эцэг тесть; төрхөмд нь буцаах отправлять жену назад в её отцовский дом, возвращать `жену к её родљтелям (о замужней женщине). </definition>
+      <definition>родљтели, родня (замужней женщины); төрхөм эх тёща; төрхөм эцэг тесть; төрхөмд нь буцаах отправлять жену назад в её отцовский дом, возвращать `жену к её родљтелям (о замужней женщине).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -96,4 +100,4 @@
       <page>552</page>
     </entry_item>
   </entries>
-<derivatives><ref>T9598</ref><ref>T9601</ref></derivatives></entry>
+</entry>

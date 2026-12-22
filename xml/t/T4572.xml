@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T4572">
   <head>
     <unicode>ᠳᠠᠺᠥᠵᠢᠩ</unicode>
@@ -6,6 +6,12 @@
     <transcript2>degöcing</transcript2>
     <cyrillic>дүүжин</cyrillic>
   </head>
+  <derivatives>
+    <ref>T4576</ref>
+    <ref>T4579</ref>
+    <ref>T4579a</ref>
+    <ref>T4578b</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -18,28 +24,28 @@
       <examples>
         <example>
           <unicode>ᠳᠠᠺᠥᠵᠢᠩ ᠣᠷᠤ</unicode>
-          <transcript>-- oru </transcript>
+          <transcript>-- oru</transcript>
           <definition>Hammock</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠺᠥᠵᠢᠩ ᠥᠯᠭᠡᠢ</unicode>
-          <transcript>-- ølgei </transcript>
+          <transcript>-- ølgei</transcript>
           <definition>Suspended cradle</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠺᠥᠵᠢᠩ ᠥᠯᠢᠭᠦᠷ</unicode>
           <transcript>-- øligyr</transcript>
-          <definition> A balance or steelyard with small scales</definition>
+          <definition>A balance or steelyard with small scales</definition>
         </example>
         <example>
           <unicode>ᠳᠠᠺᠥᠵᠢᠩ ᠤᠷᠠᠬ᠎ᠠ</unicode>
           <transcript>-- urax-a</transcript>
-          <definition> A kind of trap or snare for large animals</definition>
+          <definition>A kind of trap or snare for large animals</definition>
         </example>
         <example>
           <unicode>ᠺᠡᠷᠡᠭ ᠢ ᠳᠠᠺᠥᠵᠢᠩ ᠲᠠᠯᠪᠢᠬᠤ</unicode>
           <transcript>kereg t -- talbixu</transcript>
-          <definition> To leave a matter, business, lawsuit, etc. pending</definition>
+          <definition>To leave a matter, business, lawsuit, etc. pending</definition>
         </example>
       </examples>
     </entry_item>
@@ -74,11 +80,11 @@
       <page>1099</page>
       <examples>
         <example>
-          <uighur>degüǰing urγ-a</uighur>
+          <unicode>ᠳᠡᠭᠦᠵᠢᠩ ᠤᠷᠭ ᠠ</unicode>
           <definition>n. A suspended snare for catching musk-deer.</definition>
         </example>
         <example>
-          <uighur>degüǰing üligür</uighur>
+          <unicode>ᠳᠡᠭᠦᠵᠢᠩ ᠦᠯᠢᠭᠦᠷ</unicode>
           <definition>n. Scales - such as are used for weighing silver.</definition>
         </example>
       </examples>
@@ -87,13 +93,13 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠠᠺᠥᠵᠢᠩ</unicode>
       <cyrillic>ДҮҮЖИН(Г)</cyrillic>
-      <definition>1. 1) качели; дүүжин даажин хорш. качалка (возглас при катании на качелях); 2) маятник; дүүжин цаг маятник; 3) подставка, прицепляемая к жерди в юртах; 4) что-либо качающееся; висячее, подвешенное; дүүжин үлүүр весы (с коромыслом и чашками на безмене); дүүжин чиглүүр тусг. отвес; 5) ведро, подвешиваемое под котелком для перегонки вина; 6) сах-ыг үз.; 2. качающийся, висячий, подвесной; дүүжин гүүр подвесной мост; дүүжин зам подвесная дорога; дүүжин ор гамак; дүүжин өлгий висячая люлька; дүүжин өргүүр подвесной кран; дүүжин тавцан тусг. подвесной полок; дүүжин урхи подвесной капкан, ловушка (для крупной дичи, напр. рыси). </definition>
+      <definition>1. 1) качели; дүүжин даажин хорш. качалка (возглас при катании на качелях); 2) маятник; дүүжин цаг маятник; 3) подставка, прицепляемая к жерди в юртах; 4) что-либо качающееся; висячее, подвешенное; дүүжин үлүүр весы (с коромыслом и чашками на безмене); дүүжин чиглүүр тусг. отвес; 5) ведро, подвешиваемое под котелком для перегонки вина; 6) сах-ыг үз.; 2. качающийся, висячий, подвесной; дүүжин гүүр подвесной мост; дүүжин зам подвесная дорога; дүүжин ор гамак; дүүжин өлгий висячая люлька; дүүжин өргүүр подвесной кран; дүүжин тавцан тусг. подвесной полок; дүүжин урхи подвесной капкан, ловушка (для крупной дичи, напр. рыси).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>дүүжин[г]</cyrillic>
-      <definition>1. Pendel n; Schaukel f; Wippe f
+      <definition>1. Pendel n; Schaukel f; Wippe f&#13;
 2. schaukelnd; wippend; pendelnd; ~ гүүр[эн] Hängebrücke f; ~ ор[он] Hängematte f; ~ тeмeр зам Schwebebahn f</definition>
       <page>102</page>
     </entry_item>
@@ -105,10 +111,4 @@
       <page>219</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T4576</ref>
-    <ref>T4579</ref>
-    <ref>T4579a</ref>
-    <ref>T4578b</ref>
-  </derivatives>
 </entry>

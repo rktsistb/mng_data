@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T7398">
   <head>
     <unicode>ᠳᠣᠺᠢᠶ ᠠ</unicode>
@@ -88,11 +88,11 @@
       <page>1115</page>
       <examples>
         <example>
-          <uighur>dokiy-a ögkü</uighur>
+          <unicode>ᠳᠣᠺᠢᠶ ᠠ ᠥᠭᠺᠦ</unicode>
           <definition>To give a sign or token</definition>
         </example>
         <example>
-          <uighur>dokiy-a čang</uighur>
+          <unicode>ᠳᠣᠺᠢᠶ ᠠ ᠴᠠᠩ</unicode>
           <definition>n. A suspended cymbal used for giving signals.</definition>
         </example>
       </examples>

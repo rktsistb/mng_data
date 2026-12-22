@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T7581">
   <head>
     <unicode>ᠲᠣᠶᠢᠮᠣᠬ</unicode>
@@ -6,6 +6,9 @@
     <transcript2>doyimog</transcript2>
     <cyrillic>тоймог</cyrillic>
   </head>
+  <derivatives>
+    <ref>T7581a</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -37,7 +40,7 @@
       <page>974</page>
       <examples>
         <example>
-          <uighur>tuyimuq lou</uighur>
+          <unicode>ᠲᠤᠶᠢᠮᠤᠬ ᠯᠣᠤ</unicode>
           <definition>n. A hornless dragon.</definition>
         </example>
       </examples>
@@ -53,7 +56,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠶᠢᠮᠣᠬ</unicode>
       <cyrillic>ТОЙМОГ</cyrillic>
-      <definition>1) безрогий, комолый; тоймог үхэр комолая корова; 2) обрљтый (о голове); тоймог толгой брљтая, стрљженная голова. </definition>
+      <definition>1) безрогий, комолый; тоймог үхэр комолая корова; 2) обрљтый (о голове); тоймог толгой брљтая, стрљженная голова.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -64,7 +67,4 @@
       <page>536</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T7581a</ref>
-  </derivatives>
 </entry>

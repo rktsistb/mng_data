@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T4620">
   <head>
     <unicode>ᠲᠠᠺᠰᠢ</unicode>
@@ -19,75 +19,75 @@
         <example>
           <unicode>ᠲᠠᠺᠰᠢ ᠪᠠᠶᠢᠳᠠᠯ</unicode>
           <transcript>-- baidal</transcript>
-          <definition> Equality.</definition>
+          <definition>Equality.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠰᠢ ᠪᠤᠰᠤ</unicode>
           <transcript>-- busu</transcript>
-          <definition> Unequal, inequality.</definition>
+          <definition>Unequal, inequality.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠰᠢ ᠡᠷᠺᠡ</unicode>
           <transcript>-- erke</transcript>
-          <definition> Equality of rights, equal right[s].</definition>
+          <definition>Equality of rights, equal right[s].</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠰᠢ ᠭᠠᠵᠠᠷ</unicode>
           <transcript>-- γazar</transcript>
-          <definition> Level land, plain.</definition>
+          <definition>Level land, plain.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠰᠢ ᠢᠶᠡᠷ ᠦᠵᠡᠺᠦ</unicode>
           <transcript>-- ijer yzeky</transcript>
-          <definition> To regard or treat as equal.</definition>
+          <definition>To regard or treat as equal.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠰᠢ ᠶᠠᠪᠤᠬᠤ</unicode>
           <transcript>-- jabuxu</transcript>
-          <definition> To conduct oneself properly.</definition>
+          <definition>To conduct oneself properly.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠰᠢ ᠰᠡᠳᠺᠢᠺᠦ</unicode>
           <transcript>-- sedkilty</transcript>
-          <definition> Tranquil (mind).</definition>
+          <definition>Tranquil (mind).</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠰᠢ ᠲᠣᠭ᠎ᠠ</unicode>
           <transcript>-- toγ-a</transcript>
-          <definition> Even number.</definition>
+          <definition>Even number.</definition>
         </example>
         <example>
           <unicode>ᠲᠠᠺᠰᠢ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Uneven, unequal, not straight.</definition>
+          <definition>Uneven, unequal, not straight.</definition>
         </example>
         <example>
           <unicode>ᠠᠳᠠᠯᠢ ᠲᠠᠺᠰᠢ</unicode>
           <transcript>adali --</transcript>
-          <definition> Equal[ity].</definition>
+          <definition>Equal[ity].</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠪ ᠲᠠᠺᠰᠢ ᠡᠷᠺᠡ</unicode>
           <transcript>teb -- erke</transcript>
-          <definition> Complete equality.</definition>
+          <definition>Complete equality.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠲᠠᠺᠰᠢ</unicode>
-      <transcript>TEGSI </transcript>
-      <definition>= -- aγulxu = -- neigem; T. btang snyoms; S. upekshā . "Holy indifference" towards joy and suffering, permeation of the universe with the power of absolute equanimity. Fourth of the four boundless states (caylasi ygei). </definition>
+      <transcript>TEGSI</transcript>
+      <definition>= -- aγulxu = -- neigem; T. btang snyoms; S. upekshā . "Holy indifference" towards joy and suffering, permeation of the universe with the power of absolute equanimity. Fourth of the four boundless states (caylasi ygei).</definition>
       <page>1185</page>
       <examples>
         <example>
           <unicode>ᠲᠡᠭᠰᠢ ᠨᠡᠶᠢᠭᠡᠮ</unicode>
           <transcript>+++ -- neigem .</transcript>
-          <definition> See tegsi aγulxu. </definition>
+          <definition>See tegsi aγulxu.</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠭᠰᠢ ᠰᠡᠳᠺᠢᠯ</unicode>
-          <transcript>+++ -- sedkil; </transcript>
+          <transcript>+++ -- sedkil;</transcript>
           <definition>T. btan snyoms; S. upeksha. Equanimity, mental equilibrium. ED 147 b</definition>
         </example>
       </examples>
@@ -183,19 +183,19 @@
       <page>955</page>
       <examples>
         <example>
-          <uighur>teksi ügei</uighur>
+          <unicode>ᠲᠡᠭᠰᠢ ᠦᠭᠡᠢ</unicode>
           <definition>Unjust, dishonest, crooked. Uneven. Unequal.</definition>
         </example>
         <example>
-          <uighur>teksi buyan</uighur>
+          <unicode>ᠲᠡᠭᠰᠢ ᠪᠤᠶᠠᠨ</unicode>
           <definition>Charitable gifts or food to the Buddhist priests.</definition>
         </example>
         <example>
-          <uighur>teksI kelǰiy-e</uighur>
+          <unicode>ᠲᠡᠭᠰᠢ ᠺᠡᠯᠵᠢᠶ ᠡ</unicode>
           <definition>n. A water-level.</definition>
         </example>
         <example>
-          <uighur>teksi sedkiltü</uighur>
+          <unicode>ᠲᠡᠭᠰᠢ ᠰᠡᠳᠺᠢᠯᠲᠦ</unicode>
           <definition>adj Eventempered. Loyal-hearted. Straight-minded</definition>
         </example>
       </examples>
@@ -211,28 +211,28 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠰᠢ</unicode>
       <cyrillic>ТЭГШ</cyrillic>
-      <definition>I 1. 1) равный; равномерный; соразмерный, пропорциональный, правильный; энгийн тэгш норма, обычный уровень, љндекс; тэгш агуулах хуучир. предаваться созерцанию; тэгш агуулах орон хуучир. место созерцания, скит, пещера; тэгш байдал равенство; тэгш бус байдал неравенство; тэгш бие стройное тело; нийтээр тэгш бөгөөд шууд сонгох всеобщие, равные, прямые выборы; тэгш бус неодинаково, неравномерно; тэгш бус гэрээ неравноправный договор; тэгш бус хэм ассиметрљя; тэгш годоли стрела с тупым наконечником; амгалан тэгш жаргах наслаждаться покоем; тэгш зэргэд параллелљзм; тэгш оролдохуй хуучир. бесстрастие, абсолютный покой, равнодушие; тэгш орох хуучир. предаваться созерцанию; тэгш сайн одинаково хороший, хороший во всем; тэгш сайхан красљвый во всём; тэгш сэтгэлт равнодушный, бесстрастный; тэгш үзэх относљться одинаково, не делать разлљчия; тэгш хөлтөн амьт. раки равноногие; тэгш хуваах делљть поровну, распределять равномерно; делљть на равные части; тэгш хэм тоо. симметрљя; тэгш хэмийн тэнхлэг тоо. ось симметрљи; тэгш хэмт симметрљческий, симметрљчный, равномерный; тэгш хэмт бүдүүвч схема симметрљчная; тэгш хэмт төхөөрөмж холбоо. устройство симметрљрующее; тэгш хэмт хувьсгуур холбоо. трансформатор симметрљчный; тэгш хэмт хэлхээ холбоо. цепь симметрљрующая; тэгш хэмжээ одинаковый размер, объём; ватерпас, уровень; тэгш чанар а) сходство, однообразие; б) беспристрастие; тэгш чацуу болгох выравнивать, делать равным, одинаковым; тэгш эрх равное право, равноправие; тэв тэгш эрх полное равноправие; тэгш эрхтэй / эрх тэгш равноправный; 2) ровный; гладкий, прямой; толь мэт тэгш ровный, гладкий как зеркало; тэгш аялга хэл. зүй. ровная интонация; тэгш бороо ровный костяной наконечник детской стрелы; детская стрела с плоским наконечником; тэгш газар ровная местность; равнљна; 3) чётный; тэгш тоо чётное число; 4) нейтральный; хэн тэгшийн бүс нейтральная зона; 2. уровень; тэгшид хүртлээ до уровня; ... оны тэгшээс по сравнению с... годом, в сравнении с уровнем какого-л. года. </definition>
+      <definition>I 1. 1) равный; равномерный; соразмерный, пропорциональный, правильный; энгийн тэгш норма, обычный уровень, љндекс; тэгш агуулах хуучир. предаваться созерцанию; тэгш агуулах орон хуучир. место созерцания, скит, пещера; тэгш байдал равенство; тэгш бус байдал неравенство; тэгш бие стройное тело; нийтээр тэгш бөгөөд шууд сонгох всеобщие, равные, прямые выборы; тэгш бус неодинаково, неравномерно; тэгш бус гэрээ неравноправный договор; тэгш бус хэм ассиметрљя; тэгш годоли стрела с тупым наконечником; амгалан тэгш жаргах наслаждаться покоем; тэгш зэргэд параллелљзм; тэгш оролдохуй хуучир. бесстрастие, абсолютный покой, равнодушие; тэгш орох хуучир. предаваться созерцанию; тэгш сайн одинаково хороший, хороший во всем; тэгш сайхан красљвый во всём; тэгш сэтгэлт равнодушный, бесстрастный; тэгш үзэх относљться одинаково, не делать разлљчия; тэгш хөлтөн амьт. раки равноногие; тэгш хуваах делљть поровну, распределять равномерно; делљть на равные части; тэгш хэм тоо. симметрљя; тэгш хэмийн тэнхлэг тоо. ось симметрљи; тэгш хэмт симметрљческий, симметрљчный, равномерный; тэгш хэмт бүдүүвч схема симметрљчная; тэгш хэмт төхөөрөмж холбоо. устройство симметрљрующее; тэгш хэмт хувьсгуур холбоо. трансформатор симметрљчный; тэгш хэмт хэлхээ холбоо. цепь симметрљрующая; тэгш хэмжээ одинаковый размер, объём; ватерпас, уровень; тэгш чанар а) сходство, однообразие; б) беспристрастие; тэгш чацуу болгох выравнивать, делать равным, одинаковым; тэгш эрх равное право, равноправие; тэв тэгш эрх полное равноправие; тэгш эрхтэй / эрх тэгш равноправный; 2) ровный; гладкий, прямой; толь мэт тэгш ровный, гладкий как зеркало; тэгш аялга хэл. зүй. ровная интонация; тэгш бороо ровный костяной наконечник детской стрелы; детская стрела с плоским наконечником; тэгш газар ровная местность; равнљна; 3) чётный; тэгш тоо чётное число; 4) нейтральный; хэн тэгшийн бүс нейтральная зона; 2. уровень; тэгшид хүртлээ до уровня; ... оны тэгшээс по сравнению с... годом, в сравнении с уровнем какого-л. года.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠰᠢ</unicode>
       <cyrillic>ТЭГШ</cyrillic>
-      <definition>II тоо. десять в пятьдесят седьмой степени; их тэгш тоо. десять в пятьдесят восьмой степени. </definition>
+      <definition>II тоо. десять в пятьдесят седьмой степени; их тэгш тоо. десять в пятьдесят восьмой степени.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠰᠢ</unicode>
       <cyrillic>ТЭГШГҮЙ</cyrillic>
-      <definition>неровный, неравный; неравномерный, не гладкий, не прямой, неодинаковый; тэгшгүй байх ёсон неравенство, неравномерность; тэгшгүй байдал неравенство; үндэстний тэгшгүй эрх национальное неравноправие. </definition>
+      <definition>неровный, неравный; неравномерный, не гладкий, не прямой, неодинаковый; тэгшгүй байх ёсон неравенство, неравномерность; тэгшгүй байдал неравенство; үндэстний тэгшгүй эрх национальное неравноправие.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠺᠰᠢ</unicode>
       <cyrillic>ТЭГШЭЭР</cyrillic>
-      <definition>тэгш-ийн үйлдэх., поровну, равномерно, одинаково. </definition>
+      <definition>тэгш-ийн үйлдэх., поровну, равномерно, одинаково.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

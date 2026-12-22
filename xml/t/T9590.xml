@@ -1,15 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T9590">
   <head>
-    <unicode>ᠳᠥᠷᠺᠢᠷᠠᠺᠥ</unicode>
+    <unicode>ᠳᠦᠷᠭᠢᠷᠡᠺᠦ</unicode>
     <transcript>dürgirekü</transcript>
     <transcript2>dörgiregö</transcript2>
     <cyrillic>дүргэрэх</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>T9564</ref>
-  
     <ref>T9591</ref>
-  <ref>T9591a</ref></see_also>
+    <ref>T9591a</ref>
+  </see_also>
+  <derivatives>
+    <ref>T9586</ref>
+    <ref>T9588</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Kowalewski</dico>
@@ -46,7 +51,7 @@
       <page>1144</page>
       <examples>
         <example>
-          <uighur>dörkireǰü iniyekü</uighur>
+          <unicode>ᠳᠥᠷᠺᠢᠷᠡᠵᠦ ᠢᠨᠢᠶᠡᠺᠦ</unicode>
           <definition>To laugh loudly by many persons‘</definition>
         </example>
       </examples>
@@ -62,8 +67,8 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠥᠷᠺᠢᠷᠠᠺᠥ</unicode>
       <cyrillic>ДҮРГЭРЭХ</cyrillic>
-      <definition>1) грохотать; раздаваться (о топоте); 2) шуметь, кричать; айн дүргэрэх дрожать в страхе, трепетать (в ужасе) от ужаса; дүргэртэл бархирах реветь, громко орать; зарыдать; дүргэрэн инээх раскатисто, оглушительно, звонко смеяться; дүргэрэн ирэх приходить с шумом; дүргэрэн өргөх поднимать что-л. с грохотом, неуклюже; дүргэрэн хэлэлцэх шуметь; дүргэрэн шуугилдах шуметь, галдеть; 3) пылать, трещать (об огне). </definition>
+      <definition>1) грохотать; раздаваться (о топоте); 2) шуметь, кричать; айн дүргэрэх дрожать в страхе, трепетать (в ужасе) от ужаса; дүргэртэл бархирах реветь, громко орать; зарыдать; дүргэрэн инээх раскатисто, оглушительно, звонко смеяться; дүргэрэн ирэх приходить с шумом; дүргэрэн өргөх поднимать что-л. с грохотом, неуклюже; дүргэрэн хэлэлцэх шуметь; дүргэрэн шуугилдах шуметь, галдеть; 3) пылать, трещать (об огне).</definition>
       <page>0</page>
     </entry_item>
   </entries>
-<derivatives><ref>T9586</ref><ref>T9588</ref></derivatives></entry>
+</entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T3762">
   <head>
     <unicode>ᠲᠠᠳᠠ</unicode>
@@ -19,27 +19,27 @@
         <example>
           <unicode>ᠲᠡᠳᠡ ᠪᠦᠭᠦᠳᠡ</unicode>
           <transcript>-- bygyde</transcript>
-          <definition> All of them.</definition>
+          <definition>All of them.</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠳᠡ ᠎ᠨᠠᠷ = ᠲᠡᠳᠡᠨᠡᠷ = ᠲᠡᠳᠡᠭᠡᠷ</unicode>
-          <transcript>-- nar [= tedener, tedeger </transcript>
+          <transcript>-- nar [= tedener, tedeger</transcript>
           <definition>They, those</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠳᠡᠨ᠎ᠡ = ᠲᠡᠳᠡᠨ ᠎ᠳᠦ</unicode>
           <transcript>--n-e == --n dy</transcript>
-          <definition> To them, with them, in them.</definition>
+          <definition>To them, with them, in them.</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠳᠡᠨ ᠤ ᠎ᠳᠦ = ᠲᠡᠳᠡᠨᠡᠢ ᠎ᠳᠦ</unicode>
           <transcript>--n y dy = tedenei dy</transcript>
-          <definition> To or at their house or place</definition>
+          <definition>To or at their house or place</definition>
         </example>
         <example>
           <unicode>ᠲᠡᠳᠡᠨ ᠤ ᠎ᠳᠦ ᠣᠯᠠᠨ ᠮᠠᠯ ᠪᠠᠶᠢᠮᠤᠢ</unicode>
           <transcript>--n y dy olan mal baimui</transcript>
-          <definition> They own much livestock</definition>
+          <definition>They own much livestock</definition>
         </example>
       </examples>
     </entry_item>
@@ -78,23 +78,23 @@
       <page>967</page>
       <examples>
         <example>
-          <uighur>teden-i</uighur>
+          <unicode>ᠲᠡᠳᠡᠨ ᠢ</unicode>
           <definition>Them. Third person plural accusative case.</definition>
         </example>
         <example>
-          <uighur>tedeneki</uighur>
+          <unicode>ᠲᠡᠳᠡᠨᠡᠺᠢ</unicode>
           <definition>Theirs, that which belongs to them.</definition>
         </example>
         <example>
-          <uighur>teden-ü</uighur>
+          <unicode>ᠲᠡᠳᠡᠨ ᠤ</unicode>
           <definition>Their</definition>
         </example>
         <example>
-          <uighur>tedenče</uighur>
+          <unicode>ᠲᠡᠳᠡᠨᠴᠡ</unicode>
           <definition>From them. Ablative case. (greater, stronger, heavier etc.g-ahan they.</definition>
         </example>
         <example>
-          <uighur>teden-dür</uighur>
+          <unicode>ᠲᠡᠳᠡᠨ ᠳ᠋‍‍ᠤ‍ᠷ</unicode>
           <definition>To them. First Dative case.</definition>
         </example>
       </examples>
@@ -110,34 +110,34 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠳᠠ</unicode>
       <cyrillic>ТЭД</cyrillic>
-      <definition>1) онљ; тэд бүгд все онљ; тэд нар онљ, те же; 2) те (о людях или предметах, которые отсутствуют или находятся далеко от говорящего); тэднийг санах вспоминать, думать о них; тэдэнд баригдав пойман, схвачен љми. </definition>
+      <definition>1) онљ; тэд бүгд все онљ; тэд нар онљ, те же; 2) те (о людях или предметах, которые отсутствуют или находятся далеко от говорящего); тэднийг санах вспоминать, думать о них; тэдэнд баригдав пойман, схвачен љми.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠳᠠ</unicode>
       <cyrillic>ТЭДНИЙ</cyrillic>
-      <definition>тэд(н)-ий харьяал., их; тэдний өмнөөс против них, на них; от их љмени, от их лица; тэдний тэргүүн нь главный, первый из них; тэдний хоёр хэсэг нь морин отряд из них два отряда оказались конными; тэдний хэлэлцсэн үг слова, сказанные љми; слова, которые сказали онљ; тэдний хэлэх нь үнэн болмой то, что говорят онљ, справедлљво; љми сказанное – љстинно. </definition>
+      <definition>тэд(н)-ий харьяал., их; тэдний өмнөөс против них, на них; от их љмени, от их лица; тэдний тэргүүн нь главный, первый из них; тэдний хоёр хэсэг нь морин отряд из них два отряда оказались конными; тэдний хэлэлцсэн үг слова, сказанные љми; слова, которые сказали онљ; тэдний хэлэх нь үнэн болмой то, что говорят онљ, справедлљво; љми сказанное – љстинно.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠳᠠ</unicode>
       <cyrillic>ТЭДНИЙХ</cyrillic>
-      <definition>хамаадах төлөөний үгийн гуравдугаар биеийн олон тоо (притяжательное местоимение третьего лица множественного числа); их, љхний, принадлежащий им; манай морь энд, тэднийх тэнд наша лошадь здесь, а их – там. </definition>
+      <definition>хамаадах төлөөний үгийн гуравдугаар биеийн олон тоо (притяжательное местоимение третьего лица множественного числа); их, љхний, принадлежащий им; манай морь энд, тэднийх тэнд наша лошадь здесь, а их – там.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠠᠳᠠ</unicode>
       <cyrillic>ТЭДЭН</cyrillic>
-      <definition>“тэд” – хэмээх төлөөний үгийн үндэс (основа местоимения “тэд”, употребляющаяся с послелогами и в косвенных падежах). </definition>
+      <definition>“тэд” – хэмээх төлөөний үгийн үндэс (основа местоимения “тэд”, употребляющаяся с послелогами и в косвенных падежах).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>тэд[эн]</cyrillic>
-      <definition>Pers Pron
+      <definition>Pers Pron&#13;
 3. Pers Pl sie; ~ бугд sie alle; ~ нар sie</definition>
       <page>247</page>
     </entry_item>

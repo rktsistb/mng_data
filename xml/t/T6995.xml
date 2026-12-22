@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6995">
   <head>
     <unicode>ᠲᠣᠯᠭᠣᠷ</unicode>
@@ -31,22 +31,22 @@
         <example>
           <unicode>ᠲᠣᠯᠭᠣᠷ ᠪᠢᠴᠢᠭ</unicode>
           <transcript>-- bicig</transcript>
-          <definition> Primary source (document).</definition>
+          <definition>Primary source (document).</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠯᠭᠣᠷ ᠡᠴᠡ</unicode>
           <transcript>-- ece</transcript>
-          <definition> From the beginning: for lack of experience.</definition>
+          <definition>From the beginning: for lack of experience.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠯᠭᠣᠷ ᠡᠺᠡᠨᠡᠷ</unicode>
           <transcript>-- ekener</transcript>
-          <definition> A woman who is pregnant for the first time.</definition>
+          <definition>A woman who is pregnant for the first time.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠯᠭᠣᠷ ᠺᠦᠮᠦᠨ</unicode>
           <transcript>-- kymyn</transcript>
-          <definition> Novice, beginner.</definition>
+          <definition>Novice, beginner.</definition>
         </example>
       </examples>
     </entry_item>
@@ -93,7 +93,7 @@
       <page>1004</page>
       <examples>
         <example>
-          <uighur>tulγur kümün</uighur>
+          <unicode>ᠲᠤᠯᠭᠤᠷ ᠺᠦᠮᠦᠨ</unicode>
           <definition>A clumsy or unexperienced person. Freshman. A beginner.</definition>
         </example>
       </examples>
@@ -102,14 +102,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠯᠭᠣᠷ</unicode>
       <cyrillic>ТУЛГАР</cyrillic>
-      <definition>I 1. 1) новый; тулгар төр новый режљм; 2) первоначальный; начальный, первый; тулгар бичиг первоисточник (документ); тулгарын (гор) үсэг название китайского почерка “чжуань”; 2. начало, основание; тулгар байгуулах основывать, начинать; тулгар нээх положљть начало; тулгар түшиг опора; тулгар түшиг болох делать опорой, опираться на что-л.; 3. впервые; тулгар эхнэр впервые забеременевшая женщина, первородящая женщина † тулгар дараа ирэх хуучир. переходљть по наследству (о титуле); тулгар дараа ирсэн тайж хуучир. потомственный дворянљн. </definition>
+      <definition>I 1. 1) новый; тулгар төр новый режљм; 2) первоначальный; начальный, первый; тулгар бичиг первоисточник (документ); тулгарын (гор) үсэг название китайского почерка “чжуань”; 2. начало, основание; тулгар байгуулах основывать, начинать; тулгар нээх положљть начало; тулгар түшиг опора; тулгар түшиг болох делать опорой, опираться на что-л.; 3. впервые; тулгар эхнэр впервые забеременевшая женщина, первородящая женщина † тулгар дараа ирэх хуучир. переходљть по наследству (о титуле); тулгар дараа ирсэн тайж хуучир. потомственный дворянљн.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠯᠭᠣᠷ</unicode>
       <cyrillic>ТУЛГАР</cyrillic>
-      <definition>II робкий, застенчивый. </definition>
+      <definition>II робкий, застенчивый.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

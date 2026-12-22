@@ -1,6 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6695">
   <head>
+    <unicode>ᠲᠣᠳᠣᠳᠬᠠᠭᠤᠯᠤᠭᠴᠢ</unicode>
     <transcript>todutqaγuluγči</transcript>
     <transcript2>dododgagologci</transcript2>
     <cyrillic>тодотгуулагч</cyrillic>
@@ -15,8 +16,9 @@
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
+      <unicode>ᠲᠣᠳᠣᠳᠬᠠᠭᠤᠯᠤᠭᠴᠢ</unicode>
       <cyrillic>ТОДОТГУУЛАГЧ</cyrillic>
-      <definition>хэл.зүй. определяемое. </definition>
+      <definition>хэл.зүй. определяемое.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

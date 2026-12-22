@@ -1,7 +1,7 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T3761">
   <head>
-    <unicode>ᠳᠠᠳ</unicode>
+    <unicode>ᠳᠡᠳ᠋</unicode>
     <transcript>ded</transcript>
     <transcript2>ded</transcript2>
     <cyrillic>дэд</cyrillic>
@@ -9,7 +9,7 @@
   <entries>
     <entry_item>
       <dico>Lessing</dico>
-      <unicode>ᠳᠠᠳ</unicode>
+      <unicode>ᠳᠡᠳ᠋</unicode>
       <uighur>ded</uighur>
       <cyrillic>дэд</cyrillic>
       <transcript>DED</transcript>
@@ -17,85 +17,85 @@
       <page>241</page>
       <examples>
         <example>
-          <unicode>ᠳᠠᠳ ᠪᠦᠯᠦᠭ</unicode>
+          <unicode>ᠳᠡᠳ᠋ ᠪᠦᠯᠦᠭ</unicode>
           <transcript>-- bylyg</transcript>
-          <definition> Second chapter, chapter two.</definition>
+          <definition>Second chapter, chapter two.</definition>
         </example>
         <example>
-          <unicode>ᠳᠠᠳ ᠳᠡᠪᠲᠡᠷ</unicode>
+          <unicode>ᠳᠡᠳ᠋ ᠳᠡᠪᠲᠡᠷ</unicode>
           <transcript>-- debter</transcript>
-          <definition> Second volume.</definition>
+          <definition>Second volume.</definition>
         </example>
         <example>
-          <unicode>ᠳᠠᠳ ᠳᠠᠷᠤᠭ᠎ᠠ</unicode>
+          <unicode>ᠳᠡᠳ᠋ ᠳᠠᠷᠤᠭ᠎ᠠ</unicode>
           <transcript>-- daruγ-a</transcript>
-          <definition> Deputy or vice-chief.</definition>
+          <definition>Deputy or vice-chief.</definition>
         </example>
         <example>
-          <unicode>ᠳᠠᠳ ᠡᠷᠳᠡᠮᠲᠡᠨ</unicode>
+          <unicode>ᠳᠡᠳ᠋ ᠡᠷᠳᠡᠮᠲᠡᠨ</unicode>
           <transcript>-- erdemten</transcript>
-          <definition> Candidate ( an academic degree below the doctorate).</definition>
+          <definition>Candidate ( an academic degree below the doctorate).</definition>
         </example>
         <example>
-          <unicode>ᠳᠠᠳ ᠰᠠᠶᠢᠳ</unicode>
+          <unicode>ᠳᠡᠳ᠋ ᠰᠠᠶᠢᠳ</unicode>
           <transcript>-- said</transcript>
-          <definition> Vice minister</definition>
+          <definition>Vice minister</definition>
         </example>
         <example>
-          <unicode>ᠳᠠᠳ ᠵᠡᠷᠭᠡ ᠎ᠶᠢᠨ</unicode>
+          <unicode>ᠳᠡᠳ᠋ ᠵᠡᠷᠭᠡ ᠎ᠶᠢᠨ</unicode>
           <transcript>-- zerge jin</transcript>
-          <definition> Of second rate or rank.</definition>
+          <definition>Of second rate or rank.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Kowalewski</dico>
-      <unicode>ᠳᠡᠳ ~ ᠳᠡᠳ~ ᠳᠡᠰ</unicode>
+      <unicode>ᠳᠡᠳ ~ ᠳᠡᠳ᠋~ ᠳᠡᠰ</unicode>
       <definition>subséquent, suivant, second, deuxième.</definition>
       <page>1713</page>
       <examples>
         <example>
-          <unicode>ᠢᠯᠡᠭᠦᠦ ᠳᠡᠳ ᠰᠠᠶᠢᠳ</unicode>
+          <unicode>ᠢᠯᠡᠭᠦᠦ ᠳᠡᠳ᠋ ᠰᠠᠶᠢᠳ</unicode>
           <definition>vice président (ch. chi-lang) surnuméraire</definition>
         </example>
         <example>
-          <unicode>ᠳᠡᠳ ᠪᠣᠯᠬᠤ</unicode>
+          <unicode>ᠳᠡᠳ᠋ ᠪᠣᠯᠬᠤ</unicode>
           <definition>être le second; 2 avoir peur, craindre</definition>
         </example>
         <example>
-          <unicode>ᠳᠡᠳ ᠪᠦᠯᠦᠭ</unicode>
+          <unicode>ᠳᠡᠳ᠋ ᠪᠦᠯᠦᠭ</unicode>
           <definition>chapitre deuxième, seconde section</definition>
         </example>
         <example>
-          <unicode>ᠳᠡᠳ ᠳᠡᠳ ᠢᠶᠡᠷ</unicode>
+          <unicode>ᠳᠡᠳ᠋ ᠳᠡᠳ᠋ ᠢᠶᠡᠷ</unicode>
           <definition>l'un après l'autre</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
-      <unicode>ᠳᠠᠳ</unicode>
+      <unicode>ᠳᠡᠳ᠋</unicode>
       <uighur>ded</uighur>
       <definition>der zweite, andere, folgende.</definition>
       <page>277</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
-      <unicode>ᠳᠠᠳ</unicode>
+      <unicode>ᠳᠡᠳ᠋</unicode>
       <uighur>ded</uighur>
       <definition>An assistant. The second. The next in order, the second. The one following.</definition>
       <page>1108</page>
       <examples>
         <example>
-          <uighur>ded bülüg</uighur>
+          <unicode>ᠳᠡᠳ᠋ ᠪᠦᠯᠦᠭ</unicode>
           <definition>The second section or division</definition>
         </example>
         <example>
-          <uighur>ded daroγ-a</uighur>
+          <unicode>ᠳᠡᠳ᠋ ᠳᠠᠷᠣᠭ ᠠ</unicode>
           <definition>n. An assistant.</definition>
         </example>
         <example>
-          <uighur>ded-tür</uighur>
+          <unicode>ᠳᠡᠳ᠋ ᠎ᠲᠤᠷ</unicode>
           <definition>Secondarily.</definition>
         </example>
       </examples>
@@ -109,15 +109,15 @@
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
-      <unicode>ᠳᠠᠳ</unicode>
+      <unicode>ᠳᠡᠳ᠋</unicode>
       <cyrillic>ДЭД</cyrillic>
-      <definition>1. второй; вторичный; производный, наложенный; второстепенный; дэд болох быть вторым; дэд бүлэг вторая глава; часть вторая (книги); дэд бүтэц вторичная структура; дэд дэвтэр вторая книга; второй том; выпуск второй; дэд зэрэг вторая степень; дэд түшмэл түүх. наследственный титул пятой степени; подъячий; 2. вице-; заместитель, помощник по должности; замена; дэд жанжин хуучир. помощник главнокомандующего; дэд захирал заместитель директора, замдиректора; дэд сайд вице-министр; товарищ министра, заместитель министра; тэргүүн дэд сайд первый заместитель министра; 3. холбоо үгэнд орохдоо под-, вице-, суб- гэсэн угтвартай тохирно (в сочетаниях соответствует приставке под-, вице-, суб-): дэд байцаагч түүх. вице-президент Цензората; дэд ерөнхийлөгч вице-президент; дэд зүйл амин. подвид; дэд станц подстанция; дэд хурандаа подполковник; † дэд мастер кандидат в мастера; дэд эрдэмтэн кандидат наук (учёная степень). </definition>
+      <definition>1. второй; вторичный; производный, наложенный; второстепенный; дэд болох быть вторым; дэд бүлэг вторая глава; часть вторая (книги); дэд бүтэц вторичная структура; дэд дэвтэр вторая книга; второй том; выпуск второй; дэд зэрэг вторая степень; дэд түшмэл түүх. наследственный титул пятой степени; подъячий; 2. вице-; заместитель, помощник по должности; замена; дэд жанжин хуучир. помощник главнокомандующего; дэд захирал заместитель директора, замдиректора; дэд сайд вице-министр; товарищ министра, заместитель министра; тэргүүн дэд сайд первый заместитель министра; 3. холбоо үгэнд орохдоо под-, вице-, суб- гэсэн угтвартай тохирно (в сочетаниях соответствует приставке под-, вице-, суб-): дэд байцаагч түүх. вице-президент Цензората; дэд ерөнхийлөгч вице-президент; дэд зүйл амин. подвид; дэд станц подстанция; дэд хурандаа подполковник; † дэд мастер кандидат в мастера; дэд эрдэмтэн кандидат наук (учёная степень).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>дэд</cyrillic>
-      <definition>1. Num zweite
+      <definition>1. Num zweite&#13;
 2. Vize-; stellvertretend; ~ ажилчин Hilfsarbeiter m, Gehilfe m; ~ байр[ан] Nebenwohnung f; ~ өрэнхийлогч Vizepräsident m; ~ сэдэв Unterthema n; ~ хурандаа[н] Oberstleutnant m; ~ эрдэмтэн Kandidat der Wissenschaften; DDR Doktor m Titel (Abk Dr.)</definition>
       <page>103</page>
     </entry_item>

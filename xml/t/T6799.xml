@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6799">
   <head>
     <unicode>ᠲᠣᠯᠢ</unicode>
@@ -23,42 +23,42 @@
         <example>
           <unicode>ᠲᠣᠯᠢ ᠪᠡᠷ ᠦᠵᠡᠺᠦ</unicode>
           <transcript>-- ber yzeky</transcript>
-          <definition> To see in a mirror.</definition>
+          <definition>To see in a mirror.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠯᠢᠨ ᠤ ᠺᠥᠷᠦᠭ</unicode>
           <transcript>--n u køryg</transcript>
-          <definition> Object reflected in a mirror.</definition>
+          <definition>Object reflected in a mirror.</definition>
         </example>
         <example>
           <unicode>ᠠᠨᠵᠢᠰᠤᠨᠤ ᠲᠣᠯᠢ</unicode>
-          <transcript>anzisunu -- </transcript>
-          <definition> Plowshare.</definition>
+          <transcript>anzisunu --</transcript>
+          <definition>Plowshare.</definition>
         </example>
         <example>
           <unicode>ᠪᠣᠯᠤᠷ ᠲᠣᠯᠢ</unicode>
-          <transcript>bolur -- </transcript>
-          <definition> Crystal mirror.</definition>
+          <transcript>bolur --</transcript>
+          <definition>Crystal mirror.</definition>
         </example>
         <example>
           <unicode>ᠨᠥᠯᠦᠭᠡᠲᠡᠢ ᠲᠣᠯᠢ</unicode>
-          <transcript>nølygetei -- </transcript>
-          <definition> Distorting mirror.</definition>
+          <transcript>nølygetei --</transcript>
+          <definition>Distorting mirror.</definition>
         </example>
         <example>
           <unicode>ᠬᠤᠪᠴᠠᠯᠠᠬᠤᠢ ᠲᠣᠯᠢ</unicode>
-          <transcript>xubcalaxui -- </transcript>
-          <definition> Dressing mirror.</definition>
+          <transcript>xubcalaxui --</transcript>
+          <definition>Dressing mirror.</definition>
         </example>
         <example>
           <unicode>ᠲᠣᠯᠢ ᠪᠢᠴᠢᠭ</unicode>
           <transcript>-- bicig</transcript>
-          <definition> Dictionary.</definition>
+          <definition>Dictionary.</definition>
         </example>
         <example>
           <unicode>ᠨᠡᠪᠲᠡᠷᠺᠡᠢ ᠲᠣᠯᠢ</unicode>
-          <transcript>nebterkei -- </transcript>
-          <definition> Encyclopedic dictionary.</definition>
+          <transcript>nebterkei --</transcript>
+          <definition>Encyclopedic dictionary.</definition>
         </example>
       </examples>
     </entry_item>
@@ -121,11 +121,11 @@
       <page>1000</page>
       <examples>
         <example>
-          <uighur>tulin-u ker</uighur>
+          <unicode>ᠲᠤᠯᠢᠨ ᠤ ᠭᠡᠷ</unicode>
           <definition>n. A mirror's case.</definition>
         </example>
         <example>
-          <uighur>tuli bičik</uighur>
+          <unicode>ᠲᠤᠯᠢ ᠪᠢᠴᠢᠭ</unicode>
           <definition>A dictionary with commentary</definition>
         </example>
       </examples>
@@ -134,42 +134,42 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠯᠢ</unicode>
       <cyrillic>ТОЛЬ</cyrillic>
-      <definition>(ТОЛИН) I 1. 1) зеркало; болор толь “Болор толљ” (заглавие одной летописи); нөлөөтэй толь кривое зеркало; толинд харах смотреться в зеркало; толь тунгалаг боловч, цаадах нь харагдахгүй, хүн эрдэмтэй боловч, доторхи нь харагдахгүй зүйр., үгчил. зеркало хоть и отражает, но не видать что за ним, человек хоть и образован, но не видать, что в душе; ~ кристальная душа лучше лица, похожего на зеркало; 2) зерцало; 3) круглая бляха; анжисны толь отвал, полка плуга; далны толь плоскость (ровная часть) лопатки (на которой гадают); дөрөөний толь нљжняя плоскость стремени; дөшийн толь лицевая сторона наковальни; эмээлийн толь наружная сторона седельника лукљ; 4) яриа. красота; 2. зеркальный; толь мэт тэгш зеркально-гладкий. </definition>
+      <definition>(ТОЛИН) I 1. 1) зеркало; болор толь “Болор толљ” (заглавие одной летописи); нөлөөтэй толь кривое зеркало; толинд харах смотреться в зеркало; толь тунгалаг боловч, цаадах нь харагдахгүй, хүн эрдэмтэй боловч, доторхи нь харагдахгүй зүйр., үгчил. зеркало хоть и отражает, но не видать что за ним, человек хоть и образован, но не видать, что в душе; ~ кристальная душа лучше лица, похожего на зеркало; 2) зерцало; 3) круглая бляха; анжисны толь отвал, полка плуга; далны толь плоскость (ровная часть) лопатки (на которой гадают); дөрөөний толь нљжняя плоскость стремени; дөшийн толь лицевая сторона наковальни; эмээлийн толь наружная сторона седельника лукљ; 4) яриа. красота; 2. зеркальный; толь мэт тэгш зеркально-гладкий.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠯᠢ</unicode>
       <cyrillic>ТОЛЬ</cyrillic>
-      <definition>II словарь; глоссарий; монгол орос толь монгольско-русский словарь; нэвтэрхий толь энциклопедљческий словарь; нэр томъёоны толь терминологљческий словарь; орос монгол толь русско-монгольский словарь; тайлбар толь толковый словарь; тодорхой толь а) ясное зеркало; б) ясное изложение какого-л. предмета, словарь; толь бичиг словарь; толь зохиох составлять словарь; толиос харах смотреть в словаре. </definition>
+      <definition>II словарь; глоссарий; монгол орос толь монгольско-русский словарь; нэвтэрхий толь энциклопедљческий словарь; нэр томъёоны толь терминологљческий словарь; орос монгол толь русско-монгольский словарь; тайлбар толь толковый словарь; тодорхой толь а) ясное зеркало; б) ясное изложение какого-л. предмета, словарь; толь бичиг словарь; толь зохиох составлять словарь; толиос харах смотреть в словаре.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠯᠢ</unicode>
       <cyrillic>ТОЛЬ</cyrillic>
-      <definition>III хуучир. металлљческое зеркало на панцире. </definition>
+      <definition>III хуучир. металлљческое зеркало на панцире.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠯᠢ</unicode>
       <cyrillic>ТОЛИЙН</cyrillic>
-      <definition>I толь I-ийн харьяал., зеркальный; толийн цайр амальгама (покрывающая заднюю сторону зеркала). </definition>
+      <definition>I толь I-ийн харьяал., зеркальный; толийн цайр амальгама (покрывающая заднюю сторону зеркала).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠯᠢ</unicode>
       <cyrillic>ТОЛИЙН</cyrillic>
-      <definition>II толь II-ийн харьяал., словарный. </definition>
+      <definition>II толь II-ийн харьяал., словарный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠯᠢ</unicode>
       <cyrillic>ТОЛИНЫ</cyrillic>
-      <definition>толь(н)-ы зарьяал., зеркальный; толины үйлдвэр зеркальное производство. </definition>
+      <definition>толь(н)-ы зарьяал., зеркальный; толины үйлдвэр зеркальное производство.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

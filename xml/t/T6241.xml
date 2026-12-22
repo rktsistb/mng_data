@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6241">
   <head>
     <unicode>ᠲᠣᠪ</unicode>
@@ -22,7 +22,7 @@
         <example>
           <unicode>ᠲᠣᠪ ᠳᠤᠭᠤᠢ</unicode>
           <transcript>-- duγui</transcript>
-          <definition> Very silently, without the slightest noise; perfectly round or circular. See duγui, 1 and 2-.</definition>
+          <definition>Very silently, without the slightest noise; perfectly round or circular. See duγui, 1 and 2-.</definition>
         </example>
       </examples>
     </entry_item>
@@ -40,11 +40,11 @@
       <page>1113</page>
       <examples>
         <example>
-          <uighur>dob daγun ügei</uighur>
+          <unicode>ᠳᠣᠪ ᠳᠠᠭᠤᠨ ᠦᠭᠡᠢ</unicode>
           <definition>Entirely silent</definition>
         </example>
         <example>
-          <uighur>dob doγai</uighur>
+          <unicode>ᠳᠣᠪ ᠳᠣᠭᠠᠢ</unicode>
           <definition>Entirely silent.</definition>
         </example>
       </examples>
@@ -60,7 +60,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠪ</unicode>
       <cyrillic>ДУВ</cyrillic>
-      <definition>“ду”-гаар эхлэсэн үгэнд хүч нэмэгдүүлэх сул үг (усилительная частица к словам с начальным ”ду”); дув дугай / дув дуугүй а) молчаливо, безмолвно, молча, тихо, безропотно, совсем молча, совсем безмолвно; б) молчаливый, безмолвный, безответный; дув дугай байх промолчать; дув дугай суух сидеть тихо, смирно; дув дугариг / дув дугуй совершенно круглый. </definition>
+      <definition>“ду”-гаар эхлэсэн үгэнд хүч нэмэгдүүлэх сул үг (усилительная частица к словам с начальным ”ду”); дув дугай / дув дуугүй а) молчаливо, безмолвно, молча, тихо, безропотно, совсем молча, совсем безмолвно; б) молчаливый, безмолвный, безответный; дув дугай байх промолчать; дув дугай суух сидеть тихо, смирно; дув дугариг / дув дугуй совершенно круглый.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

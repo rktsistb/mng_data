@@ -1,26 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T9550">
   <head>
+    <unicode>ᠲᠦᠷᠭᠡᠳᠭᠡᠭᠳᠡᠺᠦ</unicode>
     <transcript>türgetgegdekü</transcript>
     <transcript2>dörgedgegdegö</transcript2>
-  </head><related_to>
+  </head>
+  <related_to>
     <ref>T9548</ref>
   </related_to>
   <entries>
     <entry_item>
       <dico>Kowalewski</dico>
-      <unicode>ᠳᠦᠷᠺᠡᠳᠺᠡᠺᠳᠡᠺᠦ</unicode>
+      <unicode>ᠲᠦᠷᠭᠡᠳᠭᠡᠭᠳᠡᠺᠦ</unicode>
       <definition>être accéléré, poussé, incité,</definition>
       <page>1953</page>
     </entry_item>
     <entry_item>
       <dico>Schmidt</dico>
+      <unicode>ᠲᠦᠷᠭᠡᠳᠭᠡᠭᠳᠡᠺᠦ</unicode>
       <uighur>dürkedkekdekü</uighur>
       <definition>zur Eile angetrieben werden</definition>
       <page>262</page>
     </entry_item>
     <entry_item>
       <dico>Boberg</dico>
+      <unicode>ᠲᠦᠷᠭᠡᠳᠭᠡᠭᠳᠡᠺᠦ</unicode>
       <uighur>türkedgegdekü</uighur>
       <definition>v.p. To be urged on or hastened</definition>
       <page>1042</page>

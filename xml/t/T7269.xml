@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T7269">
   <head>
     <unicode>ᠳᠣᠮᠳᠠᠭᠣᠷ</unicode>
@@ -6,6 +6,12 @@
     <transcript2>domdagor</transcript2>
     <cyrillic>дундуур</cyrillic>
   </head>
+  <derivatives>
+    <ref>T7270</ref>
+    <ref>T7271</ref>
+    <ref>T7275</ref>
+    <ref>T7279</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,32 +25,32 @@
         <example>
           <unicode>ᠳᠣᠮᠳᠠᠭᠣᠷ ᠠᠶᠠᠭ᠎ᠠ</unicode>
           <transcript>-- ajaγ-a</transcript>
-          <definition> Half a cup or bowl.</definition>
+          <definition>Half a cup or bowl.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠮᠳᠠᠭᠣᠷ ᠴᠠᠭ</unicode>
           <transcript>-- caγ</transcript>
-          <definition> Half an hour.</definition>
+          <definition>Half an hour.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠮᠳᠠᠭᠣᠷ ᠰᠠᠷ᠎ᠠ</unicode>
           <transcript>-- sar-a</transcript>
-          <definition> Half a month.</definition>
+          <definition>Half a month.</definition>
         </example>
         <example>
           <unicode>ᠳᠣᠮᠳᠠᠭᠣᠷ ᠦᠨᠡᠷ</unicode>
           <transcript>-- yne</transcript>
-          <definition> Half price.</definition>
+          <definition>Half price.</definition>
         </example>
         <example>
           <unicode>ᠶᠡᠺᠡ ᠳᠣᠮᠳᠠᠭᠣᠷ</unicode>
-          <transcript>jeke -- </transcript>
-          <definition> A little more than half.</definition>
+          <transcript>jeke --</transcript>
+          <definition>A little more than half.</definition>
         </example>
         <example>
           <unicode>ᠰᠢᠪᠠᠷ ᠤᠨ ᠳᠣᠮᠳᠠᠭᠣᠷ ᠭᠠᠷᠬᠤ</unicode>
           <transcript>sibar un -- γarxu</transcript>
-          <definition> To walk through the mud.</definition>
+          <definition>To walk through the mud.</definition>
         </example>
       </examples>
     </entry_item>
@@ -95,7 +101,7 @@
       <page>1118</page>
       <examples>
         <example>
-          <uighur>domdaγur alaγ-a</uighur>
+          <unicode>ᠳᠣᠮᠳᠠᠭᠤᠷ ᠠᠯᠠᠭ ᠠ</unicode>
           <definition>Half hand-ful.</definition>
         </example>
       </examples>
@@ -104,13 +110,13 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠣᠮᠳᠠᠭᠣᠷ</unicode>
       <cyrillic>ДУНДУУР</cyrillic>
-      <definition>1. 1) посередине, через самую середину, среди, между; олон гэрийн дундуур среди нескольких юрт, между нескольких юрт; 2) меж, чрез, через, сквозь; по; бургасан дундуур по тальнику, среди тальника; нүхэн дундуур сквозь дыру; ой дундуур в глубине леса, по лесу; ой дундуур гарах пройти через лес; дундуур нь орох шилж. вмешиваться; вмешиваясь, чинить препятствие; 3) наполовину, пополам; дундуур нь хуваах делить пополам; 4) во время, в то время как, как раз; ажлын дундуур в рабочее время, во время работы; 2. 1) неполный; дундуур аяга / аяга дундуур неполная чашка; сагс дундуур алим неполная корзина яблок; 2) средний; неудовлетворительный; сэтгэл дундуур неудовлетворённость на душе; 3. 1) неполно; дундуур дундуур гээд долоон дундуур зүйр. говоря, дайте немножко-немножко, выпросил семь раз понемножку; 2) неудовлетворительно; 4. 1) половина; алга дундуур половина горсти; их дундуур большую половину; 2) центр; тэг дундуур в самом центре, по самой середине, ровно пополам. </definition>
+      <definition>1. 1) посередине, через самую середину, среди, между; олон гэрийн дундуур среди нескольких юрт, между нескольких юрт; 2) меж, чрез, через, сквозь; по; бургасан дундуур по тальнику, среди тальника; нүхэн дундуур сквозь дыру; ой дундуур в глубине леса, по лесу; ой дундуур гарах пройти через лес; дундуур нь орох шилж. вмешиваться; вмешиваясь, чинить препятствие; 3) наполовину, пополам; дундуур нь хуваах делить пополам; 4) во время, в то время как, как раз; ажлын дундуур в рабочее время, во время работы; 2. 1) неполный; дундуур аяга / аяга дундуур неполная чашка; сагс дундуур алим неполная корзина яблок; 2) средний; неудовлетворительный; сэтгэл дундуур неудовлетворённость на душе; 3. 1) неполно; дундуур дундуур гээд долоон дундуур зүйр. говоря, дайте немножко-немножко, выпросил семь раз понемножку; 2) неудовлетворительно; 4. 1) половина; алга дундуур половина горсти; их дундуур большую половину; 2) центр; тэг дундуур в самом центре, по самой середине, ровно пополам.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>дундуур</cyrillic>
-      <definition>1. zwischen, durch, mittendurch; олны ~ явах durch die Menge gehen; хот ~ явах durch die Stadt gehen od fahren
+      <definition>1. zwischen, durch, mittendurch; олны ~ явах durch die Menge gehen; хот ~ явах durch die Stadt gehen od fahren&#13;
 2. unvollständig; halbvoll; ~ аяга[н] halbvolle Schale</definition>
       <page>99</page>
     </entry_item>
@@ -122,10 +128,4 @@
       <page>211</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>T7270</ref>
-    <ref>T7271</ref>
-    <ref>T7275</ref>
-    <ref>T7279</ref>
-  </derivatives>
 </entry>

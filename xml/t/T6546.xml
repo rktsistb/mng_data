@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T6546">
   <head>
     <unicode>ᠲᠣᠰᠬᠠᠬᠣ</unicode>
@@ -19,22 +19,22 @@
         <example>
           <unicode>ᠠᠯᠪᠠ ᠲᠣᠰᠬᠠᠬᠣ</unicode>
           <transcript>alba --xu</transcript>
-          <definition> To assess taxes or duties.</definition>
+          <definition>To assess taxes or duties.</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠮᠦᠨ ᠪᠦᠷᠢ ᠳ᠋‍‍ᠤ‍ᠷ ᠨᠢᠵᠡᠭᠡᠳ ᠲᠣᠰᠬᠠᠬᠣ</unicode>
           <transcript>kymyn byri dyr nizeged --xu</transcript>
-          <definition> To distribute one to everybody.</definition>
+          <definition>To distribute one to everybody.</definition>
         </example>
         <example>
           <unicode>ᠰᠤᠮᠤᠨ ᠢ ᠲᠣᠰᠬᠠᠬᠣ</unicode>
           <transcript>sumun i --xu</transcript>
-          <definition> To shoot the arrow into the target.</definition>
+          <definition>To shoot the arrow into the target.</definition>
         </example>
         <example>
           <unicode>ᠵᠣᠷᠢᠯᠭ᠎ᠠ ᠲᠣᠰᠬᠠᠬᠣ</unicode>
           <transcript>zorilγ-a --xu</transcript>
-          <definition> To direct one's thoughts toward an object.</definition>
+          <definition>To direct one's thoughts toward an object.</definition>
         </example>
       </examples>
     </entry_item>
@@ -81,7 +81,7 @@
       <page>1017</page>
       <examples>
         <example>
-          <uighur>tusqaqu kerebči</uighur>
+          <unicode>ᠲᠤᠰᠬᠠᠬᠤ ᠺᠡᠷᠡᠪᠴᠢ</unicode>
           <definition>n. A searchlight.</definition>
         </example>
       </examples>
@@ -97,7 +97,7 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠰᠬᠠᠬᠣ</unicode>
       <cyrillic>ТУСГАХ</cyrillic>
-      <definition>тусах-ын үйлдүүл., нацеливать, направлять что куда-л.; алба тусгах раскладывать налог, производљть налоговые обложения; зорилго тусгах сосредоточить мысль на чем-л.; мэс тусгах пронзљть мечом; сум тусгах пускать стрелу в цель. </definition>
+      <definition>тусах-ын үйлдүүл., нацеливать, направлять что куда-л.; алба тусгах раскладывать налог, производљть налоговые обложения; зорилго тусгах сосредоточить мысль на чем-л.; мэс тусгах пронзљть мечом; сум тусгах пускать стрелу в цель.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

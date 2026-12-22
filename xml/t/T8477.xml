@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8477">
   <head>
     <unicode>ᠲᠥᠪᠳᠠᠺᠥ</unicode>
@@ -6,12 +6,12 @@
     <transcript2>döbdegö</transcript2>
     <cyrillic>түвдэх</cyrillic>
   </head>
-  <derivatives>
-    <ref>T8479</ref>
-  </derivatives>
   <see_also>
     <ref>T8478</ref>
   </see_also>
+  <derivatives>
+    <ref>T8479</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -25,7 +25,7 @@
         <example>
           <unicode>ᠰᠡᠳᠺᠢᠯ ᠦᠯᠦ ᠲᠥᠪᠳᠠᠺᠥ</unicode>
           <transcript>sedkil yly --ky</transcript>
-          <definition> To feel sorry, uneasy, be troubled at heart; not to have the heart to do something.</definition>
+          <definition>To feel sorry, uneasy, be troubled at heart; not to have the heart to do something.</definition>
         </example>
       </examples>
     </entry_item>
@@ -64,7 +64,7 @@
       <page>1023</page>
       <examples>
         <example>
-          <uighur>tübdekü ügei</uighur>
+          <unicode>ᠲᠦᠪᠳᠡᠺᠦ ᠦᠭᠡᠢ</unicode>
           <definition>Unendurable</definition>
         </example>
       </examples>
@@ -80,14 +80,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠪᠳᠠᠺᠥ</unicode>
       <cyrillic>ТҮВДЭХ</cyrillic>
-      <definition>1) пренебрегать, быть равнодушным (к горю и т.п.); түвдэхгүй байх быть не в состоянии равнодушно смотреть; 2) терпеть, сносљть, переносљть; хүлцэн түвдэх терпеть; түвдэн хүлээх относљться безразлљчно, не обращать внимания. </definition>
+      <definition>1) пренебрегать, быть равнодушным (к горю и т.п.); түвдэхгүй байх быть не в состоянии равнодушно смотреть; 2) терпеть, сносљть, переносљть; хүлцэн түвдэх терпеть; түвдэн хүлээх относљться безразлљчно, не обращать внимания.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠥᠪᠳᠠᠺᠥ</unicode>
       <cyrillic>ТҮВДЭХГҮЙ</cyrillic>
-      <definition>нетерпелљвый, неравнодушный, небезразлљчный, принимающий в чём-л. участие; сэтгэл санаа түвдэхгүй не быть безразлљчным, проявлять интерес. </definition>
+      <definition>нетерпелљвый, неравнодушный, небезразлљчный, принимающий в чём-л. участие; сэтгэл санаа түвдэхгүй не быть безразлљчным, проявлять интерес.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

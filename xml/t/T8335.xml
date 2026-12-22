@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="T8335">
   <head>
     <unicode>ᠳᠥᠩᠺᠢᠨᠠᠺᠥ</unicode>
@@ -23,17 +23,17 @@
         <example>
           <unicode>ᠳᠥᠩᠺᠢᠨᠠᠺᠦᠢ ᠳᠠᠭᠤᠨ</unicode>
           <transcript>--kyi dayun</transcript>
-          <definition> Deafening noise; humming of bees.</definition>
+          <definition>Deafening noise; humming of bees.</definition>
         </example>
         <example>
           <unicode>ᠳᠥᠩᠺᠢᠨᠠᠺᠦᠢ ᠳᠢᠩᠰᠠᠭ</unicode>
           <transcript>--kyi dingsaγ</transcript>
-          <definition> A copper cymbal which is beaten with a stick.</definition>
+          <definition>A copper cymbal which is beaten with a stick.</definition>
         </example>
         <example>
           <unicode>ᠳᠥᠩᠺᠢᠨᠠᠵᠦ ᠶᠠᠪᠤᠬᠤ</unicode>
           <transcript>--zy jabuxu</transcript>
-          <definition> To go , march, proceed with great noise .</definition>
+          <definition>To go , march, proceed with great noise .</definition>
         </example>
       </examples>
     </entry_item>
@@ -68,7 +68,7 @@
       <page>1136</page>
       <examples>
         <example>
-          <uighur>döngkineküi tenü</uighur>
+          <unicode>ᠳᠥᠩᠺᠢᠨᠡᠺᠦᠢ ᠲᠡᠨᠦ</unicode>
           <definition>Sound of kettle-drums. Rolling sound of drums.</definition>
         </example>
       </examples>
@@ -84,14 +84,14 @@
       <dico>lamrd</dico>
       <unicode>ᠳᠥᠩᠺᠢᠨᠠᠺᠥ</unicode>
       <cyrillic>ДҮНГЭНЭХ</cyrillic>
-      <definition>1. 1) гудеть, прогудеть, перекатываться, глухо греметь; издавать глухой звук; раздаваться гулко; өвөл хөлдүү манхан дүнгэнэдэг барханы издают зимой гулкий звук; барханы гудят зимой; дүнгэнэж эхлэх загудеть; үйлдвэрийн яндан дүнгэнэв загудел заводской гудок; дүнгэнэтэл мөөрөх мычать густым басом протяжно (о крупном рогатом скоте); хайнаг дүнгэнэтэл мөөрөв хайнак протяжно мычал густым басом; дүнгэнэтэл хурхирах храпеть во всю Ивановскую; 2) звенеть, шуметь, дребезжать, жужжать (в ушах); чих дүнгэнэх звенит (в ушах); 2. дүнгэнэхүй-г үз.; 3. гулкий. </definition>
+      <definition>1. 1) гудеть, прогудеть, перекатываться, глухо греметь; издавать глухой звук; раздаваться гулко; өвөл хөлдүү манхан дүнгэнэдэг барханы издают зимой гулкий звук; барханы гудят зимой; дүнгэнэж эхлэх загудеть; үйлдвэрийн яндан дүнгэнэв загудел заводской гудок; дүнгэнэтэл мөөрөх мычать густым басом протяжно (о крупном рогатом скоте); хайнаг дүнгэнэтэл мөөрөв хайнак протяжно мычал густым басом; дүнгэнэтэл хурхирах храпеть во всю Ивановскую; 2) звенеть, шуметь, дребезжать, жужжать (в ушах); чих дүнгэнэх звенит (в ушах); 2. дүнгэнэхүй-г үз.; 3. гулкий.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠳᠥᠩᠺᠢᠨᠠᠺᠥ</unicode>
       <cyrillic>ДҮНГЭНЭХҮЙ</cyrillic>
-      <definition>гудение, гул; бум; шумиха. </definition>
+      <definition>гудение, гул; бум; шумиха.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

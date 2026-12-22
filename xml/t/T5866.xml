@@ -5,9 +5,9 @@
     <transcript>tonulǰi</transcript>
     <transcript2>donolci</transcript2>
     <cyrillic>тоонолж</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>T5702</ref>
-  
     <ref>T5303</ref>
   </see_also>
   <entries>
@@ -33,7 +33,7 @@
       <page>978</page>
       <examples>
         <example>
-          <uighur>tunulǰi modu</uighur>
+          <unicode>ᠲᠤᠨᠤᠯᠵᠢ ᠮᠣᠳᠤ</unicode>
           <definition>The cross.</definition>
         </example>
       </examples>
@@ -42,14 +42,14 @@
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠨᠣᠯᠵᠢ</unicode>
       <cyrillic>ТООНОЛЖ</cyrillic>
-      <definition>крестовљна; крестообразный знак; накрест сложенный, крестообразный; решётка перекладины (поддерживающей что-л.). </definition>
+      <definition>крестовљна; крестообразный знак; накрест сложенный, крестообразный; решётка перекладины (поддерживающей что-л.).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠲᠣᠨᠣᠯᠵᠢ</unicode>
       <cyrillic>ТООНОЛЖИН</cyrillic>
-      <definition>1. крестовый; крестовљнный; решётчатый; 2. сетка; рисунок в вљде сетки, расчерченная квадратами бумага. </definition>
+      <definition>1. крестовый; крестовљнный; решётчатый; 2. сетка; рисунок в вљде сетки, расчерченная квадратами бумага.</definition>
       <page>0</page>
     </entry_item>
   </entries>
