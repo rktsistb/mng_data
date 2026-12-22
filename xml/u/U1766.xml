@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U1766">
   <head>
     <unicode>ᠣᠯᠣᠮ</unicode>
@@ -6,6 +6,11 @@
     <transcript2>olom</transcript2>
     <cyrillic>олом</cyrillic>
   </head>
+  <derivatives>
+    <ref>U1767</ref>
+    <ref>U1768</ref>
+    <ref>U1769</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -19,11 +24,11 @@
         <example>
           <unicode>ᠣᠯᠣᠮ ᠢᠶᠠᠷ</unicode>
           <transcript>-- ijer</transcript>
-          <definition> [By] fording, [by] wading</definition>
+          <definition>[By] fording, [by] wading</definition>
         </example>
         <example>
           <unicode>ᠣᠯᠣᠮ ᠦᠭᠡᠢ</unicode>
-          <transcript>--ygei </transcript>
+          <transcript>--ygei</transcript>
           <definition>Unfordable, deep</definition>
         </example>
       </examples>
@@ -55,7 +60,7 @@
       <page>208</page>
       <examples>
         <example>
-          <uighur>ulum ügei</uighur>
+          <unicode>ᠤᠯᠤᠮ ᠦᠭᠡᠢ</unicode>
           <definition>Deep. No fording-place.</definition>
         </example>
       </examples>
@@ -64,20 +69,20 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠯᠣᠮ</unicode>
       <cyrillic>ОЛОМ</cyrillic>
-      <definition>I брод; голын олом брод на реке; усны олом переправа; олом гарам хорш. брод; олмы нь асуулгүй ус битгий гатал яриа. не спрося брода, не лезь в воду (үгчил. не спросив брода, не переходи воду). </definition>
+      <definition>I брод; голын олом брод на реке; усны олом переправа; олом гарам хорш. брод; олмы нь асуулгүй ус битгий гатал яриа. не спрося брода, не лезь в воду (үгчил. не спросив брода, не переходи воду).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠯᠣᠮ</unicode>
       <cyrillic>ОЛОМГҮЙ</cyrillic>
-      <definition>глубокий; нет брода, непереходимый в брод; бездна; оломгүй гол река без брода, глубокая река; оломгүй далай а) бездна моря; б) мир, вселенная. </definition>
+      <definition>глубокий; нет брода, непереходимый в брод; бездна; оломгүй гол река без брода, глубокая река; оломгүй далай а) бездна моря; б) мир, вселенная.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>олом[он]</cyrillic>
-      <definition>1. Furt f
+      <definition>1. Furt f&#13;
 2. Sattelgurt m, Bauchgurt m</definition>
       <page>169</page>
     </entry_item>
@@ -96,9 +101,4 @@
       <page>412</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>U1767</ref>
-    <ref>U1768</ref>
-    <ref>U1769</ref>
-  </derivatives>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U0461">
   <head>
     <unicode>ᠣᠩᠭᠣᠨ</unicode>
@@ -22,22 +22,22 @@
         <example>
           <unicode>ᠣᠩᠭᠣᠨ ᠳᠡᠯ</unicode>
           <transcript>-- del</transcript>
-          <definition> The long uncut mane of a horse.</definition>
+          <definition>The long uncut mane of a horse.</definition>
         </example>
         <example>
           <unicode>ᠣᠩᠭᠣᠨ ᠳᠣᠪᠤᠭ᠎ᠠ</unicode>
           <transcript>-- dobuγ-a</transcript>
-          <definition> Hill or altar consecrated to the spirits</definition>
+          <definition>Hill or altar consecrated to the spirits</definition>
         </example>
         <example>
           <unicode>ᠣᠩᠭᠣᠨ ᠭᠠᠵᠠᠷ</unicode>
           <transcript>-- γazar</transcript>
-          <definition> Sacred place (where it is forbidden to hunt, cut trees or grass, dig, etc.).</definition>
+          <definition>Sacred place (where it is forbidden to hunt, cut trees or grass, dig, etc.).</definition>
         </example>
         <example>
           <unicode>ᠣᠩᠭᠣᠨ ᠦᠰᠦ</unicode>
           <transcript>-- ysy</transcript>
-          <definition> White hairs among black ones (of young people)</definition>
+          <definition>White hairs among black ones (of young people)</definition>
         </example>
       </examples>
     </entry_item>
@@ -120,7 +120,7 @@
       <page>174</page>
       <examples>
         <example>
-          <uighur>ongγun üsün</uighur>
+          <unicode>ᠣᠩᠭᠤᠨ ᠦᠰᠦᠨ</unicode>
           <definition>(o)n. A tuft of hair (red or white) in the hair of the head. A kind of birthmark.</definition>
         </example>
       </examples>
@@ -136,21 +136,21 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠩᠭᠣᠨ</unicode>
       <cyrillic>ОНГОН</cyrillic>
-      <definition>1. 1) чистый; священный; онгон уул священная гора; 2) шилж. первоначальный, первичный; нетронутый, девственный; первозданный; онгон байгаль первозданная природа; онгон дэл нестриженая длинная конская грива (на загривке); онгон тал нетронутая степь; давно необитаемая степь; онгон үс а) с детства седые волосы; б) первые светлые волосики на голове ребёнка; 3) шилж. изнеженный, избалованный; онгон танхил хорш. капризный; 4) шилж. вежливый, приветливый; 2. духи предков, шаманский дух-гений, идол, онгон (дух гений у шаманистов); шаманское божество; эцгийн онгонд ёслох поклоняться онгону отца, поклоняться духам предков; онгон дов возвышенное место, холм, посвящённый духам; онгон морь лошадь, посвящённая духам; онгон оосор шаманская тесьма (которой обвязывали идолов); онгон тахих идолопоклонство; онгон шүтэх ёс язычество, фетишизм; онгон шүтээн хорш. онгоны (шаманский идол, фетиш); онгон шүтээнээ болгох делать кумира. </definition>
+      <definition>1. 1) чистый; священный; онгон уул священная гора; 2) шилж. первоначальный, первичный; нетронутый, девственный; первозданный; онгон байгаль первозданная природа; онгон дэл нестриженая длинная конская грива (на загривке); онгон тал нетронутая степь; давно необитаемая степь; онгон үс а) с детства седые волосы; б) первые светлые волосики на голове ребёнка; 3) шилж. изнеженный, избалованный; онгон танхил хорш. капризный; 4) шилж. вежливый, приветливый; 2. духи предков, шаманский дух-гений, идол, онгон (дух гений у шаманистов); шаманское божество; эцгийн онгонд ёслох поклоняться онгону отца, поклоняться духам предков; онгон дов возвышенное место, холм, посвящённый духам; онгон морь лошадь, посвящённая духам; онгон оосор шаманская тесьма (которой обвязывали идолов); онгон тахих идолопоклонство; онгон шүтэх ёс язычество, фетишизм; онгон шүтээн хорш. онгоны (шаманский идол, фетиш); онгон шүтээнээ болгох делать кумира.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠩᠭᠣᠨ</unicode>
       <cyrillic>ОНГОД</cyrillic>
-      <definition>гений-хранитель местности; духи предков; идол; онгоны, шаманские духи умерших; цалиг онгод хорш. онгоны, духи-хранители дома, пенаты; онгод дуудах призывать гения-хранителя, призывать духов предков; онгод орох а) приходить в экстаз (о шамане во время камлания); б) шилж.,шог. приходить в истерику (о людях, легко раздражающихся); онгод нь орсон байх экзальтированность; экстаз; онгод тахих а) приносить жертву духам; б) поклоняться идолам; онгод тахигч идолопоклонник. </definition>
+      <definition>гений-хранитель местности; духи предков; идол; онгоны, шаманские духи умерших; цалиг онгод хорш. онгоны, духи-хранители дома, пенаты; онгод дуудах призывать гения-хранителя, призывать духов предков; онгод орох а) приходить в экстаз (о шамане во время камлания); б) шилж.,шог. приходить в истерику (о людях, легко раздражающихся); онгод нь орсон байх экзальтированность; экстаз; онгод тахих а) приносить жертву духам; б) поклоняться идолам; онгод тахигч идолопоклонник.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>онгон</cyrillic>
-      <definition>1. unberührt, rein; ~ дэл mehrere Jahre ungestutzte Pferdemähne; ~ үс[эн] weißes Haar von Kindheit an
-2. heilig, geweiht; ~ газар heiliger Ort
+      <definition>1. unberührt, rein; ~ дэл mehrere Jahre ungestutzte Pferdemähne; ~ үс[эн] weißes Haar von Kindheit an&#13;
+2. heilig, geweiht; ~ газар heiliger Ort&#13;
 3. Schamanismus Götze m, Fetisch m; Idol n</definition>
       <page>171</page>
     </entry_item>

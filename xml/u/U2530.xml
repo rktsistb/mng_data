@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U2530">
   <head>
     <unicode>ᠣᠷᠠᠬᠠᠨ</unicode>
@@ -43,7 +43,7 @@
       <page>212</page>
       <examples>
         <example>
-          <uighur>uraqan-iyar</uighur>
+          <unicode>ᠤᠷᠠᠬᠠᠨ ᠢᠶᠠᠷ</unicode>
           <definition>With plausible argument.</definition>
         </example>
       </examples>
@@ -59,14 +59,14 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠠᠬᠠᠨ</unicode>
       <cyrillic>УРХАН</cyrillic>
-      <definition>ур I-ын багас., искусный; урхан үгээр намайг мэхлэх нь үү? будешь обманывать меня красљвыми словами? </definition>
+      <definition>ур I-ын багас., искусный; урхан үгээр намайг мэхлэх нь үү? будешь обманывать меня красљвыми словами?</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠠᠬᠠᠨ</unicode>
       <cyrillic>УРХАНААР</cyrillic>
-      <definition>искусно. </definition>
+      <definition>искусно.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

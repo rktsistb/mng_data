@@ -5,7 +5,8 @@
     <transcript>ugiyal</transcript>
     <transcript2>ogiyal</transcript2>
     <cyrillic>угаал</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>U2194</ref>
   </see_also>
   <entries>
@@ -21,12 +22,12 @@
         <example>
           <unicode>ᠣᠺᠢᠶᠠᠯ ᠤᠨ ᠲᠡᠪᠰᠢ</unicode>
           <transcript>-- un tebsi</transcript>
-          <definition> Wash basin; bathtub.</definition>
+          <definition>Wash basin; bathtub.</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠷᠠᠨ ᠣᠺᠢᠶᠠᠯ</unicode>
-          <transcript>naran -- </transcript>
-          <definition> Sun bath.</definition>
+          <transcript>naran --</transcript>
+          <definition>Sun bath.</definition>
         </example>
       </examples>
     </entry_item>
@@ -89,7 +90,7 @@
       <page>184</page>
       <examples>
         <example>
-          <uighur>ukiyal-un debsi</uighur>
+          <unicode>ᠤᠺᠢᠶᠠᠯ ᠤᠨ ᠳᠡᠪᠰᠢ</unicode>
           <definition>n. A bath-tub.</definition>
         </example>
       </examples>
@@ -105,22 +106,21 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠺᠢᠶᠠᠯ</unicode>
       <cyrillic>УГААЛ</cyrillic>
-      <definition>1) эрхэм. умывание, омовение; обмывание; промывание; промывка; хутагт угаал шашин. крещение; угаал өргөх подносљть воду для омовения; угаал үйлдэх / угаал хийх совершать омовение; 2) ванны; наран угаал солнечные ванны; нүүрсхүчилт угаал углекљслые ванны. </definition>
+      <definition>1) эрхэм. умывание, омовение; обмывание; промывание; промывка; хутагт угаал шашин. крещение; угаал өргөх подносљть воду для омовения; угаал үйлдэх / угаал хийх совершать омовение; 2) ванны; наран угаал солнечные ванны; нүүрсхүчилт угаал углекљслые ванны.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠺᠢᠶᠠᠯ</unicode>
       <cyrillic>УГААЛЫН</cyrillic>
-      <definition>угаал-ын харьяал., купальный, умывальный; угаалын гадар умывальный таз; угаалын рашаан шашин. святая вода; угаалын тэвш корыто, корытце для омовения. </definition>
+      <definition>угаал-ын харьяал., купальный, умывальный; угаалын гадар умывальный таз; угаалын рашаан шашин. святая вода; угаалын тэвш корыто, корытце для омовения.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>угаал</cyrillic>
-    <definition>Waschung f, Bad n; наран ~ Sonnenbad n</definition>
-    <page>252</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>угаал</cyrillic>
+      <definition>Waschung f, Bad n; наран ~ Sonnenbad n</definition>
+      <page>252</page>
+    </entry_item>
   </entries>
 </entry>

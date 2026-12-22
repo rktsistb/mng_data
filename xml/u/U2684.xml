@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U2684">
   <head>
     <unicode>ᠣᠷᠣ</unicode>
@@ -539,37 +539,34 @@
       <page>216</page>
       <examples>
         <example>
-          <uighur>oron</uighur>
+          <unicode>ᠣᠷᠣᠨ</unicode>
           <definition>(o)n. A place, a locality, a region, a room. A bed. Position. Chance.</definition>
         </example>
         <example>
-          <uighur>oron irekü</uighur>
+          <unicode>ᠣᠷᠣᠨ ᠢᠷᠡᠺᠦ</unicode>
           <definition>v.i. To come to and enter in.</definition>
         </example>
         <example>
-          <uighur>oron odqu</uighur>
+          <unicode>ᠣᠷᠣᠨ ᠣᠳᠬᠤ</unicode>
           <definition>To go to and enter in.</definition>
         </example>
         <example>
-          <uighur>oron γaǰar-un eǰen</uighur>
+          <unicode>ᠣᠷᠣᠨ ᠭᠠᠵᠠᠷ ᠤᠨ ᠡᠵᠡᠨ</unicode>
           <definition>n. A god. Guardian of the soil</definition>
         </example>
         <example>
-          <uighur>oron ǰogsulta</uighur>
+          <unicode>ᠣᠷᠣᠨ ᠵᠣᠭᠰᠤᠯᠲᠠ</unicode>
           <definition>n. Position, state.</definition>
         </example>
         <example>
-          <uighur>oron siltegen</uighur>
+          <unicode>ᠣᠷᠣᠨ ᠰᠢᠯᠲᠡᠭᠡᠨ</unicode>
           <definition>(o)n. A place or space. An occasion or opportunity (to do something). A favourable moment.</definition>
         </example>
+        <example>
+          <unicode>ᠤᠷᠤ ᠳᠡᠪᠢᠰᠭᠡᠷ</unicode>
+          <definition>(o)n. A bed, a sleeping place</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠣᠷᠣ</unicode>
-      <uighur>uru debisger</uighur>
-      <definition>(o)n. A bed, a sleeping place</definition>
-      <page>221</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
@@ -686,8 +683,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>ор</cyrillic>
-      <definition>1. Abdruck m, Spur f; ~ сураттгүй алга болох spurlos verschwinden; хурууны ~ Fingerabdruck m
-2. Ersatzmittel n; ~ нэр Anschein m; ~ нэрийн тɵдий ажиллах schludrig od oberflächlich arbeiten
+      <definition>1. Abdruck m, Spur f; ~ сураттгүй алга болох spurlos verschwinden; хурууны ~ Fingerabdruck m&#13;
+2. Ersatzmittel n; ~ нэр Anschein m; ~ нэрийн тɵдий ажиллах schludrig od oberflächlich arbeiten&#13;
 3. nur; ~ ганц einzig</definition>
       <page>173</page>
     </entry_item>

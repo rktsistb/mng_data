@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U1282">
   <head>
     <unicode>ᠣᠳᠠᠭ ᠠ</unicode>
@@ -89,7 +89,7 @@
       <page>230</page>
       <examples>
         <example>
-          <uighur>udaγ-a udaγ-a ber</uighur>
+          <unicode>ᠤᠳᠠᠭ ᠠ ᠤᠳᠠᠭ ᠠ ᠪᠡᠷ</unicode>
           <definition>Again and again. Now and then. Occasionally.</definition>
         </example>
       </examples>
@@ -118,7 +118,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>удаа</cyrillic>
-      <definition>1. mal; ~ дараа mehrfach, wiederholt; хоёр ~ zweimal
+      <definition>1. mal; ~ дараа mehrfach, wiederholt; хоёр ~ zweimal&#13;
+&#13;
 2. Mal n; анх ~ das erste od zum ersten Mal; энэ ~ dieses Mal</definition>
       <page>253</page>
     </entry_item>

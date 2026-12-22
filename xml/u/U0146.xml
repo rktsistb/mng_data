@@ -5,7 +5,8 @@
     <transcript>onisutu</transcript>
     <transcript2>onisodo</transcript2>
     <cyrillic>оньст</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>U0144</ref>
   </see_also>
   <entries>
@@ -35,11 +36,11 @@
       <page>172</page>
       <examples>
         <example>
-          <uighur>onisutu nomu</uighur>
+          <unicode>ᠣᠨᠢᠰᠤᠲᠤ ᠨᠣᠮᠤ</unicode>
           <definition>n. A crossbow.</definition>
         </example>
         <example>
-          <uighur>onisutu küse</uighur>
+          <unicode>ᠣᠨᠢᠰᠤᠲᠤ ᠺᠦᠰᠡ</unicode>
           <definition>n. A belt furnished with claps</definition>
         </example>
       </examples>
@@ -55,15 +56,14 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠨᠢᠰᠣᠲᠣ</unicode>
       <cyrillic>ОНЬСТ</cyrillic>
-      <definition>имеющий пружину, снабжённый механизмом, механический; оньст бүс пояс с пряжкой; оньст зул фонарь с движущимися фигурами (род проекционного фонаря); оньст зэвсэг механизм, приспособление; чулуу хаях оньст зэвсэг катапульта; оньст нум лук-самострел (выставляемый на звериных тропах); оньст хүүхэлдэй марионетка; оньст хүүхэлдэйн театр марионеточный театр. </definition>
+      <definition>имеющий пружину, снабжённый механизмом, механический; оньст бүс пояс с пряжкой; оньст зул фонарь с движущимися фигурами (род проекционного фонаря); оньст зэвсэг механизм, приспособление; чулуу хаях оньст зэвсэг катапульта; оньст нум лук-самострел (выставляемый на звериных тропах); оньст хүүхэлдэй марионетка; оньст хүүхэлдэйн театр марионеточный театр.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>оньст,</cyrillic>
-    <definition>оньстой zum Aufziehen, mechanisch; ~ тоглоом mechanisches Spielzeug; ~ хүүхэлдэй Gliederpuppe f, Marionette f</definition>
-    <page>172</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>оньст,</cyrillic>
+      <definition>оньстой zum Aufziehen, mechanisch; ~ тоглоом mechanisches Spielzeug; ~ хүүхэлдэй Gliederpuppe f, Marionette f</definition>
+      <page>172</page>
+    </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U1475">
   <head>
     <unicode>ᠣᠳᠬ᠎ᠠ</unicode>
@@ -159,11 +159,11 @@
       <page>235</page>
       <examples>
         <example>
-          <uighur>udq-a uyangγ-a</uighur>
+          <unicode>ᠤᠳᠬ ᠠ ᠤᠶᠠᠩᠭ ᠠ</unicode>
           <definition>n. Literature. An essay.</definition>
         </example>
         <example>
-          <uighur>udq-a üsüg</uighur>
+          <unicode>ᠤᠳᠬ ᠠ ᠦᠰᠦᠭ</unicode>
           <definition>n. Literature.</definition>
         </example>
       </examples>

@@ -9346,7 +9346,7 @@
 <item><ref>U0143a</ref><unicode>ᠣᠨᠢᠰᠣᠭᠠᠴᠠᠬᠣ</unicode><transcript>onisuγačaqu</transcript><transcript2>onisogacago</transcript2><cyrillic>оньсогоцох</cyrillic></item>
 <item><ref>U0144</ref><unicode>ᠣᠨᠢᠰᠣᠲᠠᠢ</unicode><transcript>onisutai</transcript><transcript2>onisodai</transcript2><cyrillic>оньстой</cyrillic><variants><v t="unicode">ᠣᠨᠢᠰᠤ ᠎ᠲᠠᠢ</v></variants></item>
 <item><ref>U0145</ref><unicode>ᠣᠨᠢᠰᠣᠳᠠᠬᠣ</unicode><transcript>onisudaqu</transcript><transcript2>onisodago</transcript2><cyrillic>оньсдох</cyrillic></item>
-<item><ref>U0146</ref><unicode>ᠣᠨᠢᠰᠣᠲᠣ</unicode><transcript>onisutu</transcript><transcript2>onisodo</transcript2><cyrillic>оньст</cyrillic></item>
+<item><ref>U0146</ref><unicode>ᠣᠨᠢᠰᠣᠲᠣ</unicode><transcript>onisutu</transcript><transcript2>onisodo</transcript2><cyrillic>оньст</cyrillic><variants><v t="unicode">ᠣᠨᠢᠰᠤ ᠎ᠲᠤ</v></variants></item>
 <item><ref>U0147</ref><unicode>ᠣᠨᠢᠰᠣᠯᠠᠬᠣ</unicode><transcript>onisulaqu</transcript><transcript2>onisolago</transcript2><cyrillic>оньслох</cyrillic></item>
 <item><ref>U0148</ref><unicode>ᠣᠨᠢᠰᠣᠯᠠᠭᠣᠯᠬᠣ</unicode><transcript>onisulaγulqu</transcript><transcript2>onisolagolgo</transcript2><cyrillic>оньслуулах</cyrillic></item>
 <item><ref>U0148a</ref><unicode>ᠣᠨᠢᠰᠣᠯᠠᠭᠣᠷ</unicode><transcript>onisulaγur</transcript><transcript2>onisolagor</transcript2><cyrillic>оньслуур</cyrillic></item>
@@ -9398,7 +9398,7 @@
 <item><ref>U0189</ref><unicode>ᠣᠨᠣᠭᠠᠷᠬᠠᠬᠣ</unicode><transcript>unuγarqaqu</transcript><transcript2>onogargago</transcript2><cyrillic>унаархах</cyrillic></item>
 <item><ref>U0190</ref><unicode>ᠣᠨᠣᠬᠣ</unicode><transcript>onoqu</transcript><transcript2>onogo</transcript2><cyrillic>онох</cyrillic></item>
 <item><ref>U0191</ref><unicode>ᠣᠨᠣᠬᠣ</unicode><transcript>unuqu</transcript><transcript2>onogo</transcript2><cyrillic>унах</cyrillic></item>
-<item><ref>U0192</ref><unicode>ᠣᠨᠣᠭᠣ</unicode><transcript>onoγo</transcript><transcript2>onogo</transcript2><cyrillic>оноо</cyrillic></item>
+<item><ref>U0192</ref><unicode>ᠣᠨᠣᠭᠣ</unicode><transcript>onoγo</transcript><transcript2>onogo</transcript2><cyrillic>оноо</cyrillic><variants><v t="unicode">ᠣᠨᠣᠭᠣᠨ</v><v t="cyrillic">оноон</v></variants></item>
 <item><ref>U0193</ref><unicode>ᠣᠨᠣᠭᠣᠣ</unicode><transcript>onoγou</transcript><transcript2>onogoo</transcript2><cyrillic>оноо</cyrillic></item>
 <item><ref>U0194</ref><unicode>ᠣᠨᠣᠭᠣᠰᠢᠲᠠᠢ</unicode><transcript>unuγusitai</transcript><transcript2>onogosidai</transcript2><cyrillic>унууштай</cyrillic></item>
 <item><ref>U0195</ref><unicode>ᠣᠨᠣᠭᠣᠲᠣ</unicode><transcript>onoγutu</transcript><transcript2>onogodo</transcript2><cyrillic>оноот</cyrillic></item>
@@ -9470,7 +9470,7 @@
 <item><ref>U0252</ref><unicode>ᠣᠨᠪᠣ</unicode><transcript>onbu</transcript><transcript2>onbo</transcript2><cyrillic></cyrillic></item>
 <item><ref>U0253</ref><unicode>ᠣᠨᠳᠠ</unicode><transcript>unda</transcript><transcript2>onda</transcript2><cyrillic>унд</cyrillic></item>
 <item><ref>U0254</ref><unicode>ᠣᠨᠲᠠᠢ</unicode><transcript>ontai</transcript><transcript2>ondai</transcript2><cyrillic>онтой</cyrillic></item>
-<item><ref>U0255</ref><unicode>ᠣᠨᠲᠠᠭ᠎ᠠ</unicode><transcript>untaγ-a</transcript><transcript2>ondaga</transcript2><cyrillic>унтаа</cyrillic></item>
+<item><ref>U0255</ref><unicode>ᠣᠨᠲᠠᠭ᠎ᠠ</unicode><transcript>untaγ-a</transcript><transcript2>ondaga</transcript2><cyrillic>унтаа</cyrillic><variants><v t="unicode">ᠣᠨᠲᠠᠭᠠ</v></variants></item>
 <item><ref>U0256</ref><unicode>ᠣᠨᠲᠠᠭᠠᠬᠠᠢ</unicode><transcript>untaγaqai</transcript><transcript2>ondagagai</transcript2><cyrillic>унтаахай</cyrillic></item>
 <item><ref>U0257</ref><unicode>ᠣᠨᠲᠠᠭᠠᠳᠣᠬᠣ</unicode><transcript>untaγaduqu</transcript><transcript2>ondagadogo</transcript2><cyrillic></cyrillic></item>
 <item><ref>U0258</ref><unicode>ᠣᠨᠲᠠᠭᠠᠳᠣᠭᠣᠯᠣᠬᠳᠠᠬᠣ</unicode><transcript>untaγaduγuluγdaqu</transcript><transcript2>ondagadogologdago</transcript2><cyrillic></cyrillic></item>
@@ -10730,7 +10730,7 @@
 <item><ref>U1368</ref><unicode>ᠣᠲᠣ</unicode><transcript>otu</transcript><transcript2>odo</transcript2><cyrillic>от</cyrillic></item>
 <item><ref>U1369</ref><unicode>ᠣᠳᠣ</unicode><transcript>odu</transcript><transcript2>odo</transcript2><cyrillic>одоо</cyrillic></item>
 <item><ref>U1370</ref><unicode>ᠣᠳᠣ</unicode><transcript>otu</transcript><transcript2>odo</transcript2><cyrillic>отоо</cyrillic></item>
-<item><ref>U1371</ref><unicode>ᠣᠳᠣ</unicode><transcript>odu</transcript><transcript2>odo</transcript2><cyrillic>од</cyrillic><variants><v t="unicode">ᠣᠳᠣᠨ</v></variants></item>
+<item><ref>U1371</ref><unicode>ᠣᠳᠣ</unicode><transcript>odu</transcript><transcript2>odo</transcript2><cyrillic>од</cyrillic><variants><v t="unicode">ᠣᠳᠣᠨ</v><v t="unicode">одон</v></variants></item>
 <item><ref>U1372</ref><unicode>ᠣᠳᠣᠢ</unicode><transcript>odui</transcript><transcript2>odoi</transcript2><cyrillic>одой</cyrillic></item>
 <item><ref>U1373</ref><unicode>ᠣᠳᠣᠣᠠ</unicode><transcript>odou-a</transcript><transcript2>odoo-a</transcript2><cyrillic></cyrillic></item>
 <item><ref>U1374</ref><unicode>ᠣᠳᠣᠨᠲᠠᠢ</unicode><transcript>oduntai</transcript><transcript2>odondai</transcript2><cyrillic>одонтой</cyrillic></item>
@@ -11102,7 +11102,7 @@
 <item><ref>U1696</ref><unicode>ᠣᠯᠢᠭᠣᠯᠬᠣ</unicode><transcript>uliγulqu</transcript><transcript2>oligolgo</transcript2><cyrillic>улиулах</cyrillic></item>
 <item><ref>U1697</ref><unicode>ᠣᠯᠢᠭᠣᠯᠬᠣ</unicode><transcript>oliγulqu</transcript><transcript2>oligolgo</transcript2><cyrillic>олиулах</cyrillic></item>
 <item><ref>U1697a</ref><unicode>ᠣᠯᠢᠬᠰᠢᠬᠣ</unicode><transcript>uliγsiqu</transcript><transcript2>oligsigo</transcript2><cyrillic>улигших</cyrillic></item>
-<item><ref>U1698</ref><unicode>ᠣᠯᠢᠬᠲᠠᠢ</unicode><transcript>uliγtai</transcript><transcript2>oligdai</transcript2><cyrillic>улигтай</cyrillic></item>
+<item><ref>U1698</ref><unicode>ᠣᠯᠢᠬᠲᠠᠢ</unicode><transcript>uliγtai</transcript><transcript2>oligdai</transcript2><cyrillic>улигтай</cyrillic><variants><v t="unicode">ᠤᠯᠢᠭ ᠎ᠲᠠᠢ</v></variants></item>
 <item><ref>U1699</ref><unicode>ᠣᠯᠢᠬᠲᠠᠢ</unicode><transcript>oliγtai</transcript><transcript2>oligdai</transcript2><cyrillic>олигтой</cyrillic></item>
 <item><ref>U1700</ref><unicode>ᠣᠯᠢᠬᠳᠠᠬᠣ</unicode><transcript>oliγdaqu</transcript><transcript2>oligdago</transcript2><cyrillic>олигдох</cyrillic></item>
 <item><ref>U1701</ref><unicode>ᠣᠯᠢᠬᠲᠠᠶᠢᠬᠠᠨ</unicode><transcript>oliγtayiqan</transcript><transcript2>oligdayigan</transcript2><cyrillic>олигтойхон</cyrillic></item>
@@ -12033,7 +12033,7 @@
 <item><ref>U2522</ref><unicode>ᠣᠶᠣᠺᠢᠷᠠᠬᠣ</unicode><transcript>oyukiraqu</transcript><transcript2>oyogirago</transcript2><cyrillic></cyrillic></item>
 <item><ref>U2523</ref><unicode>ᠣᠷ</unicode><transcript>ur</transcript><transcript2>or</transcript2><cyrillic>ур</cyrillic></item>
 <item><ref>U2523a</ref><unicode>ᠣᠷᠠ</unicode><transcript>or-a</transcript><transcript2>or-a</transcript2><cyrillic></cyrillic></item>
-<item><ref>U2524</ref><unicode>ᠣᠷᠠ</unicode><transcript>ura</transcript><transcript2>ora</transcript2><cyrillic>ур</cyrillic></item>
+<item><ref>U2524</ref><unicode>ᠣᠷᠠ</unicode><transcript>ura</transcript><transcript2>ora</transcript2><cyrillic>ур</cyrillic><variants><v t="unicode">ᠤᠷᠠᠨ</v><v t="unicode">уран</v></variants></item>
 <item><ref>U2525</ref><unicode>ᠣᠷᠠᠢ</unicode><transcript>urai</transcript><transcript2>orai</transcript2><cyrillic>урай</cyrillic></item>
 <item><ref>U2525a</ref><unicode>ᠣᠷᠠᠢ</unicode><transcript>orai</transcript><transcript2>orai</transcript2><cyrillic></cyrillic></item>
 <item><ref>U2525b</ref><unicode>ᠣᠷᠠᠨ</unicode><transcript>oran</transcript><transcript2>oran</transcript2><cyrillic></cyrillic></item>
@@ -12215,7 +12215,7 @@
 <item><ref>U2681</ref><unicode>ᠣᠷᠢᠶᠠᠴᠠᠯᠳᠣᠴᠢᠬᠠᠬᠣ</unicode><transcript>oriyačaldučiqaqu</transcript><transcript2>oriyacaldocigago</transcript2><cyrillic>орооцолдчихох</cyrillic></item>
 <item><ref>U2682</ref><unicode>ᠣᠷᠢᠶᠠᠴᠢᠬᠠᠬᠣ</unicode><transcript>oriyačiqaqu</transcript><transcript2>oriyacigago</transcript2><cyrillic>ороочихох</cyrillic></item>
 <item><ref>U2683</ref><unicode>ᠣᠷᠢᠶᠠᠷᠬᠠᠨ</unicode><transcript>uriyarqan</transcript><transcript2>oriyargan</transcript2><cyrillic>уриархан</cyrillic></item>
-<item><ref>U2684</ref><unicode>ᠣᠷᠣ</unicode><transcript>oro</transcript><transcript2>oro</transcript2><cyrillic>ор</cyrillic><variants><v t="unicode">ᠣᠷᠣᠨ</v></variants></item>
+<item><ref>U2684</ref><unicode>ᠣᠷᠣ</unicode><transcript>oro</transcript><transcript2>oro</transcript2><cyrillic>ор</cyrillic><variants><v t="unicode">ᠣᠷᠣᠨ</v><v t="cyrillic">орон</v></variants></item>
 <item><ref>U2685</ref><unicode>ᠣᠷᠣᠢ</unicode><transcript>urui</transcript><transcript2>oroi</transcript2><cyrillic>урий</cyrillic></item>
 <item><ref>U2686</ref><unicode>ᠣᠷᠣᠢ</unicode><transcript>orui</transcript><transcript2>oroi</transcript2><cyrillic>орой</cyrillic></item>
 <item><ref>U2687</ref><unicode>ᠣᠷᠣᠣᠲᠠ</unicode><transcript>orouta</transcript><transcript2>orooda</transcript2><cyrillic></cyrillic></item>
@@ -12289,7 +12289,7 @@
 <item><ref>U2748a</ref><unicode>ᠣᠷᠣᠬᠰᠠᠬ</unicode><transcript>uruγsaγ</transcript><transcript2>orogsag</transcript2><cyrillic>урагсаг</cyrillic></item>
 <item><ref>U2749</ref><unicode>ᠣᠷᠣᠬᠰᠠᠬᠣ</unicode><transcript>uruγsaqu</transcript><transcript2>orogsago</transcript2><cyrillic>урагсах</cyrillic></item>
 <item><ref>U2750</ref><unicode>ᠣᠷᠣᠬᠰᠠᠳ</unicode><transcript>oruγsad</transcript><transcript2>orogsad</transcript2><cyrillic></cyrillic></item>
-<item><ref>U2751</ref><unicode>ᠣᠷᠣᠬᠰᠢ</unicode><transcript>uruγsi</transcript><transcript2>orogsi</transcript2><cyrillic>урагш</cyrillic></item>
+<item><ref>U2751</ref><unicode>ᠣᠷᠣᠬᠰᠢ</unicode><transcript>uruγsi</transcript><transcript2>orogsi</transcript2><cyrillic>урагш</cyrillic><variants><v t="unicode">ᠤᠷᠤᠭᠰᠢᠨ</v></variants></item>
 <item><ref>U2751a</ref><unicode>ᠣᠷᠣᠬᠰᠢᠬᠣ</unicode><transcript>oruγsiqu</transcript><transcript2>orogsigo</transcript2><cyrillic>орогших</cyrillic></item>
 <item><ref>U2752</ref><unicode>ᠣᠷᠣᠬᠰᠢᠳᠠ</unicode><transcript>uruγsida</transcript><transcript2>orogsida</transcript2><cyrillic>урагшид</cyrillic></item>
 <item><ref>U2753</ref><unicode>ᠣᠷᠣᠬᠰᠢᠲᠠᠢ</unicode><transcript>uruγsitai</transcript><transcript2>orogsidai</transcript2><cyrillic>урагштай</cyrillic></item>
@@ -51325,7 +51325,7 @@
 <item><ref>T9626</ref><unicode>ᠳᠷᠤᠭ</unicode><transcript>drug</transcript><transcript2>drog</transcript2><cyrillic></cyrillic></item>
 <item><ref>T9623</ref><unicode>ᠳᠾᠠᠷᠠᠨᠢ</unicode><transcript>dharani</transcript><transcript2>dharani</transcript2><cyrillic></cyrillic></item>
 <item><ref>T9624</ref><unicode>ᠳᠾᠠᠷᠮ ᠠ</unicode><transcript>dharm-a</transcript><transcript2>dharm-a</transcript2><cyrillic>дхарма</cyrillic></item>
-<item><ref>T9625</ref><unicode>ᠳᠾᠣᠸᠠᠽᠠ</unicode><transcript>dhovača</transcript><exact_transcript>dhovaza</exact_transcript><transcript2>dhovaca</transcript2><cyrillic></cyrillic></item>
+<item><ref>T9625</ref><unicode>ᠳᠾᠣᠸᠠᠽᠠ</unicode><transcript>dhovača</transcript><exact_transcript>dhovaza</exact_transcript><transcript2>dhovaca</transcript2><cyrillic></cyrillic><variants><v t="unicode">ᠳᠾᠣᠸᠠᠴᠠ</v></variants></item>
 <item><ref>T9627</ref><unicode>ᠳᠸᠠᠭ</unicode><transcript>dvag</transcript><transcript2>dvag</transcript2><cyrillic></cyrillic></item>
 <item><ref>T9628</ref><unicode>ᠲᠸᠢᠪ</unicode><transcript>tvib</transcript><transcript2>dvib</transcript2><cyrillic></cyrillic></item>
 <item><ref>ZT0001</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>да</cyrillic></item>
@@ -72880,4 +72880,5 @@
 <item><ref>B9093</ref><unicode>ᠪᠤᠯᠴᠢᠩᠲᠤ</unicode><transcript>bulčingtu</transcript><transcript2></transcript2><cyrillic>булчинт</cyrillic><variants><v t="unicode">ᠪᠤᠯᠴᠢᠩ ᠎ᠲᠤ</v></variants></item>
 <item><ref>B3049A</ref><unicode>ᠪᠤᠲᠠᠷᠭᠠᠨ ᠠ</unicode><transcript>butarγan-a</transcript><transcript2>bodargana</transcript2><cyrillic>бутаргана</cyrillic><variants><v t="unicode">ᠪᠣᠲᠠᠷᠭᠠᠨᠠ</v></variants></item>
 <item><ref>A9089</ref><unicode>ᠠᠱᠠᠷ</unicode><transcript>ašar</transcript><transcript2></transcript2><cyrillic>ашар</cyrillic></item>
+<item><ref>U0568</ref><unicode>ᠣᠬᠠᠭᠠᠨ</unicode><transcript>uqaγan</transcript><transcript2>ogagan</transcript2><cyrillic>ухаан</cyrillic></item>
 </list>

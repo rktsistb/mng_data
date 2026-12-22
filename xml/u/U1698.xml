@@ -5,11 +5,14 @@
     <transcript>uliγtai</transcript>
     <transcript2>oligdai</transcript2>
     <cyrillic>улигтай</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>U1699</ref>
-  
     <ref>U1702</ref>
   </see_also>
+  <related_to>
+    <ref>U1688</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -23,12 +26,12 @@
         <example>
           <unicode>ᠣᠯᠢᠬᠲᠠᠢ ᠺᠡᠷᠡᠭ</unicode>
           <transcript>-- kereg</transcript>
-          <definition> Troublesome or complicated matter</definition>
+          <definition>Troublesome or complicated matter</definition>
         </example>
         <example>
           <unicode>ᠣᠯᠢᠬᠲᠠᠢ ᠨᠣᠮ</unicode>
           <transcript>-- nom</transcript>
-          <definition> A boring book.</definition>
+          <definition>A boring book.</definition>
         </example>
       </examples>
     </entry_item>
@@ -56,11 +59,11 @@
       <page>207</page>
       <examples>
         <example>
-          <uighur>uliqtai kereg</uighur>
+          <unicode>ᠤᠯᠢᠬᠲᠠᠢ ᠺᠡᠷᠡᠭ</unicode>
           <definition>(oo) Troublesome tedious business. A complicated affair.</definition>
         </example>
         <example>
-          <uighur>uliqtai duriqu</uighur>
+          <unicode>ᠤᠯᠢᠬᠲᠠᠢ ᠳᠤᠷᠢᠬᠤ</unicode>
           <definition>To get involved in something causing hindrance.</definition>
         </example>
       </examples>
@@ -76,8 +79,8 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠯᠢᠬᠲᠠᠢ</unicode>
       <cyrillic>УЛИГТАЙ</cyrillic>
-      <definition>1) беспокойный, хлопотлљвый, запутанный, беспорядочный; 2) неприятный, неблаговљдный, предосудљтельный; улигтай хэрэг неблаговљдное дело. </definition>
+      <definition>1) беспокойный, хлопотлљвый, запутанный, беспорядочный; 2) неприятный, неблаговљдный, предосудљтельный; улигтай хэрэг неблаговљдное дело.</definition>
       <page>0</page>
     </entry_item>
   </entries>
-<related_to><ref>U1688</ref></related_to></entry>
+</entry>

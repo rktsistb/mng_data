@@ -6,6 +6,12 @@
     <transcript2>doga</transcript2>
     <cyrillic>тоо</cyrillic>
   </head>
+  <derivatives>
+    <ref>T5594</ref>
+    <ref>T5595</ref>
+    <ref>T5598</ref>
+    <ref>T5600</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -227,15 +233,15 @@
       <page>988</page>
       <examples>
         <example>
-          <uighur>tuγ-a-iyar</uighur>
+          <unicode>ᠲᠤᠭ ᠠ ᠢᠶᠠᠷ</unicode>
           <definition>According to number. According to amount.</definition>
         </example>
         <example>
-          <uighur>tuγ-a-u ǰiroqai</uighur>
+          <unicode>ᠲᠤᠭ ᠠ ᠤ ᠵᠢᠷᠣᠬᠠᠢ</unicode>
           <definition>Arithmetic, mathematics</definition>
         </example>
         <example>
-          <uighur>tuγ-a dumsa ügei</uighur>
+          <unicode>ᠲᠤᠭ ᠠ ᠳᠤᠮᠰᠠ ᠦᠭᠡᠢ</unicode>
           <definition>Limitless. Numberless.</definition>
         </example>
       </examples>
@@ -289,4 +295,4 @@
       <page>541</page>
     </entry_item>
   </entries>
-<derivatives><ref>T5594</ref><ref>T5595</ref><ref>T5598</ref><ref>T5600</ref></derivatives></entry>
+</entry>

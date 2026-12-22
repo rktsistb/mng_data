@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U0255">
   <head>
     <unicode>ᠣᠨᠲᠠᠭ᠎ᠠ</unicode>
@@ -9,6 +9,9 @@
   <see_also>
     <ref>U2023</ref>
   </see_also>
+  <derivatives>
+    <ref>U0257</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -21,7 +24,7 @@
         <example>
           <unicode>ᠣᠨᠲᠠᠭ᠎ᠠ ᠦᠭᠡᠢ</unicode>
           <transcript>-- ygei</transcript>
-          <definition> Without illusion; truly, veritably.</definition>
+          <definition>Without illusion; truly, veritably.</definition>
         </example>
       </examples>
     </entry_item>
@@ -52,7 +55,7 @@
       <page>176</page>
       <examples>
         <example>
-          <uighur>undaγ-a ügei</uighur>
+          <unicode>ᠤᠨᠳᠠᠭ ᠠ ᠦᠭᠡᠢ</unicode>
           <definition>Straightforward, without seduction, enticement etc.</definition>
         </example>
       </examples>
@@ -61,14 +64,14 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠨᠲᠠᠭ᠎ᠠ</unicode>
       <cyrillic>УНТАА</cyrillic>
-      <definition>спящий; унтаа дээр нь пока он спит; унтаа дээрээ эс мэдэв үгчил. во сне не знал ничего; когда он спал, ничего не знал; унтаа эмгэг анаг. кома, ступор. </definition>
+      <definition>спящий; унтаа дээр нь пока он спит; унтаа дээрээ эс мэдэв үгчил. во сне не знал ничего; когда он спал, ничего не знал; унтаа эмгэг анаг. кома, ступор.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠨᠲᠠᠭ᠎ᠠ</unicode>
       <cyrillic>УНТААГААР</cyrillic>
-      <definition>во время сна; в спящем состоянии; амьтны унтаагаар во время сна; вторые петухљ запели (пропели); унтаагаараа ярих говорљть во сне. </definition>
+      <definition>во время сна; в спящем состоянии; амьтны унтаагаар во время сна; вторые петухљ запели (пропели); унтаагаараа ярих говорљть во сне.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -79,7 +82,4 @@
       <page>595</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>U0257</ref>
-  </derivatives>
 </entry>

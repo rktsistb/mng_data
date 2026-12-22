@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U2575">
   <head>
     <unicode>ᠣᠷᠢᠬᠣ</unicode>
@@ -24,29 +24,29 @@
         <example>
           <unicode>ᠪᠣᠷᠤᠭᠠᠨ ᠣᠷᠢᠬᠣ</unicode>
           <transcript>boruγan --xu</transcript>
-          <definition> To pray for rain.</definition>
+          <definition>To pray for rain.</definition>
         </example>
         <example>
           <unicode>ᠡᠮᠴᠢ ᠣᠷᠢᠬᠣ</unicode>
           <transcript>emci --xu</transcript>
-          <definition> To call in a physician.</definition>
+          <definition>To call in a physician.</definition>
         </example>
         <example>
           <unicode>ᠵᠣᠴᠢᠳ ᠢ ᠣᠷᠢᠬᠣ</unicode>
           <transcript>zocid i --xu</transcript>
-          <definition> To invite guests.</definition>
+          <definition>To invite guests.</definition>
         </example>
       </examples>
     </entry_item>
     <entry_item>
       <dico>Lessing</dico>
       <unicode>ᠣᠷᠢᠨ</unicode>
-      <transcript>URIN </transcript>
+      <transcript>URIN</transcript>
       <page>1187</page>
       <examples>
         <example>
           <unicode>ᠤᠷᠢᠨ ᠵᠠᠯᠠᠬᠤ</unicode>
-          <transcript>zalaxu; </transcript>
+          <transcript>zalaxu;</transcript>
           <definition>T. spyan hdren pa (where spyan 'eye' functions as honorific); S. ikarshana, avahana. Invitation made to a deity (to reveal itself to the bytygelcin ) See xoγusun ayar.</definition>
         </example>
       </examples>
@@ -90,7 +90,7 @@
       <page>212</page>
       <examples>
         <example>
-          <uighur>uriqu bičik</uighur>
+          <unicode>ᠤᠷᠢᠬᠤ ᠪᠢᠴᠢᠭ</unicode>
           <definition>n. A letter of invitation for the engaging of a teacher.</definition>
         </example>
       </examples>
@@ -99,34 +99,34 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠢᠬᠣ</unicode>
       <cyrillic>УРИХ</cyrillic>
-      <definition>I 1. 1) приглашать; аяга цай зоогло гэж урих приглашать на чашку чая; бүжигт урих ангажљровать; приглашать на танец; гэртээ урих звать к себе в гости; зочдыг урих приглашать гостей; урин залах приглашать; урин ирүүлэх пригласљть к себе; Бэлгүүдэйг илгээж, Боорчийг нөхөрлөе хэмээн урьж илгээв Тэмучљн послал БэлгутЇя пригласљть Богорчи в товарищи, сказав ему: “подружљмся-ка”; жүжигчнийг урьж ажиллуулах ангажљровать; предлагать ангажемент; хичээлд урьж суулгах приглашать на занятия; урьсан нь зусрын, учирсан нь буяны зүйр., үгчил. коль приглашают, так Їто лесть, коль встретились, так Їто благодать; ~ не дорог обед, а дорог привет; урьснаас – учирсан нь зүйр., үгчил. чем приглашённый, лучше встретившийся; 2) провозглашать, громко читать, объявлять во всеуслышание; 2. урихуй-г үз., урин залсан зүйлгүй не было случая приглашения; урьж ирүүлсэн приехавший по приглашению; 3. пригласљтельный; зочлон урьсан пригласљвший в гости; урих шошго түүх. дощечка – знак приглашения; пригласљтельный билет, серебряная таблљчка (выдававшаяся в знак полномочия ревизорам). </definition>
+      <definition>I 1. 1) приглашать; аяга цай зоогло гэж урих приглашать на чашку чая; бүжигт урих ангажљровать; приглашать на танец; гэртээ урих звать к себе в гости; зочдыг урих приглашать гостей; урин залах приглашать; урин ирүүлэх пригласљть к себе; Бэлгүүдэйг илгээж, Боорчийг нөхөрлөе хэмээн урьж илгээв Тэмучљн послал БэлгутЇя пригласљть Богорчи в товарищи, сказав ему: “подружљмся-ка”; жүжигчнийг урьж ажиллуулах ангажљровать; предлагать ангажемент; хичээлд урьж суулгах приглашать на занятия; урьсан нь зусрын, учирсан нь буяны зүйр., үгчил. коль приглашают, так Їто лесть, коль встретились, так Їто благодать; ~ не дорог обед, а дорог привет; урьснаас – учирсан нь зүйр., үгчил. чем приглашённый, лучше встретившийся; 2) провозглашать, громко читать, объявлять во всеуслышание; 2. урихуй-г үз., урин залсан зүйлгүй не было случая приглашения; урьж ирүүлсэн приехавший по приглашению; 3. пригласљтельный; зочлон урьсан пригласљвший в гости; урих шошго түүх. дощечка – знак приглашения; пригласљтельный билет, серебряная таблљчка (выдававшаяся в знак полномочия ревизорам).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠢᠬᠣ</unicode>
       <cyrillic>УРИХ</cyrillic>
-      <definition>II ярих. дуть против (о ветре); урдаасаа урих / өмнөөс урих дуть с юга (о ветре). </definition>
+      <definition>II ярих. дуть против (о ветре); урдаасаа урих / өмнөөс урих дуть с юга (о ветре).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠢᠬᠣ</unicode>
       <cyrillic>УРИХ</cyrillic>
-      <definition>III чљстить, выбирать; унгас урих очищать шерсть. </definition>
+      <definition>III чљстить, выбирать; унгас урих очищать шерсть.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠢᠬᠣ</unicode>
       <cyrillic>УРИХУЙ</cyrillic>
-      <definition>приглашение. </definition>
+      <definition>приглашение.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>урих</cyrillic>
-      <definition>1. einladen, auffordern (zu etw. -д; zu =ахаар); би таньig үдийн зоогт үрьж байна ich lade Sie zum Mittagessen ein; бужигт ~ zum Tanz auffordern; их сүргуулыд ажиллуулахаар ~ an eine Universität berufen
+      <definition>1. einladen, auffordern (zu etw. -д; zu =ахаар); би таньig үдийн зоогт үрьж байна ich lade Sie zum Mittagessen ein; бужигт ~ zum Tanz auffordern; их сүргуулыд ажиллуулахаар ~ an eine Universität berufen&#13;
 2. milder Wind wehen, föhnen</definition>
       <page>260</page>
     </entry_item>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U1153">
   <head>
     <unicode>ᠣᠪᠬᠣᠶᠢᠬᠣ</unicode>
@@ -19,12 +19,12 @@
         <example>
           <unicode>ᠣᠪᠬᠣᠶᠢᠭᠰᠠᠨ ᠬᠠᠪᠠᠷ</unicode>
           <transcript>--γsan xabar</transcript>
-          <definition> Prominent, aquiline nose.</definition>
+          <definition>Prominent, aquiline nose.</definition>
         </example>
         <example>
           <unicode>ᠣᠪᠬᠣᠶᠢᠨ ᠦᠵᠡᠭᠳᠡᠺᠦ</unicode>
           <transcript>--n yzegdeky</transcript>
-          <definition> To be visible on the surface.</definition>
+          <definition>To be visible on the surface.</definition>
         </example>
       </examples>
     </entry_item>
@@ -59,7 +59,7 @@
       <page>181</page>
       <examples>
         <example>
-          <uighur>obquyigsan qabar</uighur>
+          <unicode>ᠣᠪᠬᠤᠶᠢᠭᠰᠠᠨ ᠬᠠᠪᠠᠷ</unicode>
           <definition>(o) An aquiline nose. A prominent nose.</definition>
         </example>
       </examples>
@@ -75,14 +75,14 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠪᠬᠣᠶᠢᠬᠣ</unicode>
       <cyrillic>ОВХОЙХ</cyrillic>
-      <definition>приподниматься, выдаваться, торчать наружу; возвышаться, вытягиваться; овхойн үзэгдэх виднеться (на поверхности воды). </definition>
+      <definition>приподниматься, выдаваться, торчать наружу; возвышаться, вытягиваться; овхойн үзэгдэх виднеться (на поверхности воды).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠪᠬᠣᠶᠢᠬᠣ</unicode>
       <cyrillic>ОВХОЙСОН</cyrillic>
-      <definition>выдавшийся вперёд; торчащий из воды. </definition>
+      <definition>выдавшийся вперёд; торчащий из воды.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

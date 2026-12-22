@@ -5,11 +5,12 @@
     <transcript>ordu</transcript>
     <transcript2>ordo</transcript2>
     <cyrillic>орд</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>U3054</ref>
-  
     <ref>U3058</ref>
-  <ref>U3057</ref></see_also>
+    <ref>U3057</ref>
+  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -22,18 +23,18 @@
       <examples>
         <example>
           <unicode>ᠣᠷᠳᠤ ᠬᠠᠷᠰᠢ</unicode>
-          <transcript>-- xarsi </transcript>
+          <transcript>-- xarsi</transcript>
           <definition>Palace</definition>
         </example>
         <example>
           <unicode>ᠨᠠᠶᠢᠮᠠᠨ ᠴᠠᠭᠠᠨ ᠣᠷᠳᠤ</unicode>
-          <transcript>naiman caγan -- </transcript>
-          <definition> The Eight White Tents dedicated to theworship of Chinggis Khan</definition>
+          <transcript>naiman caγan --</transcript>
+          <definition>The Eight White Tents dedicated to theworship of Chinggis Khan</definition>
         </example>
         <example>
           <unicode>ᠵᠠᠰᠠᠭ ᠤᠨ ᠣᠷᠳᠤᠨ</unicode>
           <transcript>zasaγ un --n</transcript>
-          <definition> Government</definition>
+          <definition>Government</definition>
         </example>
       </examples>
     </entry_item>
@@ -76,15 +77,15 @@
       <page>227</page>
       <examples>
         <example>
-          <uighur>urtu nöge</uighur>
+          <unicode>ᠤᠷᠲᠤ ᠨᠥᠭᠡ</unicode>
           <definition>n. A hamster's (zool.) nest or burrow.</definition>
         </example>
         <example>
-          <uighur>urtu qarsi</uighur>
+          <unicode>ᠤᠷᠲᠤ ᠬᠠᠷᠰᠢ</unicode>
           <definition>(o)n. A palace</definition>
         </example>
         <example>
-          <uighur>urtu sirege</uighur>
+          <unicode>ᠤᠷᠲᠤ ᠰᠢᠷᠡᠭᠡ</unicode>
           <definition>A writing-tab1e, a desk</definition>
         </example>
       </examples>
@@ -93,49 +94,49 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠳᠣ</unicode>
       <cyrillic>ОРД(ОН)</cyrillic>
-      <definition>I тү. 1) дворец; двор; ставка; гэрлэх ёслолын ордон дворец бракосочетаний; дотоод орд внутренние покои дворца; нүүдлийн орд кочевая ставка; өвлийн ордон Зимний дворец; соёлын ордон дворец культуры; Ногоон сүм орд Зелёный дворец (летняя резиденция Богдо-хана); үлгэрийн ордон шиг похожий на сказочный дворец; орд харш хорш. дворец; ордонд шадар байх быть при дворе; 2) дом; засгийн газрын ордон дом правительства; 3) святилище; шинжлэх ухааны ордон дом науки, святилище науки; 4) түүх. орда; Алтан Орд түүх. Золотая Орда. </definition>
+      <definition>I тү. 1) дворец; двор; ставка; гэрлэх ёслолын ордон дворец бракосочетаний; дотоод орд внутренние покои дворца; нүүдлийн орд кочевая ставка; өвлийн ордон Зимний дворец; соёлын ордон дворец культуры; Ногоон сүм орд Зелёный дворец (летняя резиденция Богдо-хана); үлгэрийн ордон шиг похожий на сказочный дворец; орд харш хорш. дворец; ордонд шадар байх быть при дворе; 2) дом; засгийн газрын ордон дом правительства; 3) святилище; шинжлэх ухааны ордон дом науки, святилище науки; 4) түүх. орда; Алтан Орд түүх. Золотая Орда.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠳᠣ</unicode>
       <cyrillic>ОРД(ОН)</cyrillic>
-      <definition>II нора (мышиная) с припасами на зиму; хулганын орд мышиная кладовая (в которой мышь сохраняет запас зерен на зиму); орд нүх хорш. склад зёрен в мышиной норе. </definition>
+      <definition>II нора (мышиная) с припасами на зиму; хулганын орд мышиная кладовая (в которой мышь сохраняет запас зерен на зиму); орд нүх хорш. склад зёрен в мышиной норе.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠳᠣ</unicode>
       <cyrillic>ОРД(ОН)</cyrillic>
-      <definition>III газар. суд. месторождение полезных ископаемых; газрын тосны орд месторождение нефти. </definition>
+      <definition>III газар. суд. месторождение полезных ископаемых; газрын тосны орд месторождение нефти.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠳᠣ</unicode>
       <cyrillic>ОРД</cyrillic>
-      <definition>IV од. орон. созвездие; одны орд созвездие. </definition>
+      <definition>IV од. орон. созвездие; одны орд созвездие.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠳᠣ</unicode>
       <cyrillic>ОРДНЫ</cyrillic>
-      <definition>орд(н) I-ы харьяал., дворцовый; придворный; ордны манаач дворцовая стража; ордны хүн придворный; ордны чэрви охид придворные дамы; ордны шүлэгч придворный поэт; ордны эргэлт дворцовый переворот. </definition>
+      <definition>орд(н) I-ы харьяал., дворцовый; придворный; ордны манаач дворцовая стража; ордны хүн придворный; ордны чэрви охид придворные дамы; ордны шүлэгч придворный поэт; ордны эргэлт дворцовый переворот.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠳᠣ</unicode>
       <cyrillic>ОРДНЫХОН</cyrillic>
-      <definition>придворные; хааны ордныхон царские придворные. </definition>
+      <definition>придворные; хааны ордныхон царские придворные.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠣᠷᠳᠣ</unicode>
       <cyrillic>ОРДОН</cyrillic>
-      <definition>орд I-ыг үз. </definition>
+      <definition>орд I-ыг үз.</definition>
       <page>0</page>
     </entry_item>
   </entries>

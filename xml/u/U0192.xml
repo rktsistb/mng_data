@@ -5,11 +5,10 @@
     <transcript>onoγo</transcript>
     <transcript2>onogo</transcript2>
     <cyrillic>оноо</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>U0175</ref>
-  
     <ref>U0193</ref>
-  
     <ref>U0191</ref>
   </see_also>
   <entries>
@@ -24,13 +23,13 @@
       <examples>
         <example>
           <unicode>ᠣᠨᠣᠭᠣ ᠭᠠᠷᠭᠠᠬᠤ</unicode>
-          <transcript>-- γarγaxu </transcript>
+          <transcript>-- γarγaxu</transcript>
           <definition>To make a slit in a garment</definition>
         </example>
         <example>
           <unicode>ᠪᠢᠲᠡᠭᠦᠦ ᠣᠨᠣᠭᠣ</unicode>
           <transcript>bitegyy --</transcript>
-          <definition> Garmen without a slit</definition>
+          <definition>Garmen without a slit</definition>
         </example>
       </examples>
     </entry_item>
@@ -54,7 +53,7 @@
       <page>172</page>
       <examples>
         <example>
-          <uighur>onuγu γarγaqu</uighur>
+          <unicode>ᠣᠨᠤᠭᠤ ᠭᠠᠷᠭᠠᠬᠤ</unicode>
           <definition>v.t. To make a cut in a garment (for a pocket).</definition>
         </example>
       </examples>
@@ -63,7 +62,7 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠨᠣᠭᠣ</unicode>
       <cyrillic>ОНОО(Н)</cyrillic>
-      <definition>IV 1) разрез, прорез подола (пальто); хүрэмний оноо разрез куртки; оноо битүү одежда без разрезов, с цельными полами (без разрезов); оноо гаргах делать разрез; 2) прорезь; оноо хийх делать прорезь; 3) седловина; впадина; 4) шилж. раздвоенность в поясничной части спины; круп; оноо суух лопаться от жиру. </definition>
+      <definition>IV 1) разрез, прорез подола (пальто); хүрэмний оноо разрез куртки; оноо битүү одежда без разрезов, с цельными полами (без разрезов); оноо гаргах делать разрез; 2) прорезь; оноо хийх делать прорезь; 3) седловина; впадина; 4) шилж. раздвоенность в поясничной части спины; круп; оноо суух лопаться от жиру.</definition>
       <page>0</page>
     </entry_item>
   </entries>

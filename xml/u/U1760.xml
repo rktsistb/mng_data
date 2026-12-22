@@ -56,9 +56,14 @@
     <entry_item>
       <dico>Boberg</dico>
       <unicode>ᠣᠯᠣᠰᠣ</unicode>
-      <uighur>ulusun-u degesü</uighur>
-      <definition>Ropes from hemp.</definition>
+      <definition>(o)n. Hemp. Linen thread, cord, string</definition>
       <page>209</page>
+      <examples>
+        <example>
+          <unicode>ᠤᠯᠤᠰᠤᠨ ᠤ ᠳᠡᠭᠡᠰᠦ</unicode>
+          <definition>Ropes from hemp.</definition>
+        </example>
+      </examples>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>

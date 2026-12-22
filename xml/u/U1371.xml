@@ -167,19 +167,19 @@
       <page>233</page>
       <examples>
         <example>
-          <uighur>odun niqta</uighur>
+          <unicode>ᠣᠳᠤᠨ ᠨᠢᠬᠲᠠ</unicode>
           <definition>Denseness of stars.</definition>
         </example>
         <example>
-          <uighur>odun-i ger</uighur>
+          <unicode>ᠣᠳᠤᠨ ᠢ ᠭᠡᠷ</unicode>
           <definition>n. A constellation.</definition>
         </example>
         <example>
-          <uighur>odun ǰirübelǰekü</uighur>
+          <unicode>ᠣᠳᠤᠨ ᠵᠢᠷᠦᠪᠡᠯᠵᠡᠺᠦ</unicode>
           <definition>The glitterint of stars.</definition>
         </example>
         <example>
-          <uighur>odun sayirang</uighur>
+          <unicode>ᠣᠳᠤᠨ ᠰᠠᠶᠢᠷᠠᠩ</unicode>
           <definition>Stars scattered.</definition>
         </example>
       </examples>
@@ -240,12 +240,11 @@
       <definition>одон(г)-ийн харьяал., орденский; одонгийн тууз орденская лента; одонгийн үнэмлэх орденская книжка.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>од[он]</cyrillic>
-    <definition>Astron Stern m, Gestirn n; ~ харвалзаж байна die Sterne flimmern; ~ харвав od унав auf заров eine Sternschnuppe fiel; ~он орны суддал Astronomie f; ~он орон Universum n, Weltall n; ~он хойг Sternbild n; ~ аж ахуй Parzellenwirtschaft f; ~ савдаг Gnom m; ~ хүн Zwerg m; Liliputaner m</definition>
-    <page>168</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>од[он]</cyrillic>
+      <definition>Astron Stern m, Gestirn n; ~ харвалзаж байна die Sterne flimmern; ~ харвав od унав auf заров eine Sternschnuppe fiel; ~он орны суддал Astronomie f; ~он орон Universum n, Weltall n; ~он хойг Sternbild n; ~ аж ахуй Parzellenwirtschaft f; ~ савдаг Gnom m; ~ хүн Zwerg m; Liliputaner m</definition>
+      <page>168</page>
+    </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Y2351">
   <head>
     <unicode>ᠶᠡᠷᠥ</unicode>
@@ -163,31 +163,31 @@
       <page>1165</page>
       <examples>
         <example>
-          <uighur>yerü-yin kereklekdegün</uighur>
+          <unicode>ᠶᠡᠷᠦ ᠎ᠶᠢᠨ ᠺᠡᠷᠡᠭᠯᠡᠭᠳᠡᠭᠦᠨ</unicode>
           <definition>Public expenditure.</definition>
         </example>
         <example>
-          <uighur>yerü-yin kereklel</uighur>
+          <unicode>ᠶᠡᠷᠦ ᠎ᠶᠢᠨ ᠺᠡᠷᠡᠭᠯᠡᠯ</unicode>
           <definition>For the use of all.</definition>
         </example>
         <example>
-          <uighur>yerü-yin kümün</uighur>
+          <unicode>ᠶᠡᠷᠦ ᠎ᠶᠢᠨ ᠺᠦᠮᠦᠨ</unicode>
           <definition>The common people.</definition>
         </example>
         <example>
-          <uighur>yerü busO</uighur>
+          <unicode>ᠶᠡᠷᠦ ᠪᠤᠰᠤ</unicode>
           <definition>Uncommon person. Another</definition>
         </example>
         <example>
-          <uighur>yerü medel</uighur>
+          <unicode>ᠶᠡᠷᠦ ᠮᠡᠳᠡᠯ</unicode>
           <definition>n. Common sense.</definition>
         </example>
         <example>
-          <uighur>yerü deken</uighur>
+          <unicode>ᠶᠡᠷᠦ ᠳᠡᠺᠡᠨ</unicode>
           <definition>In general. As a whole.</definition>
         </example>
         <example>
-          <uighur>yerü deken ügei</uighur>
+          <unicode>ᠶᠡᠷᠦ ᠳᠡᠺᠡᠨ ᠦᠭᠡᠢ</unicode>
           <definition>Never</definition>
         </example>
       </examples>

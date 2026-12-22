@@ -5,7 +5,8 @@
     <transcript>otqan</transcript>
     <transcript2>odgan</transcript2>
     <cyrillic>отгон</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>U1493</ref>
   </see_also>
   <entries>
@@ -20,23 +21,23 @@
       <examples>
         <example>
           <unicode>ᠣᠳᠬᠠᠨ ᠪᠡᠷᠢ</unicode>
-          <transcript>-- beri </transcript>
+          <transcript>-- beri</transcript>
           <definition>wife of youngest son</definition>
         </example>
         <example>
           <unicode>ᠣᠳᠬᠠᠨ ᠺᠦᠪᠡᠭᠦᠨ</unicode>
           <transcript>-- kybegyn</transcript>
-          <definition> Youngest son</definition>
+          <definition>Youngest son</definition>
         </example>
         <example>
           <unicode>ᠣᠳᠬᠠᠨ ᠺᠦᠷᠭᠡᠨ</unicode>
           <transcript>-- kyrgen</transcript>
-          <definition> Husband of youngest daughter</definition>
+          <definition>Husband of youngest daughter</definition>
         </example>
         <example>
           <unicode>ᠣᠳᠬᠠᠨ ᠭᠠᠯᠠᠶᠢᠬᠠᠨ</unicode>
           <transcript>-- γalaixan</transcript>
-          <definition> Fire god</definition>
+          <definition>Fire god</definition>
         </example>
       </examples>
     </entry_item>
@@ -75,21 +76,18 @@
       <page>235</page>
       <examples>
         <example>
-          <uighur>oqdqan ökin</uighur>
+          <unicode>ᠣᠳᠬᠠᠨ ᠥᠺᠢᠨ</unicode>
           <definition>n. The youngest daughter in a family</definition>
         </example>
         <example>
-          <uighur>odqan bari</uighur>
+          <unicode>ᠣᠳᠬᠠᠨ ᠪᠠᠷᠢ</unicode>
           <definition>n. The youngest daughter-in-law in a family.</definition>
         </example>
+        <example>
+          <unicode>ᠣᠳᠬᠠᠨ ᠺᠥᠪᠡᠭᠦᠨ</unicode>
+          <definition>n. The youngest son in a family.</definition>
+        </example>
       </examples>
-    </entry_item>
-    <entry_item>
-      <dico>Boberg</dico>
-      <unicode>ᠣᠳᠬᠠᠨ</unicode>
-      <uighur>odqan köbegün</uighur>
-      <definition>n. The youngest son in a family.</definition>
-      <page>236</page>
     </entry_item>
   </entries>
 </entry>

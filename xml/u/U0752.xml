@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="U0752">
   <head>
     <unicode>ᠣᠬᠣᠮᠢ</unicode>
@@ -19,7 +19,7 @@
         <example>
           <unicode>ᠣᠬᠣᠮᠢ ᠪᠡᠷ ᠲᠥᠩᠭᠡᠺᠦ</unicode>
           <transcript>-- ber tønggeky</transcript>
-          <definition> To cut with a chisel.</definition>
+          <definition>To cut with a chisel.</definition>
         </example>
       </examples>
     </entry_item>
@@ -50,7 +50,7 @@
       <page>185</page>
       <examples>
         <example>
-          <uighur>uqumi ber dünggekü</uighur>
+          <unicode>ᠤᠬᠤᠮᠢ ᠪᠡᠷ ᠳᠦᠩᠭᠡᠺᠦ</unicode>
           <definition>To hollow out with a chisel or similar tools.</definition>
         </example>
       </examples>
@@ -66,7 +66,7 @@
       <dico>lamrd</dico>
       <unicode>ᠣᠬᠣᠮᠢ</unicode>
       <cyrillic>УХМИ</cyrillic>
-      <definition>изогнутый резец (для выдалбливания чаши и т.п.); изогнутое тесло, долото, изогнутая стамеска. </definition>
+      <definition>изогнутый резец (для выдалбливания чаши и т.п.); изогнутое тесло, долото, изогнутая стамеска.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
