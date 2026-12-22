@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2701">
   <head>
     <unicode>ᠬᠠᠴᠢᠬ</unicode>
@@ -8,7 +8,7 @@
   </head>
   <see_also>
     <ref>Q2702</ref>
-  </see_also>
+  <ref>Q2703</ref><ref>Q2704</ref></see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
