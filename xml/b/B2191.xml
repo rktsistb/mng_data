@@ -5,7 +5,8 @@
     <transcript>bidaqu</transcript>
     <transcript2>bidago</transcript2>
     <cyrillic>бядах</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B2192</ref>
   </see_also>
   <entries>
@@ -22,6 +23,12 @@
       <cyrillic>БЯДАХ</cyrillic>
       <definition>странствовать.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бядах</cyrillic>
+      <definition>to wander, to roam</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

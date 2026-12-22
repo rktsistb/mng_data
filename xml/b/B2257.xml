@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2257">
   <head>
     <unicode>ᠪᠢᠯᠠᠩᠭᠠᠴᠢ</unicode>
@@ -63,6 +63,13 @@
       <cyrillic>бялангач</cyrillic>
       <definition>бялдууч, зусарч, долдой, нийлүүлээч, ялбагай зантай; зальхай бялангач этгээд.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялангач</cyrillic>
+      <definition>1. flattering, fawning, ingratiating &#13;
+2. flatterer, toady, lickspittle</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

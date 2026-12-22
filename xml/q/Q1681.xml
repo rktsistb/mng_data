@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1681">
   <head>
     <unicode>ᠭᠠᠳᠠᠷ</unicode>
@@ -123,6 +123,24 @@
       <cyrillic>гадар /2</cyrillic>
       <definition>дотор гэдгийн эсрэг утга; юмны гадна талд хам байгаа юм; дээлийн гадар; дэвтрийн гадар; гадар мах; гадар халим; гадар өөх.</definition>
       <page>130</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гадар /2</cyrillic>
+      <definition>1. outer, outside, &#13;
+хатуу гадартай hard-backed (book) , &#13;
+§ ногоон гадартай нэхий дээл a sheepskin gown with a green outer layer &#13;
+2. outside, outer surface, &#13;
+зөөлөн гадар тал outside, outer surface</definition>
+      <page>84</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гадаргын</cyrillic>
+      <definition>surface (adj.) ,&#13;
+гадаргын таталцал	surface tension&#13;
+гадаргын ус	surface water</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

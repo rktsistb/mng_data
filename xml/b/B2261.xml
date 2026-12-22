@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2261">
   <head>
     <unicode>ᠪᠢᠯᠠᠭᠣ</unicode>
@@ -87,6 +87,19 @@
       <cyrillic>бялуу /2</cyrillic>
       <definition>гурилыг хөөлгөж, ногоо, жимс, мах мэт зүйл хийж хайрсан идээ; махтай бялуу; байцаатай бялуу.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялуу /1</cyrillic>
+      <definition>1. pie &#13;
+2. (амтат бялуу) cake</definition>
+      <page>81</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялуу /2</cyrillic>
+      <definition>club, cudgel</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

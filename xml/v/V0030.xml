@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="V0030">
   <head>
     <unicode>ᠸᠠᠭᠠᠷᠯᠠᠬᠣ</unicode>
@@ -45,6 +45,14 @@
       <cyrillic>ваарлах</cyrillic>
       <definition>байшингийн дээврийг ваараар өнгөлөх.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ваарлах</cyrillic>
+      <definition>1. to tile &#13;
+2. to make in the shape of a flask, to make narrow at the top (well, etc.) , &#13;
+§ газар ваарлаж ухаад digging out the ground narrow at the top</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

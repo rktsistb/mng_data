@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="V0096">
   <head>
     <transcript>viča</transcript>
@@ -31,6 +31,12 @@
       <cyrillic>виз</cyrillic>
       <definition>1. ямар нэгэн улсын хил нэвтрэхэд паспортанд дарах тэмдэг;2. албаны хүмүүсээс ямар нэг баримт бичигт тэмдэг дарах, гарын үсэг зурах; тогтоолын төсөлд виз авахуулах.</definition>
       <page>128</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>виз</cyrillic>
+      <definition>visa (Russ.)</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

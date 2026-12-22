@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2144">
   <head>
     <unicode>ᠪᠢᠰᠢᠯᠭᠠᠯ</unicode>
@@ -88,6 +88,13 @@
       <cyrillic>бясалгал</cyrillic>
       <definition>сэтгэлд гүнээ бодох, бясалгах нь; бясалгал үйлдэх.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бясалгал</cyrillic>
+      <definition>meditation, contemplation,&#13;
+бясалгал бясалгах	(=бясалгал хийх) to meditate, to be in meditation</definition>
+      <page>81</page>
     </entry_item>
   </entries>
   <derivatives>

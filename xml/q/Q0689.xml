@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0689">
   <head>
     <unicode>ᠭᠠᠭᠣᠳᠠᠢ</unicode>
@@ -54,6 +54,14 @@
       <cyrillic>гагадай</cyrillic>
       <definition>&lt;ургамал&gt;бургасны навчнаас охорхон навчтай, иш нь зэллэж, бут бутаар ургах нэгэн зүйл өвс; гуа дарж иднэ.</definition>
       <page>129</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гагадай</cyrillic>
+      <definition>Amaranth, Amaranthus, &#13;
+Сүүлт гагадай Love Lies Bleeding, A. caudatus, &#13;
+Урвуу гагадай Common Amaranth, A. retroflexus</definition>
+      <page>83</page>
     </entry_item>
   </entries>
 </entry>

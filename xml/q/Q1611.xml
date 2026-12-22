@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1611">
   <head>
     <unicode>ᠭᠠᠳᠠᠭᠣᠷᠴᠢᠯᠠᠬᠣ</unicode>
@@ -57,6 +57,12 @@
       <cyrillic>гадуурчлах</cyrillic>
       <definition>гадуурлах, нүдний нуух, шүдний мах мэт гадуурчилж байв.</definition>
       <page>131</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гадуурчлах</cyrillic>
+      <definition>(see гадуурхах)</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

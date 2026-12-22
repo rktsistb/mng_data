@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="V0034">
   <head>
     <unicode>ᠸᠠᠭᠠᠷᠴᠢ</unicode>
@@ -43,6 +43,18 @@
       <cyrillic>ваарч</cyrillic>
       <definition>ваар үйлдэхэд мэрэгжсэн хүн.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ваарч</cyrillic>
+      <definition>potter</definition>
+      <page>82</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ваарчин</cyrillic>
+      <definition>(see ваарч)</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

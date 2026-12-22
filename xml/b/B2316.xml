@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2316">
   <head>
     <unicode>ᠪᠢᠯᠬᠠᠳᠠᠰᠣ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>бялхдас</cyrillic>
       <definition>1. бялхаж гарсан юмгалт;2. уул дэлбэрэхэд газрын гадарга дээр гарсан хайлмаг чулуулаг; галт уулын бялхдас.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялхдас</cyrillic>
+      <definition>(see бялхмаг)</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

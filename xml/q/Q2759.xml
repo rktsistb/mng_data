@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2759">
   <head>
     <unicode>ᠭᠠᠵᠢᠲᠠᠢ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>гаажтай</cyrillic>
       <definition>1. гаатай;2. сэргэлэн, авхаалжтай;3. гоочтой, оотой; ямар гаажтай амьтан бэ?</definition>
       <page>128</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гаажтай</cyrillic>
+      <definition>sharp, astute</definition>
+      <page>83</page>
     </entry_item>
   </entries>
 </entry>

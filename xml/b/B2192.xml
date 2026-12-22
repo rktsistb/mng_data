@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2192">
   <head>
     <unicode>ᠪᠢᠳᠠᠭᠣ</unicode>
@@ -83,6 +83,14 @@
       <cyrillic>бядуу</cyrillic>
       <definition>болхи, дорой, ухаан мулгуу; бядуу дорой; бядуу ядуу.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бядуу</cyrillic>
+      <definition>1. silly &#13;
+2. dense &#13;
+3. awkward, clumsy</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

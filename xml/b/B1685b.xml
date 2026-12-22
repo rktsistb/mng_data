@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1685b">
   <head>
     <unicode>ᠪᠠᠰᠠᠷᠠᠺᠯᠠᠺᠥ</unicode>
@@ -26,6 +26,12 @@
       <cyrillic>бэсрэглэх</cyrillic>
       <definition>1. бэсрэг болгох; айраг бэсрэглэх;2. хоёр юмыг эвцэлдүүлэх.</definition>
       <page>124</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэсрэглэх</cyrillic>
+      <definition>(бэсрэглэн нэрэх) to distil бэсрэг</definition>
+      <page>80</page>
     </entry_item>
   </entries>
   <related_to>

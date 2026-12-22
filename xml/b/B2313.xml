@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2313">
   <head>
     <unicode>ᠪᠢᠯᠬᠠᠬᠣ</unicode>
@@ -80,6 +80,12 @@
       <cyrillic>бялхах</cyrillic>
       <definition>дүүрэн болох, элбэг их болох; сөнд айраг бялхаж байв.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялхах</cyrillic>
+      <definition>(бялхан гарах) to overflow, to be full to overflowing</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

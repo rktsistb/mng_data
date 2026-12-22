@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="V0096a">
   <head>
     <unicode>ᠸᠢᠷᠣᠰ</unicode>
@@ -26,6 +26,14 @@
       <cyrillic>вирус</cyrillic>
       <definition>халдварт өвчнийг үүсгэгч нян хорхой, ерийн микроскопоор үл үзэгдэх туйлын жижиг нян.</definition>
       <page>128</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>вирус</cyrillic>
+      <definition>virus, &#13;
+шүүрэгч вирус filtrable virus,&#13;
+вирус судлал	virology</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

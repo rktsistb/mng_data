@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2138">
   <head>
     <unicode>ᠪᠢᠰᠢᠯᠠᠬ</unicode>
@@ -30,6 +30,13 @@
       <cyrillic>бяслаг</cyrillic>
       <definition>сүүг тараг мэтээр ээдүүлэн шүүж, дараа нь шар сүүг шахан гаргаж хийдэг нэг зүйл идээ; бяслаг шахах.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бяслаг</cyrillic>
+      <definition>a kind of cheese made from raw or skimmed milk or from ээдэм which has been strained or squeezed,&#13;
+бяслаг шахах	to press cheese</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

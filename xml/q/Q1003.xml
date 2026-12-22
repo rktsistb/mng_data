@@ -5,9 +5,9 @@
     <transcript>γabiyatai</transcript>
     <transcript2>gabiyadai</transcript2>
     <cyrillic>гавьяатай</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q1002</ref>
-  
     <ref>Q1007</ref>
   </see_also>
   <entries>
@@ -48,5 +48,14 @@
       <definition>имеющий заслугу, славный, доблестный, заслуженный, отличающийся, выделяющийся, особенный (употребляется в форме вопроса, отрицания или для выражения пренебрежения); гавъяатай хүн (хуучир. гавъяа хүн) человек, имеющий заслуги. </definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гавьяатан</cyrillic>
+      <definition>person of outstanding merit</definition>
+      <page>83</page>
+    </entry_item>
   </entries>
-<related_to><ref>Q1000</ref></related_to></entry>
+  <related_to>
+    <ref>Q1000</ref>
+  </related_to>
+</entry>

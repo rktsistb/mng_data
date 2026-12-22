@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="V0057">
   <head>
     <unicode>ᠸᠠᠯᠢᠣᠲ</unicode>
@@ -33,6 +33,17 @@
       <cyrillic>валют</cyrillic>
       <definition>ямар нэг улсын мөнгөн тэмдэгтийн нэгж; алтан валют; валют гуйвуулах.</definition>
       <page>127</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>валют</cyrillic>
+      <definition>currency, foreign currency, &#13;
+хатуу валют hard currency, &#13;
+чөлөөт валют convertible currency,&#13;
+валютын арилжааны гүйлгээ	currency dealing,&#13;
+валютын дэлгүүр	(=чөлөөт валютын барааны дэлгүүр) hard-currency shop,&#13;
+валютын холбоо	monetary union (Russ.)</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

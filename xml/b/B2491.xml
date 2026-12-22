@@ -5,7 +5,8 @@
     <transcript>biralqaqu</transcript>
     <transcript2>biralgago</transcript2>
     <cyrillic>бяралхах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B2492</ref>
   </derivatives>
   <entries>
@@ -23,12 +24,17 @@
       <definition>поступать насильно.</definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бяралхах</cyrillic>
-    <definition>vor Kraft strotzen</definition>
-    <page>70</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бяралхах</cyrillic>
+      <definition>vor Kraft strotzen</definition>
+      <page>70</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бяралхах</cyrillic>
+      <definition>to flaunt one's strength</definition>
+      <page>81</page>
+    </entry_item>
   </entries>
 </entry>

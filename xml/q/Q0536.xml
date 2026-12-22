@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0536">
   <head>
     <unicode>ᠭᠠᠭᠠᠬᠯᠠᠬᠣ</unicode>
@@ -52,6 +52,12 @@
       <cyrillic>гаагалах</cyrillic>
       <definition>гаага гаага гэж дуугарах; усны шувуу гаагалж байв.</definition>
       <page>128</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гаагалах</cyrillic>
+      <definition>to crow, to caw</definition>
+      <page>83</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2493">
   <head>
     <unicode>ᠪᠢᠷᠠᠮᠠᠨ</unicode>
@@ -88,6 +88,12 @@
       <cyrillic>бярман</cyrillic>
       <definition>Энэтхэгийн эртний нэгэн овогтон; бярманы шажин.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бярман</cyrillic>
+      <definition>Brahmin, Бярманы шашин Brahminism</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

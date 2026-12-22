@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="V0035">
   <head>
     <unicode>ᠸᠠᠭᠣᠨ</unicode>
@@ -33,6 +33,16 @@
       <cyrillic>вагон</cyrillic>
       <definition>зорчигчид, ачаа тээвэрлэхэд хэрэглэх төмөр замаар явахад тохирсон дугуй бүхий тэрэг; суудлийн вагон; ачааны вагон.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>вагон</cyrillic>
+      <definition>carriage, coach (rail.) , wagon, &#13;
+ачааны вагон truck, goods wagon, freight car, &#13;
+зоогийн вагон restaurant car, dining-car, &#13;
+унтлагын вагон sleeping-car, &#13;
+шууд харилцааны вагон through coach (Russ.)</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

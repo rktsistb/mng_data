@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1113">
   <head>
     <unicode>ᠭᠠᠪᠰᠢᠭᠠᠢ</unicode>
@@ -127,6 +127,12 @@
       <cyrillic>гавшгай</cyrillic>
       <definition>үйл явдалд түргэн хөдөлгөөнтэй;гавшгай шаламгай&lt;хорш&gt;; гавшгай бригад; гавшгай ажилчин.</definition>
       <page>129</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гавшгай</cyrillic>
+      <definition>(гавшгай шаламгай) quick, smart, brisk</definition>
+      <page>83</page>
     </entry_item>
   </entries>
 </entry>

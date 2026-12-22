@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0721">
   <head>
     <unicode>ᠭᠠᠭᠣᠯᠵᠠᠬᠣ</unicode>
@@ -98,6 +98,12 @@
       <cyrillic>гагалзах</cyrillic>
       <definition>1. хүний зүг хэлэлцэж чадахгүй ам ангалзах буюу идэхэд залгиж чадахгүй тээглэх;2. өлсгөлөнд гүйцэгдэж гурангатах.</definition>
       <page>129</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гагалзах</cyrillic>
+      <definition>to be struck dumb, to be unable to speak (through fright, etc.)</definition>
+      <page>83</page>
     </entry_item>
   </entries>
 </entry>

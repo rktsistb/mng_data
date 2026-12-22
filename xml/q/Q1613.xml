@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1613">
   <head>
     <unicode>ᠭᠠᠳᠠᠭᠣᠷᠺᠢ</unicode>
@@ -42,6 +42,16 @@
       <cyrillic>гадуурхи</cyrillic>
       <definition>1. гадна талаар байгаа юм, гадуурхи хальс, гадуурхи бүрээс;2. дэргэдүүр шадар байгаа юм, гадуурхи мал, гадуурхи аргал.</definition>
       <page>131</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гадуурхи</cyrillic>
+      <definition>1. outer, outside, &#13;
+хичээлээс гадуурхи extracurricular &#13;
+2. close by, &#13;
+§ бэлчээрээ алсын, ойрын,&#13;
+гадуурхи бэлчээр гэж гурав хувааж	dividing their pastures into distant, nearer and close-by</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

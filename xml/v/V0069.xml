@@ -5,7 +5,8 @@
     <transcript>vakčinǰiγulqu</transcript>
     <transcript2>vagcincigolgo</transcript2>
     <cyrillic>вакцинжуулах</cyrillic>
-  </head><related_to>
+  </head>
+  <related_to>
     <ref>V0068a</ref>
   </related_to>
   <entries>
@@ -22,6 +23,12 @@
       <cyrillic>ВАКЦИНЖУУЛАХ</cyrillic>
       <definition>вакцинация; проводить вакцинацию.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>вакцинжуулах</cyrillic>
+      <definition>to vaccinate</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1615">
   <head>
     <unicode>ᠭᠠᠳᠠᠬᠰᠢ</unicode>
@@ -78,6 +78,12 @@
       <cyrillic>гадагш</cyrillic>
       <definition>дотогш гэдгийн эсрэг утга, дотор байсан юм гадна тийш болох, гадагш болох, гадагш хандах.</definition>
       <page>130</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гадагш</cyrillic>
+      <definition>out, outside, outwards</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

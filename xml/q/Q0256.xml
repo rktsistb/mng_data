@@ -6,7 +6,6 @@
     <transcript2>gangnagor</transcript2>
     <cyrillic>гагнуур</cyrillic>
   </head>
-  
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -83,6 +82,16 @@
       <cyrillic>гагнуурын</cyrillic>
       <definition>(Gen von гагнуур) Löt-; ~ алх[ан] Lötkolben m; ~ чийдэн[г] Lötlampe f</definition>
       <page>71</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гагнуур</cyrillic>
+      <definition>1. solder &#13;
+2. brazing, soldering, welding, &#13;
+нуман гагнуур arc-welding, &#13;
+цэгэн гагнуур spot-welding,&#13;
+гагнуурын алх	soldering-iron</definition>
+      <page>83</page>
     </entry_item>
   </entries>
 </entry>

@@ -23,12 +23,19 @@
         </example>
       </examples>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>бясаа[н]</cyrillic>
-    <definition>Zool Wanze f</definition>
-    <page>70</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>бясаа[н]</cyrillic>
+      <definition>Zool Wanze f</definition>
+      <page>70</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бясаа</cyrillic>
+      <definition>Bug, &#13;
+ор дэвсгэрийн бясаа Bed-bug, Cimex lectularius, &#13;
+Бясааны баг Bugs, Hemiptera</definition>
+      <page>81</page>
+    </entry_item>
   </entries>
 </entry>

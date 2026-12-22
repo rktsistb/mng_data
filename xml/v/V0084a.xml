@@ -1,9 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<entry ref="V0084a">
+<entry ref="V0084A">
   <head>
-    <unicode>ᠸᠡᠨ</unicode>
-    <transcript>ven</transcript>
+    <unicode>ᠸᠡᠨᠠ</unicode>
+    <transcript>vena</transcript>
     <transcript2>ven</transcript2>
-    <cyrillic>вен</cyrillic>
+    <cyrillic>вена</cyrillic>
   </head>
+  <entries>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>вена</cyrillic>
+      <definition>vein, &#13;
+хаалган вена (хаалган венийн судас, элэгний үүдэн portal vein, &#13;
+хөндий вена vena cava, &#13;
+дээд хөндий вена superior vena cava, &#13;
+доод хөндий вена inferior vena cava,</definition>
+      <page>82</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>венийн</cyrillic>
+      <definition>венийн судас	vein,&#13;
+венийн цус	venous blood (Russ.)</definition>
+      <page>82</page>
+    </entry_item>
+  </entries>
 </entry>

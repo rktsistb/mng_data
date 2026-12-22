@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="V0090">
   <head>
     <unicode>ᠸᠢᠱᠠᠢ</unicode>
@@ -83,6 +83,12 @@
       <cyrillic>вишай</cyrillic>
       <definition>шашны ёслолд таван эрхтэнд сэрэгдэх юм; таван вишай (мэдрэлийн эрхтэн); харааны вишай; сонсохын вишай; хүрэлцэхийн вишай.</definition>
       <page>128</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>вишай</cyrillic>
+      <definition>region, sphere (Buddh.) (Skr.)</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

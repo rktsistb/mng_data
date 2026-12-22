@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2260">
   <head>
     <unicode>ᠪᠢᠯᠠᠬᠣ</unicode>
@@ -88,6 +88,12 @@
       <cyrillic>бялах</cyrillic>
       <definition>нялах, түрхэх; тос бялах; шавар бялах.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялах</cyrillic>
+      <definition>to smear</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

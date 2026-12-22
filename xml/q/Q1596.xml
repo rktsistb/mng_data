@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1596">
   <head>
     <unicode>ᠭᠠᠳᠠᠭᠣᠷᠬᠠᠬᠣ</unicode>
@@ -58,6 +58,12 @@
       <cyrillic>гадуурхах</cyrillic>
       <definition>гадуучлах, гадуур болгон үзэх, гадуурхан үзэх.</definition>
       <page>131</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гадуурхах</cyrillic>
+      <definition>to look askance at, to discriminate against</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

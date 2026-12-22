@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1685">
   <head>
     <unicode>ᠪᠡᠰᠡᠷᠡᠭ</unicode>
@@ -146,6 +146,18 @@
       <cyrillic>бэсрэг /3</cyrillic>
       <definition>үхэр адууны холимог айраг; бэсрэгийн архи.</definition>
       <page>124</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэсрэг /1</cyrillic>
+      <definition>middle-sized, smallish</definition>
+      <page>80</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэсрэг /2</cyrillic>
+      <definition>spirits made from mare's or camel's milk or kumis, mixed with that from other beasts</definition>
+      <page>80</page>
     </entry_item>
   </entries>
   <derivatives>

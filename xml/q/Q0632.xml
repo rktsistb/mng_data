@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0632">
   <head>
     <unicode>ᠭᠠᠭᠠᠷᠠᠬᠣ</unicode>
@@ -48,6 +48,12 @@
       <cyrillic>гаарах</cyrillic>
       <definition>улам нэмэгдэх, хэтрэх, дортох; хэлэх тусам гаарах; хориглох тусам гаарах; салхин гаарах.</definition>
       <page>128</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гаарах</cyrillic>
+      <definition>to grow, to intensify, to worsen</definition>
+      <page>83</page>
     </entry_item>
   </entries>
 </entry>

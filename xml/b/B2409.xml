@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2409">
   <head>
     <unicode>ᠪᠢᠴᠠᠷᠠᠬᠣ</unicode>
@@ -43,6 +43,12 @@
       <cyrillic>бяцрах</cyrillic>
       <definition>няцрах, бутран хэмхрэх; бяцарсан ясыг эвлүүлэн боох.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бяцрах</cyrillic>
+      <definition>to get broken, to get smashed, to get crushed</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

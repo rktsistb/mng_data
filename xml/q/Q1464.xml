@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1464">
   <head>
     <unicode>ᠭᠠᠳᠠᠨᠠᠺᠢ</unicode>
@@ -42,6 +42,14 @@
       <cyrillic>гаднахь</cyrillic>
       <definition>гадна оршин буй, эргэн тойрон, гэрийн гаднахь ямаа үргээ,! хилийн гаднахь,гаднахь байдал.</definition>
       <page>131</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гаднахь</cyrillic>
+      <definition>external, exterior, outside,&#13;
+гаднахь байдал	external appearance,&#13;
+гаднахь жасаа	the duty-office at a particular place (hist.) ,</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

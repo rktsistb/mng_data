@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1918">
   <head>
     <unicode>ᠪᠠᠺᠢᠵᠢᠯ</unicode>
@@ -49,6 +49,13 @@
       <cyrillic>бэхжил</cyrillic>
       <definition>бэхжих үйлийн нэр; нэгэнт бэхижл олсон зүйл.</definition>
       <page>124</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэхжил</cyrillic>
+      <definition>1. strengthening, reinforcement &#13;
+2. hardening, setting</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

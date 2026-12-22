@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1622">
   <head>
     <unicode>ᠭᠠᠳᠠᠬᠰᠢᠯᠠᠬᠣ</unicode>
@@ -56,6 +56,12 @@
       <cyrillic>гадагшлах</cyrillic>
       <definition>дотор байсан юм гадна гарах, гадагш болох,өвчний хор гадагшлав.</definition>
       <page>130</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гадагшлах</cyrillic>
+      <definition>to emerge, to come out, to be voided, to be excreted, to be expelled, to be eliminated</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

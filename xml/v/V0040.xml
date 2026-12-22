@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="V0040">
   <head>
     <unicode>ᠸᠠᠳᠠᠩᠨᠠᠬᠣ</unicode>
@@ -53,6 +53,12 @@
       <cyrillic>ваадагнах</cyrillic>
       <definition>вааданд боох ороох; хувцас ваадагнах.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ваадагнах</cyrillic>
+      <definition>to wrap up in a (square) piece of cloth</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

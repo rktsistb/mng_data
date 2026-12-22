@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1913">
   <head>
     <unicode>ᠪᠠᠺᠢᠯᠠᠺᠥ</unicode>
@@ -105,6 +105,14 @@
       <cyrillic>бэхлэх</cyrillic>
       <definition>бэх болгох; үүдээ бэхлэх.</definition>
       <page>124</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэхлэх</cyrillic>
+      <definition>1. to secure, to fix, to make fast &#13;
+2. to fortify,&#13;
+бэхэлсэн хот	fortified town</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

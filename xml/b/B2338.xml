@@ -5,9 +5,11 @@
     <transcript>bildaučilaqu</transcript>
     <transcript2>bildaocilago</transcript2>
     <cyrillic>бялдуучлах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B2339</ref>
-  </derivatives><see_also>
+  </derivatives>
+  <see_also>
     <ref>B2348</ref>
   </see_also>
   <entries>
@@ -38,6 +40,12 @@
       <cyrillic>БЯЛДУУЧЛАХУЙ</cyrillic>
       <definition>заискивание.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялдуучлах</cyrillic>
+      <definition>to curry favour with, to suck up to, to ingratiate oneself with</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

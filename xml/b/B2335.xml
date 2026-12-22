@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2335">
   <head>
     <unicode>ᠪᠢᠯᠲᠠ</unicode>
@@ -51,6 +51,14 @@
       <cyrillic>бялт</cyrillic>
       <definition>буугийн гал.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялт</cyrillic>
+      <definition>1. fuse &#13;
+2. percussion-cap, detonator &#13;
+3. асаах бялт sparking-plug</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

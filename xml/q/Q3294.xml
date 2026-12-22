@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3294">
   <head>
     <unicode>ᠭᠠᠷᠠᠮᠪᠠ</unicode>
@@ -27,6 +27,13 @@
       <cyrillic>гаарамба</cyrillic>
       <definition>шажны ёсны таван ухаанд мэрэгших анги, мөн ангид суралцаж байгаа хүн.</definition>
       <page>128</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гаарамба</cyrillic>
+      <definition>title of a lamaistic degree, суусан гаарамба a гаарамба who has studied at home, &#13;
+тушаагдсан гаарамба a гаарамба who has gained the right to be examined for the degree of гавж</definition>
+      <page>83</page>
     </entry_item>
   </entries>
 </entry>

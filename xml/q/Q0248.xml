@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0248">
   <head>
     <unicode>ᠭᠠᠩᠨᠠᠭᠠᠰᠣ</unicode>
@@ -34,6 +34,13 @@
       <cyrillic>гагнаас</cyrillic>
       <definition>ямар нэгэн юмны гагнасан газар: халуун гагнаас, хүйтэн гагнаас, цахилгаан гагнаас.</definition>
       <page>130</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гагнаас</cyrillic>
+      <definition>1. soldering, soldered joint, joint &#13;
+2. solder</definition>
+      <page>83</page>
     </entry_item>
   </entries>
 </entry>

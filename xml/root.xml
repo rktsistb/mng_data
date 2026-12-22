@@ -67410,7 +67410,7 @@
 <item><ref>Y2347</ref><unicode>ᠶᠡᠷᠡᠺᠡᠳ</unicode><transcript>yereged</transcript><transcript2>yereged</transcript2><cyrillic>ирээд</cyrillic></item>
 <item><ref>Y2348</ref><unicode>ᠶᠡᠷᠡᠺᠥᠯᠡ</unicode><transcript>yeregüle</transcript><transcript2>yeregöle</transcript2><cyrillic>ерүүл</cyrillic></item>
 <item><ref>Y2349</ref><unicode>ᠶᠡᠷᠡᠺᠥᠯᠡᠺᠡᠨ</unicode><transcript>yeregüleken</transcript><transcript2>yeregölegen</transcript2><cyrillic>ерүүлхэн</cyrillic></item>
-<item><ref>Y2350</ref><unicode>ᠵᠡᠷᠢᠮᠳᠥᠺ</unicode><transcript>ǰerimdüg</transcript><transcript2>yerimdög</transcript2><cyrillic></cyrillic></item>
+<item><ref>Y2350</ref><unicode>ᠵᠡᠷᠢᠮᠳᠦᠭ</unicode><transcript>ǰerimdüg</transcript><transcript2>yerimdög</transcript2><cyrillic></cyrillic></item>
 <item><ref>Y2351</ref><unicode>ᠶᠡᠷᠥ</unicode><transcript>yerü</transcript><transcript2>yerö</transcript2><cyrillic>ер</cyrillic></item>
 <item><ref>Y2352</ref><unicode>ᠶᠡᠷᠥᠨᠢ</unicode><transcript>yerüni</transcript><transcript2>yeröni</transcript2><cyrillic></cyrillic></item>
 <item><ref>Y2353</ref><unicode>ᠶᠡᠷᠥᠨᠳᠡᠺ</unicode><transcript>yeründeg</transcript><transcript2>yeröndeg</transcript2><cyrillic>ерөндөг</cyrillic></item>
@@ -72881,4 +72881,5 @@
 <item><ref>B3049A</ref><unicode>ᠪᠤᠲᠠᠷᠭᠠᠨ ᠠ</unicode><transcript>butarγan-a</transcript><transcript2>bodargana</transcript2><cyrillic>бутаргана</cyrillic><variants><v t="unicode">ᠪᠣᠲᠠᠷᠭᠠᠨᠠ</v></variants></item>
 <item><ref>A9089</ref><unicode>ᠠᠱᠠᠷ</unicode><transcript>ašar</transcript><transcript2></transcript2><cyrillic>ашар</cyrillic></item>
 <item><ref>U0568</ref><unicode>ᠣᠬᠠᠭᠠᠨ</unicode><transcript>uqaγan</transcript><transcript2>ogagan</transcript2><cyrillic>ухаан</cyrillic></item>
+<item><ref>V0084A</ref><unicode>ᠸᠡᠨᠠ</unicode><transcript>vena</transcript><transcript2>ven</transcript2><cyrillic>вена</cyrillic></item>
 </list>

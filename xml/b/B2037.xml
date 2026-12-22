@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2037">
   <head>
     <unicode>ᠪᠠᠷᠴᠢᠺᠢᠷ</unicode>
@@ -40,6 +40,12 @@
       <cyrillic>бэрчгэр</cyrillic>
       <definition>барчгар, баржгар.</definition>
       <page>123</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэрчгэр</cyrillic>
+      <definition>(see биржгэр)</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

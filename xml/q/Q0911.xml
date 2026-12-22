@@ -5,9 +5,9 @@
     <transcript>γab</transcript>
     <transcript2>gab</transcript2>
     <cyrillic>гав</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q0913</ref>
-  
     <ref>Q0910</ref>
   </see_also>
   <entries>
@@ -78,6 +78,14 @@
       <cyrillic>ГАВЫН</cyrillic>
       <definition>гав I-ын харьяал., кандальный. </definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гав /1</cyrillic>
+      <definition>(intensifying particle) ,&#13;
+гав ганцаараа	quite alone, all by oneself,&#13;
+гав ганцхан	single, one and only</definition>
+      <page>83</page>
     </entry_item>
   </entries>
 </entry>

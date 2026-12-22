@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1704">
   <head>
     <unicode>ᠭᠠᠳᠠᠷᠯᠠᠬᠣ</unicode>
@@ -106,6 +106,18 @@
       <cyrillic>гадарлах /2</cyrillic>
       <definition>юмны байдал төлөвийг төсөөлөн мэдэх, тэр хэргийн байдлыг би гадарласан, битүүгээр гадарлаж л байна.</definition>
       <page>131</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гадарлах /1</cyrillic>
+      <definition>(гадарлан таамаглах) to get a general idea of, to get a rough idea of, to make out</definition>
+      <page>84</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гадарлах /2</cyrillic>
+      <definition>to face, to cover, to line on the outside</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

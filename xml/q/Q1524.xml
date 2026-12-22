@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1524">
   <head>
     <unicode>ᠭᠠᠳᠠᠭᠠᠯᠠᠬᠣ</unicode>
@@ -39,6 +39,14 @@
       <cyrillic>гадаалах</cyrillic>
       <definition>1. гадаа түр гарах,2. хүндэтгэлтэй хүний бие засах.</definition>
       <page>130</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гадаалах</cyrillic>
+      <definition>1. to go outside, &#13;
+хурал ном гадаалах to make a pause in a service &#13;
+2. to relieve oneself</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

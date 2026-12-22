@@ -5,7 +5,8 @@
     <transcript>beyiǰing</transcript>
     <transcript2>beyicing</transcript2>
     <cyrillic>бээжин</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>B1888</ref>
   </see_also>
   <entries>
@@ -22,6 +23,13 @@
       <unicode>ᠪᠡᠶᠢᠵᠢᠩ ~ ᠪᠡᠺᠡᠵᠢᠩ</unicode>
       <definition>Pei-tsing, Pé-king, Pékin, capitale du nord, ville capitale de l'empire chinois.</definition>
       <page>1112</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бээжин</cyrillic>
+      <definition>Peking,&#13;
+бээжин лам	a foppish lama</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

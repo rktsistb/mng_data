@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="V0003">
   <head>
     <unicode>ᠸᠠᠩ</unicode>
@@ -75,7 +75,8 @@
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠸᠠᠩ ~ ᠡᠷᠺᠡ ~ ᠡᠷᠭᠡᠰᠢᠯ</unicode>
-      <definition>1 prince régulo; 
+      <definition>1 prince régulo; 
+
 2 en tib. dbang: force</definition>
       <page>2664</page>
       <examples>
@@ -95,6 +96,29 @@
       <cyrillic>ван</cyrillic>
       <definition>1. Манж чин улсын үеийн хэтэрхий дөрвөн хэргэмийн нэгдүгээр зэрэг; *ван, гүнгүүдийн зэрэг феодал ноёд;2. хааны нэгэн цол; английн ван; ван хаан.</definition>
       <page>127</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ван /1</cyrillic>
+      <definition>prince, king, &#13;
+жүн ван prince of the second rank in Manchu times, &#13;
+чин ван prince of the first rank in Manchu times (hist.) (Chin.)</definition>
+      <page>82</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ван /2</cyrillic>
+      <definition>power, empowerment (Buddh.) ,&#13;
+ван авыниг	consecration, empowerment (Tib. dbang)</definition>
+      <page>82</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>вангийн</cyrillic>
+      <definition>royal,&#13;
+вангийн нийгэмлэг	Royal Society&#13;
+вангийн хүрээ	name of a lamasery, now Bulgan Khot</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

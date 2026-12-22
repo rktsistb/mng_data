@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2401">
   <head>
     <unicode>ᠪᠢᠴᠠ</unicode>
@@ -49,6 +49,13 @@
       <cyrillic>бяц</cyrillic>
       <definition>хүч нэмэгдүүлэх үг, няц; бяц цохих; бяц базах.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бяц</cyrillic>
+      <definition>crash, bang,&#13;
+бяц үсрэх	to spring apart</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

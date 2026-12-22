@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2486">
   <head>
     <unicode>ᠪᠢᠷᠠᠭᠣ</unicode>
@@ -67,6 +67,22 @@
       <cyrillic>бяруу</cyrillic>
       <definition>хоёр настай үхэр.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бяруу</cyrillic>
+      <definition>calf in the second year,&#13;
+бяруу болоогүй байж бухын явдлаар аяглах	to try to run before one can walk,&#13;
+бяруу булчинтай даага далантай	with one's livestock in good shape,&#13;
+бяруу сүүлдсэнээс бух сүүлдсэн дээр	as well be hanged for a sheep as for a lamb&#13;
+бярууны сүүл даахгүй амьтан	weakling,</definition>
+      <page>81</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бяруу хот</cyrillic>
+      <definition>Jingpeng (town in Keshigten, Zuu-ud, Inner Mongolia)</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

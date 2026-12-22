@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2696">
   <head>
     <unicode>ᠭᠠᠵᠢ</unicode>
@@ -95,6 +95,18 @@
       <cyrillic>гаж</cyrillic>
       <definition>тэс өөр, ижил ханигүй, этгээд, гаж зан,гаж явдал, гаж өөр, гаж буруу.</definition>
       <page>131</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гаж</cyrillic>
+      <definition>1. strange, abnormal, &#13;
+2. anomaly&#13;
+гаж араншинтай	deviant,&#13;
+гаж буруу	strange, odd, unusual, abnormal, unnatural, improper,&#13;
+гаж ондоо	quite different,&#13;
+гаж үзэгдэл	peculiarity, abnormality&#13;
+гаж үйлчилгээ	side-effect</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

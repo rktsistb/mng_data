@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2355">
   <head>
     <unicode>ᠪᠢᠯᠳᠠᠷ</unicode>
@@ -79,6 +79,12 @@
       <cyrillic>бялдар</cyrillic>
       <definition>хүн амьтны биеийн хийц байдал;бие бялдар&lt;хорш&gt;; бие бялдар сайтай.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялдар</cyrillic>
+      <definition>physique, appearance, shape</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

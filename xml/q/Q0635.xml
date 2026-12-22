@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0635">
   <head>
     <unicode>ᠭᠠᠭᠠᠷᠠᠭᠣᠯᠬᠣ</unicode>
@@ -39,6 +39,12 @@
       <cyrillic>гааруулах</cyrillic>
       <definition>гаарахын үйлдүүлэх хэв; гаарахад хүрүүлэх.</definition>
       <page>128</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гааруулах</cyrillic>
+      <definition>to overdo</definition>
+      <page>83</page>
     </entry_item>
   </entries>
 </entry>

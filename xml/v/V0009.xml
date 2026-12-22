@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="V0009">
   <head>
     <unicode>ᠸᠠᠩᠳᠣᠢ</unicode>
@@ -54,6 +54,12 @@
       <cyrillic>вандуй</cyrillic>
       <definition>&lt;ургамал&gt;нэг наст буурцагт ургамал, үр нь тэжээл сайтай; вандуйгаар мал тэжээх.</definition>
       <page>127</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>вандуй</cyrillic>
+      <definition>Pea (Chin.)</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

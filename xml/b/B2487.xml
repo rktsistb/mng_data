@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2487">
   <head>
     <unicode>ᠪᠢᠷᠠᠲᠠᠢ</unicode>
@@ -51,6 +51,12 @@
       <cyrillic>бяртай</cyrillic>
       <definition>бяр тэнхээ ихтэй.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бяртай</cyrillic>
+      <definition>strong, powerful, hefty, stalwart</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

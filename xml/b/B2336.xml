@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2336">
   <head>
     <unicode>ᠪᠢᠯᠳᠠ</unicode>
@@ -30,6 +30,12 @@
       <cyrillic>бялд</cyrillic>
       <definition>бүл, чадал, тэнхээ; бялдтай хүн; бялдтай морь.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялдгүй</cyrillic>
+      <definition>feeble, weakly</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

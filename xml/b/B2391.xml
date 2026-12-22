@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2391">
   <head>
     <unicode>ᠪᠢᠯᠵᠣᠣᠮᠠᠷ</unicode>
@@ -33,6 +33,13 @@
       <cyrillic>бялзуумар</cyrillic>
       <definition>&lt;амьтан&gt;хитрүү бялзуухайтай адил, жижигхэн шувуу; толгой нүд ихээхэн.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялзуумар</cyrillic>
+      <definition>Short-toed Lark, Calandrella cinerea, &#13;
+Орог Бор бялзуумар Lesser Short-toed Lark, C. rufescens</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

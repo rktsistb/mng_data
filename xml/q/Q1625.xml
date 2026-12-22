@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1625">
   <head>
     <unicode>ᠭᠠᠳᠠᠬᠰᠢᠯᠠᠭᠣᠯᠬᠣ</unicode>
@@ -43,6 +43,12 @@
       <cyrillic>гадагшлуулах</cyrillic>
       <definition>гадагшлахын үйлдүүлэх хэв.</definition>
       <page>130</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гадагшлуулах</cyrillic>
+      <definition>to bring out, to bring up, to excrete, to eliminate</definition>
+      <page>84</page>
     </entry_item>
   </entries>
 </entry>

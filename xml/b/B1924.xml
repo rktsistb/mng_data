@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1924">
   <head>
     <unicode>ᠪᠠᠺᠢᠵᠢᠺᠥᠯᠺᠥ</unicode>
@@ -60,6 +60,13 @@
       <cyrillic>бэхжүүлэх</cyrillic>
       <definition>бэхжихийн үйлдүүлэх хэв; хөдөө аж ахуйн нэгдлийг аж ахуй-зохион байгуулалтын талаар бэхжүүлэх.</definition>
       <page>124</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэхжүүлэх</cyrillic>
+      <definition>1. to strengthen, to reinforce, to consolidate, to harden &#13;
+2. to allow to set (cement, etc.)</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

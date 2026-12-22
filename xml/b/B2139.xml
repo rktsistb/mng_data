@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2139">
   <head>
     <unicode>ᠪᠢᠰᠢᠯᠭᠠᠬᠣ</unicode>
@@ -108,6 +108,14 @@
       <cyrillic>бясалгах</cyrillic>
       <definition>1. бодож боловсруулах, юмыг олонтаа сэтгэн бодох;2. шажны ёсноо ямар нэгэн үйлийг сэтгэлээр бодон бодож бүтээх.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бясалгах</cyrillic>
+      <definition>1. to meditate, to contemplate, &#13;
+ном бясалгах to be in religious meditation, to meditate upon religion &#13;
+2. to think over, to work out</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

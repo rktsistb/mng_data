@@ -5,7 +5,8 @@
     <transcript>bildarǰiqu</transcript>
     <transcript2>bildarcigo</transcript2>
     <cyrillic>бялдаржих</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B2361</ref>
   </derivatives>
   <entries>
@@ -15,6 +16,12 @@
       <cyrillic>БЯЛДАРЖИХ</cyrillic>
       <definition>1) иметь отличительную форму тела; 2) бялдарлах-ыг үз.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялдаржих</cyrillic>
+      <definition>to develop</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

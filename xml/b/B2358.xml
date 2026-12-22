@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2358">
   <head>
     <unicode>ᠪᠢᠯᠳᠠᠷᠲᠠᠢ</unicode>
@@ -72,6 +72,12 @@
       <cyrillic>бялдартай</cyrillic>
       <definition>бие бялдар сайхан.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялдартай</cyrillic>
+      <definition>well-built</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

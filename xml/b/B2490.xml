@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2490">
   <head>
     <unicode>ᠪᠢᠷᠠᠯᠬᠠᠬ</unicode>
@@ -42,6 +42,12 @@
       <cyrillic>бяралхаг</cyrillic>
       <definition>тэнхээтэй, чадалтай, бяр ихтэй; бяралхаг эр.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бяралхаг</cyrillic>
+      <definition>powerful</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1903">
   <head>
     <unicode>ᠪᠠᠺᠢ</unicode>
@@ -87,6 +87,12 @@
       <cyrillic>бэх /2</cyrillic>
       <definition>бат, бөх, хэврэг биш; бат бэх цоож хийсэн байна;бат бэх&lt;хорш&gt;.</definition>
       <page>124</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бэх /1</cyrillic>
+      <definition>(бэх бат) strong, firm, secure</definition>
+      <page>80</page>
     </entry_item>
   </entries>
 </entry>

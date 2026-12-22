@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2324">
   <head>
     <unicode>ᠪᠢᠯᠬᠠᠶᠢᠬᠣ</unicode>
@@ -49,6 +49,12 @@
       <cyrillic>бялхайх</cyrillic>
       <definition>бялхгар болох, бялхайн харагдах.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялхайх</cyrillic>
+      <definition>to be overfull, to be pendulous</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

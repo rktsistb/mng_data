@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="V0039">
   <head>
     <unicode>ᠸᠠᠳᠠᠩ</unicode>
@@ -61,6 +61,13 @@
       <cyrillic>ваадан</cyrillic>
       <definition>юм боож орооход хэрэглэх дөрвөлжин бөс; вааданд боох; дээлийн ваадан; ваадантай юм.</definition>
       <page>126</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ваадан</cyrillic>
+      <definition>1. a square of cloth for wrapping things in&#13;
+2. section or tent-cloth for a майхан</definition>
+      <page>82</page>
     </entry_item>
   </entries>
 </entry>

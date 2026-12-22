@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2341">
   <head>
     <unicode>ᠪᠢᠯᠳᠠᠣᠷᠬᠠᠬᠣ</unicode>
@@ -40,6 +40,12 @@
       <cyrillic>бялдуурхах</cyrillic>
       <definition>биеэ ялбагайхан болгож хууран инээн бусдад нийлүүлэн явах.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялдуурхах</cyrillic>
+      <definition>(see бялдуучлах)</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>

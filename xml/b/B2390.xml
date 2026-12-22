@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B2390">
   <head>
     <unicode>ᠪᠢᠯᠵᠣᠣᠬᠠᠢ</unicode>
@@ -94,6 +94,12 @@
       <cyrillic>бялзуухай</cyrillic>
       <definition>жижигхэн шувууны нийт нэр; бялзуухайн нам.</definition>
       <page>125</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>бялзуухай</cyrillic>
+      <definition>small bird</definition>
+      <page>81</page>
     </entry_item>
   </entries>
 </entry>
