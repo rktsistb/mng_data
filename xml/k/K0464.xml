@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K0464">
   <head>
     <unicode>ᠺᠠᠰᠢᠺᠥᠥ</unicode>
@@ -55,6 +55,13 @@
       <cyrillic>гэшүү</cyrillic>
       <definition>1. модны хатсан мөчир салаа; гэшүү түүх ;2. малын имийн шадар байдаг бүдүүн сурвалж;3. үйл хэргийн нарийн учир; гэшүү бүртгэх; гэшүү бүрдсэн хэрэг.</definition>
       <page>172</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гишүү</cyrillic>
+      <definition>branch, bough, limb, member,&#13;
+гишүү мөчир	branches, boughs; ramifications</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

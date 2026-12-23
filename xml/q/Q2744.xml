@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2744">
   <head>
     <unicode>ᠭᠠᠴᠢᠬᠳᠠᠬᠣ</unicode>
@@ -88,6 +88,13 @@
       <cyrillic>гачигдах</cyrillic>
       <definition>хүний элдэв эд хэрэглэхүүнээр мөхөсдөн дутагдах ба зовлон зүдгүүрт мохох; эдүгээ гачигдах дутагдах юмгүй сайн сайхан амьдарч байна.</definition>
       <page>142</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гачигдах</cyrillic>
+      <definition>to be short of, to lack, to be in want of, &#13;
+ундааны усаар гачигдах to be short of drinking-water</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

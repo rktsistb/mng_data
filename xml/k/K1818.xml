@@ -5,7 +5,8 @@
     <transcript>gingsiginekü</transcript>
     <transcript2>gingsiginegö</transcript2>
     <cyrillic>гиншгэнэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>K1819</ref>
   </derivatives>
   <entries>
@@ -22,6 +23,12 @@
       <cyrillic>ГИНШГЭНЭХ</cyrillic>
       <definition>гинших-ийг үз. </definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гиншгэнэх</cyrillic>
+      <definition>(see гинших)</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

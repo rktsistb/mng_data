@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2606">
   <head>
     <unicode>ᠭᠠᠴᠠᠬᠣ</unicode>
@@ -92,6 +92,12 @@
       <cyrillic>гацах</cyrillic>
       <definition>1. ямар нэгэн юманд саад тасалдал бий болох; хяхах гацах;2. буугийн гал авалцахгүй буюу сум нь тээглэх, тасалдах; буу гацах; пулемёт гацах;3. юмны авцалдан хөдлөх; ус гацах; гацаж хөлдөх.</definition>
       <page>142</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гацах</cyrillic>
+      <definition>to stick, to get stuck, to jam</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

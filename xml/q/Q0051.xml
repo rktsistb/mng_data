@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0051">
   <head>
     <unicode>ᠭᠠᠨᠠᠭᠠᠷ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>ганагар</cyrillic>
       <definition>1. хүн амьтны нуруу хотгор гандгар; ганагар нуруутай хүн;2. гуалиг аятайхан байдалтай; ганагар уурга; ганагар сайхан морь.</definition>
       <page>136</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ганагар</cyrillic>
+      <definition>with an arched back</definition>
+      <page>88</page>
     </entry_item>
   </entries>
 </entry>

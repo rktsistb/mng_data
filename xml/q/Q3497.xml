@@ -30,12 +30,20 @@
       <definition>имеющий убыток, с убытком; убыточный. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>гарзтай</cyrillic>
-    <definition>verlustbringend, kostspielig</definition>
-    <page>75</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гарзтай</cyrillic>
+      <definition>verlustbringend, kostspielig</definition>
+      <page>75</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гарзтай</cyrillic>
+      <definition>wasteful</definition>
+      <page>91</page>
+    </entry_item>
   </entries>
-<related_to><ref>Q3496</ref></related_to></entry>
+  <related_to>
+    <ref>Q3496</ref>
+  </related_to>
+</entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1880">
   <head>
     <unicode>ᠺᠢᠪᠯᠡᠺᠥᠷ</unicode>
@@ -55,6 +55,12 @@
       <cyrillic>гивлүүр</cyrillic>
       <definition>эмэгтэйчүүдийн нүүр халхлах хувцас; нимгэн торгомсгоор хуниас гарган, хоёр хажууд нь оосор хадаж хийнэ.</definition>
       <page>143</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гивлүүр</cyrillic>
+      <definition>veil</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

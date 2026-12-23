@@ -9,7 +9,8 @@
   <see_also>
     <ref>Q2701</ref>
     <ref>Q2703</ref>
-  <ref>Q2704</ref></see_also>
+    <ref>Q2704</ref>
+  </see_also>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -59,6 +60,12 @@
       <cyrillic>гачаал, гачиг</cyrillic>
       <definition>Not f, Notlage f, Mangel m; ган ~ Dürre f, Kargheit f; ~ ховор цагт тусламж үзүүлэх in Notzeiten Hilfe leisten (jmdm. -д)</definition>
       <page>75</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гачиг</cyrillic>
+      <definition>(see гачаал)</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

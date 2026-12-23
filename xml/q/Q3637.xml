@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3637">
   <head>
     <unicode>ᠭᠠᠷᠳᠠᠭᠣᠯᠬᠣ</unicode>
@@ -44,6 +44,13 @@
       <cyrillic>гардуулах</cyrillic>
       <definition>гардахын үйлдүүлэх хэв, гарт нь хүргэх; одон гардуулах; итгэмжилэх жуух бичиг гардуулах.</definition>
       <page>141</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гардуулах</cyrillic>
+      <definition>1. (гардуулан өгөх) to hand over &#13;
+2. to issue, to hand out</definition>
+      <page>91</page>
     </entry_item>
   </entries>
 </entry>

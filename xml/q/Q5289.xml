@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5289">
   <head>
     <unicode>ᠭᠣᠳᠣᠯᠢ</unicode>
@@ -158,6 +158,33 @@
       <cyrillic>годил /3</cyrillic>
       <definition>авд яваа хүмүүсийг арав арваар хуваахад нэг арав.</definition>
       <page>147</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>годил /1</cyrillic>
+      <definition>1. beam (of a balance) &#13;
+2. weight (of a balance) &#13;
+3. horn-tipped arrow</definition>
+      <page>94</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>годил /2</cyrillic>
+      <definition>(see Хотал)</definition>
+      <page>94</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>годил /3</cyrillic>
+      <definition>a narrow sack</definition>
+      <page>94</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>годил-өвс</cyrillic>
+      <definition>Sweet Flag, Acorus, A. calamus (also Зуун үет, Шудаг) , &#13;
+Эгэл Годил A. calamus</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

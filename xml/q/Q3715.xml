@@ -5,13 +5,13 @@
     <transcript>γarkilaqu</transcript>
     <transcript2>gargilago</transcript2>
     <cyrillic>гархилах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>Q3716</ref>
-  
     <ref>Q3717</ref>
-  </derivatives><see_also>
+  </derivatives>
+  <see_also>
     <ref>Q3209</ref>
-  
     <ref>Q3714</ref>
   </see_also>
   <entries>
@@ -28,6 +28,12 @@
       <cyrillic>ГАРХИЛАХ</cyrillic>
       <definition>II гархитах II-ыг үз. </definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гархилах</cyrillic>
+      <definition>(see гархитах)</definition>
+      <page>91</page>
     </entry_item>
   </entries>
 </entry>

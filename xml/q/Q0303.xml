@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0303">
   <head>
     <unicode>ᠭᠠᠩᠭᠠᠯᠠᠬᠣ</unicode>
@@ -55,6 +55,12 @@
       <cyrillic>гангалах</cyrillic>
       <definition>гоёмсоглон хээнцэрлэх; гангалах гээд маяглав.</definition>
       <page>136</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гангалах</cyrillic>
+      <definition>to smarten up</definition>
+      <page>88</page>
     </entry_item>
   </entries>
 </entry>

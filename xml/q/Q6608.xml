@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6608">
   <head>
     <unicode>ᠭᠣᠶᠢᠳᠠᠯᠠᠬᠣ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>гойдлох</cyrillic>
       <definition>гойд болгох; гойдлох юм алга.</definition>
       <page>148</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гойдлох</cyrillic>
+      <definition>to point up, to make something of, to underline</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

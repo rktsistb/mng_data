@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2995">
   <head>
     <unicode>ᠭᠠᠶᠢᠲᠠᠢ</unicode>
@@ -45,6 +45,12 @@
       <cyrillic>гайтай</cyrillic>
       <definition>гай бүхий юм; гайтай хэрэг болов; яасан гайтай, хөөтэй амьтан бэ чи!</definition>
       <page>133</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гайтай</cyrillic>
+      <definition>(гайтай лайтай, гайтай түйтэй, гайтай хөөтэй) (see гайт)</definition>
+      <page>86</page>
     </entry_item>
   </entries>
 </entry>

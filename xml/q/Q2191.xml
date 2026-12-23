@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2191">
   <head>
     <unicode>ᠭᠠᠯᠲᠣ</unicode>
@@ -117,6 +117,34 @@
       <cyrillic>галт</cyrillic>
       <definition>гал бүхий юм.</definition>
       <page>135</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галт</cyrillic>
+      <definition>fire, firing, fiery (adj.) , &#13;
+ачааны галт тэрэг (таваарын галт тэрэг) goods train, &#13;
+илчит галт тэрэг diesel train, &#13;
+уурын галт тэрэг steam train, &#13;
+хурдан галт тэрэг express train, &#13;
+цахилгаан галт тэрэг electric train, &#13;
+ажиллагаатай галт уул active volcano, &#13;
+унтарсан галт уул extinct volcano,&#13;
+&#13;
+галт байр	firing position,&#13;
+галт зэвсэг	firearms,&#13;
+галт наадам	fireworks, firework display,&#13;
+галт тэрэг	train,&#13;
+галт тэрэгний буудал	railway station,&#13;
+галт уул	volcano,&#13;
+галт уул судлал	vul-canology,&#13;
+галт уулын бөмбөг	(see бөмбөг2.) ,&#13;
+галт уулын чулуу	volcanic rock,&#13;
+галт хэрэглэл	(=галт хэрэгсэл) ammunition, munitions,&#13;
+галт цох	Firefly,&#13;
+галт шил	burning glass, magnifying glass, lens&#13;
+галт газар	Tierra del Fuego&#13;
+галт чулуу	pyrope (min.)</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

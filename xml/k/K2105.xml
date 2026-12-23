@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2105">
   <head>
     <unicode>ᠺᠢᠯᠥᠯᠵᠡᠺᠥ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>гилэлзэх</cyrillic>
       <definition>гилгэр юмны гилс гилс хийх.</definition>
       <page>144</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гилэлзэх</cyrillic>
+      <definition>(see гилбэлзэх)</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

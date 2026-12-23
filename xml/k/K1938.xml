@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1938">
   <head>
     <unicode>ᠭᠢᠱᠭᠢᠺᠦ</unicode>
@@ -78,7 +78,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>гишгэх</cyrillic>
-      <definition>1. treten (auf -ыг)
+      <definition>1. treten (auf -ыг)
+
 2. Hengst decken</definition>
       <page>77</page>
     </entry_item>
@@ -88,6 +89,13 @@
       <cyrillic>гишгэх</cyrillic>
       <definition>1. юмыг хөлийн улаар дарах; алхах гишгэх;2. алхах;3. зарим амьтны отлох; азрага гишгэх; тахиа гишгэх.</definition>
       <page>145</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гишгэх</cyrillic>
+      <definition>1. to step, to tread &#13;
+2. to tread, to copulate (animal)</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

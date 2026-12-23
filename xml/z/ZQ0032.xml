@@ -1,10 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="ZQ0032">
   <head>
-    <cyrillic>гардгар</cyrillic>
-  </head><see_also>
+    <cyrillic>гардигар</cyrillic>
+  </head>
+  <see_also>
     <ref>ZQ0031</ref>
-  
     <ref>ZQ0033</ref>
   </see_also>
+  <entries>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гардигар</cyrillic>
+      <definition>stringy, scraggy (Bur.)</definition>
+      <page>91</page>
+    </entry_item>
+  </entries>
 </entry>

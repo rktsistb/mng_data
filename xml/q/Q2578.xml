@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2578">
   <head>
     <unicode>ᠭᠠᠴᠠᠭᠠᠬᠣ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>гацаах</cyrillic>
       <definition>гацахын үйлдүүлэх хэв.</definition>
       <page>142</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гацаах</cyrillic>
+      <definition>to jam, to block</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

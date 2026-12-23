@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2747">
   <head>
     <unicode>ᠭᠠᠴᠢᠬᠳᠠᠭᠣᠯᠬᠣ</unicode>
@@ -46,6 +46,13 @@
       <cyrillic>гачигдуулах</cyrillic>
       <definition>гачигдахын үйлдүүлэх хэв; түлээ нүүрсээр гачигдуулах.</definition>
       <page>143</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гачигдуулах</cyrillic>
+      <definition>to keep short, &#13;
+хөрөнгөөр гачигдуулах to starve of capital</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2337">
   <head>
     <transcript>gimnastik</transcript>
@@ -52,6 +52,13 @@
       <cyrillic>гимнастик</cyrillic>
       <definition>бие махбодийг чийрэгжүүлэн хөгжүүлэх бүх төрлийн дасгалууд; гимнастик хийх.</definition>
       <page>144</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гимнастик</cyrillic>
+      <definition>gymnastics, &#13;
+уран сайхны гимнастик (уран хөдөлгөөнт гимнастик) eurhythmies</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

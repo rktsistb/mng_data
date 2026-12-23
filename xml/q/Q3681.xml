@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3681">
   <head>
     <unicode>ᠭᠠᠷᠴᠢᠬᠯᠠᠬᠣ</unicode>
@@ -42,6 +42,15 @@
       <cyrillic>гарчиглах</cyrillic>
       <definition>1. ном зохиолын дотор багтаж орсон зүйлд хураангуй товьёог хийх;2. ном зохиолд бүртгэл данс үйлдэх;3. ном сонины гарчиг төдийхнийг харж өнгөрөх.</definition>
       <page>142</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гарчиглах</cyrillic>
+      <definition>1. to title &#13;
+2. to index &#13;
+3. to catalogue &#13;
+4. to look at the headlines</definition>
+      <page>91</page>
     </entry_item>
   </entries>
 </entry>

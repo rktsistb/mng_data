@@ -4,15 +4,21 @@
     <unicode>ᠭᠠᠯᠠᠭᠣᠴᠢ</unicode>
     <transcript>γalaγuči</transcript>
     <transcript2>galagoci</transcript2>
-    <cyrillic>галууч(ин)</cyrillic>
+    <cyrillic>галууч</cyrillic>
   </head>
   <entries>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠯᠠᠭᠣᠴᠢ</unicode>
       <cyrillic>ГАЛУУЧ(ИН)</cyrillic>
-      <definition>гусятник, гусятница. </definition>
+      <definition>гусятник, гусятница.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галуучин</cyrillic>
+      <definition>goose-herd</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

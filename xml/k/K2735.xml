@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2735">
   <head>
     <unicode>ᠺᠢᠸᠠᠩ</unicode>
@@ -61,6 +61,20 @@
       <cyrillic>гиваан</cyrillic>
       <definition>шар өнгөтэй шороо, чулуу; шороо чулуу хоёр зүйл байдаг, хааяах үхэр, зааны гэдэснээс гардаг, эмнэлэгт хэрэглэнэ;хүнд нэг ухаан, үхэрт нэг зиваан&lt;зүйр&gt;.</definition>
       <page>143</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гиваан /1</cyrillic>
+      <definition>1. bezoar &#13;
+2. stone, &#13;
+цөсний гиваан gallstone (Tib. gi-wang)</definition>
+      <page>92</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гиваан /2</cyrillic>
+      <definition>limonite (min.)</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

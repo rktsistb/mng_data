@@ -4,15 +4,21 @@
     <unicode>ᠭᠠᠩᠭᠠᠨᠠᠭ᠎ᠠ</unicode>
     <transcript>γangγanaγ-a</transcript>
     <transcript2>gangganaga</transcript2>
-    <cyrillic>ганганаа(н)</cyrillic>
+    <cyrillic>ганганаа</cyrillic>
   </head>
   <entries>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠩᠭᠠᠨᠠᠭ᠎ᠠ</unicode>
       <cyrillic>ГАНГАНАА(Н)</cyrillic>
-      <definition>1. 1) гоготанье гусей; 2) птичий гомон, писк; 2. гогочущий. </definition>
+      <definition>1. 1) гоготанье гусей; 2) птичий гомон, писк; 2. гогочущий.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ганганаан</cyrillic>
+      <definition>yelping, whining (dog) , calling (bird)</definition>
+      <page>88</page>
     </entry_item>
   </entries>
 </entry>

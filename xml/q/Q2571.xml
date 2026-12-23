@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2571">
   <head>
     <unicode>ᠭᠠᠴᠠᠭ᠎ᠠ</unicode>
@@ -130,6 +130,26 @@
       <cyrillic>гацаа /3</cyrillic>
       <definition>хот балгасны гадна хүй хүйгээр оршсон айл;гацаа хүй&lt;хорш&gt;;гацаа тосгон&lt;хорш&gt;.</definition>
       <page>142</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гацаа /1</cyrillic>
+      <definition>1. hold-up, hitch &#13;
+2. stoppage (gun)</definition>
+      <page>92</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гацаа /2</cyrillic>
+      <definition>1. (гацаа хүй) group of tents outside a town, rural settlement, village &#13;
+2. unit of ten хүй (hist.) (see хүйI.)</definition>
+      <page>92</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гацаа /3</cyrillic>
+      <definition>rocky mountain</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

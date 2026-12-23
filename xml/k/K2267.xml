@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2267">
   <head>
     <unicode>ᠺᠢᠯᠵᠢᠯᠵᠡᠺᠥ</unicode>
@@ -30,6 +30,12 @@
       <cyrillic>гилжилзэх</cyrillic>
       <definition>гилжгэр юмны гилжис гилжис хийх.</definition>
       <page>144</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гилжилзэх</cyrillic>
+      <definition>to keep bending the neck sideways</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

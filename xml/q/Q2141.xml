@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2141">
   <head>
     <unicode>ᠭᠠᠯᠳᠠᠬᠣ</unicode>
@@ -88,6 +88,13 @@
       <cyrillic>галдах</cyrillic>
       <definition>1. юмыг галаар шатаах; цаас галдах, мод галдах;2. түймэр тавих;галдах түймэрдэх&lt;хорш&gt;.</definition>
       <page>135</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галдах</cyrillic>
+      <definition>to burn, to set alight, to set on fire,&#13;
+галдан шатаах	to burn, to burn down, to burn up; arson</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

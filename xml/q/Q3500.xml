@@ -30,12 +30,21 @@
       <definition>растрата, расход, убытки. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>гарздал</cyrillic>
-    <definition>Veruntreuung f, Unterschlagung f</definition>
-    <page>75</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гарздал</cyrillic>
+      <definition>Veruntreuung f, Unterschlagung f</definition>
+      <page>75</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гарздал</cyrillic>
+      <definition>loss, waste, &#13;
+ажлын цагийн гарздал loss of working hours</definition>
+      <page>91</page>
+    </entry_item>
   </entries>
-<related_to><ref>Q3498</ref></related_to></entry>
+  <related_to>
+    <ref>Q3498</ref>
+  </related_to>
+</entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1306">
   <head>
     <unicode>ᠭᠠᠰᠠᠯᠬᠣ</unicode>
@@ -91,6 +91,15 @@
       <cyrillic>гаслах</cyrillic>
       <definition>1. зовлонтой гомдолтой хэрэг үйл тохиож энэлэн зовох;2. нохойн жанчигдаж ган ган дуугарах; нохой гаслах.</definition>
       <page>142</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гаслах</cyrillic>
+      <definition>1. to be sorry, to regret, to grieve,&#13;
+2. to whine, to yelp, &#13;
+нохой гаслам халуун өдөр (see нохой) &#13;
+гаслан шаналах	to grieve</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

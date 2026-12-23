@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2471">
   <head>
     <unicode>ᠺᠢᠴᠢᠷ</unicode>
@@ -30,6 +30,24 @@
       <cyrillic>гичир</cyrillic>
       <definition>нумны хоёр захын бэлчинд үмхүүлэн хадсан мод; нумны гичир; юманд учир бий;нуманд гичир бий, модонд мөчир бий&lt;зүйр&gt;.</definition>
       <page>145</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гичир /1</cyrillic>
+      <definition>(see хичир)</definition>
+      <page>93</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гичир /2</cyrillic>
+      <definition>the outer extremities of the two walls of targets in an archery contest</definition>
+      <page>93</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гичир /3</cyrillic>
+      <definition>title of a lama about to become a гавж</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

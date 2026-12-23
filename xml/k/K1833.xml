@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1833">
   <head>
     <unicode>ᠺᠢᠩᠺᠢᠨᠡᠺᠥ</unicode>
@@ -51,6 +51,12 @@
       <cyrillic>гингэнэх</cyrillic>
       <definition>нарийн дуугаар уянгалан дуугарах; гингэнэн унших; гингэнэн уйлах; гингэнэж улих; гингэнэн дуулах.</definition>
       <page>144</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гингэнэх</cyrillic>
+      <definition>to whine</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

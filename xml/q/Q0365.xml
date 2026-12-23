@@ -21,12 +21,17 @@
       <definition>сотрясение; качание, шатание, колебание; ганхалт гуйвалт хорш. шатание, колебание; качание; † ганхалтын дэлц бодос. амплитуда. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>ганхалт</cyrillic>
-    <definition>Phys Schwingung f</definition>
-    <page>74</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>ганхалт</cyrillic>
+      <definition>Phys Schwingung f</definition>
+      <page>74</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ганхалт</cyrillic>
+      <definition>swaying, swinging, rocking</definition>
+      <page>89</page>
+    </entry_item>
   </entries>
 </entry>

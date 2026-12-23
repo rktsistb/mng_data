@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6329">
   <head>
     <unicode>ᠭᠣᠵᠣᠭᠣᠨᠠᠬᠣ</unicode>
@@ -31,6 +31,12 @@
       <cyrillic>гозгонох</cyrillic>
       <definition>гозгор юмны гозго гозго хөдлөх: тарваганы толгой гозгонож байна.</definition>
       <page>148</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гозгонох</cyrillic>
+      <definition>to stick up and move about</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

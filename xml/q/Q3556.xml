@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3556">
   <head>
     <unicode>ᠭᠠᠷᠪᠠᠯᠢ</unicode>
@@ -18,14 +18,14 @@
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠷᠪᠠᠯᠢ</unicode>
       <cyrillic>ГАРВАЛЬ</cyrillic>
-      <definition>генеалогия. </definition>
+      <definition>генеалогия.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠷᠪᠠᠯᠢ</unicode>
       <cyrillic>ГАРВАЛИЙН</cyrillic>
-      <definition>гарваль-ийн харьяал., генеалогический; гарвалийн мод генеалогическое дерево. </definition>
+      <definition>гарваль-ийн харьяал., генеалогический; гарвалийн мод генеалогическое дерево.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -40,6 +40,14 @@
       <cyrillic>гарваль</cyrillic>
       <definition>анхны үйлдэл; хүн төрөлхтний гарваль.</definition>
       <page>140</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гарвал</cyrillic>
+      <definition>(гарвал төрвөл) genesis, origins, &#13;
+гаж гарвал heterogeneity,&#13;
+гарвал зүй	genetics</definition>
+      <page>90</page>
     </entry_item>
   </entries>
 </entry>

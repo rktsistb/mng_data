@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4459">
   <head>
     <unicode>ᠭᠣᠭᠣᠳᠠᠬᠣ</unicode>
@@ -40,6 +40,13 @@
       <cyrillic>гогодох</cyrillic>
       <definition>ямар нэгэн юмыг ганц хуруу буюу гох дэгээ зэргээр дэгээдэж татах; утас гогодох; дэгээдэж гогодох.</definition>
       <page>146</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гогодох</cyrillic>
+      <definition>to loop over, to hook over, to catch (on a finger, hook, etc.) , &#13;
+§ утасны хоёр гогцоог хоёр гарын долоовор хуруугаар гогодоод looping the two loops of the cord over the index fingers of the two hands</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

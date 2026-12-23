@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3481">
   <head>
     <unicode>ᠭᠠᠷᠣᠳᠢ</unicode>
@@ -45,6 +45,12 @@
       <cyrillic>гарди</cyrillic>
       <definition>үлгэр домотг гардаг асар том шувуу; хан гарди; жигүүртний хаан гарди, араатны хаан арслан.</definition>
       <page>141</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гарди</cyrillic>
+      <definition>(see гарьд)</definition>
+      <page>91</page>
     </entry_item>
   </entries>
 </entry>

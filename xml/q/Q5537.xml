@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5537">
   <head>
     <unicode>ᠭᠣᠯᠢᠯᠵᠠᠬᠣ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>голилзох</cyrillic>
       <definition>голигор юмны гольс гольс хөдлөх.</definition>
       <page>149</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>голилзох</cyrillic>
+      <definition>to waddle</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

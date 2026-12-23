@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1789">
   <head>
     <unicode>ᠺᠢᠨᠵᠢᠯᠡᠺᠥ</unicode>
@@ -73,6 +73,13 @@
       <cyrillic>гинжлэх</cyrillic>
       <definition>юмыг гинжээр торгож уях; зуудаг нохойг гижлэн уяв.</definition>
       <page>145</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гинжлэх</cyrillic>
+      <definition>1. to chain, to fetter &#13;
+2. to form a chain</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

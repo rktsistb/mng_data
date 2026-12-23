@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2917">
   <head>
     <unicode>ᠭᠠᠶᠢᠬᠠᠰᠢ</unicode>
@@ -56,6 +56,16 @@
       <cyrillic>гайхаш</cyrillic>
       <definition>гайхах нь; гайхаш болох; гайхаш барагдах; гайхаш тасрах.</definition>
       <page>134</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гайхаш</cyrillic>
+      <definition>surprise, amazement,&#13;
+гайхаш алдрах	(=гайхаш барагдах, гайхаш тасрах) to be at one's wits' end,&#13;
+гайхаш төрөх	to be surprised, to be amazed,&#13;
+гайхаш төрүүлэх	to surprise&#13;
+гайхшийг барах	to amaze, to bemuse,</definition>
+      <page>86</page>
     </entry_item>
   </entries>
 </entry>

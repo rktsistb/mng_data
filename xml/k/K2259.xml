@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2259">
   <head>
     <unicode>ᠺᠢᠯᠵᠢᠢᠯᠺᠡᠺᠥ</unicode>
@@ -37,6 +37,13 @@
       <cyrillic>гилжийлгэх</cyrillic>
       <definition>гилжийхийн үйлдүүлэх хэв.</definition>
       <page>144</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гилжийлгэх</cyrillic>
+      <definition>to bend, to bend sideways, to skew, &#13;
+хүзүүгээ гилжийлгэх to bend one's neck sideways</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

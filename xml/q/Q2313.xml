@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2313">
   <head>
     <unicode>ᠭᠠᠯᠵᠢᠷᠠᠬᠣ</unicode>
@@ -41,6 +41,12 @@
       <cyrillic>галжрах</cyrillic>
       <definition>галжийх, хазайх.</definition>
       <page>135</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галжрах</cyrillic>
+      <definition>to bend, to twist, to warp</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

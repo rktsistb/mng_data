@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3488">
   <head>
     <unicode>ᠭᠠᠷᠣᠯᠲᠠ</unicode>
@@ -71,6 +71,17 @@
       <cyrillic>гаралт</cyrillic>
       <definition>1. үйлдвэрээс үйлдэн гаргаж байгаа зүйл; үйлдвэрийн гаралт;2. ямар нэгэн юмнаас шинээр бий болсон зүйл; тарианы гаралт; сүүний гаралт.</definition>
       <page>139</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гаралт</cyrillic>
+      <definition>1. occurrence (of disease, crime, etc.) &#13;
+2. yield, production &#13;
+3. emergence, appearance &#13;
+4. entry of wrestlers at a match &#13;
+5. exit,&#13;
+гаралтын хүчдэл	output voltage</definition>
+      <page>90</page>
     </entry_item>
   </entries>
 </entry>

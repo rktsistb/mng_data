@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0430">
   <head>
     <unicode>ᠭᠠᠩᠲᠣᠬᠣ</unicode>
@@ -36,6 +36,12 @@
       <cyrillic>гантах</cyrillic>
       <definition>ган цав гарах.</definition>
       <page>137</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гантах</cyrillic>
+      <definition>to crack, to split</definition>
+      <page>89</page>
     </entry_item>
   </entries>
 </entry>

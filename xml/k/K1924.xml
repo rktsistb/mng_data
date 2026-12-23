@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1924">
   <head>
     <unicode>ᠺᠢᠰᠺᠢᠯᠲᠡ</unicode>
@@ -36,6 +36,13 @@
       <cyrillic>гишгэлт</cyrillic>
       <definition>гишгэм.</definition>
       <page>145</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гишгэлт</cyrillic>
+      <definition>(see гишгэл) , &#13;
+§ хөл тормозны дөрөөн дээр нэг удаагийн гишгэлт a single tread on the foot-brake pedal</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

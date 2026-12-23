@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2691">
   <head>
     <unicode>ᠭᠠᠵᠠᠷᠺᠥᠢ</unicode>
@@ -34,6 +34,13 @@
       <cyrillic>газаргүй</cyrillic>
       <definition>1. орших хорогдох орон зайгүй; багтах газаргүй; далдлах газаргүй;2. үнэнд гүйцэгдэх, мухардах, чиндээ тулах; хэлэх газаргүй; нааш харах газаргүй; явах газаргүй;3. хэрэггүй; айх газаргүй; үгүй гэх газаргүй;4. ёсгүй, учиргүй; алга болох газаргүй; мэдэхгүй байх газаргүй.</definition>
       <page>133</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>газаргүй</cyrillic>
+      <definition>1. lacking a place &#13;
+2. there is no reason (to, for, why)</definition>
+      <page>85</page>
     </entry_item>
   </entries>
   <derivatives>

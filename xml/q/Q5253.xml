@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5253">
   <head>
     <unicode>ᠭᠣᠳᠣᠭᠣᠶᠢᠳᠠᠬᠣ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>годгойдох</cyrillic>
       <definition>шингэн юмны олгойдож асгарах; цоорхой хөхүүртэй айраг годгойдож байв.</definition>
       <page>147</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>годгойдох</cyrillic>
+      <definition>(see годгодох)</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

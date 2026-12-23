@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2919">
   <head>
     <unicode>ᠭᠠᠶᠢᠬᠠᠯ</unicode>
@@ -111,6 +111,14 @@
       <cyrillic>гайхал</cyrillic>
       <definition>1. шогтой, зэвүүрхэлтэй юм; чоно гайхал; гайхал хулгай;2. дотно бөгөөд цуутайн учир тансаглах буюу бахархаж хэлэлцэхэд хэрэглэнэ; гайхал эрх хүүхэд; алиа хошинч гайхал.</definition>
       <page>134</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гайхал</cyrillic>
+      <definition>1. amazement, wonderment &#13;
+2. strange, queer, odd &#13;
+3. a sight, a guy, a wretch, a miserable fellow</definition>
+      <page>86</page>
     </entry_item>
   </entries>
 </entry>

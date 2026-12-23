@@ -21,12 +21,17 @@
       <definition>чувствительный к щекотке, щекотливый, боящийся щекотки; би хоолойдоо гижигтэй у меня в горле щекотка. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>гижигтэй</cyrillic>
-    <definition>kitzlig</definition>
-    <page>76</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гижигтэй</cyrillic>
+      <definition>kitzlig</definition>
+      <page>76</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гижигтэй</cyrillic>
+      <definition>ticklish</definition>
+      <page>93</page>
+    </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2922">
   <head>
     <unicode>ᠭᠠᠶᠢᠬᠠᠯᠲᠠᠢ</unicode>
@@ -89,6 +89,13 @@
       <cyrillic>гайхалтай</cyrillic>
       <definition>ер бишийн гайхам юм; гайхалтай сонин; гайхалтай сайн; гайхалтай жигтэй.</definition>
       <page>134</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гайхалтай</cyrillic>
+      <definition>surprising, strange, amazing, &#13;
+§ тийм ч гайхалтай бишээ it's not so surprising</definition>
+      <page>86</page>
     </entry_item>
   </entries>
 </entry>

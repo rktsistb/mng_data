@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3522">
   <head>
     <unicode>ᠭᠠᠷᠭᠠᠯᠭ᠎ᠠ</unicode>
@@ -40,7 +40,7 @@
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠷᠭᠠᠯᠭ᠎ᠠ</unicode>
       <cyrillic>ГАРГАЛГА</cyrillic>
-      <definition>гаргал-ыг үз. </definition>
+      <definition>гаргал-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -49,6 +49,12 @@
       <cyrillic>гаргалга</cyrillic>
       <definition>бичиг зохиолын санаа зорилт, утга агуулгыг тодорхойлон гаргаж бичгийн сүүлд хавсаргасан нь.</definition>
       <page>140</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гаргалгаа</cyrillic>
+      <definition>conclusion, inference</definition>
+      <page>90</page>
     </entry_item>
   </entries>
 </entry>

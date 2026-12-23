@@ -28,12 +28,22 @@
       <definition>голдоч-ийн харьяал., 1) диаметральный; 2) меридианный, меридиональный; голдчийн ойртол сближение меридиана. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>голдоч</cyrillic>
-    <definition>Astron Meridian m</definition>
-    <page>78</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>голдоч</cyrillic>
+      <definition>Astron Meridian m</definition>
+      <page>78</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>голдоч</cyrillic>
+      <definition>meridian, &#13;
+анхны голдоч prime meridian, meridian of Greenwich, &#13;
+газар зүйн голдоч terrestrial meridian, &#13;
+жинхэнэ голдоч true meridian, Great Circle, &#13;
+соронзон голдоч magnetic meridian,&#13;
+голдчийн ойртолт	angle of convergence (cart.)</definition>
+      <page>95</page>
+    </entry_item>
   </entries>
 </entry>

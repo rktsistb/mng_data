@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1326">
   <head>
     <unicode>ᠭᠠᠰᠢᠭᠣᠳᠠᠬᠣ</unicode>
@@ -93,6 +93,12 @@
       <cyrillic>гашуудах</cyrillic>
       <definition>1. тохиолдсон энэлэх зовох үйл явдалд харамсах, гаслах;2. юмны гашуун амт хэтдэж зохисгүй болох.</definition>
       <page>143</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гашуудах</cyrillic>
+      <definition>to grieve, to mourn, to feel sad</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3454">
   <head>
     <unicode>ᠭᠠᠷᠣᠢ</unicode>
@@ -57,6 +57,14 @@
       <cyrillic>гаруй</cyrillic>
       <definition>барагцаалсан илүүлдэл хэмжээ; арав гаруй; метр гаруй; кило гаруй.</definition>
       <page>141</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гаруй</cyrillic>
+      <definition>more than,&#13;
+арав гаруй удаа more than ten times, &#13;
+сар гаруй more than a month</definition>
+      <page>91</page>
     </entry_item>
   </entries>
 </entry>

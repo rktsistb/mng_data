@@ -28,12 +28,17 @@
       <definition>галтмар-ын харьяал., пиритный, пиритовый; галтмарын баяжил пиритный концентрат; галтмарын хөвц уул. флотируемость пирита. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>галтмар</cyrillic>
-    <definition>Min Pyrit m</definition>
-    <page>73</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>галтмар</cyrillic>
+      <definition>Min Pyrit m</definition>
+      <page>73</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галтмар</cyrillic>
+      <definition>pyrite (min.)</definition>
+      <page>87</page>
+    </entry_item>
   </entries>
 </entry>

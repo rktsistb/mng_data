@@ -5,7 +5,8 @@
     <transcript>giǰige</transcript>
     <transcript2>gicige</transcript2>
     <cyrillic>гижиг</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>K2425</ref>
   </see_also>
   <entries>
@@ -30,12 +31,19 @@
       <definition>II: гижгин бөмбий хүүхд. мизинец (на ноге). </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>гижиг</cyrillic>
-    <definition>Kitzel m, n; ~ хүрч байна es kitzelt</definition>
-    <page>76</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гижиг</cyrillic>
+      <definition>Kitzel m, n; ~ хүрч байна es kitzelt</definition>
+      <page>76</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гижиг</cyrillic>
+      <definition>tickle, ticklishness, &#13;
+гижгий нь гаргах to calm, to soothe,&#13;
+гижиг хүрэх	to get a tickle; to feel itchy</definition>
+      <page>92</page>
+    </entry_item>
   </entries>
 </entry>

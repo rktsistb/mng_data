@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0153">
   <head>
     <unicode>ᠭᠠᠨᠫᠠᠨᠵᠠ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>ганпанз</cyrillic>
       <definition>зуурсан гурил элдэх хавтгай мод; гурилын ганпанз.</definition>
       <page>137</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ганпанз</cyrillic>
+      <definition>pastry-board (Chin.)</definition>
+      <page>89</page>
     </entry_item>
   </entries>
 </entry>

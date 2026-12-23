@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5418">
   <head>
     <unicode>ᠭᠣᠳᠺᠢᠺᠥ</unicode>
@@ -37,6 +37,14 @@
       <cyrillic>годхийх</cyrillic>
       <definition>1. ус зэргийн шингэн юм, нүх сүвээр гэнэт гоожих; хамраас цус годхийв;2. бяцхан биет амьтад юмнаас түргэн зайлах ба гүйх; зурам нүхнээсээ годхийж гарав.</definition>
       <page>147</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>годхийх</cyrillic>
+      <definition>to pop (out, up) , to dart (out) , to shoot (out, up) , &#13;
+§ годхийн гарч одов he darted out,&#13;
+годхийн номхон зогсох	to jump to attention</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

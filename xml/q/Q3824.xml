@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3824">
   <head>
     <unicode>ᠭᠣᠣᠯᠳᠠᠬᠣ</unicode>
@@ -39,6 +39,12 @@
       <cyrillic>голдох</cyrillic>
       <definition>юмны ихэнх дийлэнх хувийг эзлэх бүтээх хүчин болох; энэ ажлыг би голдож хийх юм.</definition>
       <page>149</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>голдох</cyrillic>
+      <definition>to predominate, to prevail</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

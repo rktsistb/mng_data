@@ -5,7 +5,8 @@
     <transcript>γoγui</transcript>
     <transcript2>gogoi</transcript2>
     <cyrillic>гогой</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q4416</ref>
   </see_also>
   <entries>
@@ -52,12 +53,18 @@
       <definition>II гогой II-н харьяал., гарниеритовый, антигоритовый. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>гогой</cyrillic>
-    <definition>Zool Kormoran m</definition>
-    <page>77</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гогой</cyrillic>
+      <definition>Zool Kormoran m</definition>
+      <page>77</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гогой</cyrillic>
+      <definition>(гогой шувуу) Cormorant, Phalacrocorax, &#13;
+Тураг гогой Great Cormorant, Ph. carbo</definition>
+      <page>94</page>
+    </entry_item>
   </entries>
 </entry>

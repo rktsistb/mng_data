@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2262">
   <head>
     <unicode>ᠺᠢᠯᠵᠢᠢᠺᠥ</unicode>
@@ -45,6 +45,12 @@
       <cyrillic>гилжийх</cyrillic>
       <definition>гилжгий болох.</definition>
       <page>144</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гилжийх</cyrillic>
+      <definition>to be crooked, to be askew</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1927">
   <head>
     <unicode>ᠺᠢᠰᠺᠢᠮ</unicode>
@@ -27,6 +27,14 @@
       <cyrillic>гишгэм</cyrillic>
       <definition>1. гултын улны хиртэй юм; гишгэм газар; гишгэм эсгий;2. алхам;алхам гишгэм&lt;хорш&gt;.</definition>
       <page>145</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гишгэм</cyrillic>
+      <definition>tread, &#13;
+зэрэгцээ гишгэм distance measured across two feet side by, side, &#13;
+цуваа гишгэм distance measured along two feet one behind the other</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

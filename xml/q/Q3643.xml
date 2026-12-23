@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3643">
   <head>
     <unicode>ᠭᠠᠷᠯᠠᠬᠣ</unicode>
@@ -49,6 +49,13 @@
       <cyrillic>гарлах</cyrillic>
       <definition>1. өөрийн гараар гүйцээх;2. гараар хийх;3. гар болох.</definition>
       <page>141</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гарлах</cyrillic>
+      <definition>to do by hand, &#13;
+сул гарласан open-handed, generous</definition>
+      <page>91</page>
     </entry_item>
   </entries>
 </entry>

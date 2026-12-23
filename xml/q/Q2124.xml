@@ -5,7 +5,8 @@
     <transcript>γalda</transcript>
     <transcript2>galda</transcript2>
     <cyrillic>галдаа</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q2123</ref>
   </see_also>
   <entries>
@@ -22,6 +23,12 @@
       <cyrillic>ГАЛДАА</cyrillic>
       <definition>ма., түүх. телохранитель, охранник нойона. </definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галдаа</cyrillic>
+      <definition>(see галай да)</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

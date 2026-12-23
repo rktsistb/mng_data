@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6694">
   <head>
     <unicode>ᠭᠣᠶᠣᠬᠠᠨ</unicode>
@@ -42,6 +42,12 @@
       <cyrillic>гоёхон</cyrillic>
       <definition>баахан гоё, гоёлог; гоёхон цэцэг.</definition>
       <page>148</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гоёхон</cyrillic>
+      <definition>pretty</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

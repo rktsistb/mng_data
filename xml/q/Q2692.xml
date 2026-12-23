@@ -5,7 +5,8 @@
     <transcript>γaǰargüyidekü</transcript>
     <transcript2>gacargöyidegö</transcript2>
     <cyrillic>газаргүйдэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>Q2693</ref>
   </derivatives>
   <entries>
@@ -16,5 +17,15 @@
       <definition>1. быть безземельным; байх газаргүйдэх не иметь жилья; 2. безземелье; хамтралын тариачид газаргүйдэхийг мэдэхгүй колхозное крестьянство не знает безземелья. </definition>
       <page>0</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>газаргүйдэх</cyrillic>
+      <definition>to lack a place, &#13;
+борлуулах газаргүйдэх to have nowhere to sell (something)</definition>
+      <page>85</page>
+    </entry_item>
   </entries>
-<related_to><ref>Q2691</ref></related_to></entry>
+  <related_to>
+    <ref>Q2691</ref>
+  </related_to>
+</entry>

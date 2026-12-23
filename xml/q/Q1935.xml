@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1935">
   <head>
     <unicode>ᠭᠠᠯᠢᠬᠯᠠᠬᠣ</unicode>
@@ -44,6 +44,12 @@
       <cyrillic>галиглах</cyrillic>
       <definition>галиг болгох.</definition>
       <page>135</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галиглах</cyrillic>
+      <definition>to transcribe, to transliterate</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

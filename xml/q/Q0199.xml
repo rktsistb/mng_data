@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0199">
   <head>
     <unicode>ᠭᠠᠨᠲᠢᠬ</unicode>
@@ -34,6 +34,12 @@
       <cyrillic>гантиг</cyrillic>
       <definition>шохойн чулуулгаас бий болсон хувирмал чулуу; цагаан, улаан, ягаавтар мөн холимог өнгөтэй ч байдаг; гантигийг уран барилга, баримал, цахилгаан техник зэрэг зүйлд хэрэглэнэ; бичгийн гантиг хэрэглэл; гантиг багана.</definition>
       <page>137</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гантиг</cyrillic>
+      <definition>(гантиг чулуу) marble</definition>
+      <page>89</page>
     </entry_item>
   </entries>
 </entry>

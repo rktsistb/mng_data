@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1426">
   <head>
     <unicode>ᠺᠠᠶᠢᠺᠠᠺᠥ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>гийгэх</cyrillic>
       <definition>1. гэгээтэй болох;2. базаахгүй гэж чамлах санаа; гийгэх ч юм алга байна; яваад гийгэх үгүй дээ, тэр ч.</definition>
       <page>143</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гийгэх</cyrillic>
+      <definition>to gleam, to shine</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

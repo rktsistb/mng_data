@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2469">
   <head>
     <unicode>ᠭᠠᠮᠪᠢᠷ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>гамбир</cyrillic>
       <definition>тос нүнжиггүй хайрсан бин.</definition>
       <page>136</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гамбир</cyrillic>
+      <definition>a sort of bread or cake made without fat (Chin.)</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

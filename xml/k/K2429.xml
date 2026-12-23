@@ -5,7 +5,8 @@
     <transcript>giǰigedekü</transcript>
     <transcript2>gicigedegö</transcript2>
     <cyrillic>гижигдэх</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>K2430</ref>
   </derivatives>
   <entries>
@@ -30,12 +31,18 @@
       <definition>щекотание, щекотанье, щекотка, щекоченье. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>гижигдэх</cyrillic>
-    <definition>kitzeln</definition>
-    <page>76</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гижигдэх</cyrillic>
+      <definition>kitzeln</definition>
+      <page>76</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гижигдэх</cyrillic>
+      <definition>1. to tickle (trans.) &#13;
+2. to irritate, to annoy</definition>
+      <page>93</page>
+    </entry_item>
   </entries>
 </entry>

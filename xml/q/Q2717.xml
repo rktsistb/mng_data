@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2717">
   <head>
     <unicode>ᠭᠠᠵᠢᠭᠣᠳ</unicode>
@@ -23,6 +23,12 @@
       <cyrillic>гажууд</cyrillic>
       <definition>гажуу, этгээд; гажууд зан гаргах; гажууд мал; дүрмээс гажууд хэрэг үйлдсэн хүн.</definition>
       <page>132</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гажууд</cyrillic>
+      <definition>wrong, deviant, abnormal, contrary</definition>
+      <page>85</page>
     </entry_item>
   </entries>
 </entry>

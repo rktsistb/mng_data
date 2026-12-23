@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2711">
   <head>
     <unicode>ᠭᠠᠵᠢᠬᠣ</unicode>
@@ -115,6 +115,15 @@
       <cyrillic>гажих /1</cyrillic>
       <definition>1. юманд гажиг сууж хэвийн хэмжээнээс өөр болох, самбар гажих, ширээ гажих;2. хүний биеийн ямар нэгэн эрхтэн хэвийн байрнаас хөдлөх, тархи гажих, хүүхэд гажих;3. зөрөх, зөрчих хазайх, муруйх , ам гамжих, хууль гажих.</definition>
       <page>131</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гажих</cyrillic>
+      <definition>1. to warp, to bend, to go out of shape, to be deformed, to be lopsided,&#13;
+2. to deviate (from) , to break (a law,eto.) , to go wrong,&#13;
+гажиж зөрөх	to go wrong&#13;
+гажиж сэнсрэх	to warp</definition>
+      <page>85</page>
     </entry_item>
   </entries>
 </entry>

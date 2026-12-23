@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2748">
   <head>
     <unicode>ᠭᠠᠴᠢᠬᠳᠠᠯ</unicode>
@@ -61,6 +61,13 @@
       <cyrillic>гачигдал</cyrillic>
       <definition>боогдол, дутагдал, мөхөсдөл; над гачигдал тохиолдов; ар гэрийн гачигдлаар явав.</definition>
       <page>142</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гачигдал</cyrillic>
+      <definition>need, want, lack, deprivation, distress,&#13;
+гачигдал тоочигч	whinger, hard luck story teller</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

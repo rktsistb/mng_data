@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6326">
   <head>
     <unicode>ᠭᠣᠵᠣᠩ</unicode>
@@ -41,6 +41,18 @@
       <cyrillic>гозон</cyrillic>
       <definition>гозгор.</definition>
       <page>148</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гозон</cyrillic>
+      <definition>(see гозгор)</definition>
+      <page>95</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <definition>гозон ганцаараа	(see гозон толгой) &#13;
+гозон толгой	all alone, solitary</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

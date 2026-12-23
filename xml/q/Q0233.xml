@@ -28,5 +28,18 @@
       <definition>ганзагалсан юм; таны ганзагалаа их хүнд байна уу?</definition>
       <page>137</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ганзагалаа</cyrillic>
+      <definition>something tied to the saddle</definition>
+      <page>88</page>
+    </entry_item>
   </entries>
-<derivatives><ref>Q0234</ref><ref>Q0235</ref></derivatives><related_to><ref>Q0231</ref></related_to></entry>
+  <derivatives>
+    <ref>Q0234</ref>
+    <ref>Q0235</ref>
+  </derivatives>
+  <related_to>
+    <ref>Q0231</ref>
+  </related_to>
+</entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5326">
   <head>
     <unicode>ᠭᠣᠳᠣᠶᠢᠬᠣ</unicode>
@@ -48,6 +48,12 @@
       <cyrillic>годойх</cyrillic>
       <definition>годгор болох; дээл нь богинодоод годойн харагдаж байна; сүүл нь годойх.</definition>
       <page>147</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>годойх</cyrillic>
+      <definition>to stick up</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

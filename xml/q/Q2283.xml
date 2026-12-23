@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2283">
   <head>
     <unicode>ᠭᠠᠯᠴᠢ</unicode>
@@ -56,6 +56,12 @@
       <cyrillic>галч</cyrillic>
       <definition>зуух пийшинд галлах үүргийг гүйцэтгэгч хүн; уурын зуухны галч.</definition>
       <page>136</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галч</cyrillic>
+      <definition>stoker</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

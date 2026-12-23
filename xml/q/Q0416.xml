@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0416">
   <head>
     <unicode>ᠭᠠᠩᠳᠠᠬᠣ</unicode>
@@ -96,6 +96,20 @@
       <cyrillic>гандах /2</cyrillic>
       <definition>элдэж боловсруулах арьс ширийг ганд дүрж идээлэх; арьс гандах.</definition>
       <page>137</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гандах /1</cyrillic>
+      <definition>1. (гандан шарлах) to fade, to wither, &#13;
+2. to get sun-tanned&#13;
+гандан бууршгүй	never-fading, imperishable</definition>
+      <page>88</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гандах /2</cyrillic>
+      <definition>(гандаж идээлэх) to tan</definition>
+      <page>88</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2117">
   <head>
     <unicode>ᠺᠢᠯᠥᠶᠢᠯᠺᠡᠺᠥ</unicode>
@@ -33,6 +33,12 @@
       <cyrillic>гилийлгэх</cyrillic>
       <definition>гилгэр болгох.</definition>
       <page>144</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гилийлгэх</cyrillic>
+      <definition>to polish, to smooth</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

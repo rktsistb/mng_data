@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2907">
   <head>
     <unicode>ᠭᠠᠶᠢᠬᠠᠬᠣ</unicode>
@@ -103,6 +103,13 @@
       <cyrillic>гайхах</cyrillic>
       <definition>1. үйл явдлыг шийдвэрлэж үл чадан тээнэгэлзэх; мэл гайхаж цэл хөхрөх;2. гайхалтай сонирхолтой юмыг шагшин сайшаах муушаах; би энэ хүнийг үзээд их гайхав.</definition>
       <page>134</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гайхах</cyrillic>
+      <definition>1. to marvel at, to admire &#13;
+2. to wonder</definition>
+      <page>86</page>
     </entry_item>
   </entries>
 </entry>

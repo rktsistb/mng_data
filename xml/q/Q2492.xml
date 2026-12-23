@@ -5,7 +5,8 @@
     <transcript>γamsiγtu</transcript>
     <transcript2>gamsigdo</transcript2>
     <cyrillic>гамшигт</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q2489</ref>
   </see_also>
   <entries>
@@ -23,12 +24,21 @@
       <definition>гамшигтай-г үз. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>гамшигт,</cyrillic>
-    <definition>гамшигтай unglücklich, tragisch; katastrophal; traurig, jämmerlich</definition>
-    <page>73</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гамшигт,</cyrillic>
+      <definition>гамшигтай unglücklich, tragisch; katastrophal; traurig, jämmerlich</definition>
+      <page>73</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гамшигт</cyrillic>
+      <definition>disastrous,&#13;
+гамшигт байдал	disaster, state of disaster</definition>
+      <page>88</page>
+    </entry_item>
   </entries>
-<related_to><ref>Q2486</ref></related_to></entry>
+  <related_to>
+    <ref>Q2486</ref>
+  </related_to>
+</entry>

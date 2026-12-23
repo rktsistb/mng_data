@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2688">
   <head>
     <unicode>ᠭᠠᠵᠠᠷᠴᠢᠯᠠᠬᠣ</unicode>
@@ -68,6 +68,13 @@
       <cyrillic>газарчлах</cyrillic>
       <definition>бусдад зам газар заан удирдаж явах; төөрсөн хүнд газарчлан явав.</definition>
       <page>133</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>газарчлах</cyrillic>
+      <definition>to guide, to show the way, &#13;
+§ тэдэнд газарчилж хамт явж going with them to show them the way</definition>
+      <page>85</page>
     </entry_item>
   </entries>
   <related_to>

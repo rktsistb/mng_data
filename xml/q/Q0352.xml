@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0352">
   <head>
     <unicode>ᠭᠠᠩᠬᠣᠬᠣ</unicode>
@@ -56,6 +56,13 @@
       <cyrillic>ганхах</cyrillic>
       <definition>1. ургаа босоо юмны найгах, нахилзах; өвс ганхах; мод ганхах;2. хүн амьтны найгалзан нахилж явах ба дорой байдлаар гэлдэрхлэн авах; ганхаж явах; ганхаж гэлдрэх;3. гуйвах, дайвах; хоёрын хооронд ганхаж явах хэрэг алга.</definition>
       <page>138</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ганхах</cyrillic>
+      <definition>to sway, to swing, to rock, to wobble,&#13;
+ганхан гунхан алхах	to stagger</definition>
+      <page>89</page>
     </entry_item>
   </entries>
 </entry>

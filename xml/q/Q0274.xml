@@ -5,9 +5,9 @@
     <transcript>γangγanaqu</transcript>
     <transcript2>gangganago</transcript2>
     <cyrillic>ганганах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>Q0275</ref>
-  
     <ref>Q0277</ref>
   </derivatives>
   <entries>
@@ -32,12 +32,17 @@
       <definition>гогот, гоготанье; кряканье. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>ганганах</cyrillic>
-    <definition>= гонгинох</definition>
-    <page>73</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>ганганах</cyrillic>
+      <definition>= гонгинох</definition>
+      <page>73</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ганганах</cyrillic>
+      <definition>to yelp, to whine (dog) , to call (bird)</definition>
+      <page>88</page>
+    </entry_item>
   </entries>
 </entry>

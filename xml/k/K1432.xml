@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1432">
   <head>
     <unicode>ᠺᠠᠶᠢᠺᠥᠯᠺᠥ</unicode>
@@ -81,6 +81,15 @@
       <cyrillic>гийгүүлэх</cyrillic>
       <definition>1. гийхийн үйлдүүлэх хэв;2. гэрэл гэгээтэй болгох, гэгээрүүлэх;3. чамлан шоодох санаа; хадмынх чинь чамайг юугаар гийгүүлэв дээ!</definition>
       <page>143</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гийгүүлэх</cyrillic>
+      <definition>1. to illuminate, to light up &#13;
+2. to cheer, to make happy, to help, to do good &#13;
+3. to be up to, &#13;
+§ юу хийж гийгүүлж байгаа нь ч үл мэдэгдэнэ who knows what they are up to</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

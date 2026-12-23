@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6289">
   <head>
     <unicode>ᠭᠣᠵᠢᠺᠢᠳᠠᠭᠣᠯᠬᠣ</unicode>
@@ -30,6 +30,12 @@
       <cyrillic>гожгодуулах</cyrillic>
       <definition>гожгодохын үйлдүүлэх хэв.</definition>
       <page>148</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гожгодуулах</cyrillic>
+      <definition>to pour out, to let stream out</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

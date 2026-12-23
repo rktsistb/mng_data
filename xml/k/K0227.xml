@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K0227">
   <head>
     <transcript>general</transcript>
@@ -46,6 +46,12 @@
       <cyrillic>генерал</cyrillic>
       <definition>цэргийн дээд тушаалын цол; хушууч генерал; дэслэгч генерал; хурандаа генерал; армийн генерал.</definition>
       <page>143</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>генерал</cyrillic>
+      <definition>general (mil.) (Russ.)</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

@@ -4,15 +4,21 @@
     <unicode>ᠺᠢᠶᠠᠩᠭᠣᠣ</unicode>
     <transcript>giyangγou</transcript>
     <transcript2>giyanggoo</transcript2>
-    <cyrillic>гийнгоо(н)</cyrillic>
+    <cyrillic>гийнгоо</cyrillic>
   </head>
   <entries>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠺᠢᠶᠠᠩᠭᠣᠣ</unicode>
       <cyrillic>ГИЙНГОО(Н)</cyrillic>
-      <definition>гиканье (хоровой напев детей, сопровождающий состязание скакунов), гикать. </definition>
+      <definition>гиканье (хоровой напев детей, сопровождающий состязание скакунов), гикать.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гийнгоо</cyrillic>
+      <definition>name of a chant performed by the riders, at the start of a race</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

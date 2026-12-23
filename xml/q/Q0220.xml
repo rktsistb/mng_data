@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0220">
   <head>
     <unicode>ᠭᠠᠨᠵᠢᠨ</unicode>
@@ -37,6 +37,12 @@
       <cyrillic>ганжин</cyrillic>
       <definition>гурил хөвөрлөх моголцог мод, гулууз ч гэнэ.</definition>
       <page>137</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ганжин</cyrillic>
+      <definition>rolling-pin</definition>
+      <page>88</page>
     </entry_item>
   </entries>
 </entry>

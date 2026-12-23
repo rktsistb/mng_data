@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2687">
   <head>
     <unicode>ᠭᠠᠵᠠᠷᠴᠢ</unicode>
@@ -49,6 +49,18 @@
       <cyrillic>газарч</cyrillic>
       <definition>1. газар орон, зам бай зааж өгөх хүн; шинжилгээний ангийн газарч;2. газар нутгийг танин мэдэхдээ сайн хүн; энэ их газарч хүн.</definition>
       <page>133</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>газарч</cyrillic>
+      <definition>guide</definition>
+      <page>85</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>газарчин</cyrillic>
+      <definition>(see газарч)</definition>
+      <page>85</page>
     </entry_item>
   </entries>
   <related_to>

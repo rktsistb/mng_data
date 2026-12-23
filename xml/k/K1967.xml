@@ -4,7 +4,8 @@
     <transcript>gitardaqu</transcript>
     <transcript2>gidardago</transcript2>
     <cyrillic>гитардах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>K1969</ref>
   </derivatives>
   <entries>
@@ -21,12 +22,17 @@
       <definition>играть на гитаре. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>гитардах</cyrillic>
-    <definition>Gitarre spielen</definition>
-    <page>77</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гитардах</cyrillic>
+      <definition>Gitarre spielen</definition>
+      <page>77</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гитардах</cyrillic>
+      <definition>to play the guitar</definition>
+      <page>93</page>
+    </entry_item>
   </entries>
 </entry>

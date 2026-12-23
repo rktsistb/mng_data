@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3461">
   <head>
     <unicode>ᠭᠠᠷᠣᠨ</unicode>
@@ -62,6 +62,14 @@
       <cyrillic>гаран</cyrillic>
       <definition>гаран орон, орон гаран;1. суурь тогтвор муутай; орон гаран байж энэ өдрийн өнгөрөөв;2. гаруй; хорь гаран, зуу гаран.</definition>
       <page>139</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гаран</cyrillic>
+      <definition>over, more than,&#13;
+зуу гаран жил more than a hundred years, &#13;
+сар гарангийн хойно after more than a month</definition>
+      <page>90</page>
     </entry_item>
   </entries>
 </entry>

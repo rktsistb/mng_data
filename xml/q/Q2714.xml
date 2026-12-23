@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2714">
   <head>
     <unicode>ᠭᠠᠵᠢᠭᠣ</unicode>
@@ -194,6 +194,13 @@
       <cyrillic>гажуу /1</cyrillic>
       <definition>1. санаа явдал тохирохгүй буюу зан авир зөрүүд, гажуу зан, гажуу зөрүүд;2. тойруу буюу муруй зам, гажуу зам, тойруу гажуу;3. баримталбал зохих төв ёсноос зөрүү.</definition>
       <page>131</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гажуу</cyrillic>
+      <definition>1. crooked, bent &#13;
+2. wrong, deviant, abnormal, contrary</definition>
+      <page>85</page>
     </entry_item>
   </entries>
 </entry>

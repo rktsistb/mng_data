@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2072">
   <head>
     <unicode>ᠺᠢᠯᠢᠺᠥ</unicode>
@@ -37,6 +37,12 @@
       <cyrillic>гилэх</cyrillic>
       <definition>малыг шаардан тууж явуулах; мал гилэх; үхэр гилэх.</definition>
       <page>144</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гилэх</cyrillic>
+      <definition>to drive (livestock)</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

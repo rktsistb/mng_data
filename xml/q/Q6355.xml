@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6355">
   <head>
     <unicode>ᠭᠣᠵᠣᠶᠢᠯᠭᠠᠬᠣ</unicode>
@@ -75,6 +75,13 @@
       <cyrillic>гозойлгох</cyrillic>
       <definition>гозойхын үйлдүүлэх хэв; могой толгойгоо гозойлгож байв.</definition>
       <page>148</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гозойлгох</cyrillic>
+      <definition>to stick up, to raise, &#13;
+эрхий хуруугаа гозойлгох to stick up one's thumb</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

@@ -18751,7 +18751,7 @@
 <item><ref>Q0171b</ref><unicode>ᠭᠠᠨᠳᠠᠭᠣᠷᠠᠬᠣ</unicode><transcript>γandaγuraqu</transcript><transcript2>gandagorago</transcript2><cyrillic>гандуурах</cyrillic></item>
 <item><ref>Q0171c</ref><unicode>ᠭᠠᠨᠳᠠᠭᠣᠷᠬᠠᠬᠣ</unicode><transcript>γandaγurqaqu</transcript><transcript2>gandagorgago</transcript2><cyrillic>гандуурхах</cyrillic></item>
 <item><ref>Q0171d</ref><unicode>ᠭᠠᠨᠳᠠᠪᠠᠳᠠᠷᠠ</unicode><transcript>γandabadar-a</transcript><transcript2>gandabadar-a</transcript2><cyrillic>гандабадраа</cyrillic></item>
-<item><ref>Q0174</ref><unicode>ᠭᠠᠨᠳᠠᠪᠠᠳᠠᠷᠠ</unicode><transcript>γandabadar-a</transcript><transcript2>gandabadar-a</transcript2><cyrillic>гандбадраа</cyrillic></item>
+<item><ref>Q0174</ref><unicode>ᠭᠠᠨᠳᠠᠪᠠᠳᠠᠷᠠ</unicode><transcript>γandabadar-a</transcript><transcript2>gandabadar-a</transcript2><cyrillic>гандбадраа</cyrillic><variants><v t="cyrillic">гандибадраа</v></variants></item>
 <item><ref>Q0172</ref><unicode>ᠭᠠᠨᠳᠠᠰ</unicode><transcript>γandas</transcript><transcript2>gandas</transcript2><cyrillic>гандас</cyrillic></item>
 <item><ref>Q0173</ref><unicode>ᠭᠠᠨᠳᠠᠰᠣ</unicode><transcript>γandasu</transcript><transcript2>gandaso</transcript2><cyrillic>гандас</cyrillic></item>
 <item><ref>Q0175</ref><unicode>ᠬᠠᠨᠳᠠᠰᠢᠬᠣ</unicode><transcript>qandasiqu</transcript><transcript2>gandasigo</transcript2><cyrillic>хандших</cyrillic></item>
@@ -18878,7 +18878,7 @@
 <item><ref>Q0270</ref><unicode>ᠬᠠᠩᠭᠠᠢ</unicode><transcript>qangγai</transcript><transcript2>ganggai</transcript2><cyrillic>хангай</cyrillic></item>
 <item><ref>Q0271</ref><unicode>ᠭᠠᠩᠭᠠᠢ</unicode><transcript>γangγai</transcript><transcript2>ganggai</transcript2><cyrillic>гангай</cyrillic></item>
 <item><ref>Q0272</ref><unicode>ᠭᠠᠩᠭᠠᠨ</unicode><transcript>γangγan</transcript><transcript2>ganggan</transcript2><cyrillic>ганган</cyrillic></item>
-<item><ref>Q0273</ref><unicode>ᠭᠠᠩᠭᠠᠨᠠᠭ᠎ᠠ</unicode><transcript>γangγanaγ-a</transcript><transcript2>gangganaga</transcript2><cyrillic>ганганаа(н)</cyrillic></item>
+<item><ref>Q0273</ref><unicode>ᠭᠠᠩᠭᠠᠨᠠᠭ᠎ᠠ</unicode><transcript>γangγanaγ-a</transcript><transcript2>gangganaga</transcript2><cyrillic>ганганаа</cyrillic><variants><v t="unicode">ᠭᠠᠩᠭᠠᠨᠠᠭᠠ</v><v t="unicode">ᠭᠠᠩᠭᠠᠨᠠᠭᠠᠨ</v><v t="cyrillic">ганганаан</v></variants></item>
 <item><ref>Q0274</ref><unicode>ᠭᠠᠩᠭᠠᠨᠠᠬᠣ</unicode><transcript>γangγanaqu</transcript><transcript2>gangganago</transcript2><cyrillic>ганганах</cyrillic></item>
 <item><ref>Q0275</ref><unicode>ᠭᠠᠩᠭᠠᠨᠠᠭᠣᠯᠬᠣ</unicode><transcript>γangγanaγulqu</transcript><transcript2>gangganagolgo</transcript2><cyrillic>гангануулах</cyrillic></item>
 <item><ref>Q0275a</ref><unicode>ᠭᠠᠩᠭᠠᠨᠠᠬᠴᠢ</unicode><transcript>γangγanaγči</transcript><transcript2>gangganagci</transcript2><cyrillic>ганганагч</cyrillic></item>
@@ -19059,7 +19059,7 @@
 <item><ref>Q0445</ref><unicode>ᠬᠠᠩᠵᠠᠷᠠᠭᠣᠯᠬᠣ</unicode><transcript>qangǰaraγulqu</transcript><transcript2>gangcaragolgo</transcript2><cyrillic>ханзруулах</cyrillic></item>
 <item><ref>Q0446</ref><unicode>ᠬᠠᠩᠵᠠᠷᠠᠴᠢᠬᠠᠬᠣ</unicode><transcript>qangǰaračiqaqu</transcript><transcript2>gangcaracigago</transcript2><cyrillic>ханзарчихах</cyrillic></item>
 <item><ref>Q0447</ref><unicode>ᠬᠠᠩᠵᠠᠷᠬᠠᠢ</unicode><transcript>qangǰarqai</transcript><transcript2>gangcargai</transcript2><cyrillic>ханзархай</cyrillic></item>
-<item><ref>Q0448</ref><unicode>ᠭᠠᠩᠴᠢ</unicode><transcript>γangči</transcript><transcript2>gangci</transcript2><cyrillic>ганч(ин)</cyrillic></item>
+<item><ref>Q0448</ref><unicode>ᠭᠠᠩᠴᠢ</unicode><transcript>γangči</transcript><transcript2>gangci</transcript2><cyrillic>ганч</cyrillic><variants><v t="unicode">ᠭᠠᠩᠴᠢᠨ</v><v t="unicode">ганчин</v></variants></item>
 <item><ref>Q0449</ref><unicode>ᠬᠠᠩᠺᠢ</unicode><transcript>qanggi</transcript><transcript2>ganggi</transcript2><cyrillic>ханги</cyrillic></item>
 <item><ref>Q0450</ref><unicode>ᠬᠠᠩᠺᠢᠢᠬᠣ</unicode><transcript>qangkiiqu</transcript><transcript2>ganggiigo</transcript2><cyrillic>ханхийх</cyrillic></item>
 <item><ref>Q0451</ref><unicode>ᠬᠠᠩᠺᠢᠨᠠᠨ</unicode><transcript>qangginan</transcript><transcript2>gangginan</transcript2><cyrillic></cyrillic></item>
@@ -20441,7 +20441,7 @@
 <item><ref>Q1740</ref><unicode>ᠭᠠᠲᠣᠯᠣᠭᠣᠯᠬᠣ</unicode><transcript>γatuluγulqu</transcript><transcript2>gadologolgo</transcript2><cyrillic>гатлуулах</cyrillic></item>
 <item><ref>Q1741</ref><unicode>ᠭᠠᠲᠣᠯᠣᠭᠣᠷ</unicode><transcript>γatuluγur</transcript><transcript2>gadologor</transcript2><cyrillic>гатлуур</cyrillic></item>
 <item><ref>Q1742</ref><unicode>ᠭᠠᠲᠣᠯᠣᠮᠠ</unicode><transcript>γatulum-a</transcript><transcript2>gadolom-a</transcript2><cyrillic>гатлам</cyrillic></item>
-<item><ref>Q1743</ref><unicode>ᠭᠠᠲᠣᠯᠭ᠎ᠠ</unicode><transcript>γatulγ-a</transcript><transcript2>gadolga</transcript2><cyrillic>гаталга</cyrillic></item>
+<item><ref>Q1743</ref><unicode>ᠭᠠᠲᠣᠯᠭ᠎ᠠ</unicode><transcript>γatulγ-a</transcript><transcript2>gadolga</transcript2><cyrillic>гаталга</cyrillic><variants><v t="cyrillic">гатлага</v></variants></item>
 <item><ref>Q1744</ref><unicode>ᠬᠠᠳᠣᠯᠭ᠎ᠠ</unicode><transcript>qadulγ-a</transcript><transcript2>gadolga</transcript2><cyrillic>хадлага</cyrillic></item>
 <item><ref>Q1745</ref><unicode>ᠭᠠᠲᠣᠯᠭᠠᠬᠣ</unicode><transcript>γatulγaqu</transcript><transcript2>gadolgago</transcript2><cyrillic>гаталгах</cyrillic></item>
 <item><ref>Q1746</ref><unicode>ᠭᠠᠳᠣᠯᠭᠠᠬᠣ</unicode><transcript>γadulγaqu</transcript><transcript2>gadolgago</transcript2><cyrillic>хадуулгах</cyrillic></item>
@@ -20562,7 +20562,7 @@
 <item><ref>Q1854</ref><unicode>ᠬᠠᠯᠠᠭᠣᠴᠠᠬᠣ</unicode><transcript>qalaγučaqu</transcript><transcript2>galagocago</transcript2><cyrillic>халууцах</cyrillic></item>
 <item><ref>Q1855</ref><unicode>ᠬᠠᠯᠠᠭᠣᠴᠠᠭᠣᠯᠬᠣ</unicode><transcript>qalaγučaγulqu</transcript><transcript2>galagocagolgo</transcript2><cyrillic>халууцуулах</cyrillic></item>
 <item><ref>Q1856</ref><unicode>ᠬᠠᠯᠠᠭᠣᠴᠠᠴᠢᠬᠠᠬᠣ</unicode><transcript>qalaγučačiqaqu</transcript><transcript2>galagocacigago</transcript2><cyrillic>халууцчихах</cyrillic></item>
-<item><ref>Q1857</ref><unicode>ᠭᠠᠯᠠᠭᠣᠴᠢ</unicode><transcript>γalaγuči</transcript><transcript2>galagoci</transcript2><cyrillic>галууч(ин)</cyrillic></item>
+<item><ref>Q1857</ref><unicode>ᠭᠠᠯᠠᠭᠣᠴᠢ</unicode><transcript>γalaγuči</transcript><transcript2>galagoci</transcript2><cyrillic>галууч</cyrillic><variants><v t="unicode">ᠭᠠᠯᠠᠭᠣᠴᠢᠨ</v><v t="cyrillic">галуучин</v></variants></item>
 <item><ref>Q1857a</ref><unicode>ᠬᠠᠯᠠᠭᠣᠴᠢᠬᠣ</unicode><transcript>qalaγučiqu</transcript><transcript2>galagocigo</transcript2><cyrillic></cyrillic></item>
 <item><ref>Q1858</ref><unicode>ᠭᠠᠯᠠᠭᠣᠴᠢᠯᠠᠬᠣ</unicode><transcript>γalaγučilaqu</transcript><transcript2>galagocilago</transcript2><cyrillic>галуучлах</cyrillic></item>
 <item><ref>Q1859</ref><unicode>ᠬᠠᠯᠠᠭᠣᠷᠠᠬᠣ</unicode><transcript>qalaγuraqu</transcript><transcript2>galagorago</transcript2><cyrillic>халуурах</cyrillic></item>
@@ -20580,7 +20580,7 @@
 <item><ref>Q1871</ref><unicode>ᠬᠠᠯᠠᠬᠯᠠᠴᠢᠬᠠᠬᠣ</unicode><transcript>qalaγlačiqaqu</transcript><transcript2>galaglacigago</transcript2><cyrillic>халаглачихах</cyrillic></item>
 <item><ref>Q1872</ref><unicode>ᠬᠠᠯᠠᠬᠴᠠᠢ</unicode><transcript>qalaqčai</transcript><transcript2>galagcai</transcript2><cyrillic>халагцай</cyrillic></item>
 <item><ref>Q1873</ref><unicode>ᠬᠠᠯᠠᠪ</unicode><transcript>qalab</transcript><transcript2>galab</transcript2><cyrillic>халав</cyrillic></item>
-<item><ref>Q1874</ref><unicode>ᠭᠠᠯᠠᠪ</unicode><transcript>γalab</transcript><transcript2>galab</transcript2><cyrillic>галав</cyrillic></item>
+<item><ref>Q1874</ref><unicode>ᠭᠠᠯᠠᠪ</unicode><transcript>γalab</transcript><transcript2>galab</transcript2><cyrillic>галав</cyrillic><variants><v t="cyrillic">галба</v></variants></item>
 <item><ref>Q1874a</ref><unicode>ᠺᠠᠯᠠᠪ</unicode><transcript>kalab</transcript><transcript2>galab</transcript2><cyrillic></cyrillic></item>
 <item><ref>Q1874b</ref><unicode>ᠺᠠᠯᠠᠪᠢᠩᠺᠠ</unicode><transcript>kalabingka</transcript><transcript2>galabingga</transcript2><cyrillic></cyrillic></item>
 <item><ref>Q1875</ref><unicode>ᠬᠠᠯᠠᠰᠢᠷᠠᠩᠭᠣᠢ</unicode><transcript>qalasirangγui</transcript><transcript2>galasiranggoi</transcript2><cyrillic>халшрангуй</cyrillic></item>
@@ -22317,7 +22317,7 @@
 <item><ref>Q3519a</ref><unicode>ᠺᠠᠷᠺᠠᠲᠠ</unicode><transcript>karkata</transcript><transcript2>gargada</transcript2><cyrillic></cyrillic></item>
 <item><ref>Q3520</ref><unicode>ᠭᠠᠷᠭᠠᠳᠠᠰᠣ</unicode><transcript>γarγadasu</transcript><transcript2>gargadaso</transcript2><cyrillic>гаргадас</cyrillic></item>
 <item><ref>Q3521</ref><unicode>ᠭᠠᠷᠭᠠᠯ</unicode><transcript>γarγal</transcript><transcript2>gargal</transcript2><cyrillic>гаргал</cyrillic></item>
-<item><ref>Q3522</ref><unicode>ᠭᠠᠷᠭᠠᠯᠭ᠎ᠠ</unicode><transcript>γarγalγ-a</transcript><transcript2>gargalga</transcript2><cyrillic>гаргалга</cyrillic></item>
+<item><ref>Q3522</ref><unicode>ᠭᠠᠷᠭᠠᠯᠭ᠎ᠠ</unicode><transcript>γarγalγ-a</transcript><transcript2>gargalga</transcript2><cyrillic>гаргалга</cyrillic><variants><v t="cyrillic">гаргалгаа</v></variants></item>
 <item><ref>Q3523</ref><unicode>ᠭᠠᠷᠭᠠᠯᠲᠠ</unicode><transcript>γarγalta</transcript><transcript2>gargalda</transcript2><cyrillic>гаргалт</cyrillic></item>
 <item><ref>Q3524</ref><unicode>ᠭᠠᠷᠭᠠᠯᠳᠣᠬᠣ</unicode><transcript>γarγalduqu</transcript><transcript2>gargaldogo</transcript2><cyrillic></cyrillic></item>
 <item><ref>Q3525</ref><unicode>ᠭᠠᠷᠭᠠᠯᠴᠠᠬᠣ</unicode><transcript>γarγalčaqu</transcript><transcript2>gargalcago</transcript2><cyrillic>гаргалцах</cyrillic></item>
@@ -22353,7 +22353,7 @@
 <item><ref>Q3553a</ref><unicode>ᠺᠠᠷᠪᠠ</unicode><transcript>γarba</transcript><transcript2>garba</transcript2><cyrillic></cyrillic></item>
 <item><ref>Q3554</ref><unicode>ᠬᠠᠷᠪᠠᠭᠣᠯ</unicode><transcript>qarbaγul</transcript><transcript2>garbagol</transcript2><cyrillic></cyrillic></item>
 <item><ref>Q3555</ref><unicode>ᠬᠠᠷᠪᠠᠯ</unicode><transcript>qarbal</transcript><transcript2>garbal</transcript2><cyrillic></cyrillic></item>
-<item><ref>Q3556</ref><unicode>ᠭᠠᠷᠪᠠᠯᠢ</unicode><transcript>γarbali</transcript><transcript2>garbali</transcript2><cyrillic>гарваль</cyrillic></item>
+<item><ref>Q3556</ref><unicode>ᠭᠠᠷᠪᠠᠯᠢ</unicode><transcript>γarbali</transcript><transcript2>garbali</transcript2><cyrillic>гарваль</cyrillic><variants><v t="cyrillic">гарвал</v></variants></item>
 <item><ref>Q3557</ref><unicode>ᠭᠠᠷᠪᠢ</unicode><transcript>γarbi</transcript><transcript2>garbi</transcript2><cyrillic>гарви</cyrillic></item>
 <item><ref>Q3557a</ref><unicode>ᠺᠠᠷᠪᠢᠣᠷᠠᠲᠣᠷ</unicode><transcript>karbiorator</transcript><transcript2>garbiorador</transcript2><cyrillic>карбюратор</cyrillic></item>
 <item><ref>Q3558</ref><unicode>ᠬᠠᠷᠪᠢᠨ</unicode><transcript>qarbin</transcript><transcript2>garbin</transcript2><cyrillic>харвин</cyrillic></item>
@@ -26554,7 +26554,7 @@
 <item><ref>ZQ0013</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гадалзах</cyrillic></item>
 <item><ref>ZQ0014</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гадах</cyrillic></item>
 <item><ref>ZQ0015</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гаднадах</cyrillic></item>
-<item><ref>ZQ0016</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>газ(ан)</cyrillic></item>
+<item><ref>ZQ0016</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>газ</cyrillic><variants><v t="cyrillic">газан</v></variants></item>
 <item><ref>ZQ0017</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гайхашрал</cyrillic></item>
 <item><ref>ZQ0018</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гайхашрах</cyrillic></item>
 <item><ref>ZQ0019</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гайхшрах</cyrillic></item>
@@ -26567,7 +26567,7 @@
 <item><ref>ZQ0029</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>ганис</cyrillic></item>
 <item><ref>ZQ0030</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гаравлаг</cyrillic></item>
 <item><ref>ZQ0031</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гардайх</cyrillic></item>
-<item><ref>ZQ0032</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гардгар</cyrillic></item>
+<item><ref>ZQ0032</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гардигар</cyrillic></item>
 <item><ref>ZQ0033</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гасланги</cyrillic></item>
 <item><ref>ZQ0034</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>гаширга</cyrillic></item>
 <item><ref>ZQ0035</ref><unicode></unicode><transcript></transcript><transcript2></transcript2><cyrillic>говилох</cyrillic></item>
@@ -61965,7 +61965,7 @@
 <item><ref>K2508</ref><unicode>ᠺᠢᠶᠠᠨᠴᠡᠣ</unicode><transcript>kiyančeu</transcript><transcript2>giyanceo</transcript2><cyrillic></cyrillic></item>
 <item><ref>K2509</ref><unicode>ᠺᠢᠶᠠᠩ</unicode><transcript>kiyang</transcript><transcript2>giyang</transcript2><cyrillic>хиан</cyrillic></item>
 <item><ref>K2510</ref><unicode>ᠺᠢᠶᠠᠩ</unicode><transcript>giyang</transcript><transcript2>giyang</transcript2><cyrillic>гияан</cyrillic></item>
-<item><ref>K2511</ref><unicode>ᠺᠢᠶᠠᠩᠭᠣᠣ</unicode><transcript>giyangγou</transcript><transcript2>giyanggoo</transcript2><cyrillic>гийнгоо(н)</cyrillic></item>
+<item><ref>K2511</ref><unicode>ᠺᠢᠶᠠᠩᠭᠣᠣ</unicode><transcript>giyangγou</transcript><transcript2>giyanggoo</transcript2><cyrillic>гийнгоо</cyrillic><variants><v t="cyrillic">гийнгоон</v></variants></item>
 <item><ref>K2512</ref><unicode>ᠺᠢᠶᠠᠩᠭᠣᠣᠯᠠᠬᠣ</unicode><transcript>giyangγoulaqu</transcript><transcript2>giyanggoolago</transcript2><cyrillic>гийнгоолох</cyrillic></item>
 <item><ref>K2513</ref><unicode>ᠺᠢᠶᠠᠩᠭᠣᠣᠯᠠᠭᠣᠯᠬᠣ</unicode><transcript>giyangγoulaγulqu</transcript><transcript2>giyanggoolagolgo</transcript2><cyrillic>гийнгоолуулах</cyrillic></item>
 <item><ref>K2514</ref><unicode>ᠺᠢᠶᠠᠩᠭᠣᠣᠯᠠᠯᠳᠣᠬᠣ</unicode><transcript>giyangγoulalduqu</transcript><transcript2>giyanggoolaldogo</transcript2><cyrillic>гийнгоололдох</cyrillic></item>

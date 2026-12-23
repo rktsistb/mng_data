@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5366">
   <head>
     <unicode>ᠭᠣᠳᠣᠷᠣᠶᠢᠲᠣᠬᠣ</unicode>
@@ -44,6 +44,13 @@
       <cyrillic>годройтох</cyrillic>
       <definition>1. юмны тонгорцоглох; хүүхэд годройтох; чарга годройтох;2. шагааг алцуу буюу туухай тавьж нэгэн хуруугаар хөндөн эргүүлэх; шагаа годройтох.</definition>
       <page>147</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>годройтох</cyrillic>
+      <definition>1. to turn a somersault, to go head over heels &#13;
+2. to loop the loop</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

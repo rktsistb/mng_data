@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6353">
   <head>
     <unicode>ᠭᠣᠵᠣᠶᠢᠬᠣ</unicode>
@@ -89,6 +89,12 @@
       <cyrillic>гозойх</cyrillic>
       <definition>гозгор болох; цахилгаан мэдээний өндөр мод холоос гозойн харагдаж байна.</definition>
       <page>148</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гозойх</cyrillic>
+      <definition>to stick up, to stand on end</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2196">
   <head>
     <unicode>ᠭᠠᠯᠲᠣᠰᠣ</unicode>
@@ -51,6 +51,12 @@
       <cyrillic>галтас</cyrillic>
       <definition>&lt;амьтан&gt;хэлбэр хулганатай төстэй бөгөөд том, 3-4 хуруу хир зузаан үстэй, улаан цагаан хоёр зүйл байдаг, шөнө гал мэт гэрэлтэй нэгэн зүйл амьтан.</definition>
       <page>135</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галтас</cyrillic>
+      <definition>name of a certain nocturnal creature</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

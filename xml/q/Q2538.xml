@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2538">
   <head>
     <unicode>ᠭᠠᠮᠮ</unicode>
@@ -40,6 +40,14 @@
       <cyrillic>гамм</cyrillic>
       <definition>зохирол эрэмбэ.</definition>
       <page>136</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гамм</cyrillic>
+      <definition>scale (mus) , &#13;
+аялгуулчилсан минорын гамм melodic minor scale, &#13;
+гармоничилсан минорын гамм harmonic minor scale (Russ.)</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

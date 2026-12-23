@@ -9,7 +9,8 @@
   <derivatives>
     <ref>Q3499</ref>
     <ref>Q3501</ref>
-  <ref>Q3500</ref></derivatives>
+    <ref>Q3500</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -54,5 +55,14 @@
       <definition>гарз болох; хэлээд хэлээд хэл гарздахын нэмэр.</definition>
       <page>141</page>
     </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гарздах</cyrillic>
+      <definition>to lose, to waste</definition>
+      <page>91</page>
+    </entry_item>
   </entries>
-<related_to><ref>Q3496</ref></related_to></entry>
+  <related_to>
+    <ref>Q3496</ref>
+  </related_to>
+</entry>

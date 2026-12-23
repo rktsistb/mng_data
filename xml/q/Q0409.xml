@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0409">
   <head>
     <unicode>ᠭᠠᠩᠲᠠᠢ</unicode>
@@ -41,6 +41,12 @@
       <cyrillic>гантай</cyrillic>
       <definition>1. ган бүхий; гантай жил;2. &lt;шилжсэн&gt;хатуу тэсвэртэй; гантай өвгөн шүү; гантай эр; уг нь гантайдаа одоо ийм байна.</definition>
       <page>137</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гантай</cyrillic>
+      <definition>arid, very dry</definition>
+      <page>89</page>
     </entry_item>
   </entries>
 </entry>

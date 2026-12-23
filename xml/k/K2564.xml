@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2564">
   <head>
     <unicode>ᠺᠢᠶᠥᠷᠡᠺᠥ</unicode>
@@ -51,6 +51,12 @@
       <cyrillic>гиюүрэх</cyrillic>
       <definition>санаашран уйтгарлах, бодлого болох; чи битгий гиюүрээд байгаарай!</definition>
       <page>145</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гиюүрэх</cyrillic>
+      <definition>to be downcast, to be depressed</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

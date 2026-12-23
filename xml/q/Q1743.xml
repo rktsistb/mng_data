@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1743">
   <head>
     <unicode>ᠭᠠᠲᠣᠯᠭ᠎ᠠ</unicode>
@@ -56,28 +56,28 @@
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠲᠣᠯᠭ᠎ᠠ</unicode>
       <cyrillic>ГАТАЛГА</cyrillic>
-      <definition>гатлага-ыг үз. </definition>
+      <definition>гатлага-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠲᠣᠯᠭ᠎ᠠ</unicode>
       <cyrillic>ГАТАЛГАА</cyrillic>
-      <definition>гаталга-ыг үз. </definition>
+      <definition>гаталга-ыг үз.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠲᠣᠯᠭ᠎ᠠ</unicode>
       <cyrillic>ГАТАЛГЫН</cyrillic>
-      <definition>гаталга-ын харьяал., перевозный, переправочный; гаталгын дэргэд зогсох остановка у переправы, перевоза. </definition>
+      <definition>гаталга-ын харьяал., перевозный, переправочный; гаталгын дэргэд зогсох остановка у переправы, перевоза.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠲᠣᠯᠭ᠎ᠠ</unicode>
       <cyrillic>ГАТЛАГА</cyrillic>
-      <definition>1. переправа, брод, переезд, перевоз (через реку); проходимость; гатлага онгоц паром, перевоз; гатлага онгоцоор / гаталга онгоцот паромный; гатлага онгоцоор ус гарах паромная переправа; 2. перевозный. </definition>
+      <definition>1. переправа, брод, переезд, перевоз (через реку); проходимость; гатлага онгоц паром, перевоз; гатлага онгоцоор / гаталга онгоцот паромный; гатлага онгоцоор ус гарах паромная переправа; 2. перевозный.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -92,6 +92,13 @@
       <cyrillic>гаталга</cyrillic>
       <definition>гаталж болох газар, гарам, тавилан; голын гаталга.</definition>
       <page>142</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гатлага</cyrillic>
+      <definition>crossing,&#13;
+гатлага онгоц	ferryboat</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

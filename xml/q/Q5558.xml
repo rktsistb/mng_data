@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5558">
   <head>
     <unicode>ᠭᠣᠯᠢᠶᠠ</unicode>
@@ -72,6 +72,12 @@
       <cyrillic>голио</cyrillic>
       <definition>&lt;амьтан&gt;царцааны төрлийн шавьж; ургамалын навч идэж хооллоно, хөдөө аж ахуйн ургамалд хортой.</definition>
       <page>149</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>голио</cyrillic>
+      <definition>Grasshopper (esp. Bush Crickets, Tettigoniidae)</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2674">
   <head>
     <unicode>ᠭᠠᠵᠠᠷᠳᠠᠭᠣᠯᠬᠣ</unicode>
@@ -44,6 +44,14 @@
       <cyrillic>газардуулах</cyrillic>
       <definition>газардахын үйлдүүлэх хэв; радиогийн утсыг газардуулах.</definition>
       <page>133</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>газардуулах</cyrillic>
+      <definition>1. to earth (elec.) , &#13;
+2. to let down&#13;
+газардуулах утас	earth-wire</definition>
+      <page>85</page>
     </entry_item>
   </entries>
   <derivatives>

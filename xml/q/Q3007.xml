@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3007">
   <head>
     <unicode>ᠭᠠᠶᠢᠲᠣᠭᠣᠯᠬᠣ</unicode>
@@ -37,6 +37,12 @@
       <cyrillic>гайтуулах</cyrillic>
       <definition>гайтахын үйлдүүлэх хэв; мэргэлж эд малыг гайтуулан авсан байна.</definition>
       <page>133</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гайтуулах</cyrillic>
+      <definition>to let go to ruin, to wreck, to waste</definition>
+      <page>86</page>
     </entry_item>
   </entries>
 </entry>

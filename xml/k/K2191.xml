@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K2191">
   <head>
     <unicode>ᠺᠢᠯᠪᠡᠷ</unicode>
@@ -48,6 +48,18 @@
       <cyrillic>гилбэр</cyrillic>
       <definition>харвуулын сумны үзүүрт хатгах төмрөөр хийсэн өргөн зэв; сумны гилбэр.</definition>
       <page>144</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гилбэр /1</cyrillic>
+      <definition>arrow-head</definition>
+      <page>93</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гилбэр /2</cyrillic>
+      <definition>spades (cards)</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4794">
   <head>
     <unicode>ᠭᠣᠪᠢᠷᠬᠠᠬ</unicode>
@@ -42,6 +42,12 @@
       <cyrillic>говирхог</cyrillic>
       <definition>говийн байдалтай, говирхог газар.</definition>
       <page>146</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>говирхог</cyrillic>
+      <definition>Gobi-like, Gobi (adj.)</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,7 +5,8 @@
     <transcript>γandabadar-a</transcript>
     <transcript2>gandabadar-a</transcript2>
     <cyrillic>гандбадраа</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q0171d</ref>
   </see_also>
   <entries>
@@ -20,8 +21,21 @@
       <dico>lamrd</dico>
       <unicode>ᠭᠠᠨᠳᠠᠪᠠᠳᠠᠷᠠ</unicode>
       <cyrillic>ГАНДБАДРАА</cyrillic>
-      <definition>са., ург. вершинка весенняя. </definition>
+      <definition>са., ург. вершинка весенняя.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гандбадраа</cyrillic>
+      <definition>Speedwell,Veronica, &#13;
+Буурал гандбадраа V. incana</definition>
+      <page>88</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гандибадраа</cyrillic>
+      <definition>(see Гандбадраа)</definition>
+      <page>88</page>
     </entry_item>
   </entries>
 </entry>

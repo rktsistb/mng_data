@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2218">
   <head>
     <unicode>ᠭᠠᠯᠯᠠᠬᠣ</unicode>
@@ -52,6 +52,17 @@
       <cyrillic>галлах</cyrillic>
       <definition>1. гал түлэх буюу асаах; пийшин галлах;2. галт зэвсэг буюу бууг зэрэг зэрэг ноцоох буюу буудах; буу галлах.</definition>
       <page>135</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галлах</cyrillic>
+      <definition>1. to light a fire, to light up the fires, to start heating, to heat, &#13;
+зуухыг галлах to heat the stove, to fuel the stove &#13;
+2. to fire, to shoot, &#13;
+нэгээр галлах to fire single shots &#13;
+3. to fib &#13;
+4. to give the wrong answer (in an exam)</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

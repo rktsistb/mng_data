@@ -8,7 +8,9 @@
   </head>
   <derivatives>
     <ref>Q0232</ref>
-  <ref>Q0236</ref><ref>Q0233</ref></derivatives>
+    <ref>Q0236</ref>
+    <ref>Q0233</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -112,6 +114,21 @@
       <cyrillic>ганзага</cyrillic>
       <definition>эмээлийн хавтасны өмнө хойдод унжуулсан сур; гары минь ганзаганд, хөлий минь дөрөөнд хүргэж өгөв.</definition>
       <page>137</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ганзага</cyrillic>
+      <definition>saddle-thongs,&#13;
+ганзага дүүрэн	heavily laden, well supplied,&#13;
+ганзага дүүрэн антай	with saddle-thongs full of game, with a full bag of game,&#13;
+ганзага мялаах	(=ганзага тослох) to get a good bag,&#13;
+ганзага нийлэх	to pull together, to share and share alike,&#13;
+ганзага татуу	poor, unsuccessful,&#13;
+ганзага тахих	to worship the saddle-thongs,&#13;
+ганзага хоосон буцаж ирэх	to come back empty-handed&#13;
+ганзгын наймаа	(=ганзгын худалдаа) spivvery,&#13;
+ганзгын наймаачин	(see ганзагачин) ,</definition>
+      <page>88</page>
     </entry_item>
   </entries>
 </entry>

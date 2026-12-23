@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3202">
   <head>
     <unicode>ᠭᠠᠷᠠᠬᠠᠳᠠᠬᠣ</unicode>
@@ -39,6 +39,12 @@
       <cyrillic>гархидах</cyrillic>
       <definition>гархиар торгоож тогтоох.</definition>
       <page>141</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гархидах</cyrillic>
+      <definition>to ring (a bird, eto.)</definition>
+      <page>91</page>
     </entry_item>
   </entries>
 </entry>

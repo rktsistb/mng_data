@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1750">
   <head>
     <unicode>ᠭᠠᠲᠣᠯᠬᠣ</unicode>
@@ -79,6 +79,15 @@
       <cyrillic>гатлах</cyrillic>
       <definition>юмыг туулан давах, гэтлэх; ус гатлах; говь цөлийг гатлах; хүнд бэрхийг гатлах.</definition>
       <page>142</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гатлах</cyrillic>
+      <definition>to cross (a river, etc.) , &#13;
+сэлж гатлах to swim across, &#13;
+ус гатлах to cross the water, &#13;
+§ Халх голыг гатлан crossing the Khalkha River</definition>
+      <page>92</page>
     </entry_item>
   </entries>
 </entry>

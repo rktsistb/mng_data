@@ -5,9 +5,11 @@
     <transcript>γayiqalǰaqu</transcript>
     <transcript2>gayigalcago</transcript2>
     <cyrillic>гайхалзах</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>Q2926</ref>
-  </derivatives><see_also>
+  </derivatives>
+  <see_also>
     <ref>Q2924</ref>
   </see_also>
   <entries>
@@ -24,6 +26,12 @@
       <cyrillic>ГАЙХАЛЗСАН</cyrillic>
       <definition>нерешительный, неуверенный, нетвёрдый; гайхалзсан хариу нерешительный ответ. </definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гайхалзах</cyrillic>
+      <definition>to wonder</definition>
+      <page>86</page>
     </entry_item>
   </entries>
 </entry>

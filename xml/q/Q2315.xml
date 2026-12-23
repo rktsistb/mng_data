@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2315">
   <head>
     <unicode>ᠭᠠᠯᠵᠢᠷᠳᠠᠬᠣ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>галжирдах</cyrillic>
       <definition>галжрын учир тохиромжгүй болох, хэтрэхий галжир болох.</definition>
       <page>135</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галжирдах</cyrillic>
+      <definition>(see галжийх)</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

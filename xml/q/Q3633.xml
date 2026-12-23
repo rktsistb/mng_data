@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3633">
   <head>
     <unicode>ᠭᠠᠷᠲᠠᠬᠣ</unicode>
@@ -39,6 +39,12 @@
       <cyrillic>гартах</cyrillic>
       <definition>тэмцэлдэх үйл явдалд бусдад автагдах дийлдэх; би сэц булаалдаад гартав.</definition>
       <page>141</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гартах</cyrillic>
+      <definition>to lose, to be defeated</definition>
+      <page>91</page>
     </entry_item>
   </entries>
 </entry>

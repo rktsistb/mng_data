@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q1939">
   <head>
     <unicode>ᠭᠠᠯᠢᠬᠴᠢᠯᠠᠬᠣ</unicode>
@@ -30,6 +30,12 @@
       <cyrillic>галигчлах</cyrillic>
       <definition>галиг үсгээр бичих.</definition>
       <page>135</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галигчлах</cyrillic>
+      <definition>(see галиглах)</definition>
+      <page>87</page>
     </entry_item>
   </entries>
 </entry>

@@ -5,7 +5,8 @@
     <transcript>γalayiqan</transcript>
     <transcript2>galayigan</transcript2>
     <cyrillic>галайхан</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q1909</ref>
   </see_also>
   <entries>
@@ -37,6 +38,12 @@
       <cyrillic>ГАЛАЙХАН</cyrillic>
       <definition>: галайхан эх бөө. божество очага; царица огня; домовой шаман, дух. </definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галайхан эх</cyrillic>
+      <definition>the deity of the fire</definition>
+      <page>86</page>
     </entry_item>
   </entries>
 </entry>

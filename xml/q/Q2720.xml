@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2720">
   <head>
     <unicode>ᠭᠠᠵᠢᠭᠣᠳᠠᠬᠣ</unicode>
@@ -52,6 +52,12 @@
       <cyrillic>гажуудах</cyrillic>
       <definition>гажуу болох; хэв журмаас гажуудах; утга нь эх бичгээс гажуудсан байна.</definition>
       <page>132</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гажуудах</cyrillic>
+      <definition>to be distorted, to go wrong</definition>
+      <page>85</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2931">
   <head>
     <unicode>ᠭᠠᠶᠢᠬᠠᠮᠰᠢᠬ</unicode>
@@ -96,6 +96,13 @@
       <cyrillic>гайхамшиг</cyrillic>
       <definition>онцын сайн шилдэг зүйл; гайхамшиг зохиол; гайхамшиг сайхан эд.</definition>
       <page>134</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гайхамшиг</cyrillic>
+      <definition>wonders, marvels, miracle, &#13;
+дэлхийн долоон гайхамшиг the seven wonders of the world</definition>
+      <page>86</page>
     </entry_item>
   </entries>
   <derivatives>

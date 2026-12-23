@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q2914">
   <head>
     <unicode>ᠭᠠᠶᠢᠬᠠᠭᠣᠯᠬᠣ</unicode>
@@ -74,6 +74,13 @@
       <cyrillic>гайхуулах</cyrillic>
       <definition>1. гайхахын үйлдүүлэх хэв;2. гайхагдах;3. биеэ дэмий л саймсрах, хөөрөлхөх; чи битгий гайхуулаад бай!</definition>
       <page>134</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гайхуулах</cyrillic>
+      <definition>to show off, &#13;
+хөрөнгө чинээгээ гайхуулах to make a display of one's wealth, to flash one's money around</definition>
+      <page>86</page>
     </entry_item>
   </entries>
 </entry>

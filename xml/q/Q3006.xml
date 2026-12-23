@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3006">
   <head>
     <unicode>ᠭᠠᠶᠢᠲᠣᠬᠣ</unicode>
@@ -46,6 +46,12 @@
       <cyrillic>гайтах</cyrillic>
       <definition>бусдын гай уршиг халдаж нөлөөлөх, гай тусах; ингэж гайтах гэж байх уу!</definition>
       <page>133</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гайтах</cyrillic>
+      <definition>to come to grief, to meet with misfortune, to have bad luck</definition>
+      <page>86</page>
     </entry_item>
   </entries>
 </entry>

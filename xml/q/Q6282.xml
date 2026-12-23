@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6282">
   <head>
     <unicode>ᠭᠣᠵᠢᠺᠢᠨᠠᠬᠣ</unicode>
@@ -75,6 +75,12 @@
       <cyrillic>гожгонох</cyrillic>
       <definition>1. шингэн юм нүх цоорхойгоор олгойдон гарах;2. жижиг гол горхины ус шоржигнон урсах.</definition>
       <page>148</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гожгонох</cyrillic>
+      <definition>(see гожгодох)</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

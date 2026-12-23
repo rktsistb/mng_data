@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0401">
   <head>
     <unicode>ᠭᠠᠩᠰᠢᠬᠣ</unicode>
@@ -79,6 +79,12 @@
       <cyrillic>ганших /3</cyrillic>
       <definition>үглэх янших.</definition>
       <page>138</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ганших</cyrillic>
+      <definition>to whine, to whimper</definition>
+      <page>89</page>
     </entry_item>
   </entries>
 </entry>

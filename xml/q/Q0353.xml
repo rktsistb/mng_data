@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q0353">
   <head>
     <unicode>ᠭᠠᠩᠬᠣᠭᠣᠯᠬᠣ</unicode>
@@ -44,6 +44,12 @@
       <cyrillic>ганхуулах</cyrillic>
       <definition>ганхахын үйлдүүлэх хэв.</definition>
       <page>138</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>ганхуулах</cyrillic>
+      <definition>to swing, to rock, to cause to sway, to push backwards and forwards</definition>
+      <page>89</page>
     </entry_item>
   </entries>
 </entry>

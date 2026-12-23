@@ -1,10 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="ZQ0016">
   <head>
-    <cyrillic>газ(ан)</cyrillic>
-  </head><see_also>
+    <cyrillic>газ</cyrillic>
+  </head>
+  <see_also>
     <ref>ZQ0015</ref>
-  
     <ref>ZQ0017</ref>
   </see_also>
+  <entries>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>газ</cyrillic>
+      <definition>gas,&#13;
+газ эсэргүүцэгч	gas-mask</definition>
+      <page>85</page>
+    </entry_item>
+  </entries>
 </entry>

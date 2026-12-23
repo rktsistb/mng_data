@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3836">
   <head>
     <unicode>ᠭᠣᠣᠯᠯᠠᠬᠣ</unicode>
@@ -81,6 +81,13 @@
       <cyrillic>голлох</cyrillic>
       <definition>1. юмны гол төвийг олох; голлон суух;2. юмыг тэхий дундуур нь хуваах; голлон хуваах;3. гол болгох; малын ажил голлох;4. юманд гол бий болон тогтох, голтох; ургамал голлох;5. усны хоёр захаараа хөлдөж эхлэх; ус голлож байна.</definition>
       <page>149</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>голлох</cyrillic>
+      <definition>1. to be in the middle &#13;
+2. to be the main thing, to predominate, to be predominant</definition>
+      <page>96</page>
     </entry_item>
   </entries>
 </entry>

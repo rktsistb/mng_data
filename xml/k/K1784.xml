@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1784">
   <head>
     <unicode>ᠭᠢᠨᠵᠢ</unicode>
@@ -75,6 +75,18 @@
       <cyrillic>гинж</cyrillic>
       <definition>1. нэгийг нөгөөд нь оруулан хэлхсэн төмөр оосор; нохойн гинж; өргөх гинж;2. &lt;шилжсэн&gt;уяа оосор; боолын.</definition>
       <page>144</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гинж</cyrillic>
+      <definition>1. chain, &#13;
+2. (гинж тушаа) fetters &#13;
+3. line (mil.) (Russ. цепь) (cf. цуваа) , &#13;
+4. caterpillar track, track (mech.) &#13;
+гинжин жагсаал	line formation,&#13;
+гинжин урвал	chain reaction&#13;
+гинжинд хүч задлах	(=гинжинд тарах) to deploy into line</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

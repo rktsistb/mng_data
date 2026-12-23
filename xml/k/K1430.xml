@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="K1430">
   <head>
     <unicode>ᠭᠡᠶᠢᠭᠦᠯᠦᠭᠴᠢ</unicode>
@@ -79,15 +79,18 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>гийгүүлэгч</cyrillic>
-      <definition>Ling
-1. Konsonant m
+      <definition>Ling
+
+1. Konsonant m
+
 2. konsonantisch</definition>
       <page>76</page>
     </entry_item>
     <entry_item>
       <dico>Kowalewski</dico>
       <unicode>ᠭᠡᠶᠢᠭᠦᠯᠦᠭᠴᠢ</unicode>
-      <definition>1 qui éclaire, illumine; 
+      <definition>1 qui éclaire, illumine; 
+
 2 civilisateur</definition>
       <page>2442</page>
       <examples>
@@ -103,6 +106,15 @@
       <cyrillic>гийгүүлэгч</cyrillic>
       <definition>1. уушигнаас гарсан хий амны хөндийд ямар нэг саад бэрхшээлтэй тохиолдож бий болсон авиа; хамжих гийгүүлэгч; чанга гийгүүлэгч; зөөлөн гийгүүлэгч;2. мөн авиаг тэмдэглэсэн үсэг; монгол үсгийн цагаан толгой 20 гийгүүлэгч үсэгтэй.</definition>
       <page>143</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гийгүүлэгч</cyrillic>
+      <definition>consonant, &#13;
+заримдаг гийгүүлэгч the unvocalized consonants : д ж з с т х ц ч ш, &#13;
+онцгой дөрвөн гийгүүлэгч the four special consonants : к ф п щ, &#13;
+эгшигт гийгүүлэгч the vocalized consonants : б в г л м н p</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

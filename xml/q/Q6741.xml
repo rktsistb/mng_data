@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6741">
   <head>
     <unicode>ᠭᠣᠶᠣᠮᠰᠣᠬᠯᠠᠬᠣ</unicode>
@@ -70,6 +70,12 @@
       <cyrillic>гоёмсоглох</cyrillic>
       <definition>1. юмыг сайхан болгож янзлан чимэглэх;2. хүний гоёчоор аашлах; гоёмсоглон ярих.</definition>
       <page>147</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гоёмсоглох</cyrillic>
+      <definition>(гоёмсоглон чимэглэх) to decorate, to do up</definition>
+      <page>95</page>
     </entry_item>
   </entries>
 </entry>

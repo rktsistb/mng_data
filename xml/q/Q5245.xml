@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5245">
   <head>
     <unicode>ᠭᠣᠳᠣᠭᠣᠳᠠᠬᠣ</unicode>
@@ -44,6 +44,12 @@
       <cyrillic>годгодох</cyrillic>
       <definition>1. шингэн юмны годхийн асгарах; гантай ус годгодоод асгав;2. хүүхдийг гижигдэх.</definition>
       <page>147</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>годгодох</cyrillic>
+      <definition>to spurt, to spurt, to gush</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

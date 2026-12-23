@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3483">
   <head>
     <unicode>ᠭᠠᠷᠣᠯ</unicode>
@@ -42,6 +42,16 @@
       <cyrillic>гарал</cyrillic>
       <definition>юмны уг үүсэл; хүний гарал;гарал үүсэл&lt;хорш&gt;.</definition>
       <page>139</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гарал</cyrillic>
+      <definition>(гарал үүсэл) genesis, origin, source, &#13;
+амьтны гаралтай of animal origin, &#13;
+нэгэн өвгөөс гарал үүсэлтэй descended from one ancestor&#13;
+гарал зүй	genetics,&#13;
+гарал үүсэлтэй	descended,</definition>
+      <page>90</page>
     </entry_item>
   </entries>
 </entry>

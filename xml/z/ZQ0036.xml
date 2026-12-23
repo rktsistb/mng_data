@@ -2,9 +2,9 @@
 <entry ref="ZQ0036">
   <head>
     <cyrillic>говьчууд</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>ZQ0035</ref>
-  
     <ref>ZQ0037</ref>
   </see_also>
   <entries>
@@ -14,6 +14,12 @@
       <cyrillic>говьчууд</cyrillic>
       <definition>〔名〕戈壁人，大漠人，沙漠居民.</definition>
       <page>299</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>говьчууд</cyrillic>
+      <definition>Gobi people, Gobi dwellers</definition>
+      <page>94</page>
     </entry_item>
   </entries>
 </entry>

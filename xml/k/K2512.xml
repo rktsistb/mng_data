@@ -5,7 +5,8 @@
     <transcript>giyangγoulaqu</transcript>
     <transcript2>giyanggoolago</transcript2>
     <cyrillic>гийнгоолох</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>K2513</ref>
   </derivatives>
   <entries>
@@ -29,6 +30,12 @@
       <cyrillic>ГИЙНГООЛОХУЙ</cyrillic>
       <definition>гиканье. </definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гийнгоолох</cyrillic>
+      <definition>to perform the гийнгоо</definition>
+      <page>93</page>
     </entry_item>
   </entries>
 </entry>

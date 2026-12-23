@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3484">
   <head>
     <unicode>ᠭᠠᠷᠤᠯᠭ ᠠ</unicode>
@@ -113,7 +113,8 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>гарлага</cyrillic>
-      <definition>1. = гарз[ан]
+      <definition>1. = гарз[ан]
+
 2. Ausgaben Pl, Kosten Pl; орлогоос ~ нь их байв die Ausgaben waren höher als die Einnahmen</definition>
       <page>75</page>
     </entry_item>
@@ -123,6 +124,13 @@
       <cyrillic>гарлага</cyrillic>
       <definition>1. уг үүдэл, гарал;2. гарз;гарз гарлага&lt;хорш&gt;;3. зарлага; орлогоос гарлага нь их байв.</definition>
       <page>141</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гарлага</cyrillic>
+      <definition>1. expense, expenditure, outgoings &#13;
+2. loss</definition>
+      <page>91</page>
     </entry_item>
   </entries>
   <derivatives>

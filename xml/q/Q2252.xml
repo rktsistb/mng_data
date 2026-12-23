@@ -30,12 +30,20 @@
       <definition>сумасшествие, свистопляска, остервенение. </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>галзуурал</cyrillic>
-    <definition>Tollheit f, Verrücktheit f; Wahnsinn m</definition>
-    <page>73</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>галзуурал</cyrillic>
+      <definition>Tollheit f, Verrücktheit f; Wahnsinn m</definition>
+      <page>73</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>галзуурал</cyrillic>
+      <definition>madness</definition>
+      <page>87</page>
+    </entry_item>
   </entries>
-<related_to><ref>Q2249</ref></related_to></entry>
+  <related_to>
+    <ref>Q2249</ref>
+  </related_to>
+</entry>

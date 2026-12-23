@@ -5,11 +5,10 @@
     <transcript>γarm-a</transcript>
     <transcript2>garm-a</transcript2>
     <cyrillic>гарам</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q3492</ref>
-  
     <ref>Q3644</ref>
-  
     <ref>Q3645a</ref>
   </see_also>
   <entries>
@@ -26,6 +25,17 @@
       <cyrillic>ГАРМАА</cyrillic>
       <definition>гарам III-ыг үз. </definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гарам</cyrillic>
+      <definition>1. (голын ford, river-crossing, &#13;
+2. crossing, level-crossing, &#13;
+төмөр замын гарам level-crossing,&#13;
+төмөр замын хаалтгүй гарам level-crossing without barrier or gate, &#13;
+төмөр замын хаалттай гарам level-crossing with barrier or gate (traf.) &#13;
+гарман дээр морио солих	to change horses in midstream</definition>
+      <page>90</page>
     </entry_item>
   </entries>
 </entry>
