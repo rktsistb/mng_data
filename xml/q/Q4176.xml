@@ -5,7 +5,8 @@
     <transcript>γonǰuγuyilaqu</transcript>
     <transcript2>goncogoyilago</transcript2>
     <cyrillic>гонзгойлох</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>Q4177</ref>
   </derivatives>
   <entries>
@@ -15,6 +16,12 @@
       <cyrillic>ГОНЗГОЙЛОХ</cyrillic>
       <definition>гонзойх-ын үйлдүүл. </definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гонзгойлох</cyrillic>
+      <definition>to make oval, to make oblong</definition>
+      <page>97</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6081">
   <head>
     <unicode>ᠭᠣᠮᠣᠷᠬᠠᠯ</unicode>
@@ -56,6 +56,12 @@
       <cyrillic>гоморхол</cyrillic>
       <definition>сэтгэлд үлдэж хоцорсон харамсал гомдол; над гомдол их байна.</definition>
       <page>150</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гоморхол</cyrillic>
+      <definition>resentment</definition>
+      <page>96</page>
     </entry_item>
   </entries>
 </entry>

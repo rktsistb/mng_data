@@ -18,7 +18,7 @@
       <examples>
         <example>
           <unicode>ᠭᠣᠮᠢᠨᠳᠠᠩ ᠨᠠᠮ</unicode>
-          <transcript>-- nam </transcript>
+          <transcript>-- nam</transcript>
           <definition>Same as above</definition>
         </example>
       </examples>
@@ -27,15 +27,21 @@
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠮᠢᠨᠳᠠᠩ</unicode>
       <cyrillic>ГОМИНДААН</cyrillic>
-      <definition>хя. Гоминьдан (политическая партия в Китае 1912-1949гг.); гоминдаан намын гишүүн гоминьдановец. </definition>
+      <definition>хя. Гоминьдан (политическая партия в Китае 1912-1949гг.); гоминдаан намын гишүүн гоминьдановец.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠮᠢᠨᠳᠠᠩ</unicode>
       <cyrillic>ГОМИНДААНЫ</cyrillic>
-      <definition>гоминдаан-ы харьяал., гоминьдановский; гоминдааны нам партия гоминьдана. </definition>
+      <definition>гоминдаан-ы харьяал., гоминьдановский; гоминдааны нам партия гоминьдана.</definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гоминдан</cyrillic>
+      <definition>Guomindang (Chin.)</definition>
+      <page>96</page>
     </entry_item>
   </entries>
 </entry>

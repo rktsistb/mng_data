@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4183">
   <head>
     <unicode>ᠭᠣᠨᠵᠣᠭᠣᠷ</unicode>
@@ -51,6 +51,12 @@
       <cyrillic>гонзгор</cyrillic>
       <definition>хэлбэр байдал гонзгой; бяцхан гонзгор мод; гонзгор хэлбэртэй сав.</definition>
       <page>150</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гонзгор</cyrillic>
+      <definition>(see гонзгой)</definition>
+      <page>97</page>
     </entry_item>
   </entries>
 </entry>

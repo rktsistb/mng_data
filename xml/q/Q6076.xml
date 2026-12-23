@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6076">
   <head>
     <unicode>ᠭᠣᠮᠣᠷᠬᠠᠬᠣ</unicode>
@@ -77,6 +77,13 @@
       <cyrillic>гоморхох</cyrillic>
       <definition>үйл явдалд санаа сэтгэл хангамжтай болоогүй, чамархал төрөгдөн хоцрох; санасандаа хүрч чадаагүйдээ гоморхож байна.</definition>
       <page>150</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гоморхох</cyrillic>
+      <definition>to sulk, to be in a huff, to be resentful,&#13;
+§ шүүмжлэлд дүргүйцэн гоморхох to be resentful of criticism</definition>
+      <page>96</page>
     </entry_item>
   </entries>
 </entry>

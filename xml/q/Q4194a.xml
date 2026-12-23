@@ -5,17 +5,25 @@
     <transcript>γong</transcript>
     <transcript2>gong</transcript2>
     <cyrillic>гон</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q4194</ref>
   </see_also>
-
   <entries>
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>гон</cyrillic>
-    <definition>1.: ~ бие гозон толгой Junggeselle m, Alleinstehende m
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>гон</cyrillic>
+      <definition>1.: ~ бие гозон толгой Junggeselle m, Alleinstehende m
 2.: ~ ~ хийх = гонгинох</definition>
-    <page>78</page>
-  </entry_item>
+      <page>78</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гон бие</cyrillic>
+      <definition>all alone, solitary,&#13;
+гон бие гозон толгой	all alone, on one's own&#13;
+гон бие хүн	single person,</definition>
+      <page>96</page>
+    </entry_item>
   </entries>
 </entry>

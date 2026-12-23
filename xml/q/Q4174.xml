@@ -5,7 +5,8 @@
     <transcript>γonǰuγuyidaγu</transcript>
     <transcript2>goncogoyidago</transcript2>
     <cyrillic>гонзгойдуу</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q4173</ref>
   </see_also>
   <entries>
@@ -22,6 +23,12 @@
       <cyrillic>ГОНЗГОЙДУУ</cyrillic>
       <definition>гонзгойхон-г үз. </definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гонзгойдуу</cyrillic>
+      <definition>(see гонзгой)</definition>
+      <page>97</page>
     </entry_item>
   </entries>
 </entry>

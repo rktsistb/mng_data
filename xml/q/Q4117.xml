@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4117">
   <head>
     <unicode>ᠭᠣᠨᠵᠢ</unicode>
@@ -72,6 +72,18 @@
       <cyrillic>гонж</cyrillic>
       <definition>дэмий, хоосоор, огт бүтэхгүй; чи түүнийг дийлнэ гэдэг гонж!; юмыг санасан төдийгөөр хийчихнэ гэдэг гонж!</definition>
       <page>150</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гонж</cyrillic>
+      <definition>no go, not on</definition>
+      <page>96</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гонжийн жоо</cyrillic>
+      <definition>(see гонж)</definition>
+      <page>97</page>
     </entry_item>
   </entries>
 </entry>

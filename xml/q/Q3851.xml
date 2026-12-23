@@ -5,7 +5,8 @@
     <transcript>γoulčilaqu</transcript>
     <transcript2>goolcilago</transcript2>
     <cyrillic>голчлох</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>Q3852</ref>
   </derivatives>
   <entries>
@@ -58,12 +59,18 @@
       <definition>1) голчлох-ын хамж., главным образом, преимущественно, в большинстве случаев, по преимуществу, большей частью, более всего; по большей части, все больше; 2) голдуу-г үз.; 3) идти, двигаться вверх или вниз по реке; голчлон явах / гол барьж явах идти по реке (вверх или вниз). </definition>
       <page>0</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>голчлох</cyrillic>
-    <definition>hauptsächlich tun, in den Mittelpunkt stellen</definition>
-    <page>78</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>голчлох</cyrillic>
+      <definition>hauptsächlich tun, in den Mittelpunkt stellen</definition>
+      <page>78</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>голчлох</cyrillic>
+      <definition>1. to concentrate on &#13;
+2. to predominate</definition>
+      <page>96</page>
+    </entry_item>
   </entries>
 </entry>

@@ -5,7 +5,8 @@
     <transcript>γombu</transcript>
     <transcript2>gombo</transcript2>
     <cyrillic>гомбо</cyrillic>
-  </head><see_also>
+  </head>
+  <see_also>
     <ref>Q6125a</ref>
   </see_also>
   <entries>
@@ -15,6 +16,19 @@
       <cyrillic>ГОМБО</cyrillic>
       <definition>тө. вера, верование. </definition>
       <page>0</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гомбо</cyrillic>
+      <definition>Ma ha ka la (Tib. mgon-po) &#13;
+гомбоо лам	spokesman for the Oracle Lama who reported what the latter was supposed to have said (Buddh.)</definition>
+      <page>96</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гомбоо айлтгах</cyrillic>
+      <definition>to ask for leave, to ask to be relieved</definition>
+      <page>96</page>
     </entry_item>
   </entries>
 </entry>

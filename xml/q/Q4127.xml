@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4127">
   <head>
     <unicode>ᠭᠣᠨᠵᠢᠭᠠᠨᠠᠷ</unicode>
@@ -40,6 +40,12 @@
       <cyrillic>гонжгор</cyrillic>
       <definition>хэвийн жишээнээс баахан гонзгой хэлбэртэй юм.</definition>
       <page>150</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гонжгор</cyrillic>
+      <definition>oval, oblong, long</definition>
+      <page>96</page>
     </entry_item>
   </entries>
 </entry>

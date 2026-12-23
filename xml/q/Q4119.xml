@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4119">
   <head>
     <unicode>ᠭᠣᠨᠵᠢᠢᠬᠣ</unicode>
@@ -30,6 +30,12 @@
       <cyrillic>гонжийх</cyrillic>
       <definition>гонжгор болох.</definition>
       <page>150</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гонжийх</cyrillic>
+      <definition>to be rather oblong in shape</definition>
+      <page>97</page>
     </entry_item>
   </entries>
 </entry>

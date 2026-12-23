@@ -22859,7 +22859,7 @@
 <item><ref>Q3999</ref><unicode>ᠭᠣᠨᠢᠬᠯᠠᠭᠣᠯᠬᠣ</unicode><transcript>γuniγlaγulqu</transcript><transcript2>goniglagolgo</transcript2><cyrillic>гуниглуулах</cyrillic></item>
 <item><ref>Q4000</ref><unicode>ᠭᠣᠨᠢᠬᠯᠠᠯ</unicode><transcript>γuniγlal</transcript><transcript2>goniglal</transcript2><cyrillic>гуниглал</cyrillic></item>
 <item><ref>Q4001</ref><unicode>ᠬᠣᠨᠢᠰᠣ</unicode><transcript>qonisu</transcript><transcript2>goniso</transcript2><cyrillic>хоньс</cyrillic></item>
-<item><ref>Q4002</ref><unicode>ᠭᠣᠨᠢᠳ</unicode><transcript>γonid</transcript><transcript2>gonid</transcript2><cyrillic>гоньд</cyrillic></item>
+<item><ref>Q4002</ref><unicode>ᠭᠣᠨᠢᠳ</unicode><transcript>γonid</transcript><transcript2>gonid</transcript2><cyrillic>гоньд</cyrillic><variants><v t="cyrillic">гонид</v></variants></item>
 <item><ref>Q4003</ref><unicode>ᠭᠣᠨᠢᠲᠣᠬ</unicode><transcript>γonituγ</transcript><transcript2>gonidog</transcript2><cyrillic>гоньтог</cyrillic></item>
 <item><ref>Q4004</ref><unicode>ᠬᠣᠨᠢᠳᠬᠣ</unicode><transcript>qunidqu</transcript><transcript2>gonidgo</transcript2><cyrillic></cyrillic></item>
 <item><ref>Q4005</ref><unicode>ᠭᠣᠨᠢᠳᠲᠠᠢ</unicode><transcript>γonidtai</transcript><transcript2>goniddai</transcript2><cyrillic>гоньдтой</cyrillic></item>
@@ -24987,7 +24987,7 @@
 <item><ref>Q5982</ref><unicode>ᠬᠣᠮᠠᠺᠢᠳᠠᠬᠣ</unicode><transcript>qumakidaqu</transcript><transcript2>gomagidago</transcript2><cyrillic>хумхидах</cyrillic></item>
 <item><ref>Q5983</ref><unicode>ᠬᠣᠮᠠᠺᠢᠷᠠᠬᠣ</unicode><transcript>qumakiraqu</transcript><transcript2>gomagirago</transcript2><cyrillic>хумхирах</cyrillic></item>
 <item><ref>Q5983a</ref><unicode>ᠺᠣᠮᠠᠷᠠ</unicode><transcript>kumar-a</transcript><transcript2>gomar-a</transcript2><cyrillic></cyrillic></item>
-<item><ref>Q5984</ref><unicode>ᠭᠣᠮᠢᠨᠳᠠᠩ</unicode><transcript>γomindang</transcript><transcript2>gomindang</transcript2><cyrillic>гоминдаан</cyrillic></item>
+<item><ref>Q5984</ref><unicode>ᠭᠣᠮᠢᠨᠳᠠᠩ</unicode><transcript>γomindang</transcript><transcript2>gomindang</transcript2><cyrillic>гоминдаан</cyrillic><variants><v t="cyrillic">гоминдан</v></variants></item>
 <item><ref>Q5984a</ref><unicode> ᠺᠣᠮᠢᠩᠲᠡᠷᠢᠨ</unicode><transcript>komingterin</transcript><transcript2>gomingderin</transcript2><cyrillic>коминтэрн</cyrillic></item>
 <item><ref>Q5985</ref><unicode>ᠬᠣᠮᠢᠭᠠᠳᠠᠭᠣ</unicode><transcript>qumiγadaγu</transcript><transcript2>gomigadago</transcript2><cyrillic>хумигадуу</cyrillic></item>
 <item><ref>Q5986</ref><unicode>ᠬᠣᠮᠢᠭᠠᠷ</unicode><transcript>qumiγar</transcript><transcript2>gomigar</transcript2><cyrillic>хумигар</cyrillic></item>

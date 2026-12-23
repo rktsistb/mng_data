@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q5624">
   <head>
     <unicode>ᠭᠣᠯᠣᠬᠳᠠᠯ</unicode>
@@ -45,6 +45,13 @@
       <cyrillic>гологдол</cyrillic>
       <definition>ямар нэг юм зохих хир хэмжээнд үл тэнхцэн шаарлагдсан нь; гологдол гаргах; гологдол ноос.</definition>
       <page>149</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гологдол</cyrillic>
+      <definition>1. waste, rejects, 2. defect&#13;
+гологдол бүтээгдэхүүн	rejects</definition>
+      <page>96</page>
     </entry_item>
   </entries>
 </entry>

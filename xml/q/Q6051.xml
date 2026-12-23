@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6051">
   <head>
     <unicode>ᠭᠣᠮᠣᠳᠠᠯ</unicode>
@@ -139,6 +139,21 @@
       <cyrillic>гомдол</cyrillic>
       <definition>өнгөрсөн хэрэгт нэхэж гунихарсан санаа; гашуудал гомдол; харамсал гомдол; хорсол гомдол.</definition>
       <page>150</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гомдол</cyrillic>
+      <definition>1. complaint, &#13;
+2. appeal (jur.) &#13;
+гомдол гаргах	to complain,&#13;
+гомдол мэдүүлэх	to complain,&#13;
+гомдол нэхэх	to complain,&#13;
+гомдол тавих	to complain,&#13;
+гомдол эрэх	to complain,&#13;
+гомдолгүй болгох	to satisfy,&#13;
+гомдлын дэвтэр	complaints book,&#13;
+гомдлын мөрт ялгаагүй	all the same</definition>
+      <page>96</page>
     </entry_item>
   </entries>
 </entry>

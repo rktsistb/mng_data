@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3848">
   <head>
     <unicode>ᠭᠣᠣᠯᠴᠢ</unicode>
@@ -99,6 +99,20 @@
       <cyrillic>голч</cyrillic>
       <definition>үнэнч шударга, чигч; голч хүн.</definition>
       <page>150</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>голч /1</cyrillic>
+      <definition>1. (голч шудрага) upright, straight, honest &#13;
+2. шугам) diameter,&#13;
+голчоороо	in diameter</definition>
+      <page>96</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>голч /2</cyrillic>
+      <definition>assistant to a precentor (умзад)</definition>
+      <page>96</page>
     </entry_item>
   </entries>
 </entry>

@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q6062">
   <head>
     <unicode> ᠭᠣᠮᠥᠳᠬᠠᠬᠣ</unicode>
@@ -27,6 +27,12 @@
       <cyrillic>гомтгох</cyrillic>
       <definition>гомдуулах.</definition>
       <page>150</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гомтгох</cyrillic>
+      <definition>(see гомдоох)</definition>
+      <page>96</page>
     </entry_item>
   </entries>
 </entry>

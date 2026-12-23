@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q3842">
   <head>
     <unicode>ᠭᠣᠣᠯᠯᠠᠭᠣᠯᠬᠣ</unicode>
@@ -37,6 +37,12 @@
       <cyrillic>голлуулах</cyrillic>
       <definition>голлохын үйлдүүлэх хэв; гэрийн үүдийг голлуулах.</definition>
       <page>149</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>голлуулах</cyrillic>
+      <definition>to get in the middle, to focus</definition>
+      <page>96</page>
     </entry_item>
   </entries>
 </entry>

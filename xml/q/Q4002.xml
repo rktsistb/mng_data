@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4002">
   <head>
     <unicode>ᠭᠣᠨᠢᠳ</unicode>
@@ -19,7 +19,7 @@
         <example>
           <unicode>ᠦᠺᠡᠷ ᠭᠣᠨᠢᠳ</unicode>
           <transcript>yker --</transcript>
-          <definition> Sphallerocarpus gracilis.</definition>
+          <definition>Sphallerocarpus gracilis.</definition>
         </example>
       </examples>
     </entry_item>
@@ -34,14 +34,14 @@
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠨᠢᠳ</unicode>
       <cyrillic>ГОНЬД</cyrillic>
-      <definition>тө., ург. 1) тмин; агар гоньд ург. амбровое дерево, камфарник борнейский суматрийский; буриад гоньд ург. тмин бурятский; 2) анис (растение), бедренец; 3) укроп. </definition>
+      <definition>тө., ург. 1) тмин; агар гоньд ург. амбровое дерево, камфарник борнейский суматрийский; буриад гоньд ург. тмин бурятский; 2) анис (растение), бедренец; 3) укроп.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
       <unicode>ᠭᠣᠨᠢᠳ</unicode>
       <cyrillic>ГОНЬДЫН</cyrillic>
-      <definition>гоньд-ын харьяал., тминный; анисовый; гоньдын тос анизол; гоньдын үр плод тмина, тминные семена; плод аниса. </definition>
+      <definition>гоньд-ын харьяал., тминный; анисовый; гоньдын тос анизол; гоньдын үр плод тмина, тминные семена; плод аниса.</definition>
       <page>0</page>
     </entry_item>
     <entry_item>
@@ -56,6 +56,12 @@
       <cyrillic>гоньд</cyrillic>
       <definition>&lt;ургамал&gt;шүхэр цэцгийн нам, жижиг мөхлөг үртэй, цагаан цэцэгтэй нэг наст ургамал.</definition>
       <page>151</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гонид</cyrillic>
+      <definition>Caraway, Carum, C. buriaticum (Tib. go-snyod)</definition>
+      <page>97</page>
     </entry_item>
   </entries>
 </entry>

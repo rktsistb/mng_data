@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="Q4167">
   <head>
     <unicode>ᠭᠣᠨᠵᠣᠭᠣᠢ</unicode>
@@ -24,6 +24,15 @@
       <cyrillic>гонзгой</cyrillic>
       <definition>уртлаг юмны хэлбэр байдал; нүүр нь гонзгой хэлбэртэй, нүд нь тас хар.</definition>
       <page>150</page>
+    </entry_item>
+    <entry_item>
+      <dico>Bawden</dico>
+      <cyrillic>гонзгой</cyrillic>
+      <definition>oval, oblong, long,&#13;
+гонзгой дөрвөлжин	oblong, rectangle,&#13;
+гонзгой зууван	oval,&#13;
+гонзгой нүүр	a long face</definition>
+      <page>97</page>
     </entry_item>
   </entries>
 </entry>
