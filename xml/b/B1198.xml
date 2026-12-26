@@ -6,9 +6,6 @@
     <transcript2>bayising</transcript2>
     <cyrillic>байшин</cyrillic>
   </head>
-  <variants>
-    <variant type="cyrillic">байшинг</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -22,32 +19,32 @@
         <example>
           <unicode>ᠪᠠᠶᠢᠰᠢᠩ ᠪᠠᠷᠢᠬᠤ</unicode>
           <transcript>-- barixu</transcript>
-          <definition> To build a house.</definition>
+          <definition>To build a house.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠶᠢᠰᠢᠩ ᠭᠡᠷ</unicode>
           <transcript>-- ger</transcript>
-          <definition> House.</definition>
+          <definition>House.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠶᠢᠰᠢᠩ ᠤᠨ ᠭᠤᠳᠤᠮᠵᠢ</unicode>
-          <transcript>-- un γudumzi </transcript>
+          <transcript>-- un γudumzi</transcript>
           <definition>Passageway, hallway, corridor</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠶᠢᠰᠢᠩ ᠤᠨ ᠰᠠᠭᠤᠷᠢ</unicode>
           <transcript>-- un saγuri</transcript>
-          <definition> Foundation of a house.</definition>
+          <definition>Foundation of a house.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠶᠢᠰᠢᠩ ᠤᠨ ᠰᠠᠯᠠ</unicode>
           <transcript>-- un sala</transcript>
-          <definition> Floor.</definition>
+          <definition>Floor.</definition>
         </example>
         <example>
           <unicode>ᠭᠣᠤᠯ ᠪᠠᠶᠢᠰᠢᠩ</unicode>
           <transcript>γoul - -</transcript>
-          <definition> Main or central building.</definition>
+          <definition>Main or central building.</definition>
         </example>
         <example>
           <unicode>ᠮᠣᠳᠤᠨ ᠪᠠᠶᠢᠰᠢᠩ</unicode>
@@ -57,22 +54,22 @@
         <example>
           <unicode>ᠰᠢ ᠎ᠶᠢᠨ ᠪᠠᠶᠢᠰᠢᠩ</unicode>
           <transcript>si jin --</transcript>
-          <definition> Theatre building.</definition>
+          <definition>Theatre building.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠷ᠎ᠠ ᠪᠠᠶᠢᠰᠢᠩ</unicode>
           <transcript>xar-a --</transcript>
-          <definition> Prison.</definition>
+          <definition>Prison.</definition>
         </example>
         <example>
           <unicode>ᠬᠣᠶᠠᠷ ᠳᠠᠪᠬᠤᠷ ᠪᠠᠶᠢᠰᠢᠩ</unicode>
-          <transcript>xojar dabxur -- </transcript>
+          <transcript>xojar dabxur --</transcript>
           <definition>.Two-story house or building.</definition>
         </example>
         <example>
           <unicode>ᠬᠤᠷᠠᠯ ᠤᠨ ᠪᠠᠶᠢᠰᠢᠩ</unicode>
           <transcript>xural un --</transcript>
-          <definition> Meeting hall.</definition>
+          <definition>Meeting hall.</definition>
         </example>
       </examples>
     </entry_item>

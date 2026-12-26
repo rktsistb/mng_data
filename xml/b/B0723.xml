@@ -4,16 +4,11 @@
     <unicode>ᠪᠠᠳᠮᠠᠷᠠᠭ᠎ᠠ</unicode>
     <transcript>badmaraγ-a</transcript>
     <transcript2>badmaraga</transcript2>
-    <cyrillic>бадмаараг</cyrillic>
+    <cyrillic>бадмарага</cyrillic>
   </head>
   <see_also>
     <ref>B0725</ref>
   </see_also>
-  <variants>
-    <variant type="cyrillic">бадамраа</variant>
-    <variant type="cyrillic">бадмаарга</variant>
-    <variant type="cyrillic">бадмарага</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -27,12 +22,12 @@
         <example>
           <unicode>ᠪᠠᠳᠮᠠᠷᠠᠻᠠ ᠡᠷᠳᠡᠨᠢ</unicode>
           <transcript>-- erdeni</transcript>
-          <definition> Ruby.</definition>
+          <definition>Ruby.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠳᠮᠠᠷᠠᠻᠠ ᠵᠢᠩᠰᠡ</unicode>
           <transcript>-- zingse</transcript>
-          <definition> The ruby button worn by princes of first rank under the Manchu dynasty.</definition>
+          <definition>The ruby button worn by princes of first rank under the Manchu dynasty.</definition>
         </example>
       </examples>
     </entry_item>

@@ -9,9 +9,6 @@
   <derivatives>
     <ref>X0551</ref>
   </derivatives>
-  <variants>
-    <variant type="cyrillic">бадамлах</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Chinese</dico>
@@ -47,6 +44,13 @@
       <definition>1. to look like a lotus-flower (lamp-flame, etc.) &#13;
 2. to grow straight up</definition>
       <page>36</page>
+    </entry_item>
+    <entry_item>
+      <dico>Chinese</dico>
+      <unicode>ᠪᠠᠳᠮᠠᠯᠠᠬᠤ</unicode>
+      <cyrillic>бадамлах</cyrillic>
+      <definition>〔动〕见 бадмалах.</definition>
+      <page>110</page>
     </entry_item>
   </entries>
 </entry>

@@ -6,9 +6,9 @@
     <transcript2>bayibang</transcript2>
     <cyrillic>байван</cyrillic>
   </head>
-  <variants>
-    <variant type="cyrillic">байванг</variant>
-  </variants>
+  <derivatives>
+    <ref>B1191</ref>
+  </derivatives>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -22,12 +22,12 @@
         <example>
           <unicode>ᠴᠠᠭᠠᠨ ᠪᠠᠶᠢᠪᠠᠩ</unicode>
           <transcript>caγan --</transcript>
-          <definition> White vitriol.</definition>
+          <definition>White vitriol.</definition>
         </example>
         <example>
           <unicode>ᠬᠠᠷ᠎ᠠ ᠪᠠᠶᠢᠪᠠᠩ</unicode>
           <transcript>xar-a --</transcript>
-          <definition> Dark vitriol; dark alum used as a mordant in dyeing.</definition>
+          <definition>Dark vitriol; dark alum used as a mordant in dyeing.</definition>
         </example>
       </examples>
     </entry_item>
@@ -95,7 +95,4 @@
       <page>37</page>
     </entry_item>
   </entries>
-  <derivatives>
-    <ref>B1191</ref>
-  </derivatives>
 </entry>

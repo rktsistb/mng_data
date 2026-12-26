@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1108">
   <head>
-    <unicode> ᠪᠠᠺᠲᠧᠷᠢ</unicode>
+    <unicode>ᠪᠠᠺᠲᠧᠷᠢ</unicode>
     <transcript>bakteri</transcript>
+    <exact_transcript>baktêri</exact_transcript>
     <transcript2>bagderi</transcript2>
     <cyrillic>бактери</cyrillic>
   </head>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
-      <unicode> ᠪᠠᠺᠲᠧᠷᠢ</unicode>
+      <unicode>ᠪᠠᠺᠲᠧᠷᠢ</unicode>
       <uighur>bakTEri</uighur>
       <cyrillic>бактери</cyrillic>
       <transcript>BAKTERI</transcript>
@@ -25,7 +26,7 @@
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
-      <unicode> ᠪᠠᠺᠲᠧᠷᠢ</unicode>
+      <unicode>ᠪᠠᠺᠲᠧᠷᠢ</unicode>
       <cyrillic>БАКТЕРИ</cyrillic>
       <definition>нян-г үз.</definition>
       <page>0</page>

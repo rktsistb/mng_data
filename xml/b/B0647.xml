@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0647">
   <head>
     <unicode>ᠪᠠᠳᠢᠷᠴᠢ</unicode>
@@ -9,9 +9,6 @@
   <see_also>
     <ref>B0640</ref>
   </see_also>
-  <variants>
-    <variant type="cyrillic">бадарчин</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>lamrd</dico>
@@ -24,7 +21,7 @@
       <dico>lamrd</dico>
       <unicode>ᠪᠠᠳᠢᠷᠴᠢ</unicode>
       <cyrillic>БАДАРЧНЫ</cyrillic>
-      <definition>бадарчин-ы харьяал., бадарчны үлгэр устный, шуточный остроумный рассказ (жанр фольклора). </definition>
+      <definition>бадарчин-ы харьяал., бадарчны үлгэр устный, шуточный остроумный рассказ (жанр фольклора).</definition>
       <page>0</page>
     </entry_item>
     <entry_item>

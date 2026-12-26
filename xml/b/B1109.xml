@@ -1,15 +1,16 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1109">
   <head>
-    <unicode> ᠪᠠᠺᠲᠧᠷᠢᠥᠯᠥᠭᠢ</unicode>
+    <unicode>ᠪᠠᠺᠲᠧᠷᠢᠥᠯᠥᠭᠢ</unicode>
     <transcript>bakteriologi</transcript>
+    <exact_transcript>baktêriologi</exact_transcript>
     <transcript2>bagderiologi</transcript2>
     <cyrillic>бактериологи</cyrillic>
   </head>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
-      <unicode> ᠪᠠᠺᠲᠧᠷᠢᠥᠯᠥᠭᠢ</unicode>
+      <unicode>ᠪᠠᠺᠲᠧᠷᠢᠥᠯᠥᠭᠢ</unicode>
       <uighur>bakTEriologi</uighur>
       <cyrillic>бактериологи</cyrillic>
       <transcript>BAKTERIOLOGI</transcript>
@@ -25,7 +26,7 @@
     </entry_item>
     <entry_item>
       <dico>lamrd</dico>
-      <unicode> ᠪᠠᠺᠲᠧᠷᠢᠥᠯᠥᠭᠢ</unicode>
+      <unicode>ᠪᠠᠺᠲᠧᠷᠢᠥᠯᠥᠭᠢ</unicode>
       <cyrillic>БАКТЕРИОЛОГИ</cyrillic>
       <definition>бактериология; нян судлал-ыг үз.</definition>
       <page>0</page>

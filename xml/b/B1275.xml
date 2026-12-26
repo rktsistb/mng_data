@@ -6,10 +6,6 @@
     <transcript2>bayiri</transcript2>
     <cyrillic>байр</cyrillic>
   </head>
-  <variants>
-    <variant type="cyrillic">байран</variant>
-    <variant type="cyrillic">байрь</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Lessing</dico>
@@ -23,32 +19,32 @@
         <example>
           <unicode>ᠪᠠᠶᠢᠷᠢ ᠡᠵᠡᠯᠡᠺᠦ</unicode>
           <transcript>-- ezeleky</transcript>
-          <definition> To occupy a place or position.</definition>
+          <definition>To occupy a place or position.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠶᠢᠷᠢ ᠎ᠶᠢᠨ ᠴᠢᠵᠤᠯᠬᠤ ᠭᠠᠵᠠᠷ</unicode>
           <transcript>-- jin cizulxu γazar</transcript>
-          <definition> Battletteld, battlefront</definition>
+          <definition>Battletteld, battlefront</definition>
         </example>
         <example>
           <unicode>ᠺᠦᠮᠦᠨ ᠤ ᠪᠠᠶᠢᠷᠢ</unicode>
           <transcript>kymyn y --</transcript>
-          <definition> Human dwelling, residence.</definition>
+          <definition>Human dwelling, residence.</definition>
         </example>
         <example>
           <unicode>ᠨᠡᠶᠢᠲᠡ ᠎ᠶᠢᠨ ᠪᠠᠶᠢᠷᠢ</unicode>
           <transcript>neite jin --</transcript>
-          <definition> Dormitory, hostel; tenement house ( divided into separate apartments or tenements).</definition>
+          <definition>Dormitory, hostel; tenement house ( divided into separate apartments or tenements).</definition>
         </example>
         <example>
           <unicode>ᠰᠤᠮᠤᠨ ᠤ ᠪᠠᠶᠢᠷᠢ</unicode>
           <transcript>sumun u --</transcript>
-          <definition> Cartridge. chamber.</definition>
+          <definition>Cartridge. chamber.</definition>
         </example>
         <example>
           <unicode>ᠪᠠᠶᠢᠷᠢ ᠎ᠶᠢ ᠢᠨᠤ ᠬᠠᠷᠠᠬᠤ</unicode>
           <transcript>-- ji inu xaraxu</transcript>
-          <definition> To follow up the situation.</definition>
+          <definition>To follow up the situation.</definition>
         </example>
       </examples>
     </entry_item>

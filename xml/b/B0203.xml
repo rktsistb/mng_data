@@ -5,12 +5,10 @@
     <transcript>baγal</transcript>
     <transcript2>bagal</transcript2>
     <cyrillic>баал</cyrillic>
-  </head><derivatives>
+  </head>
+  <derivatives>
     <ref>B0334</ref>
   </derivatives>
-  <variants>
-    <variant type="cyrillic">багал</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Chinese</dico>
@@ -54,12 +52,11 @@
       <definition>〔名〕〈动〉哈巴狗，巴儿狗：~ нохой 哈巴狗.</definition>
       <page>105</page>
     </entry_item>
-  
-  <entry_item>
-    <dico>Vietze</dico>
-    <cyrillic>баал</cyrillic>
-    <definition>Zool schwarze Amurbrasse</definition>
-    <page>39</page>
-  </entry_item>
+    <entry_item>
+      <dico>Vietze</dico>
+      <cyrillic>баал</cyrillic>
+      <definition>Zool schwarze Amurbrasse</definition>
+      <page>39</page>
+    </entry_item>
   </entries>
 </entry>

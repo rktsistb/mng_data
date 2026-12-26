@@ -9,9 +9,6 @@
   <related_to>
     <ref>B1043</ref>
   </related_to>
-  <variants>
-    <variant type="cyrillic">бажигадуулах</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Chinese</dico>
@@ -37,7 +34,7 @@
     <entry_item>
       <dico>Vietze</dico>
       <cyrillic>бажгадуулах</cyrillic>
-      <definition>1. Kaus von бажгадах
+      <definition>1. Kaus von бажгадах&#13;
 2. verwirren, konfus machen, in Verlegenheit bringen</definition>
       <page>42</page>
     </entry_item>

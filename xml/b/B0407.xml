@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B0407">
   <head>
     <unicode>ᠪᠠᠬᠰᠣᠷᠭᠠᠯᠠᠬᠣ</unicode>
@@ -6,9 +6,9 @@
     <transcript2>bagsorgalago</transcript2>
     <cyrillic>багсаргалах</cyrillic>
   </head>
-  <variants>
-    <variant type="cyrillic">багсрагалах</variant>
-  </variants>
+  <related_to>
+    <ref>B0404</ref>
+  </related_to>
   <entries>
     <entry_item>
       <dico>Kowalewski</dico>
@@ -52,7 +52,4 @@
       <page>65</page>
     </entry_item>
   </entries>
-  <related_to>
-    <ref>B0404</ref>
-  </related_to>
 </entry>

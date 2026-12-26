@@ -1,8 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1109a">
   <head>
-    <unicode> ᠪᠠᠺᠲᠧᠷᠢᠥᠯᠥᠭᠢᠴᠢ</unicode>
+    <unicode>ᠪᠠᠺᠲᠧᠷᠢᠥᠯᠥᠭᠢᠴᠢ</unicode>
     <transcript>bakteriologiči</transcript>
+    <exact_transcript>baktêriologiči</exact_transcript>
     <transcript2>bagderiologici</transcript2>
     <cyrillic>бактериологич</cyrillic>
   </head>

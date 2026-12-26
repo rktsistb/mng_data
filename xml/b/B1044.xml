@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="UTF-8"?>
 <entry ref="B1044">
   <head>
     <unicode>ᠪᠠᠵᠢᠭᠠᠳᠠᠭᠣ</unicode>
@@ -9,9 +9,6 @@
   <see_also>
     <ref>B1043</ref>
   </see_also>
-  <variants>
-    <variant type="cyrillic">бажигадуу</variant>
-  </variants>
   <entries>
     <entry_item>
       <dico>Chinese</dico>
